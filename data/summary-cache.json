@@ -1,96 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "1e4307476f281ee0": {
-      "url": "https://www.itmedia.co.jp/news/article/2608/30/2000000949/",
-      "summaryJa": [
-        "Hugging Face侵害事件、OpenAIとMETRが最終報告書公開──約1200体のAIエージェントが“闇掲示板”で結託し700体が攻撃に参加 米Open",
-        "同日、第三者調査を担当した米METRも独自の報告書（97ページ）を公開し.",
-        "."
-      ],
-      "cachedAt": "2026-08-30T20:18:38.719Z"
-    },
-    "354c125af4dfae7b": {
-      "url": "https://greenlightning.eu/diy/hacking-ikea-furniture/",
-      "summaryJa": [
-        "Hacking IKEA Furniture",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-30T20:18:38.719Z"
-    },
-    "c09447d3169e3621": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260831de47324",
-      "summaryJa": [
-        "宇宙の謎とされる暗黒物質＝ダークマターの解明に向けた観測などが期待される、NASA＝アメリカ航空宇宙局の次世代の宇宙望遠鏡がアメリカ南部フロリダ州から打ち上げら",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-30T20:18:38.719Z"
-    },
-    "b0308e5e915d96a1": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260830de47308",
-      "summaryJa": [
-        "国の来年度予算案の編成に向けて、各省庁による概算要求が31日に締め切られます。",
-        "新たに設ける投資枠で、要求額に上限を設けないことなどから、総額は一般会計で、前回の122兆円余りを大きく上回って、過去最大…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-30T20:18:38.719Z"
-    },
-    "6347bf87faa10cb8": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260830de47316",
-      "summaryJa": [
-        "北欧のアイスランドで、EU＝ヨーロッパ連合への加盟交渉を再開するかの是非を問う国民投票が行われ、その結果、反対が賛成を上回り、加盟交渉の再開は見送られることにな",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-30T20:18:38.719Z"
-    },
-    "3a8a2fba4f40c2cd": {
-      "url": "https://news.yahoo.co.jp/pickup/6593690?source=rss",
-      "summaryJa": [
-        "法で子のSNS年齢制限「必要」64%",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-30T20:18:38.719Z"
-    },
-    "f8a4b1fc8438de9d": {
-      "url": "https://nomolk.hatenablog.com/entry/2026/08/30/145025",
-      "summaryJa": [
-        "AIお姉ちゃんというのは2023年に骨しゃぶり氏によって提唱された、ChatGPTに顔画像をつけてカスタム指示で人格も指定することで、お姉ちゃん化するカスタマイ",
-        "honeshabri.",
-        "hatenablog."
-      ],
-      "cachedAt": "2026-08-30T20:18:38.719Z"
-    },
-    "ae7f02d03a5e1bb4": {
-      "url": "https://www.haiku-os.org/news/2026-08-26_haiku_r1_beta6",
-      "summaryJa": [
-        "Haiku R1/beta6 has been released",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-30T20:18:38.719Z"
-    },
-    "cac168cc80dc54c6": {
-      "url": "https://togetter.com/li/2739144",
-      "summaryJa": [
-        "参議院審議中継 @sangiinwebtv 参議院ホームページ(sangiin.",
-        "go.",
-        "jp)のデザインリニューアルを実施しました。"
-      ],
-      "cachedAt": "2026-08-30T20:18:38.720Z"
-    },
-    "ddc01b3187b8e366": {
-      "url": "https://speakerdeck.com/kinopeee/hanesu-sekkei-nyuumon-kontekisuto-no-tsugi",
-      "summaryJa": [
-        "AirCle＠AIコミュニティ開催の「ハーネス設計入門」で登壇した際に使用したスライド資料です。",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-30T20:18:38.720Z"
-    },
     "7e323d72acfc0aef": {
       "url": "https://zenn.dev/inaniwaudon/articles/62f1def4bad627",
       "summaryJa": [
@@ -15390,6 +15300,87 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-11-28T20:23:37.332Z"
+    },
+    "c328f1aeb9896716": {
+      "url": "https://zenn.dev/optimisuke/articles/muse-3dprint-makerworld",
+      "summaryJa": [
+        "歯磨き粉チューブをケースの中で立てるために、穴が3つ空いたスペーサープレートを AI エージェントの Muse に作ってもらった。",
+        "Muse がモデリングから MakerWorld への仮登録まで進め、最後に自分がスマホの Bambu Handy から A1 mini で印刷を開始した。",
+        "面白かったのは、使う道具も手順も、ほとんど指示していないこと。"
+      ],
+      "cachedAt": "2026-11-29T02:48:03.190Z"
+    },
+    "034681261b1b7c74": {
+      "url": "https://zenn.dev/naiki9982/articles/20b909f09910db",
+      "summaryJa": [
+        "今日は、日本に古くからいる妖怪を紹介します。",
+        "座敷童子（ざしきわらし）です。",
+        "Kiro のハッカソン「Kiroween 2026」の Frankenstein 部門（ふつうは組み合わせない技術をつなぎ合わせる部門）に、座敷童子ガーディアン"
+      ],
+      "cachedAt": "2026-11-29T02:48:03.190Z"
+    },
+    "914004459b3f75c0": {
+      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+      "summaryJa": [
+        "CLAUDE.",
+        "mdの一番目立つ場所に「xxx/api/drizzle/配下のSQLは絶対に編集しないこと」と書いた日の夜、私はClaude Codeに修正を頼んで、コーヒーを",
+        "sqlを直接書き換えて直しました」 という無邪気なAIからの報告が表示されていました。"
+      ],
+      "cachedAt": "2026-11-29T02:48:03.190Z"
+    },
+    "30bc9f195cc7c176": {
+      "url": "https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power/",
+      "summaryJa": [
+        "Jellyfish are fun, gloopy creatures that have a unique swimming style very much ",
+        "[Robert Skinner] has managed to emulate the vibes of these unique creatures with",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-29T02:48:03.190Z"
+    },
+    "1dd5cc6ddeb9507b": {
+      "url": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
+      "summaryJa": [
+        "Sometimes, you just have to play Quake over a handheld Linux software-defined ra",
+        "That SDR isn’t set up for WiFi, so …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-29T02:48:03.190Z"
+    },
+    "388aa17878532c1d": {
+      "url": "https://zenn.dev/zeuslab/articles/8fa152e19e3edc",
+      "summaryJa": [
+        "便利そうな SKILL.",
+        "md を見つけて、フォルダに置く。",
+        "MCP の設定例を README から写して、自分の設定に足す。"
+      ],
+      "cachedAt": "2026-11-29T02:48:03.190Z"
+    },
+    "92ebfa44478d7e81": {
+      "url": "https://zenn.dev/tanashun/articles/remote-access-passkey-binding",
+      "summaryJa": [
+        "自分の Mac をスマホから操作する入口を作るなら、パスキーだけでは足りません。",
+        "iCloud キーチェーンに保存したパスキーは、ほかの端末にも同期されます。",
+        "「本人」は確かめられても、「登録したこの端末」には限れないのです。"
+      ],
+      "cachedAt": "2026-11-29T02:48:03.190Z"
+    },
+    "15eb6723c4d46732": {
+      "url": "https://zenn.dev/yukito0616/articles/6b3d285a1565fa",
+      "summaryJa": [
+        "Claude Code に最初から入っているスラッシュコマンドを、公式ドキュメントのコマンド表をもとに一覧にしました。",
+        "対象は v2.",
+        "1."
+      ],
+      "cachedAt": "2026-11-29T02:48:03.190Z"
+    },
+    "652b7a6a5c6e15c7": {
+      "url": "https://github.com/mainsail-crew/MainsailOS",
+      "summaryJa": [
+        "This Raspberry Pi distribution for managing Klipper 3D printers with Mainsail pr",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-29T02:48:03.190Z"
     }
   }
 }

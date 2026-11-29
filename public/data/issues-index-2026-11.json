@@ -400,6 +400,13 @@
       "edition": "morning",
       "theme": "手元の道具を再定義する",
       "path": "issues/2026-11-29-morning.json"
+    },
+    {
+      "issueNo": 284,
+      "date": "2026-11-29",
+      "edition": "midday",
+      "theme": "命令の自動化と手元の即応",
+      "path": "issues/2026-11-29-midday.json"
     }
   ]
 }

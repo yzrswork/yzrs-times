@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "show-hn-1f47465a",
-      "url": "https://ytch.xyz",
-      "date": "2026-10-30"
-    },
-    {
-      "id": "github-gems-13fc5800",
-      "url": "https://github.com/snapotter-hq/SnapOtter",
-      "date": "2026-10-30"
-    },
-    {
       "id": "github-gems-05b12dd8",
       "url": "https://github.com/YunoHost/yunohost",
       "date": "2026-10-31"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-ed895c9a",
       "url": "https://github.com/TheSpaghettiDetective/obico-server",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "github-gems-9a27f77d",
+      "url": "https://github.com/mainsail-crew/MainsailOS",
       "date": "2026-11-29"
     }
   ]

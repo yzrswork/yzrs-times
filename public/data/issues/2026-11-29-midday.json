@@ -1,0 +1,549 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 284,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-11-29",
+  "dateDisplay": "Sunday, November 29, 2026",
+  "pressTimeJst": "2026-11-29 12:00",
+  "generatedAt": "2026-11-29T02:47:32.537Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "27e1e947"
+  },
+  "theme": {
+    "title": "命令の自動化と手元の即応",
+    "note": "AIエージェントへの指示から造形や検証の実行まで、手元の作業に即時反映させる仕掛けを集めました。"
+  },
+  "editorial": {
+    "comment": "今週は『AIエージェントにモデリングからMakerWorld登録まで任せて、スマホから3Dプリントする』にならい、Museに簡単な治具のモデリングを頼み、A1 miniで直接出力する流れを試してみます。対話だけでプリント準備まで進む感覚を自分の手元で確かめてみるつもりです。 —— YZRS Times 編集長",
+    "passedOver": "大規模なコードモダナイゼーションの設計論やオーディオブックの仕様変更など、個人工作の手元から離れた評論・抽象議論は今回見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "晴れ時々曇り",
+    "icon": "partly-cloudy",
+    "tempMax": 14,
+    "tempMin": 7,
+    "precipChancePct": 57
+  },
+  "market": {
+    "fearGreed": {
+      "value": 11,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 59294,
+        "priceJpy": 9460596,
+        "change24hPct": -1.04,
+        "sparkline7d": [
+          60008.83,
+          61606.1,
+          59915.74,
+          58012.72,
+          60467.88,
+          59762.87,
+          59195.85
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1643.47,
+        "priceJpy": 262224,
+        "change24hPct": -1.12,
+        "sparkline7d": [
+          1683.49,
+          1730.18,
+          1681.68,
+          1630.07,
+          1690.37,
+          1666.49,
+          1641.24
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.123085,
+        "priceJpy": 19.64,
+        "change24hPct": -2.59,
+        "sparkline7d": [
+          0.128324,
+          0.128169,
+          0.127988,
+          0.120496,
+          0.126467,
+          0.126689,
+          0.123017
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 211.93,
+        "priceJpy": 33814,
+        "change24hPct": 1.39,
+        "sparkline7d": [
+          199.33,
+          199.78,
+          198.55,
+          192.95,
+          207.5,
+          206.97,
+          211.63
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-3dprinter-c328f1ae",
+    "zenn-denshi-03468126",
+    "hatebu-it-91400445"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "hackaday-30bc9f19",
+        "hackaday-1dd5cc6d"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "zenn-3dprinter-f0db9545"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": [
+        "hackaday-repair-300ecb27",
+        "hackaday-repair-d0183c04"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-388aa178",
+        "zenn-claudecode-92ebfa44",
+        "zenn-claudecode-15eb6723"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-050def87"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-3dprinter-c328f1ae",
+      "title": "AIエージェントにモデリングからMakerWorld登録まで任せて、スマホから3Dプリントする",
+      "url": "https://zenn.dev/optimisuke/articles/muse-3dprint-makerworld",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-11-28T11:00:57.000Z",
+      "summaryJa": [
+        "歯磨き粉チューブをケースの中で立てるために、穴が3つ空いたスペーサープレートを AI エージェントの Muse に作ってもらった。",
+        "Muse がモデリングから MakerWorld への仮登録まで進め、最後に自分がスマホの Bambu Handy から A1 mini で印刷を開始した。",
+        "面白かったのは、使う道具も手順も、ほとんど指示していないこと。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "スマホから3Dプリントする"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 16,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-03468126",
+      "title": "家を見張る座敷童子を、張り子とラズパイと AWS で作った（Kiroween 2026 提出作品）",
+      "url": "https://zenn.dev/naiki9982/articles/20b909f09910db",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-11-28T15:40:34.000Z",
+      "summaryJa": [
+        "今日は、日本に古くからいる妖怪を紹介します。",
+        "座敷童子（ざしきわらし）です。",
+        "Kiro のハッカソン「Kiroween 2026」の Frankenstein 部門（ふつうは組み合わせない技術をつなぎ合わせる部門）に、座敷童子ガーディアン"
+      ],
+      "category": "make",
+      "keywords": [
+        "張り子とラズパイと",
+        "AWS",
+        "Kiroween",
+        "提出作品"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-91400445",
+      "title": "ルールを増やすな、検証を自動化しろ",
+      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-11-28T23:03:37.000Z",
+      "summaryJa": [
+        "CLAUDE.",
+        "mdの一番目立つ場所に「xxx/api/drizzle/配下のSQLは絶対に編集しないこと」と書いた日の夜、私はClaude Codeに修正を頼んで、コーヒーを",
+        "sqlを直接書き換えて直しました」 という無邪気なAIからの報告が表示されていました。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "ルールを増やすな",
+        "検証を自動化しろ"
+      ],
+      "heat": {
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 52,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 13.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-30bc9f19",
+      "title": "Robot Jellyfish Swims On Solar Power",
+      "url": "https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-11-28T12:00:55.000Z",
+      "summaryJa": [
+        "Jellyfish are fun, gloopy creatures that have a unique swimming style very much ",
+        "[Robert Skinner] has managed to emulate the vibes of these unique creatures with",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Robot",
+        "Jellyfish",
+        "Swims",
+        "Solar",
+        "Power"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-1dd5cc6d",
+      "title": "FARTing Packets Over the Mountains with LinHT SDR",
+      "url": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-11-28T21:00:51.000Z",
+      "summaryJa": [
+        "Sometimes, you just have to play Quake over a handheld Linux software-defined ra",
+        "That SDR isn’t set up for WiFi, so …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "FARTing",
+        "Packets",
+        "Mountains",
+        "LinHT",
+        "SDR"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-f0db9545",
+      "title": "サポート材なしで一体印刷！ベンチマーク車モデルを断面図とG-codeで徹底解剖",
+      "url": "https://zenn.dev/sunwood_ai_labs/articles/20261114-nekoneko-12-riding-car-supportless",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-11-25T15:11:54.000Z",
+      "summaryJa": [
+        "普段は車のモデルを設計するときに「サポート材の除去で窓枠が折れる」「タイヤと車体がくっついて回らない」と悩みがちですが、今回はちょっと視点を変えて、MakerW",
+        "使ったプリンターはBambu Lab A1 mini（0.",
+        "4mmノズル・層高0."
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "codeで徹底解剖"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 84,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-repair-300ecb27",
+      "title": "A Hazeltine 1420 Lives Again",
+      "url": "https://hackaday.com/2026/11/14/a-hazeltine-1420-lives-again/",
+      "source": "Hackaday Repair Hacks",
+      "sourceId": "hackaday-repair",
+      "publishedAt": "2026-11-14T18:00:19.000Z",
+      "summaryJa": [
+        "There was a time when buying a computer also meant picking out a compatible term",
+        "There were many to choose from, some good and some bad.",
+        "While we were partial …read more"
+      ],
+      "category": "repair",
+      "keywords": [
+        "Hazeltine",
+        "Lives"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 345,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-repair-d0183c04",
+      "title": "Fixing a Dead Socket LGA 1851 Mainboard with a Resistor",
+      "url": "https://hackaday.com/2026/11/13/fixing-a-dead-socket-lga-1851-mainboard-with-a-resistor/",
+      "source": "Hackaday Repair Hacks",
+      "sourceId": "hackaday-repair",
+      "publishedAt": "2026-11-13T12:00:12.000Z",
+      "summaryJa": [
+        "Doing board level diagnosis on a PCB is hardly black magic, but some PCBs are de",
+        "The Socket LGA 1851 mainboard that [Fix the Pixel] got …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "repair",
+      "keywords": [
+        "Fixing",
+        "Dead",
+        "Socket",
+        "LGA",
+        "Mainboard"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 375,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-388aa178",
+      "title": "他人の SKILL.md や MCP 設定を入れる前に見る4つの形と、正規表現では見えないもの",
+      "url": "https://zenn.dev/zeuslab/articles/8fa152e19e3edc",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-11-28T15:19:51.000Z",
+      "summaryJa": [
+        "便利そうな SKILL.",
+        "md を見つけて、フォルダに置く。",
+        "MCP の設定例を README から写して、自分の設定に足す。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "他人の",
+        "SKILL.md",
+        "MCP",
+        "設定を入れる前に見る4つの形と",
+        "正規表現では見えないもの"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-92ebfa44",
+      "title": "Mac アプリをスマホから遠隔操作する認証の実装",
+      "url": "https://zenn.dev/tanashun/articles/remote-access-passkey-binding",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-11-28T15:41:50.000Z",
+      "summaryJa": [
+        "自分の Mac をスマホから操作する入口を作るなら、パスキーだけでは足りません。",
+        "iCloud キーチェーンに保存したパスキーは、ほかの端末にも同期されます。",
+        "「本人」は確かめられても、「登録したこの端末」には限れないのです。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Mac",
+        "アプリをスマホから遠隔操作する認証の実装"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-15eb6723",
+      "title": "Claude Code スラッシュコマンド大全：組み込みコマンドと同梱スキルの全一覧（2026年11月版）",
+      "url": "https://zenn.dev/yukito0616/articles/6b3d285a1565fa",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-11-28T16:26:58.000Z",
+      "summaryJa": [
+        "Claude Code に最初から入っているスラッシュコマンドを、公式ドキュメントのコマンド表をもとに一覧にしました。",
+        "対象は v2.",
+        "1."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "2026年11月版"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-050def87",
+      "title": "人類はまだWin+Shift+Tで画像に表示された文字をOCRでコピー出来ることを知らない…ただしMicrosoft PowerToysを入れる必要がある",
+      "url": "https://togetter.com/li/2776106",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-11-28T12:07:43.000Z",
+      "summaryJa": [
+        "なゆえんじん @nayuengin 人類はまだ、「 Windowsキー + Shift + T 」で、本来文字としてコピーできないはずの画像をOCRで無理やり文",
+        ".",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "PowerToysを入れる必要がある"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 371,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 25.3
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-9a27f77d",
+      "title": "mainsail-crew/MainsailOS — This Raspberry Pi distribution for managing Klipper 3D printers with Mainsail provides all you need.",
+      "url": "https://github.com/mainsail-crew/MainsailOS",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-11-28T21:24:14Z",
+      "summaryJa": [
+        "This Raspberry Pi distribution for managing Klipper 3D printers with Mainsail pr",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "mainsail",
+        "crew/MainsailOS",
+        "Raspberry",
+        "Pi",
+        "distribution"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "Raspberry PiでKlipper環境を速やかに構築できる専用OSです。3Dプリンタの制御とネットワーク運用を一段引き上げる強力な足場になります。"
+  },
+  "unavailableSources": []
+}
