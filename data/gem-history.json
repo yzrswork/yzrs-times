@@ -300,6 +300,11 @@
       "id": "github-gems-9a27f77d",
       "url": "https://github.com/mainsail-crew/MainsailOS",
       "date": "2026-11-29"
+    },
+    {
+      "id": "github-gems-4a992d3e",
+      "url": "https://github.com/pschatzmann/ESP32-A2DP",
+      "date": "2026-11-30"
     }
   ]
 }

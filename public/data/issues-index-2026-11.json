@@ -407,6 +407,13 @@
       "edition": "midday",
       "theme": "命令の自動化と手元の即応",
       "path": "issues/2026-11-29-midday.json"
+    },
+    {
+      "issueNo": 285,
+      "date": "2026-11-30",
+      "edition": "morning",
+      "theme": "指示文の補強より動く検証",
+      "path": "issues/2026-11-30-morning.json"
     }
   ]
 }

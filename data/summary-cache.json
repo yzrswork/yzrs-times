@@ -1,105 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "7e323d72acfc0aef": {
-      "url": "https://zenn.dev/inaniwaudon/articles/62f1def4bad627",
-      "summaryJa": [
-        "2025 年度下期未踏アドバンスト事業[1]にて開発してきた，TypeScript ライブラリとして動作する組版エンジン minitype を公開しました！",
-        "従来は独立したシステムや専用言語として提供されることの多かった組版処理をライブラリとして提供することにより，LLM や外部アプリケーションを含む，様々な文書生成",
-        "."
-      ],
-      "cachedAt": "2026-08-31T02:50:55.572Z"
-    },
-    "b4429f9a36fea8fd": {
-      "url": "https://zenn.dev/shinagawa_web/articles/transient-502-keepalive-reuse",
-      "summaryJa": [
-        "監視アラートが上がる。",
-        "確認しに行くと502 Bad Gatewayが数件出て、すでに回復している。",
-        "nginx をリバースプロキシに置いている構成で、同じエンドポイントをリトライすると通る。"
-      ],
-      "cachedAt": "2026-08-31T02:50:55.572Z"
-    },
-    "1132fae77e861f13": {
-      "url": "https://zenn.dev/7nohe/articles/npm-malware-incident-response",
-      "summaryJa": [
-        "はじめに 2026年8月29日の早朝、私が管理しているリリースワークフローの不備を突かれ、npmパッケージ@7nohe/openapi-react-query-",
-        "いわゆるサプライチェーン攻撃で、インストールした時点で攻撃者のコードが実行されます。",
-        "この期間にインストールしてしまった方には、お詫び申し上げます。"
-      ],
-      "cachedAt": "2026-08-31T02:50:55.572Z"
-    },
-    "7d7d969eaa8d2e74": {
-      "url": "https://0xcc.io/posts/omarchy-root-creds/",
-      "summaryJa": [
-        "Omarchy: Any User Process Can Escalate to Root",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-31T02:50:55.572Z"
-    },
-    "cb34c26c9411008b": {
-      "url": "https://zenn.dev/taxin/articles/otel-resiliency",
-      "summaryJa": [
-        "OpenTelemetry に限った話ではありませんが、テレメトリーデータの活用と同じくらいテレメトリーデータを欠損なく正常に送ることは重要です。",
-        "OpenTelemetry Collector を利用してテレメトリーデータを送信するといった一般的なユースケースを 1 つ取っても、データ欠損のリスクを正しく",
-        "テレメトリーデータの欠損と一口に言っても、様々なデータ送信の失敗原因が考えられるでしょう。"
-      ],
-      "cachedAt": "2026-08-31T02:50:55.572Z"
-    },
-    "8a1fd67fc55fe0b4": {
-      "url": "https://zenn.dev/rickysb527/articles/spf-dkim-dmarc-roles",
-      "summaryJa": [
-        "Introduction 「独自ドメインからメールを送りたい」と思ったとき、SPF・DKIM・DMARCという3つの単語に出会うことがあります。",
-        "どれも「なりすましメール対策」の文脈で出てきますが、名前が似ているうえに設定もDNSレコードとして書くため、最初は「結局どれが何をしているのか」が非常に分かりに",
-        "この記事では、この3つがそれぞれ何を保証していて、なぜ1つではなく3つ揃って初めて意味を持つのかを整理します。"
-      ],
-      "cachedAt": "2026-08-31T02:50:55.572Z"
-    },
-    "1fb0baed71804f98": {
-      "url": "https://qiita.com/R-You/items/e8cf2f1c783401563ef2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "「2026 Japan AWS Jr.",
-        "Champions 真夏のQiitaリレー」 の30日目の投稿です！",
-        "過去の投稿は以下の（リンク集）からご覧ください！"
-      ],
-      "cachedAt": "2026-08-31T02:50:55.572Z"
-    },
-    "f607f1a500b9a333": {
-      "url": "https://github.com/sorvi-platform/dekoodaaja",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-31T02:50:55.572Z"
-    },
-    "24411ea34b4a9499": {
-      "url": "https://arxiv.org/abs/2607.05302",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-31T02:50:55.572Z"
-    },
-    "47941675bf8f72d9": {
-      "url": "https://maurycyz.com/misc/etherfiles/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-31T02:50:55.572Z"
-    },
-    "8ee5afcb085f541c": {
-      "url": "https://github.com/abhinavxd/libredesk",
-      "summaryJa": [
-        "Open-source, self-hosted customer support desk in a single binary.",
-        "A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-31T02:50:55.572Z"
-    },
     "001d0ddadc404193": {
       "url": "https://jasontucker.blog/how-i-turned-my-security-cameras-into-an-automatic-bird-identification-system-with-birdnet-go/",
       "summaryJa": [
@@ -15381,6 +15282,87 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-11-29T02:48:03.190Z"
+    },
+    "086bdf0b0393db0a": {
+      "url": "https://posfie.com/@kalofollow/p/A3KLKTQ",
+      "summaryJa": [
+        "aini@vrc @aini_vrc 光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。",
+        "今主流のPC用CPUの周波数が5GHz、計算の間隔が0.",
+        "2ナノ秒。"
+      ],
+      "cachedAt": "2026-11-29T20:18:44.038Z"
+    },
+    "7da6459a9ff57557": {
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "summaryJa": [
+        "If you want failover to work well, use it often",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-29T20:18:44.038Z"
+    },
+    "adcde6789d4df201": {
+      "url": "https://news.yahoo.co.jp/pickup/6604474?source=rss",
+      "summaryJa": [
+        "政府 国内間通信監視へ検討本格化",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-29T20:18:44.038Z"
+    },
+    "434562d1caba4af4": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83395",
+      "summaryJa": [
+        "大リーグ、カブスからフリーエージェントとなっている今永昇太投手がレンジャーズと3年契約で合意したと、大リーグの公式サイトなど複数のメディアが伝えました。",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-29T20:18:44.038Z"
+    },
+    "5267ef8994ee4bb6": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261129de83334",
+      "summaryJa": [
+        "皇位継承順位1位の「皇嗣」の秋篠宮さまは30日、61歳の誕生日を迎えられました。",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-29T20:18:44.038Z"
+    },
+    "c14a4b2f34baeffe": {
+      "url": "https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu",
+      "summaryJa": [
+        "自己紹介 • オープンソース HTTPサーバ「 H2O」主開発者 ▪ Fastlyが使用 ▪ HTTP/1, 2, 3, TLS/1.",
+        "3, QUIC等を実装 • IETFにおけるプロトコル標準化 : ◦ (共)著者として : ▪ RFC 8297 (HTTP 103 Early Hints) ",
+        "."
+      ],
+      "cachedAt": "2026-11-29T20:18:44.038Z"
+    },
+    "711db673ab74dca8": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%A4%A7%E5%9F%8E%E5%8D%93%E4%B8%89",
+      "summaryJa": [
+        "大城卓三",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-29T20:18:44.038Z"
+    },
+    "d7d2e29524b773d7": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%9C%AC%E7%94%B0%E9%9F%BF%E7%9F%A2",
+      "summaryJa": [
+        "本田響矢",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-29T20:18:44.038Z"
+    },
+    "299dd30ee96b39a7": {
+      "url": "https://github.com/pschatzmann/ESP32-A2DP",
+      "summaryJa": [
+        "A Simple ESP32 Bluetooth A2DP Library (to implement a Music Receiver or Sender) ",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-29T20:18:44.038Z"
     }
   }
 }
