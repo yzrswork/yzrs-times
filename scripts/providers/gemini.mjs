@@ -3,14 +3,16 @@
 // 失敗はすべて「[editor]」で始まる行で Actions ログに残す（どのモデルが、何のエラーで落ちたか）。
 import { withRetry } from '../util.mjs';
 
-const GEMINI_TIMEOUT_MS = 30000;
+const DEFAULT_TIMEOUT_MS = 30000;
 const ERROR_DETAIL_CHARS = 120;
 
-// 1番手のモデルは混雑（503/429）が数分で解けることが多いので粘る（待ち合計 10+20+40+80=150秒）。
-// 2番手以降は短く切り上げ、発行の遅れを抑える。
+// 1番手のモデルは粘る。2026-11-19〜29 の朝刊ログでは失敗の約3分の2が30秒タイムアウトで、
+// 混雑する時間帯（太平洋時間の昼）は本番サイズの応答に30秒以上かかる。
+// 1番手は1回90秒まで待ち、最大4回（待ち合計 10+20+40=70秒、最悪でも約7分）。
+// 2番手以降は従来どおり30秒・最大3回で短く切り上げ、発行の遅れを抑える。
 export const DEFAULT_RETRY_POLICY = {
-  primary: { retries: 4, baseDelayMs: 10000 },
-  fallback: { retries: 2, baseDelayMs: 4000 },
+  primary: { retries: 3, baseDelayMs: 10000, timeoutMs: 90000 },
+  fallback: { retries: 2, baseDelayMs: 4000, timeoutMs: DEFAULT_TIMEOUT_MS },
 };
 
 export class GeminiHttpError extends Error {
@@ -87,8 +89,9 @@ export async function generate(promptCtx, { candidates, gemCandidates, editionCo
   for (const [index, model] of models.entries()) {
     const policy = index === 0 ? retryPolicy.primary : retryPolicy.fallback;
     try {
-      const text = await withRetry(() => callModel(model, apiKey, promptCtx.promptText, schema), {
-        ...policy,
+      const { timeoutMs = DEFAULT_TIMEOUT_MS, ...retryOptions } = policy;
+      const text = await withRetry(() => callModel(model, apiKey, promptCtx.promptText, schema, timeoutMs), {
+        ...retryOptions,
         shouldRetry: isRetryable,
         onError: (err, attempt, willRetry) => {
           const next = willRetry ? '再試行します' : 'このモデルを断念します';
@@ -107,10 +110,10 @@ export async function generate(promptCtx, { candidates, gemCandidates, editionCo
   throw lastErr ?? new Error('gemini: all models failed');
 }
 
-async function callModel(model, apiKey, promptText, schema) {
+async function callModel(model, apiKey, promptText, schema, timeoutMs = DEFAULT_TIMEOUT_MS) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), GEMINI_TIMEOUT_MS);
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
     const res = await fetch(url, {
       method: 'POST',
@@ -127,7 +130,7 @@ async function callModel(model, apiKey, promptText, schema) {
     if (!text) throw new Error(`gemini ${model}: empty response${data.candidates?.[0]?.finishReason ? ` (${data.candidates[0].finishReason})` : ''}`);
     return text;
   } catch (err) {
-    if (err?.name === 'AbortError') throw new Error(`gemini ${model}: timeout ${GEMINI_TIMEOUT_MS}ms`);
+    if (err?.name === 'AbortError') throw new Error(`gemini ${model}: timeout ${timeoutMs}ms`);
     throw err;
   } finally {
     clearTimeout(timer);

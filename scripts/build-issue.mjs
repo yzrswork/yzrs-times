@@ -51,12 +51,14 @@ async function main() {
 
   // --- rank ---
   const gemHistory = store.getGemHistory();
-  const { candidates, gemCandidates } = rank(collected.items, {
+  const { candidates, gemCandidates, excludedCount } = rank(collected.items, {
     sourcesConfig,
     editionConfig,
     gemHistoryEntries: gemHistory.entries,
     now,
+    excludeUrls: store.loadRecentPublishedUrls({ date, edition: editionArg }),
   });
+  if (excludedCount > 0) console.log(`過去${store.REPEAT_WINDOW_DAYS}日に載せた記事を候補から外しました: ${excludedCount}件`);
 
   // --- edit ---
   const editorPromptTemplate = fs.readFileSync(path.join(ROOT, 'prompts', 'editor.md'), 'utf8');

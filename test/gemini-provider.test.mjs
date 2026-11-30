@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { afterEach, beforeEach, test } from 'node:test';
 
-import { generate, isRetryable } from '../scripts/providers/gemini.mjs';
+import { DEFAULT_RETRY_POLICY, generate, isRetryable } from '../scripts/providers/gemini.mjs';
 
 const NO_WAIT = {
   primary: { retries: 3, baseDelayMs: 0 },
@@ -89,4 +89,38 @@ test('再試行の可否: 429と5xxとステータス無し（タイムアウト
   assert.equal(isRetryable({ status: 404 }), false);
   assert.equal(isRetryable({ status: 400 }), false);
   assert.equal(isRetryable(new Error('gemini x: timeout 30000ms')), true);
+});
+
+test('タイムアウトはモデルの順位ごとに分かれ、1番手は長く待つ', async () => {
+  const seen = [];
+  // 応答を返さず、中断されたら AbortError で終わる fetch
+  globalThis.fetch = (url, { signal }) => {
+    const model = MODELS.find((m) => url.includes(`/models/${m}:`));
+    seen.push(model);
+    return new Promise((_, reject) => signal.addEventListener('abort', () => reject(Object.assign(new Error('aborted'), { name: 'AbortError' }))));
+  };
+  await assert.rejects(
+    generate(
+      { promptText: 'prompt' },
+      {
+        candidates: [], gemCandidates: [], editionConfig: { sections: [{ id: 'a' }] }, models: MODELS, apiKey: 'test-key',
+        retryPolicy: { primary: { retries: 0, baseDelayMs: 0, timeoutMs: 40 }, fallback: { retries: 0, baseDelayMs: 0, timeoutMs: 10 } },
+      },
+    ),
+    /timeout 10ms/,
+  );
+  assert.deepEqual(seen, MODELS);
+  assert.match(warnings[0], /gemini-3\.5-flash 試行1\/1 失敗: gemini gemini-3\.5-flash: timeout 40ms/);
+  assert.match(warnings[1], /gemini-3\.1-flash-lite 試行1\/1 失敗: gemini gemini-3\.1-flash-lite: timeout 10ms/);
+});
+
+test('既定値: 1番手は90秒・最大4回、2番手以降は30秒・最大3回（1番手の最悪所要は約7分）', () => {
+  const { primary, fallback } = DEFAULT_RETRY_POLICY;
+  assert.equal(primary.timeoutMs, 90000);
+  assert.equal(primary.retries + 1, 4);
+  assert.equal(fallback.timeoutMs, 30000);
+  assert.equal(fallback.retries + 1, 3);
+  const waits = Array.from({ length: primary.retries }, (_, i) => primary.baseDelayMs * 2 ** i).reduce((a, b) => a + b, 0);
+  const worstSec = ((primary.retries + 1) * primary.timeoutMs + waits) / 1000;
+  assert.ok(worstSec <= 7.5 * 60, `${worstSec}s`);
 });

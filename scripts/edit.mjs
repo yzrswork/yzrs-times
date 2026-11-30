@@ -190,7 +190,37 @@ function validateAndRepair(raw, { candidates, gemCandidates, editionConfig }) {
   const editorial = validateEditorial(raw.editorial) ?? defaultEditorial(byId.get(top[0]));
   const hiddenGem = validateHiddenGem(raw.hiddenGem, gemCandidatePool) ?? defaultHiddenGem(gemCandidates);
 
+  // 文章欄に候補ID（例: zenn-3dprinter-f0db9545）が混ざると公開紙面にそのまま出る。参照欄以外から消す。
+  const ids = [...byId.keys()];
+  theme.note = stripCandidateIds(theme.note, ids);
+  editorial.comment = stripCandidateIds(editorial.comment, ids);
+  editorial.passedOver = stripCandidateIds(editorial.passedOver, ids);
+  if (hiddenGem?.reason) hiddenGem.reason = stripCandidateIds(hiddenGem.reason, ids);
+  for (const id of Object.keys(summaries)) summaries[id] = summaries[id].map((line) => stripCandidateIds(line, ids));
+
   return { theme, top, sections, summaries, editorial, hiddenGem, categories, byId };
+}
+
+// 括弧ごと（「（id）」「(id)」「[id]」）、または単独で書かれた候補IDを取り除く。
+export function stripCandidateIds(text, ids) {
+  if (typeof text !== 'string' || !text) return text;
+  let out = text;
+  for (const id of [...ids].sort((a, b) => b.length - a.length)) {
+    if (!out.includes(id)) continue;
+    const esc = id.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    out = out
+      .replace(new RegExp(`\\s*[（(［\\[]\\s*${esc}\\s*[）)］\\]]`, 'g'), '')
+      .replace(new RegExp(esc, 'g'), '');
+  }
+  return out.replace(/[ \u3000]{2,}/g, ' ').replace(/「\s*」|『\s*』/g, '').trim();
+}
+
+// 事故・漏えい系の記事の数を数える（指示書では一面0本・全体1本まで）。守られなかった号はログで分かるようにする。
+const INCIDENT_TITLE_RE = /漏えい|漏洩|不正アクセス|情報流出|個人情報.{0,12}流出|ランサム|サイバー攻撃|\bbreach(?:es|ed)?\b|\bransomware\b/i;
+export function countIncidentArticles(edited) {
+  const isIncident = (id) => INCIDENT_TITLE_RE.test(edited.byId?.get(id)?.title ?? '');
+  const all = [...edited.top, ...edited.sections.flatMap((s) => s.articleIds)];
+  return { top: edited.top.filter(isIncident).length, total: all.filter(isIncident).length };
 }
 
 function validateTheme(raw) {
@@ -359,6 +389,12 @@ export async function edit({ editorPromptTemplate, candidates, gemCandidates, ed
   const finalProvider = validated ? providerName : 'fallback';
   const finalModel = validated ? modelUsed : 'fallback';
   const edited = validated ?? fallbackEdit({ candidates, gemCandidates, editionConfig });
+  if (validated) {
+    const incidents = countIncidentArticles(validated);
+    if (incidents.top > 0 || incidents.total > 1) {
+      console.warn(`[紙面] 事故・漏えい系の記事が指示を超えています: 一面${incidents.top}本・全体${incidents.total}本（指示は一面0本・全体1本まで）`);
+    }
+  }
   const repeated = findThemeRepeat(edited.theme?.title, recentThemes);
   if (repeated) {
     console.warn(`テーマが過去号と重複しています: 『${edited.theme.title}』 (issue #${repeated.issueNo} 『${repeated.theme}』)`);

@@ -197,7 +197,8 @@ export function sourcesForEdition(sourcesConfig, editionConfig) {
 }
 
 // --- エントリポイント ---
-export function rank(items, { sourcesConfig, editionConfig, gemHistoryEntries, now }) {
+// excludeUrls: 直近の号に載せた記事のURL（再掲防止）。本紙の候補からだけ外し、Hidden Gem は gem 履歴が別に持つ。
+export function rank(items, { sourcesConfig, editionConfig, gemHistoryEntries, now, excludeUrls = [] }) {
   const deduped = dedupe(items);
 
   const gemSourceIds = new Set(sourcesConfig.sources.filter((s) => s.gemPool).map((s) => s.id));
@@ -207,7 +208,10 @@ export function rank(items, { sourcesConfig, editionConfig, gemHistoryEntries, n
 
   const withHeat = computeHeat(deduped, now, noSignalClampSourceIds);
 
-  const mainPool = withHeat.filter((it) => !gemSourceIds.has(it.sourceId));
+  const excluded = new Set(excludeUrls.map((u) => normalizeUrl(u)));
+  const mainPoolAll = withHeat.filter((it) => !gemSourceIds.has(it.sourceId));
+  // 更新の少ないフィードは同じ記事が何日も候補に残る。載せた記事を外してから枠を配る。
+  const mainPool = mainPoolAll.filter((it) => !excluded.has(normalizeUrl(it.url)));
   const gemPool = withHeat.filter((it) => gemSourceIds.has(it.sourceId));
 
   const afterQuota = applyPerSourceQuota(mainPool, sourcesConfig.editor.perSourceQuota);
@@ -219,5 +223,5 @@ export function rank(items, { sourcesConfig, editionConfig, gemHistoryEntries, n
     limit: 5,
   });
 
-  return { candidates, gemCandidates };
+  return { candidates, gemCandidates, excludedCount: mainPoolAll.length - mainPool.length };
 }
