@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "month": "2026-12",
+  "issues": [
+    {
+      "issueNo": 287,
+      "date": "2026-12-01",
+      "edition": "midday",
+      "theme": "手元の思考と機械の伴走",
+      "path": "issues/2026-12-01-midday.json"
+    }
+  ]
+}

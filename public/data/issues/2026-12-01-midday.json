@@ -1,0 +1,550 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 287,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-01",
+  "dateDisplay": "Tuesday, December 1, 2026",
+  "pressTimeJst": "2026-12-01 12:00",
+  "generatedAt": "2026-11-30T15:39:38.822Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptHash": "de8431bb"
+  },
+  "theme": {
+    "title": "手元の思考と機械の伴走",
+    "note": "AIエージェントと共創する開発現場において、自らの修正を挟むことで精度を高め、過去の失敗をルールに昇華させる試行の記録。"
+  },
+  "editorial": {
+    "comment": "今週は、Claudeの出力に対して自分で直して「どこが違う？」と聞き返す手法を試します。AIの回答を鵜呑みにせず、自分の手で違和感を言語化することで、AIの理解度と作業精度の両方を引き上げます。",
+    "passedOver": "Appleのデベロッパーアカウント停止騒動など、同じ主旨の続報が複数あったため、重要度を考慮して一部見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "快晴",
+    "icon": "sunny",
+    "tempMax": 20,
+    "tempMin": 7,
+    "precipChancePct": 0
+  },
+  "market": {
+    "fearGreed": {
+      "value": 19,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 58751,
+        "priceJpy": 9375924,
+        "change24hPct": -1.94,
+        "sparkline7d": [
+          62842.91,
+          59827.16,
+          60047.36,
+          61264.23,
+          59686.33,
+          58595.94,
+          59119.58
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1631.68,
+        "priceJpy": 260394,
+        "change24hPct": -1.67,
+        "sparkline7d": [
+          1777.54,
+          1677.61,
+          1685.01,
+          1720.35,
+          1654.89,
+          1620.4,
+          1638.63
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.121729,
+        "priceJpy": 19.43,
+        "change24hPct": -1.58,
+        "sparkline7d": [
+          0.134871,
+          0.124303,
+          0.127838,
+          0.128348,
+          0.124161,
+          0.120801,
+          0.122177
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 209.01,
+        "priceJpy": 33355,
+        "change24hPct": -0.71,
+        "sparkline7d": [
+          209.07,
+          195.34,
+          204.06,
+          217.62,
+          206.36,
+          204.72,
+          208.46
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-claudecode-dd24f514",
+    "zenn-3dprinter-3e8addb1",
+    "zenn-3dprinter-c882493d"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "zenn-denshi-0a1bd0c4",
+        "zenn-denshi-4d9668a5",
+        "hackaday-88b2561c"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "zenn-3dprinter-446f431e"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": [
+        "hackaday-repair-1a4d0a4a"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-53d7625f",
+        "zenn-muse-654a444a"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-50b6876a",
+        "hatebu-it-20c95288"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-claudecode-dd24f514",
+      "title": "Claude Codeの回答が分からない問題、手応えがあったのは自分で直して「どこが違う？」と聞くことだった",
+      "url": "https://zenn.dev/nexta_/articles/3ed734d642d1a7",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-11-30T02:30:05.000Z",
+      "summaryJa": [
+        "Claude Code に設計の相談や調査を頼むと、長い回答が返ってくる。",
+        "読んでも、結局何が言いたいのか分からないことが多かった。",
+        "そのたびに「わからない」「どういうこと？"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Codeの回答が分からない問題",
+        "手応えがあったのは自分で直して"
+      ],
+      "heat": {
+        "temperature": 56,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 13,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-3e8addb1",
+      "title": "ノギスを持ってMuseと街に出よう",
+      "url": "https://zenn.dev/optimisuke/articles/caliper-muse-3dprint",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-11-30T14:24:56.000Z",
+      "summaryJa": [
+        "下の子は小学2年生。",
+        "一緒に3Dプリンターでものを作って遊びたいんですが、作業量が非対称すぎる。",
+        "測るのは一瞬。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "ノギスを持ってMuseと街に出よう"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-c882493d",
+      "title": "増えすぎた20スレッドを棚卸し！失敗を「過去トラ」と「AGENTS.md」に刻んで次に活かす",
+      "url": "https://zenn.dev/sunwood_ai_labs/articles/20261114-nekoneko-11-history-review-and-agents",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-11-24T15:11:32.000Z",
+      "summaryJa": [
+        "AIエージェントと一緒に3Dモデルの設計や印刷を繰り返していると、気づけばチャットのスレッドがどんどん増えていきます。",
+        "「前に同じようなサポート材の失敗をした気がするけれど、どのスレッドで何が起きたんだっけ？",
+        "」と探すだけでもひと苦労です。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "過去トラ",
+        "AGENTS.md"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 144,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-0a1bd0c4",
+      "title": "ATOMS3 Liteでメカトロニクスを学べる無料の本を書きました",
+      "url": "https://zenn.dev/miwatsuki2026/articles/atoms3-lite-mechatronics-book-intro",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-11-30T08:08:34.000Z",
+      "summaryJa": [
+        "M5Stack社の超小型マイコン ATOMS3 Lite（ESP32-S3搭載）を使って、メカトロニクスの基本を手を動かしながら学べる本『ATOMS3 Lite",
+        "無料で全章を読めます。",
+        "テーマは、センサで「感じ」、マイコンで「考え」、表示装置やモータで「動く」システムづくりです。"
+      ],
+      "category": "make",
+      "keywords": [
+        "ATOMS3"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-4d9668a5",
+      "title": "ATOMS3 Liteではじめるメカトロニクス演習",
+      "url": "https://zenn.dev/miwatsuki2026/books/atoms3-lite-mechatronics",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-11-30T08:08:11.000Z",
+      "summaryJa": [
+        "法政大学デザイン工学部システムデザイン学科で2年生向けに開講されている講義「メカトロニクス演習」の内容をまとめた本です。",
+        "M5Stackの超小型マイコンATOMS3 Lite（ESP32-S3）を使い、センサで「感じ」、表示装置やモータで「動く」メカトロシステムの基礎を学びます。",
+        "VS Code＋PlatformIOでの開発環境構築から始め、内蔵LEDとボタン、ブザーと有機ELディスプレイ、タッチ・つまみ・光・音・ライン・距離・温湿度気圧"
+      ],
+      "category": "make",
+      "keywords": [
+        "ATOMS3",
+        "Liteではじめるメカトロニクス演習"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-88b2561c",
+      "title": "Improving Non-Invasive EEGs by Turning Hair into Electrodes",
+      "url": "https://hackaday.com/2026/11/30/improving-non-invasive-eegs-by-turning-hair-into-electrodes/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-11-30T09:00:27.000Z",
+      "summaryJa": [
+        "Measuring brain activity via electroencephalography (EEG) is very useful in medi",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Improving",
+        "Non",
+        "Invasive",
+        "EEGs",
+        "Turning"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-446f431e",
+      "title": "Prusa Core One INDX: 改良版パーツに交換したほうがいい部品",
+      "url": "https://zenn.dev/usagi1975/articles/2026-11-23-000_prusa_indx_remix",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-11-23T03:39:00.000Z",
+      "summaryJa": [
+        "Core One+ に Gen2 と INDX のアップグレードを同時に実施してまして，やっと組み立てが完成しました。",
+        "出荷が7月ぐらいから開始して実際に到着したのが11月。",
+        "初期ロットじゃないみたいですが，いろいろ初期的な不具合とかあったような感じで，実際に動かしてみるといろいろ不具合というか，つくりの甘さがありフォーラムとかでも活"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Prusa",
+        "Core",
+        "INDX",
+        "改良版パーツに交換したほうがいい部品"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 180,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-repair-1a4d0a4a",
+      "title": "How Apple’s HomeView Actively Resists Repairs",
+      "url": "https://hackaday.com/2026/11/19/how-apples-homeview-actively-resists-repairs/",
+      "source": "Hackaday Repair Hacks",
+      "sourceId": "hackaday-repair",
+      "publishedAt": "2026-11-19T12:00:06.000Z",
+      "summaryJa": [
+        "Over the past years there have been hopeful noises about Apple devices becoming ",
+        "出典: Hackaday Repair Hacks",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "repair",
+      "keywords": [
+        "Apple’s",
+        "HomeView",
+        "Actively",
+        "Resists",
+        "Repairs"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 268,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-53d7625f",
+      "title": "タスク管理をファイルで持つと、AIがそのまま参加できる。Backlog.mdを3か月回した話",
+      "url": "https://zenn.dev/mochiai/articles/f3e2a09660b90f",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-11-30T04:52:28.000Z",
+      "summaryJa": [
+        "こんにちは、Mochiです。",
+        "個人開発のアプリ（macOS / iOS）を、AIエージェント（Claude Code）と一緒に作っています。",
+        "作業をAIに頼む分量が増えるほど、困るようになったのがタスクの置き場所でした。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "タスク管理をファイルで持つと",
+        "AIがそのまま参加できる",
+        "Backlog.mdを3か月回した話"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-muse-654a444a",
+      "title": "Muse×PixAI APIを安全に運用する｜実行前承認・クレジット上限・二重送信対策を実証",
+      "url": "https://zenn.dev/satofun/articles/7cbdc51ff4a3e7",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-11-30T07:03:25.000Z",
+      "summaryJa": [
+        "PR｜本記事はプロモーションを含みます。",
+        "AIエージェントにAPIを使わせるとき、どこまで実行を任せてよいのでしょうか。",
+        "MetaのAIエージェント「Muse」とアニメAI生成サービス「PixAI」をAPIで連携すると、画像生成タスクの送信、完了確認、ファイル保存まで自動化できます"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Muse×PixAI",
+        "APIを安全に運用する｜実行前承認",
+        "クレジット上限",
+        "二重送信対策を実証"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-50b6876a",
+      "title": "ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に／幅広いAIエージェントと連携、ただしアプリ本体はAI非搭載を貫く",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2160294.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-11-30T05:41:26.000Z",
+      "summaryJa": [
+        "ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "ノートアプリ",
+        "Obsidian",
+        "Claude",
+        "ChatGPT",
+        "知識"
+      ],
+      "heat": {
+        "temperature": 87,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 246,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 24.7
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-20c95288",
+      "title": "RSA暗号解読のうわさ、平元デジタル相が政府に備えを要請",
+      "url": "https://japan.cnet.com/article/35255575/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-11-30T01:56:48.000Z",
+      "summaryJa": [
+        "自民党の国家サイバーセキュリティ戦略本部長を務める平氏は、科学誌Natureが記事を紹介したXの投稿を引用した。",
+        "平氏は自身の投稿で、米国などの同盟国・同志国や、最先端のAIを開発する企業、国際社会と危機感を共有し、連携を強めるよう政府に求めた。",
+        "RSAは、データの暗号化や電子署名に使われる公開鍵暗号方式の一つ."
+      ],
+      "category": "programming",
+      "keywords": [
+        "RSA暗号解読のうわさ",
+        "平元デジタル相が政府に備えを要請"
+      ],
+      "heat": {
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 316,
+          "ageHours": 14,
+          "crossSources": 1,
+          "velocity": 23
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-a2ac0310",
+      "title": "ailyProject/aily-builder — Faster Arduino compilation CLI. Arduino快速编译工具，小项目提速50%，大项目提速80%! 时间就是金钱，我的朋友!",
+      "url": "https://github.com/ailyProject/aily-builder",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-11-30T07:43:19Z",
+      "summaryJa": [
+        "Faster Arduino compilation CLI.",
+        "Arduino快速编译工具，小项目提速50%，大项目提速80%!",
+        "时间就是金钱，我的朋友!"
+      ],
+      "category": "oss",
+      "keywords": [
+        "ailyProject/aily",
+        "builder",
+        "Faster",
+        "Arduino",
+        "compilation"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "コンパイル時間を劇的に短縮するCLIツールは、試行錯誤の回数を増やす最強の治具です。地味ですが、個人の開発サイクルを物理的に速めてくれる実用性が光ります。"
+  },
+  "unavailableSources": []
+}

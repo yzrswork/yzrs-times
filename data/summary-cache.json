@@ -1,96 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "6c511828794e62e2": {
-      "url": "https://zenn.dev/tokium_dev/articles/textalive-miku-2026",
-      "summaryJa": [
-        "はじめに：エンジニアになった経緯 はじめまして！",
-        "株式会社TOKIUMでエンジニアをしている、えしらと申します。",
-        "この春入社し、未経験からエンジニアになりました。"
-      ],
-      "cachedAt": "2026-09-01T02:48:31.425Z"
-    },
-    "05a6e39514741cff": {
-      "url": "https://joisino.hatenablog.com/entry/kasu",
-      "summaryJa": [
-        "LLM は魅力的に見える提案をしてくれますが、実際に提案に従ってみると全然大したことがない結果になり肩透かしを食うことがよくあります。",
-        "本稿ではスタンフォード大学のグループによる一連の研究 Can LLMs Generate Novel Research Ideas?",
-        "A Large-Scale Human Study with 100+ NLP Researchers（LLMは斬新な研究アイ."
-      ],
-      "cachedAt": "2026-09-01T02:48:31.425Z"
-    },
-    "8aebacaf4f828b95": {
-      "url": "https://www.darlinghq.org/",
-      "summaryJa": [
-        "Run macOS Software on Linux",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-01T02:48:31.425Z"
-    },
-    "90f53c4dcbc64be4": {
-      "url": "https://debiru.hatenablog.com/entry/20260831/jcom-plume-dns-blocking",
-      "summaryJa": [
-        "あるWebサイトにアクセスするとSSLエラーになった DNSの応答がおかしい J:COMの応答 J:COM問い合わせ J:COMの権威ある回答 まとめ J:CO",
-        "趣味でDNSを研究したりしている @debiru_R です.",
-        "."
-      ],
-      "cachedAt": "2026-09-01T02:48:31.425Z"
-    },
-    "4e7dc890b5fb5e00": {
-      "url": "https://zenn.dev/kimuson/articles/compare-ai-subscription-20260818",
-      "summaryJa": [
-        "はじめに Coding Agent 向けのサブスクリプションの選択肢も増えてきており、このエントリでは各社のサブスクリプションのコストパフォーマンスを整理し比較",
-        "Open Model は安いと言われますが、大抵は「同水準のモデルを 1/3 - 1/5 に抑える程度」であり、サブスクリプションによる圧縮効果(物によっては1",
-        "個人利用だと予算も限界があるから特にコストパフォーマンスが気になると思うので、じゃあ何使ったら良いの？"
-      ],
-      "cachedAt": "2026-09-01T02:48:31.425Z"
-    },
-    "292aa209cda80c6f": {
-      "url": "https://qiita.com/songchong/items/3abbc43f0d7c471e6688?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "「このAIに入れた内容、バレませんか」 社内で AI を使い始めるとき、いちばん多い質問だと思います。",
-        "聞かれる側は「たぶん法人版なら大丈夫です」と答えがちで、私もそうでした。",
-        "曖昧にしか答えられないのが気になったので、AI チャット・AI エージェント・AI-OCR・iPaa."
-      ],
-      "cachedAt": "2026-09-01T02:48:31.425Z"
-    },
-    "c368f34fafa9881b": {
-      "url": "https://zenn.dev/tick_taku/articles/ae1383e1b70a80",
-      "summaryJa": [
-        "Overview Auth Tab がリリースされたことはご存知でしょうか？",
-        "OIDC の実装において Custom Tabs を利用することがデファクトだったと思いますが、Custom Tabs が PiP に対応してきたりして方向性が",
-        "そこで認証に特化した Auth Tab が登場しました。"
-      ],
-      "cachedAt": "2026-09-01T02:48:31.425Z"
-    },
-    "57619ecbbdcd1efc": {
-      "url": "https://lwn.net/Articles/1088279/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-01T02:48:31.425Z"
-    },
-    "118e9056fc199848": {
-      "url": "https://arxiv.org/abs/2608.26345",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-01T02:48:31.425Z"
-    },
-    "2251f82fdd080341": {
-      "url": "https://github.com/janet-lang/janet/releases/tag/v1.42.0",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-01T02:48:31.426Z"
-    },
     "14eaa0f5fac306bb": {
       "url": "https://www.businessinsider.jp/article/2609-meat-proxy-tech-new-term-ai/",
       "summaryJa": [
@@ -15399,6 +15309,123 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-11-30T02:48:02.745Z"
+    },
+    "dd24f514afc1b649": {
+      "url": "https://zenn.dev/nexta_/articles/3ed734d642d1a7",
+      "summaryJa": [
+        "Claude Code に設計の相談や調査を頼むと、長い回答が返ってくる。",
+        "読んでも、結局何が言いたいのか分からないことが多かった。",
+        "そのたびに「わからない」「どういうこと？"
+      ],
+      "cachedAt": "2026-11-30T15:44:57.918Z"
+    },
+    "3e8addb145821f9a": {
+      "url": "https://zenn.dev/optimisuke/articles/caliper-muse-3dprint",
+      "summaryJa": [
+        "下の子は小学2年生。",
+        "一緒に3Dプリンターでものを作って遊びたいんですが、作業量が非対称すぎる。",
+        "測るのは一瞬。"
+      ],
+      "cachedAt": "2026-11-30T15:44:57.918Z"
+    },
+    "c882493d26eba26e": {
+      "url": "https://zenn.dev/sunwood_ai_labs/articles/20261114-nekoneko-11-history-review-and-agents",
+      "summaryJa": [
+        "AIエージェントと一緒に3Dモデルの設計や印刷を繰り返していると、気づけばチャットのスレッドがどんどん増えていきます。",
+        "「前に同じようなサポート材の失敗をした気がするけれど、どのスレッドで何が起きたんだっけ？",
+        "」と探すだけでもひと苦労です。"
+      ],
+      "cachedAt": "2026-11-30T15:44:57.918Z"
+    },
+    "0a1bd0c43d802515": {
+      "url": "https://zenn.dev/miwatsuki2026/articles/atoms3-lite-mechatronics-book-intro",
+      "summaryJa": [
+        "M5Stack社の超小型マイコン ATOMS3 Lite（ESP32-S3搭載）を使って、メカトロニクスの基本を手を動かしながら学べる本『ATOMS3 Lite",
+        "無料で全章を読めます。",
+        "テーマは、センサで「感じ」、マイコンで「考え」、表示装置やモータで「動く」システムづくりです。"
+      ],
+      "cachedAt": "2026-11-30T15:44:57.918Z"
+    },
+    "4d9668a5d05dc656": {
+      "url": "https://zenn.dev/miwatsuki2026/books/atoms3-lite-mechatronics",
+      "summaryJa": [
+        "法政大学デザイン工学部システムデザイン学科で2年生向けに開講されている講義「メカトロニクス演習」の内容をまとめた本です。",
+        "M5Stackの超小型マイコンATOMS3 Lite（ESP32-S3）を使い、センサで「感じ」、表示装置やモータで「動く」メカトロシステムの基礎を学びます。",
+        "VS Code＋PlatformIOでの開発環境構築から始め、内蔵LEDとボタン、ブザーと有機ELディスプレイ、タッチ・つまみ・光・音・ライン・距離・温湿度気圧"
+      ],
+      "cachedAt": "2026-11-30T15:44:57.918Z"
+    },
+    "88b2561c76adbad3": {
+      "url": "https://hackaday.com/2026/11/30/improving-non-invasive-eegs-by-turning-hair-into-electrodes/",
+      "summaryJa": [
+        "Measuring brain activity via electroencephalography (EEG) is very useful in medi",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-30T15:44:57.918Z"
+    },
+    "446f431eb8b2a0e0": {
+      "url": "https://zenn.dev/usagi1975/articles/2026-11-23-000_prusa_indx_remix",
+      "summaryJa": [
+        "Core One+ に Gen2 と INDX のアップグレードを同時に実施してまして，やっと組み立てが完成しました。",
+        "出荷が7月ぐらいから開始して実際に到着したのが11月。",
+        "初期ロットじゃないみたいですが，いろいろ初期的な不具合とかあったような感じで，実際に動かしてみるといろいろ不具合というか，つくりの甘さがありフォーラムとかでも活"
+      ],
+      "cachedAt": "2026-11-30T15:44:57.918Z"
+    },
+    "1a4d0a4a96e125bf": {
+      "url": "https://hackaday.com/2026/11/19/how-apples-homeview-actively-resists-repairs/",
+      "summaryJa": [
+        "Over the past years there have been hopeful noises about Apple devices becoming ",
+        "出典: Hackaday Repair Hacks",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-30T15:44:57.918Z"
+    },
+    "53d7625f97bc2087": {
+      "url": "https://zenn.dev/mochiai/articles/f3e2a09660b90f",
+      "summaryJa": [
+        "こんにちは、Mochiです。",
+        "個人開発のアプリ（macOS / iOS）を、AIエージェント（Claude Code）と一緒に作っています。",
+        "作業をAIに頼む分量が増えるほど、困るようになったのがタスクの置き場所でした。"
+      ],
+      "cachedAt": "2026-11-30T15:44:57.918Z"
+    },
+    "654a444a4e706f38": {
+      "url": "https://zenn.dev/satofun/articles/7cbdc51ff4a3e7",
+      "summaryJa": [
+        "PR｜本記事はプロモーションを含みます。",
+        "AIエージェントにAPIを使わせるとき、どこまで実行を任せてよいのでしょうか。",
+        "MetaのAIエージェント「Muse」とアニメAI生成サービス「PixAI」をAPIで連携すると、画像生成タスクの送信、完了確認、ファイル保存まで自動化できます"
+      ],
+      "cachedAt": "2026-11-30T15:44:57.918Z"
+    },
+    "50b6876a5348ee5f": {
+      "url": "https://forest.watch.impress.co.jp/docs/news/2160294.html",
+      "summaryJa": [
+        "ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-30T15:44:57.918Z"
+    },
+    "20c9528866a2500b": {
+      "url": "https://japan.cnet.com/article/35255575/",
+      "summaryJa": [
+        "自民党の国家サイバーセキュリティ戦略本部長を務める平氏は、科学誌Natureが記事を紹介したXの投稿を引用した。",
+        "平氏は自身の投稿で、米国などの同盟国・同志国や、最先端のAIを開発する企業、国際社会と危機感を共有し、連携を強めるよう政府に求めた。",
+        "RSAは、データの暗号化や電子署名に使われる公開鍵暗号方式の一つ."
+      ],
+      "cachedAt": "2026-11-30T15:44:57.918Z"
+    },
+    "77565ed3c7a60d48": {
+      "url": "https://github.com/ailyProject/aily-builder",
+      "summaryJa": [
+        "Faster Arduino compilation CLI.",
+        "Arduino快速编译工具，小项目提速50%，大项目提速80%!",
+        "时间就是金钱，我的朋友!"
+      ],
+      "cachedAt": "2026-11-30T15:44:57.918Z"
     }
   }
 }
