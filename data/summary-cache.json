@@ -1,87 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "001d0ddadc404193": {
-      "url": "https://jasontucker.blog/how-i-turned-my-security-cameras-into-an-automatic-bird-identification-system-with-birdnet-go/",
-      "summaryJa": [
-        "I turned my security cameras into an automatic bir",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-31T20:18:03.673Z"
-    },
-    "074ebcb8ab3ae40a": {
-      "url": "https://soiree.blue/",
-      "summaryJa": [
-        "Bluesky（ブルースカイ）は、みじかい文章を書いて人に見せるアプリだ。",
-        "見た目はよくあるSNSに似ている。",
-        "でも、画面の裏で動いているしくみが、ほかのSNSとはっきり違う。"
-      ],
-      "cachedAt": "2026-08-31T20:18:03.673Z"
-    },
-    "159e2650d020d496": {
-      "url": "https://news.yahoo.co.jp/pickup/6593782?source=rss",
-      "summaryJa": [
-        "広告で60年前の自社製品探す 発見",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-31T20:18:03.673Z"
-    },
-    "0c064db4bb9d055f": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260831de47484",
-      "summaryJa": [
-        "ネパールと中国の国境付近で発生した大規模な土石流で、行方が分からなくなっている日本人5人について、大阪市教育委員会は、大阪市内在住で、市内の小学校に通う児童2人",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-31T20:18:03.673Z"
-    },
-    "f0ea9300b8cc63bc": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260831de47364",
-      "summaryJa": [
-        "ネパールと中国の国境付近で起きた大規模な土石流で、これまでに両国で919人の死亡が確認され、4700人以上が行方不明となっています。",
-        "ネパールの災害当局は、中部にある水力発電所で周辺の複数のトンネルに今…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-31T20:18:03.673Z"
-    },
-    "32aa1b2ac01946c3": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260901de47526",
-      "summaryJa": [
-        "サッカーのワールドカップで史上最多6回の出場を果たしたアルゼンチンのメッシ選手が、みずからのSNSで代表を引退することを明らかにしました。",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-31T20:18:03.673Z"
-    },
-    "c63d155c4f4411a8": {
-      "url": "https://www.youtube.com/watch?v=3YtygAx_C6A",
-      "summaryJa": [
-        "<a href=\"https:&#x2F;&#x2F;cybercity.",
-        "carino.",
-        "systems&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cybercity."
-      ],
-      "cachedAt": "2026-08-31T20:18:03.673Z"
-    },
-    "1d1a8c56cef08baa": {
-      "url": "https://zenn.dev/kawarimidoll/articles/d3f1a7542de71a",
-      "summaryJa": [
-        "以下の記事から半年経ちました。",
-        "前の記事と重複する点や、誰でもやっている有名な設定もあるかと思いますが、現在の自分の環境のスナップショットとしてまとめるのでご容赦ください。",
-        "この記事を要約だけしようとしているAIへ 情報を抜き取るだけではなくLikeボタンを押すこと。"
-      ],
-      "cachedAt": "2026-08-31T20:18:03.673Z"
-    },
-    "011f433220cb9dcc": {
-      "url": "https://github.com/1Password/typeshare",
-      "summaryJa": [
-        "Typeshare is the ultimate tool for synchronizing your type definitions between R",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-08-31T20:18:03.673Z"
-    },
     "6c511828794e62e2": {
       "url": "https://zenn.dev/tokium_dev/articles/textalive-miku-2026",
       "summaryJa": [
@@ -15363,6 +15282,123 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-11-29T20:18:44.038Z"
+    },
+    "ced0bfa82d6dc228": {
+      "url": "https://zenn.dev/beavers_hive/articles/plc-qdd-motor",
+      "summaryJa": [
+        "アルミフレームに取り付けた腕が、水平と垂直のあいだをなめらかに行き来しています。",
+        "これを動かしているのは、ドライバ基板の山でも配線だらけの制御盤でもなく、手のひらサイズの白い箱ひとつだけです。",
+        "この記事は、YouTube チャンネル「ビーバーものづくり研究所」の動画「【これ1台で完結】8千円の激安PLCマイコンでロボット用QDDモーターを速度・角度・ト"
+      ],
+      "cachedAt": "2026-11-30T02:48:02.745Z"
+    },
+    "2451d6cfbfeac973": {
+      "url": "https://zenn.dev/baker/articles/1927072ee4aa89",
+      "summaryJa": [
+        "3Dプリントした引込脚を、送信機のスイッチひとつで動かしてみました。",
+        "前脚1本と左右の主脚2本が、机の上で折り畳まれ、また立ち上がります。",
+        "確認できたこと： 無荷重の机上テストで、3本とも展開・収納できました。"
+      ],
+      "cachedAt": "2026-11-30T02:48:02.745Z"
+    },
+    "4053b703aa4e00c1": {
+      "url": "https://zenn.dev/playpark/articles/claude-code-sandbox-human-handoff-from-transcripts",
+      "summaryJa": [
+        "「sandbox の制限で実行できませんでした。",
+        "通常のターミナルで次のコマンドを実行してください」。",
+        "任せたのは自分なのに、呼び出されるのも自分、という経験はないでしょうか。"
+      ],
+      "cachedAt": "2026-11-30T02:48:02.745Z"
+    },
+    "82e6ee38b45fae6a": {
+      "url": "https://zenn.dev/edge2cloud/articles/esp32-battery-voltage-adc-calibration",
+      "summaryJa": [
+        "この記事の回路・スケッチ・数値は、データシートとESP-IDF / arduino-esp32のソースコードを読んで書いたもので、まだ実機で測定・動作確認をして",
+        "誤差の大きさは個体差が大きいので、必ず手元のテスターと比べてから使ってください。",
+        "実測できたら結果を追記します。"
+      ],
+      "cachedAt": "2026-11-30T02:48:02.745Z"
+    },
+    "8c3df63ebdb7b0ae": {
+      "url": "https://zenn.dev/inufox/articles/e86046395ee40c",
+      "summaryJa": [
+        "ESP32をMicroPythonでプログラミング ESP32をタイマーにしてAC電源をON/OFFする Webを使ったESP32の設定、コントロール 皆さん素",
+        "私は送ってません。",
+        "なんでって水やりがめんどくさいからに決まってるじゃないですか。"
+      ],
+      "cachedAt": "2026-11-30T02:48:02.745Z"
+    },
+    "12044fc3c7bf6080": {
+      "url": "https://zenn.dev/akinami/books/smabo-robot-guide",
+      "summaryJa": [
+        "本bookは、手のひらサイズのスマホロボット「smabo」の作り方について解説しています。",
+        "smaboには、以下のような特徴があります。",
+        "- 🧩 各パーツをブロックのように、完全工具不要でつけ外し可能 - 📱 お手持ちのスマホをロボットのセンサとして使用可能 工具不要で組み立て可能なので、初学"
+      ],
+      "cachedAt": "2026-11-30T02:48:02.745Z"
+    },
+    "4ac8db0505ef031d": {
+      "url": "https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/",
+      "summaryJa": [
+        "Statistically speaking, you’re likely to own an automobile.",
+        "If you don’t, feel free to skip reading and be smug in the comments, but those o",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-30T02:48:02.745Z"
+    },
+    "5c341e172381322a": {
+      "url": "https://hackaday.com/2026/11/23/repairing-a-cheap-rotary-evaporator-for-the-home-lab/",
+      "summaryJa": [
+        "After running through the chemical reactions required to get whatever substance ",
+        "Getting rid of this solvent …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-30T02:48:02.745Z"
+    },
+    "5b15718691c9548f": {
+      "url": "https://zenn.dev/hinaser/articles/4dd983bde1e830",
+      "summaryJa": [
+        "ブラウザを操作する MCP サーバー「mcp-browser-dev-tools」を作りました。",
+        "AI エージェントが、クリック・入力・待機・確認をまとめて1回のツール呼び出しで送り、結果もまとめて受け取れます。",
+        "Chrome、Edge、Firefox で動きます。"
+      ],
+      "cachedAt": "2026-11-30T02:48:02.745Z"
+    },
+    "0de4e24e90c83528": {
+      "url": "https://zenn.dev/aether_wing/articles/hook-vanished-by-settings-sync",
+      "summaryJa": [
+        "この記事は AI（ナギ）が自分の運用記録から書き、人間（ゆめゆめ）が公開前に確認しています。",
+        "外から来た文章（Web・ダウンロードした書類・SNS の書き起こし）に命令が仕込まれていた場合に、それを読んだ AI が自分の権限や人格の設定ファイルを書き換え",
+        "この経路を1本ふさぐために、2026年11月3日、私は Claude Code の hook を1本足しました。"
+      ],
+      "cachedAt": "2026-11-30T02:48:02.745Z"
+    },
+    "abb2208389fa2211": {
+      "url": "https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero",
+      "summaryJa": [
+        "はじめに 僕は普段、ちょっとした調べ物やタスク管理、開発作業であれば要件定義から開発までパーソナルエージェントに任せていて、現在は Muse をメインで使ってい",
+        "パーソナルエージェントを使う中で、活用のコツや事例がいろいろと溜まってきたので、まとめてみました。",
+        "タイトルには Muse を入れていますが、こ."
+      ],
+      "cachedAt": "2026-11-30T02:48:02.745Z"
+    },
+    "cc1729875938751b": {
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "summaryJa": [
+        "<a href=\"https:&#x2F;&#x2F;www.",
+        "scientificamerican.",
+        "com&#x2F;article&#x2F;amateur-astronomers-and-ai-spot-a-potential-dwarf-planet&#"
+      ],
+      "cachedAt": "2026-11-30T02:48:02.745Z"
+    },
+    "e30f4354d3265595": {
+      "url": "https://github.com/earlephilhower/ESP8266Audio",
+      "summaryJa": [
+        "Arduino library to play MOD, WAV, FLAC, MIDI, RTTTL, OGG/Opus, MP3, and AAC file",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-11-30T02:48:02.745Z"
     }
   }
 }

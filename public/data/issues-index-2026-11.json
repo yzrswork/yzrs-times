@@ -414,6 +414,13 @@
       "edition": "morning",
       "theme": "指示文の補強より動く検証",
       "path": "issues/2026-11-30-morning.json"
+    },
+    {
+      "issueNo": 286,
+      "date": "2026-11-30",
+      "edition": "midday",
+      "theme": "機構の試作と記録の自走",
+      "path": "issues/2026-11-30-midday.json"
     }
   ]
 }

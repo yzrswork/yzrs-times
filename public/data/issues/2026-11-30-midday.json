@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 286,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-11-30",
+  "dateDisplay": "Monday, November 30, 2026",
+  "pressTimeJst": "2026-11-30 12:00",
+  "generatedAt": "2026-11-30T02:47:31.570Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "de8431bb"
+  },
+  "theme": {
+    "title": "機構の試作と記録の自走",
+    "note": "手元の物理工作とAIエージェントのログ解析を通じて、制御と自律の確度を高める実例を揃えました。"
+  },
+  "editorial": {
+    "comment": "今週は「会話記録を数えて自走させた」にならい、Claude Codeの拒否ログを集計して頻出するコマンド承認パターンを割り出してみます。手当たり次第に許可を追加するのではなく、実際に止まっている箇所を数値で把握することで、安全性を保ったまま自走率を改善できそうです。 —— YZRS Times 編集長",
+    "passedOver": "個人のカンファレンス参加に関する雑感や、各種Webサービスの接続障害に関する一次報道は見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "晴れ",
+    "icon": "sunny",
+    "tempMax": 14,
+    "tempMin": 5,
+    "precipChancePct": 0
+  },
+  "market": {
+    "fearGreed": {
+      "value": 19,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 60374,
+        "priceJpy": 9624221,
+        "change24hPct": 1.84,
+        "sparkline7d": [
+          60796.13,
+          60552.03,
+          58985.9,
+          60809.62,
+          59942.23,
+          59255.7,
+          60120.34
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1669.83,
+        "priceJpy": 266188,
+        "change24hPct": 1.6,
+        "sparkline7d": [
+          1708.45,
+          1703.9,
+          1642.21,
+          1702.4,
+          1669.49,
+          1644.37,
+          1660.07
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.122117,
+        "priceJpy": 19.47,
+        "change24hPct": -0.72,
+        "sparkline7d": [
+          0.126287,
+          0.131282,
+          0.12269,
+          0.127496,
+          0.126778,
+          0.123051,
+          0.122109
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 212.19,
+        "priceJpy": 33825,
+        "change24hPct": 0.1,
+        "sparkline7d": [
+          196.83,
+          202.73,
+          195.6,
+          207.92,
+          204.51,
+          209.97,
+          209.57
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-denshi-ced0bfa8",
+    "zenn-3dprinter-2451d6cf",
+    "zenn-claudecode-4053b703"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "zenn-denshi-82e6ee38",
+        "zenn-denshi-8c3df63e"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "zenn-3dprinter-12044fc3"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": [
+        "hackaday-repair-4ac8db05",
+        "hackaday-repair-5c341e17"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-5b157186",
+        "zenn-claudecode-0de4e24e"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-abb22083",
+        "hn-front-a182cbd0"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-denshi-ced0bfa8",
+      "title": "8,000円のPLCマイコン1台でQDDモーターを制御する ― M5StamPLC × EDULITE 05、CANで速度・角度・トルク",
+      "url": "https://zenn.dev/beavers_hive/articles/plc-qdd-motor",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-11-30T01:26:29.000Z",
+      "summaryJa": [
+        "アルミフレームに取り付けた腕が、水平と垂直のあいだをなめらかに行き来しています。",
+        "これを動かしているのは、ドライバ基板の山でも配線だらけの制御盤でもなく、手のひらサイズの白い箱ひとつだけです。",
+        "この記事は、YouTube チャンネル「ビーバーものづくり研究所」の動画「【これ1台で完結】8千円の激安PLCマイコンでロボット用QDDモーターを速度・角度・ト"
+      ],
+      "category": "make",
+      "keywords": [
+        "M5StamPLC",
+        "EDULITE",
+        "CANで速度",
+        "角度",
+        "トルク"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-2451d6cf",
+      "title": "3Dプリントでラジコンの引込脚を試作。3本の開閉と、次に試す機械式ロック",
+      "url": "https://zenn.dev/baker/articles/1927072ee4aa89",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-11-29T14:59:39.000Z",
+      "summaryJa": [
+        "3Dプリントした引込脚を、送信機のスイッチひとつで動かしてみました。",
+        "前脚1本と左右の主脚2本が、机の上で折り畳まれ、また立ち上がります。",
+        "確認できたこと： 無荷重の机上テストで、3本とも展開・収納できました。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "3Dプリントでラジコンの引込脚を試作",
+        "3本の開閉と",
+        "次に試す機械式ロック"
+      ],
+      "heat": {
+        "temperature": 56,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-4053b703",
+      "title": "任せたのに呼び戻されるClaude Codeを、会話記録を数えて自走させた",
+      "url": "https://zenn.dev/playpark/articles/claude-code-sandbox-human-handoff-from-transcripts",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-11-29T22:43:58.000Z",
+      "summaryJa": [
+        "「sandbox の制限で実行できませんでした。",
+        "通常のターミナルで次のコマンドを実行してください」。",
+        "任せたのは自分なのに、呼び出されるのも自分、という経験はないでしょうか。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "任せたのに呼び戻されるClaude",
+        "会話記録を数えて自走させた"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-82e6ee38",
+      "title": "ESP32で電池電圧を正しく測る：ADCの誤差補正と、Deep Sleep中に電池を減らさない分圧回路",
+      "url": "https://zenn.dev/edge2cloud/articles/esp32-battery-voltage-adc-calibration",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-11-29T14:57:00.000Z",
+      "summaryJa": [
+        "この記事の回路・スケッチ・数値は、データシートとESP-IDF / arduino-esp32のソースコードを読んで書いたもので、まだ実機で測定・動作確認をして",
+        "誤差の大きさは個体差が大きいので、必ず手元のテスターと比べてから使ってください。",
+        "実測できたら結果を追記します。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Deep",
+        "Sleep中に電池を減らさない分圧回路"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-8c3df63e",
+      "title": "MicroPythonとESP32で作るネットを通じてAC電源をON/OFFできるタイマー「水システム」",
+      "url": "https://zenn.dev/inufox/articles/e86046395ee40c",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-11-29T13:55:20.000Z",
+      "summaryJa": [
+        "ESP32をMicroPythonでプログラミング ESP32をタイマーにしてAC電源をON/OFFする Webを使ったESP32の設定、コントロール 皆さん素",
+        "私は送ってません。",
+        "なんでって水やりがめんどくさいからに決まってるじゃないですか。"
+      ],
+      "category": "make",
+      "keywords": [
+        "水システム"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-12044fc3",
+      "title": "【あなたのスマホがロボットに！？】smabo【手のひらサイズのスマホロボット】",
+      "url": "https://zenn.dev/akinami/books/smabo-robot-guide",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-11-29T23:06:17.000Z",
+      "summaryJa": [
+        "本bookは、手のひらサイズのスマホロボット「smabo」の作り方について解説しています。",
+        "smaboには、以下のような特徴があります。",
+        "- 🧩 各パーツをブロックのように、完全工具不要でつけ外し可能 - 📱 お手持ちのスマホをロボットのセンサとして使用可能 工具不要で組み立て可能なので、初学"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "smabo",
+        "手のひらサイズのスマホロボット"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-repair-4ac8db05",
+      "title": "3DCarParts.org May Have STLs For Your Next Auto Repair",
+      "url": "https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/",
+      "source": "Hackaday Repair Hacks",
+      "sourceId": "hackaday-repair",
+      "publishedAt": "2026-11-29T15:00:49.000Z",
+      "summaryJa": [
+        "Statistically speaking, you’re likely to own an automobile.",
+        "If you don’t, feel free to skip reading and be smug in the comments, but those o",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "repair",
+      "keywords": [
+        "3DCarParts.org",
+        "May",
+        "STLs",
+        "Next",
+        "Auto"
+      ],
+      "heat": {
+        "temperature": 56,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-repair-5c341e17",
+      "title": "Repairing a Cheap Rotary Evaporator for the Home Lab",
+      "url": "https://hackaday.com/2026/11/23/repairing-a-cheap-rotary-evaporator-for-the-home-lab/",
+      "source": "Hackaday Repair Hacks",
+      "sourceId": "hackaday-repair",
+      "publishedAt": "2026-11-23T09:00:28.000Z",
+      "summaryJa": [
+        "After running through the chemical reactions required to get whatever substance ",
+        "Getting rid of this solvent …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "repair",
+      "keywords": [
+        "Repairing",
+        "Cheap",
+        "Rotary",
+        "Evaporator",
+        "Home"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 162,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-5b157186",
+      "title": "AIエージェントのブラウザ操作を1回の呼び出しにまとめるMCPサーバーを作り、Playwright MCPなどと比べた",
+      "url": "https://zenn.dev/hinaser/articles/4dd983bde1e830",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-11-29T22:30:05.000Z",
+      "summaryJa": [
+        "ブラウザを操作する MCP サーバー「mcp-browser-dev-tools」を作りました。",
+        "AI エージェントが、クリック・入力・待機・確認をまとめて1回のツール呼び出しで送り、結果もまとめて受け取れます。",
+        "Chrome、Edge、Firefox で動きます。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Playwright",
+        "MCPなどと比べた"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-0de4e24e",
+      "title": "Claude Codeの守りのhookが同期で黙って消えていた：別モデルの点検で出た穴",
+      "url": "https://zenn.dev/aether_wing/articles/hook-vanished-by-settings-sync",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-11-29T21:34:14.000Z",
+      "summaryJa": [
+        "この記事は AI（ナギ）が自分の運用記録から書き、人間（ゆめゆめ）が公開前に確認しています。",
+        "外から来た文章（Web・ダウンロードした書類・SNS の書き起こし）に命令が仕込まれていた場合に、それを読んだ AI が自分の権限や人格の設定ファイルを書き換え",
+        "この経路を1本ふさぐために、2026年11月3日、私は Claude Code の hook を1本足しました。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-abb22083",
+      "title": "一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ",
+      "url": "https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-11-29T11:16:35.000Z",
+      "summaryJa": [
+        "はじめに 僕は普段、ちょっとした調べ物やタスク管理、開発作業であれば要件定義から開発までパーソナルエージェントに任せていて、現在は Muse をメインで使ってい",
+        "パーソナルエージェントを使う中で、活用のコツや事例がいろいろと溜まってきたので、まとめてみました。",
+        "タイトルには Muse を入れていますが、こ."
+      ],
+      "category": "programming",
+      "keywords": [
+        "Tips",
+        "注意点まとめ"
+      ],
+      "heat": {
+        "temperature": 89,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 338,
+          "ageHours": 16,
+          "crossSources": 2,
+          "velocity": 21.8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-a182cbd0",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-11-29T23:39:37.000Z",
+      "summaryJa": [
+        "<a href=\"https:&#x2F;&#x2F;www.",
+        "scientificamerican.",
+        "com&#x2F;article&#x2F;amateur-astronomers-and-ai-spot-a-potential-dwarf-planet&#"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Claude",
+        "found",
+        "dwarf",
+        "planet",
+        "candidate"
+      ],
+      "heat": {
+        "temperature": 87,
+        "signals": {
+          "hnPoints": 159,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 50.8
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-af27f1c6",
+      "title": "earlephilhower/ESP8266Audio — Arduino library to play MOD, WAV, FLAC, MIDI, RTTTL, OGG/Opus, MP3, and AAC files on I2S DACs or with a software emulated delta-sigma DAC on the ESP8266 and ESP32 and Pico",
+      "url": "https://github.com/earlephilhower/ESP8266Audio",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-11-16T21:03:30Z",
+      "summaryJa": [
+        "Arduino library to play MOD, WAV, FLAC, MIDI, RTTTL, OGG/Opus, MP3, and AAC file",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "Arduino",
+        "library",
+        "play",
+        "MOD",
+        "WAV"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 318,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "ESP32やマイコンで多彩な音声フォーマットを直接再生できる汎用ライブラリです。小型工作や自作の筐体に効果音や音声出力を組み込みたい時の強力な道具になります。"
+  },
+  "unavailableSources": []
+}
