@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 288,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-01",
+  "dateDisplay": "Tuesday, December 1, 2026",
+  "pressTimeJst": "2026-12-01 05:00",
+  "generatedAt": "2026-11-30T20:17:45.211Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptHash": "de8431bb"
+  },
+  "theme": {
+    "title": "検証の密度と崩れる境界",
+    "note": "技術の内部構造に踏み込む知見と、物理的な実測や実装を通じた手元の検証が混ざり合う朝の気配"
+  },
+  "editorial": {
+    "comment": "今週は、Georgia Waffle Houseの塩ベース空調システム記事を読み、小型の熱交換器や蓄熱材を用いた自作装置の可能性を検討します。A1 miniで筐体のブラケットを試し刷りし、身の回りの温度管理を物理的な工夫で改善する実験を始めます。",
+    "passedOver": "JR6社の磁気切符廃止など、身近な社会インフラの変化は多数ありましたが、工作のきっかけとして優先度を調整しました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "快晴",
+    "icon": "sunny",
+    "tempMax": 20,
+    "tempMin": 7,
+    "precipChancePct": 0
+  },
+  "market": {
+    "fearGreed": {
+      "value": 19,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 57949,
+        "priceJpy": 9244230,
+        "change24hPct": -3.96,
+        "sparkline7d": [
+          61201.22,
+          59758.92,
+          60708.56,
+          61616.53,
+          59203.9,
+          59888.17,
+          58264.52
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1619.67,
+        "priceJpy": 258377,
+        "change24hPct": -2.76,
+        "sparkline7d": [
+          1729.77,
+          1677.95,
+          1696.04,
+          1733.36,
+          1645.4,
+          1657.04,
+          1628.57
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.12129,
+        "priceJpy": 19.35,
+        "change24hPct": -1.66,
+        "sparkline7d": [
+          0.130863,
+          0.124162,
+          0.128504,
+          0.129881,
+          0.123622,
+          0.123217,
+          0.121179
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 207.22,
+        "priceJpy": 33057,
+        "change24hPct": -3.76,
+        "sparkline7d": [
+          201.06,
+          197.4,
+          207.72,
+          213.11,
+          206.4,
+          210.21,
+          208.84
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hn-front-a95965e9",
+    "hatebu-it-00b83024",
+    "hn-front-5b162fe5"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-399a9412",
+        "nhk-top-c808583e",
+        "nhk-world-3cb9a3d9",
+        "nhk-world-304bb617"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hn-front-4791e325"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-a50f89b5",
+        "gtrends-jp-9e834854",
+        "gtrends-jp-690669b8"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hn-front-a95965e9",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-11-30T12:24:47.000Z",
+      "summaryJa": [
+        "Nvdriver is a clean-room, open-source Rust Linux k",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Nvdriver",
+        "clean",
+        "room",
+        "source",
+        "Rust"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 644,
+          "hatebuCount": 0,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 81.7
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-00b83024",
+      "title": "t-wadaさん「ソフトウェア開発のいまとこれからを考える」社内講演会 - SmartHR Tech Blog",
+      "url": "https://tech.smarthr.jp/entry/2026/11/30/132234",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-11-30T04:33:07.000Z",
+      "summaryJa": [
+        "集合写真（各々が思うライオンのポーズで撮影） こんにちは、品質保証本部プロダクト基盤ユニット の osuna です。",
+        "2026年の7月にQAエンジニア(QAE)として入社し、現在は認証・認可基盤の開発チームで、インプロセスQAをしています！",
+        "2026年11月16日（月）に和田卓人さん（以後、t-wadaさん）をお招きし、社内講演会を開."
+      ],
+      "category": "programming",
+      "keywords": [
+        "wadaさん",
+        "ソフトウェア開発のいまとこれからを考える",
+        "社内講演会",
+        "SmartHR"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 157,
+          "ageHours": 16,
+          "crossSources": 1,
+          "velocity": 10
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-5b162fe5",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-11-30T13:00:19.000Z",
+      "summaryJa": [
+        "I built an LLM where Gemini 4 wrote the initial we",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "LLM",
+        "Gemini",
+        "wrote",
+        "initial",
+        "weights"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 416,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 57.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-399a9412",
+      "title": "フィリピンのドゥテルテ前大統領ICCで初公判 無罪主張",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84034",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-11-30T19:19:59.000Z",
+      "summaryJa": [
+        "違法薬物をめぐる強硬な取り締まりを主導し、80人以上を殺害したなどとして人道に対する罪に問われているフィリピンのドゥテルテ前大統領の初公判がICC＝国際刑事裁判",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "無罪主張"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-c808583e",
+      "title": "浜岡原発不正は最も深刻なレベルの規定違反 規制庁が評価方針",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83995",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-11-30T20:01:27.000Z",
+      "summaryJa": [
+        "中部電力が浜岡原子力発電所の審査でデータを改ざんしていた問題について、原子力規制庁は立ち入り検査の結果、原発の保安規定への違反が最も深刻なレベルにあたると評価す",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "浜岡原発不正は最も深刻なレベルの規定違反",
+        "規制庁が評価方針"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-3cb9a3d9",
+      "title": "核兵器禁止条約 初の再検討会議 サーロー節子さんも訴え",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84037",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-11-30T19:00:36.000Z",
+      "summaryJa": [
+        "核兵器の開発や保有、使用などを禁止した、核兵器禁止条約の運用状況などを確認する初めての再検討会議が始まり、広島の被爆者で条約の成立に尽力したサーロー節子さんが、",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "核兵器禁止条約",
+        "初の再検討会議",
+        "サーロー節子さんも訴え"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-304bb617",
+      "title": "ウクライナ汚職捜査機関トップが来日“国際社会の支援金守る”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83998",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-11-30T17:47:03.000Z",
+      "summaryJa": [
+        "ロシアによる軍事侵攻を受けるウクライナで汚職の捜査や対策を指揮する機関のトップが来日し、日本の関係機関と連携して捜査手法の高度化に取り組む考えを示しました。",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "ウクライナ汚職捜査機関トップが来日",
+        "国際社会の支援金守る"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-4791e325",
+      "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-11-30T15:30:16.000Z",
+      "summaryJa": [
+        "Georgia Waffle House cuts cooling energy use 40% w",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Georgia",
+        "Waffle",
+        "House",
+        "cuts",
+        "cooling"
+      ],
+      "heat": {
+        "temperature": 77,
+        "signals": {
+          "hnPoints": 185,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 38.6
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-a50f89b5",
+      "title": "スーパームーン",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%A0%E3%83%BC%E3%83%B3",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-11-30T20:00:00.000Z",
+      "summaryJa": [
+        "スーパームーン",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "スーパームーン"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-9e834854",
+      "title": "高嶋 ちさ子",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%AB%98%E5%B6%8B%20%E3%81%A1%E3%81%95%E5%AD%90",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-11-30T20:00:00.000Z",
+      "summaryJa": [
+        "高嶋 ちさ子",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "高嶋"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-690669b8",
+      "title": "配当",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%85%8D%E5%BD%93",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-11-30T19:50:00.000Z",
+      "summaryJa": [
+        "配当",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "配当"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-1388008e",
+      "title": "cncjs/cncjs — A web-based interface for CNC milling controller running Grbl, Marlin, Smoothieware, or TinyG.",
+      "url": "https://github.com/cncjs/cncjs",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-11-30T15:08:13Z",
+      "summaryJa": [
+        "A web-based interface for CNC milling controller running Grbl, Marlin, Smoothiew",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "cncjs/cncjs",
+        "web",
+        "based",
+        "interface",
+        "CNC"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "WebベースでCNCを制御するインターフェースは、自作工作のハブとして最適です。物理的な切削加工を自分のブラウザから操作する体験は、次に作りたい装置への確実な足がかりになります。"
+  },
+  "unavailableSources": []
+}

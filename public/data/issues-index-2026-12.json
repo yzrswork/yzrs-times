@@ -8,6 +8,13 @@
       "edition": "midday",
       "theme": "手元の思考と機械の伴走",
       "path": "issues/2026-12-01-midday.json"
+    },
+    {
+      "issueNo": 288,
+      "date": "2026-12-01",
+      "edition": "morning",
+      "theme": "検証の密度と崩れる境界",
+      "path": "issues/2026-12-01-morning.json"
     }
   ]
 }
