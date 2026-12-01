@@ -1,186 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "14eaa0f5fac306bb": {
-      "url": "https://www.businessinsider.jp/article/2609-meat-proxy-tech-new-term-ai/",
-      "summaryJa": [
-        "ChatGPTが出力したメッセージを、そのまま送り続ける同僚はいないだろうか？",
-        "その人は「ミート・プロキシ」かもしれない。",
-        "Kilito Chan/Getty Images 「ミート・プロキシ」とは、ClaudeやChatGPTの出力を吟味せず、そのまま送る人のことを指す。"
-      ],
-      "cachedAt": "2026-09-01T20:21:47.727Z"
-    },
-    "dc86fe26ba6e7b7d": {
-      "url": "https://zenn.dev/coji/articles/artifactshare-preview-claude-codex-cursor",
-      "summaryJa": [
-        "これはなに？",
-        "今年の5月ごろから、Artifact Share というサービスを自分で使うためにソース公開で作り続けています。",
-        "AIエージェントが作ったHTMLやMarkdownをURLで共有するものです。"
-      ],
-      "cachedAt": "2026-09-01T20:21:47.727Z"
-    },
-    "2e7d0fb45461c661": {
-      "url": "https://mvakde.github.io/blog/44-on-arc-1/",
-      "summaryJa": [
-        "I trained a small transformer in 1.5hrs and it bea",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-01T20:21:47.727Z"
-    },
-    "6c7bc3488a3674e4": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260901de47704",
-      "summaryJa": [
-        "前線を伴った低気圧の影響で、北日本では局地的に猛烈な雨が降っていて、青森県では線状降水帯が発生したほか、「記録的短時間大雨」の気象防災速報が相次いで発表されまし",
-        "青森県では「レベル4大雨危険警報」と…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-01T20:21:47.727Z"
-    },
-    "de335b7b40848442": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260901de47708",
-      "summaryJa": [
-        "8月31日、三重県の伊勢神宮の近くにある商店街で起きた火事は、夜を徹して消火活動が続けられましたが、火が出てから1日半以上がたった2日午前4時時点でも完全には消",
-        "焼け跡に火がく…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-01T20:21:47.727Z"
-    },
-    "6b0069685e7c2aa1": {
-      "url": "https://news.yahoo.co.jp/pickup/6593915?source=rss",
-      "summaryJa": [
-        "防災庁を11月創設へ 課題は山積",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-01T20:21:47.727Z"
-    },
-    "8b5db14ab3ab8b40": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260901de47691",
-      "summaryJa": [
-        "韓国政府は、過去最大となる日本円で95兆円規模の予算案を閣議決定しました。",
-        "半導体製造やAI開発のためのインフラ整備に重点的に投資するとしているほか、国防費では自国での開発を目指す原子力潜水艦の設計など…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-01T20:21:47.727Z"
-    },
-    "297da4629b3d2bdd": {
-      "url": "https://zenn.dev/knowledgesense/articles/ad123283bdea26",
-      "summaryJa": [
-        "本記事では、AIエージェントの性能を高めるための「SKILL.",
-        "state」という手法について、ざっくり理解します。",
-        "株式会社ナレッジセンスは、生成AIやRAGを使ったプロダクトを、エンタープライズ企業向けに開発しているスタートアップです。"
-      ],
-      "cachedAt": "2026-09-01T20:21:47.727Z"
-    },
-    "262da2ab8d8caf1f": {
-      "url": "http://notes.eatonphil.com/2026-05-18-serving-files-three-ways.html?utm_source=indieblog.page&utm_medium=random&utm_campaign=indieblog.page",
-      "summaryJa": [
-        "Serving files over HTTP three ways: synchronous, e",
-        "出典: indieblog.page（個人ブログ）",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-01T20:21:47.727Z"
-    },
-    "380301e39deaf804": {
-      "url": "https://zenn.dev/reality_tech/articles/f6305331bccee0",
-      "summaryJa": [
-        "REALITYのバックエンドでは GKE 上で Go のマイクロサービス群が動いています。",
-        "2026 年 8 月、そのうちのあるサービスのPodが深夜に複数回 OOMKill されました。",
-        "メモリが足りなかったのだろうと思って調べ始めたのですが、出てきた答えは違いました。"
-      ],
-      "cachedAt": "2026-09-02T02:50:25.309Z"
-    },
-    "c3ce572055bc28d1": {
-      "url": "https://qiita.com/yuji_yasuhara/items/99c589264a006658a15a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "注意： この記事は人間が読むことを想定していません。",
-        "はじめに Claude Code や Codex のようなコーディングエージェントを複数並列で走らせて Godot のゲームを作る、という開発を続けてきました。",
-        "並列化して最初に壊れるのはコードではなく調整です。"
-      ],
-      "cachedAt": "2026-09-02T02:50:25.309Z"
-    },
-    "4a35358dbae270ab": {
-      "url": "https://zenn.dev/atamaplus/articles/6be03483c0110b",
-      "summaryJa": [
-        "こんにちは！",
-        "atama plusのtakeiです。",
-        "Claude Codeには、決めた時間やイベントをきっかけにClaudeを自動起動して仕事を任せられる「routine」という機能があります。"
-      ],
-      "cachedAt": "2026-09-02T02:50:25.309Z"
-    },
-    "9763615b8065a7d3": {
-      "url": "https://zenn.dev/dress_code/articles/6134e6bd5e46c6",
-      "summaryJa": [
-        "はじめに Dress Code 株式会社でプロダクトエンジニアをしている@cottpanです。",
-        "社内向けの小さな Web サービスを作るとき、毎回考慮しなければいけないのが認証です。",
-        "実現したいことは「社内の人だけが見られればいい」とシンプルですが、毎回認証の部分を実装するのは手間になる上、退職者のアカウントを消し忘れるな."
-      ],
-      "cachedAt": "2026-09-02T02:50:25.309Z"
-    },
-    "86d3bc7092b6e9c6": {
-      "url": "https://simonwillison.net/2026/Sep/1/codex-libreoffice/",
-      "summaryJa": [
-        "The ChatGPT/Codex app bundles a full copy of Libre",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-02T02:50:25.309Z"
-    },
-    "0fc61bee80cb7a24": {
-      "url": "https://qiita.com/songchong/items/1a599320ecb21cc4dd05?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "「一度作ってしまえば、あとは自動で動き続けますよね」 連携の話をすると、だいたいこう言われます。",
-        "そして見積書の「保守費」の欄を見て、「何を保守するんですか」と聞かれます。",
-        "保守するものは、あります。"
-      ],
-      "cachedAt": "2026-09-02T02:50:25.309Z"
-    },
-    "d95ff18a965ca06f": {
-      "url": "https://qiita.com/shinchi-pmtech/items/9046380853c316b68bf7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "はじめに ピースミール・テクノロジー 進地 です。",
-        "GoとDDDの学習記録、連載の第5回です。",
-        "前回は多段承認を実装しながら集約の境界を引きました。"
-      ],
-      "cachedAt": "2026-09-02T02:50:25.309Z"
-    },
-    "d066463deef52f1f": {
-      "url": "https://www.humprog.org/~stephen/blog/2026/08/25/#flat-vs-segmented",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-02T02:50:25.309Z"
-    },
-    "411a1b432da32f8b": {
-      "url": "https://calpaterson.com/memoryfields.html",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-02T02:50:25.309Z"
-    },
-    "d4c6dadf73c61b4c": {
-      "url": "https://abundance.build/blog/2026-08-31-risc-v-interpreter-from-the-future/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-02T02:50:25.309Z"
-    },
-    "dd46aae26664833f": {
-      "url": "https://wayne.conniptions.org/2026/05/03/please-do-not-use-ai-images-on-your-tai-chi-blog.html?utm_source=indieblog.page&utm_medium=random&utm_campaign=indieblog.page",
-      "summaryJa": [
-        "Please Do Not Use AI Images On Your Tai Chi Blog |",
-        "出典: indieblog.page（個人ブログ）",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-02T02:50:25.309Z"
-    },
     "f25cc793f0335850": {
       "url": "https://ploum.net/2026-09-02-i_dont_have_a_smartphone.html",
       "summaryJa": [
@@ -15534,6 +15354,96 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-11-30T20:21:34.826Z"
+    },
+    "96bf95610e93cd12": {
+      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+      "summaryJa": [
+        "Claude Code が作業する様子を見ていると、目的のファイルにたどり着くまでに結構時間を使っているように感じました。",
+        "そこで、.",
+        "claude/rules/ にキーワード→ファイルパスマップを置き、マップあり・なしで計測しました。"
+      ],
+      "cachedAt": "2026-12-01T19:57:47.650Z"
+    },
+    "d5f3108876b66a41": {
+      "url": "https://zenn.dev/ux_xu/articles/hachi-3d-print",
+      "summaryJa": [
+        "おうちで育てている観葉植物のオリヅルランが子株をつけて増殖したので、 鉢を3Dプリンタでつくって10月ぐらいに植えてみました。",
+        "お部屋に置くので、（ときどきこぼしてしまったときのダメージを減らすためにも）土ではなく、石を使うハイドロカルチャー的な育て方をしています。",
+        "最近気に入っているのが、セラミスという多孔質で保水性と通気性に優れた人工培養土です。"
+      ],
+      "cachedAt": "2026-12-01T19:57:47.650Z"
+    },
+    "4e41c17dfcd4bbbf": {
+      "url": "https://zenn.dev/sunwood_ai_labs/articles/20261114-nekoneko-07-solaris-dr-and-print-hold",
+      "summaryJa": [
+        "前回の「v09・傾斜ボンネット版」のミニカーをベースに、今回は子ども向けのおもちゃとしてさらに本気で作り込んでみたお話です。",
+        "全長を約60 mmにサイズアップし、タイヤを大きくして、赤・白・濃緑の3色マルチカラーで仕上げた新モデルが 「NKM-X12A ソラリス」（Solaris）です",
+        "見た目が良くなっただけでなく、このプロジェクトから 5段階のDR（Design Review：設計審査）を本格導入し、最終データができあがったあとも「安全基準を"
+      ],
+      "cachedAt": "2026-12-01T19:57:47.650Z"
+    },
+    "a8464fc63ffe7dab": {
+      "url": "https://zenn.dev/rucky/articles/2ac23ed7347d40",
+      "summaryJa": [
+        "前回は温湿度センサーで、部屋の温度と湿度をPCに表示しました。",
+        "今回は、測った値をスマホに通知する準備として、ESP32をWi-Fiにつなぎます。",
+        "ただ、私の家には固定のWi-Fiがありません。"
+      ],
+      "cachedAt": "2026-12-01T19:57:47.650Z"
+    },
+    "744821e7446f4ca8": {
+      "url": "https://zenn.dev/rucky/articles/88f5925e65beeb",
+      "summaryJa": [
+        "前回、ESP32をWi-Fiにつなぎました。",
+        "今回はいよいよ、ESP32からスマホのLINEに通知を送ります。",
+        "以前は「LINE Notify」というサービスを使えば、簡単にLINEへ通知できました。"
+      ],
+      "cachedAt": "2026-12-01T19:57:47.650Z"
+    },
+    "71a995d5424682de": {
+      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
+      "summaryJa": [
+        "この記事はjig.",
+        "jp Advent Calendar 2026の12月1日分の記事です。",
+        "こんにちは。"
+      ],
+      "cachedAt": "2026-12-01T19:57:47.650Z"
+    },
+    "933b6edd8ee32860": {
+      "url": "https://hackaday.com/2026/12/01/repairing-a-much-abused-sony-zoom-lens/",
+      "summaryJa": [
+        "Although lenses for DSLRs and similar cameras are pretty hefty and solid, they’r",
+        "Case in point the …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-01T19:57:47.650Z"
+    },
+    "0ce072e86d0235b2": {
+      "url": "https://zenn.dev/saihu/articles/6eaee60a1fb059",
+      "summaryJa": [
+        "Claude Codeを寝ている間に回すようになってから、朝いちばんに気になるのは「ちゃんと終わったか」より「いくら使ったか」になりました。",
+        "自分がやっている対策を、月額プランとAPIキーに分けてまとめます。",
+        "ここを間違えると、下の対策が全部ずれます。"
+      ],
+      "cachedAt": "2026-12-01T19:57:47.650Z"
+    },
+    "7e77be2a66084f3b": {
+      "url": "https://zenn.dev/joinclass/articles/forward-subagent-text-include-20261111092613-20872",
+      "summaryJa": [
+        "claude -p を無人で回していると、「サブエージェントが中で何を考えて何を返したのか」「設定したフックが本当に実行されたのか」が最終結果だけでは分かりませ",
+        "この2つのフラグは、--output-format stream-json の出力にその情報を足すためのものです。",
+        "--forward-subagent-text: サブエージェントの テキストブロックと thinking ブロック を、parent_tool_use_id "
+      ],
+      "cachedAt": "2026-12-01T19:57:47.650Z"
+    },
+    "04f148049745f03d": {
+      "url": "https://lobotomy.hatenadiary.org/entry/2026/12/01/083549",
+      "summaryJa": [
+        "以前、今はもう凍結されたXのアカウントで「巴マミの姿をしたベイマックスができたら、人類はもう滅ぶよね」なんて話をしたことがある。",
+        "この発言がよくわからない人のために説明すると、ベイマックスとは人間に常に寄りそってくれるマシュマロマンみたいな外見のロボットである。",
+        "ベイマックスは知らないけどマシュマロ."
+      ],
+      "cachedAt": "2026-12-01T19:57:47.650Z"
     }
   }
 }

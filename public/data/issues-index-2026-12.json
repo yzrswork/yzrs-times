@@ -15,6 +15,13 @@
       "edition": "morning",
       "theme": "検証の密度と崩れる境界",
       "path": "issues/2026-12-01-morning.json"
+    },
+    {
+      "issueNo": 289,
+      "date": "2026-12-02",
+      "edition": "midday",
+      "theme": "手元の試行と検証の足跡",
+      "path": "issues/2026-12-02-midday.json"
     }
   ]
 }

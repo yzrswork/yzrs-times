@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 289,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-02",
+  "dateDisplay": "Wednesday, December 2, 2026",
+  "pressTimeJst": "2026-12-02 12:00",
+  "generatedAt": "2026-12-01T19:55:25.278Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptHash": "de8431bb"
+  },
+  "theme": {
+    "title": "手元の試行と検証の足跡",
+    "note": "AIとの共働による開発の最適化と、3Dプリンタや電子工作を通じた物理的な試行錯誤の記録を軸に編成しました。"
+  },
+  "editorial": {
+    "comment": "Claude Codeのファイルパスマップ記事は今週やってみるべき最適化です。まずはよく触るファイルのパスとキーワードを.claude/rules/にまとめて、応答速度がどれだけ変わるか計測してみてください。",
+    "passedOver": "Amazon ErgoやAnthropicの規約変更ニュースは、作り手の手元に直接結びつかないため見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "晴れ",
+    "icon": "sunny",
+    "tempMax": 17,
+    "tempMin": 10,
+    "precipChancePct": 34
+  },
+  "market": {
+    "fearGreed": {
+      "value": 12,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 60622,
+        "priceJpy": 9753684,
+        "change24hPct": 4.3,
+        "sparkline7d": [
+          59827.16,
+          60047.36,
+          61264.23,
+          59700.66,
+          58595.94,
+          59119.58,
+          60470.89
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1688.25,
+        "priceJpy": 271628,
+        "change24hPct": 3.93,
+        "sparkline7d": [
+          1677.61,
+          1685.01,
+          1720.35,
+          1656.15,
+          1620.4,
+          1638.63,
+          1680.68
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.126001,
+        "priceJpy": 20.27,
+        "change24hPct": 3.86,
+        "sparkline7d": [
+          0.124303,
+          0.127838,
+          0.128348,
+          0.124444,
+          0.120801,
+          0.122177,
+          0.126259
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 213.79,
+        "priceJpy": 34398,
+        "change24hPct": 3.13,
+        "sparkline7d": [
+          195.34,
+          204.06,
+          217.62,
+          207.88,
+          204.72,
+          208.46,
+          213.65
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-claudecode-96bf9561",
+    "zenn-3dprinter-d5f31088",
+    "zenn-3dprinter-4e41c17d"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "zenn-denshi-a8464fc6",
+        "zenn-denshi-744821e7",
+        "zenn-3dprinter-71a995d5"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": []
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": [
+        "hackaday-repair-933b6edd"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-0ce072e8",
+        "zenn-claudecode-7e77be2a"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-04f14804"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-claudecode-96bf9561",
+      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-01T05:59:46.000Z",
+      "summaryJa": [
+        "Claude Code が作業する様子を見ていると、目的のファイルにたどり着くまでに結構時間を使っているように感じました。",
+        "そこで、.",
+        "claude/rules/ にキーワード→ファイルパスマップを置き、マップあり・なしで計測しました。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "パフォーマンス向上",
+        "ファイル特定が約25秒→約8秒に短縮した"
+      ],
+      "heat": {
+        "temperature": 56,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 14,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-d5f31088",
+      "title": "通気性マシマシの丸い植木鉢をPETGでつくりました",
+      "url": "https://zenn.dev/ux_xu/articles/hachi-3d-print",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-01T15:34:28.000Z",
+      "summaryJa": [
+        "おうちで育てている観葉植物のオリヅルランが子株をつけて増殖したので、 鉢を3Dプリンタでつくって10月ぐらいに植えてみました。",
+        "お部屋に置くので、（ときどきこぼしてしまったときのダメージを減らすためにも）土ではなく、石を使うハイドロカルチャー的な育て方をしています。",
+        "最近気に入っているのが、セラミスという多孔質で保水性と通気性に優れた人工培養土です。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "3dprint"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-4e41c17d",
+      "title": "子ども向けおもちゃに「5段階DR（設計審査）」を導入！ソラリスと印刷保留の決断",
+      "url": "https://zenn.dev/sunwood_ai_labs/articles/20261114-nekoneko-07-solaris-dr-and-print-hold",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-11-19T15:11:22.000Z",
+      "summaryJa": [
+        "前回の「v09・傾斜ボンネット版」のミニカーをベースに、今回は子ども向けのおもちゃとしてさらに本気で作り込んでみたお話です。",
+        "全長を約60 mmにサイズアップし、タイヤを大きくして、赤・白・濃緑の3色マルチカラーで仕上げた新モデルが 「NKM-X12A ソラリス」（Solaris）です",
+        "見た目が良くなっただけでなく、このプロジェクトから 5段階のDR（Design Review：設計審査）を本格導入し、最終データができあがったあとも「安全基準を"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "子ども向けおもちゃに",
+        "5段階DR",
+        "設計審査"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 293,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-a8464fc6",
+      "title": "家にWi-Fiがなくても大丈夫。スマホのテザリングでESP32をネットにつなぐ",
+      "url": "https://zenn.dev/rucky/articles/2ac23ed7347d40",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-11-29T11:00:05.000Z",
+      "summaryJa": [
+        "前回は温湿度センサーで、部屋の温度と湿度をPCに表示しました。",
+        "今回は、測った値をスマホに通知する準備として、ESP32をWi-Fiにつなぎます。",
+        "ただ、私の家には固定のWi-Fiがありません。"
+      ],
+      "category": "make",
+      "keywords": [
+        "家にWi",
+        "Fiがなくても大丈夫"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 57,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-744821e7",
+      "title": "LINE Notify終了後に、ESP32からLINEへ通知する方法(Messaging API)",
+      "url": "https://zenn.dev/rucky/articles/88f5925e65beeb",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-01T11:00:11.000Z",
+      "summaryJa": [
+        "前回、ESP32をWi-Fiにつなぎました。",
+        "今回はいよいよ、ESP32からスマホのLINEに通知を送ります。",
+        "以前は「LINE Notify」というサービスを使えば、簡単にLINEへ通知できました。"
+      ],
+      "category": "make",
+      "keywords": [
+        "LINE",
+        "Notify終了後に",
+        "ESP32からLINEへ通知する方法",
+        "Messaging",
+        "API"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-71a995d5",
+      "title": "M5Stack StopWatchで作る自作スマートウォッチ",
+      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-11-30T15:00:08.000Z",
+      "summaryJa": [
+        "この記事はjig.",
+        "jp Advent Calendar 2026の12月1日分の記事です。",
+        "こんにちは。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "M5Stack"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 29,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-repair-933b6edd",
+      "title": "Repairing a Much-Abused Sony Zoom Lens",
+      "url": "https://hackaday.com/2026/12/01/repairing-a-much-abused-sony-zoom-lens/",
+      "source": "Hackaday Repair Hacks",
+      "sourceId": "hackaday-repair",
+      "publishedAt": "2026-12-01T09:00:06.000Z",
+      "summaryJa": [
+        "Although lenses for DSLRs and similar cameras are pretty hefty and solid, they’r",
+        "Case in point the …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "repair",
+      "keywords": [
+        "Repairing",
+        "Abused",
+        "Sony",
+        "Zoom",
+        "Lens"
+      ],
+      "heat": {
+        "temperature": 57,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-0ce072e8",
+      "title": "Claude Codeを夜中に回す前にやっておく、お金の安全装置まとめ",
+      "url": "https://zenn.dev/saihu/articles/6eaee60a1fb059",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-01T10:21:31.000Z",
+      "summaryJa": [
+        "Claude Codeを寝ている間に回すようになってから、朝いちばんに気になるのは「ちゃんと終わったか」より「いくら使ったか」になりました。",
+        "自分がやっている対策を、月額プランとAPIキーに分けてまとめます。",
+        "ここを間違えると、下の対策が全部ずれます。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Codeを夜中に回す前にやっておく"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-7e77be2a",
+      "title": "--forward-subagent-text と --include-hook-events の使い方 — サブエージェントとフックを追う",
+      "url": "https://zenn.dev/joinclass/articles/forward-subagent-text-include-20261111092613-20872",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-01T09:21:59.000Z",
+      "summaryJa": [
+        "claude -p を無人で回していると、「サブエージェントが中で何を考えて何を返したのか」「設定したフックが本当に実行されたのか」が最終結果だけでは分かりませ",
+        "この2つのフラグは、--output-format stream-json の出力にその情報を足すためのものです。",
+        "--forward-subagent-text: サブエージェントの テキストブロックと thinking ブロック を、parent_tool_use_id "
+      ],
+      "category": "workflow",
+      "keywords": [
+        "forward",
+        "subagent",
+        "text",
+        "include",
+        "hook"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-04f14804",
+      "title": "Museの異常な愛情 または私は如何にして心配するのを止めてAIに管理されるようになったか - 脳髄にアイスピック",
+      "url": "https://lobotomy.hatenadiary.org/entry/2026/12/01/083549",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-11-30T23:49:04.000Z",
+      "summaryJa": [
+        "以前、今はもう凍結されたXのアカウントで「巴マミの姿をしたベイマックスができたら、人類はもう滅ぶよね」なんて話をしたことがある。",
+        "この発言がよくわからない人のために説明すると、ベイマックスとは人間に常に寄りそってくれるマシュマロマンみたいな外見のロボットである。",
+        "ベイマックスは知らないけどマシュマロ."
+      ],
+      "category": "programming",
+      "keywords": [
+        "Museの異常な愛情",
+        "脳髄にアイスピック"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 620,
+          "ageHours": 20,
+          "crossSources": 1,
+          "velocity": 30.8
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-6edb6109",
+      "title": "shorepine/tulipcc — The Tulip Creative Computer and AMYboard - portable Python synthesizers",
+      "url": "https://github.com/shorepine/tulipcc",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-01T16:28:14Z",
+      "summaryJa": [
+        "The Tulip Creative Computer and AMYboard - portable Python synthesizers",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "shorepine/tulipcc",
+        "Tulip",
+        "Creative",
+        "Computer",
+        "AMYboard"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "ポータブルなPythonシンセサイザーは、RE:DRIVEシリーズのような自作筐体への組み込みに最適です。コンパクトな道具作りを好む読者にこそ触れてほしい逸品です。"
+  },
+  "unavailableSources": []
+}

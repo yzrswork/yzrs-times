@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 288,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
-  "date": "2026-12-01",
-  "dateDisplay": "Tuesday, December 1, 2026",
-  "pressTimeJst": "2026-12-01 05:00",
-  "generatedAt": "2026-11-30T20:17:45.211Z",
+  "issueNo": 289,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-02",
+  "dateDisplay": "Wednesday, December 2, 2026",
+  "pressTimeJst": "2026-12-02 12:00",
+  "generatedAt": "2026-12-01T19:55:25.278Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,245 +14,163 @@
     "promptHash": "de8431bb"
   },
   "theme": {
-    "title": "検証の密度と崩れる境界",
-    "note": "技術の内部構造に踏み込む知見と、物理的な実測や実装を通じた手元の検証が混ざり合う朝の気配"
+    "title": "手元の試行と検証の足跡",
+    "note": "AIとの共働による開発の最適化と、3Dプリンタや電子工作を通じた物理的な試行錯誤の記録を軸に編成しました。"
   },
   "editorial": {
-    "comment": "今週は、Georgia Waffle Houseの塩ベース空調システム記事を読み、小型の熱交換器や蓄熱材を用いた自作装置の可能性を検討します。A1 miniで筐体のブラケットを試し刷りし、身の回りの温度管理を物理的な工夫で改善する実験を始めます。",
-    "passedOver": "JR6社の磁気切符廃止など、身近な社会インフラの変化は多数ありましたが、工作のきっかけとして優先度を調整しました。",
+    "comment": "Claude Codeのファイルパスマップ記事は今週やってみるべき最適化です。まずはよく触るファイルのパスとキーワードを.claude/rules/にまとめて、応答速度がどれだけ変わるか計測してみてください。",
+    "passedOver": "Amazon ErgoやAnthropicの規約変更ニュースは、作り手の手元に直接結びつかないため見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
-    "summary": "快晴",
+    "summary": "晴れ",
     "icon": "sunny",
-    "tempMax": 20,
-    "tempMin": 7,
-    "precipChancePct": 0
+    "tempMax": 17,
+    "tempMin": 10,
+    "precipChancePct": 34
   },
   "market": {
     "fearGreed": {
-      "value": 19,
+      "value": 12,
       "label": "Extreme Fear"
     },
     "coins": [
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 57949,
-        "priceJpy": 9244230,
-        "change24hPct": -3.96,
+        "priceUsd": 60622,
+        "priceJpy": 9753684,
+        "change24hPct": 4.3,
         "sparkline7d": [
-          61201.22,
-          59758.92,
-          60708.56,
-          61616.53,
-          59203.9,
-          59888.17,
-          58264.52
+          59827.16,
+          60047.36,
+          61264.23,
+          59700.66,
+          58595.94,
+          59119.58,
+          60470.89
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1619.67,
-        "priceJpy": 258377,
-        "change24hPct": -2.76,
+        "priceUsd": 1688.25,
+        "priceJpy": 271628,
+        "change24hPct": 3.93,
         "sparkline7d": [
-          1729.77,
-          1677.95,
-          1696.04,
-          1733.36,
-          1645.4,
-          1657.04,
-          1628.57
+          1677.61,
+          1685.01,
+          1720.35,
+          1656.15,
+          1620.4,
+          1638.63,
+          1680.68
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.12129,
-        "priceJpy": 19.35,
-        "change24hPct": -1.66,
+        "priceUsd": 0.126001,
+        "priceJpy": 20.27,
+        "change24hPct": 3.86,
         "sparkline7d": [
-          0.130863,
-          0.124162,
-          0.128504,
-          0.129881,
-          0.123622,
-          0.123217,
-          0.121179
+          0.124303,
+          0.127838,
+          0.128348,
+          0.124444,
+          0.120801,
+          0.122177,
+          0.126259
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 207.22,
-        "priceJpy": 33057,
-        "change24hPct": -3.76,
+        "priceUsd": 213.79,
+        "priceJpy": 34398,
+        "change24hPct": 3.13,
         "sparkline7d": [
-          201.06,
-          197.4,
-          207.72,
-          213.11,
-          206.4,
-          210.21,
-          208.84
+          195.34,
+          204.06,
+          217.62,
+          207.88,
+          204.72,
+          208.46,
+          213.65
         ]
       }
     ]
   },
   "top": [
-    "hn-front-a95965e9",
-    "hatebu-it-00b83024",
-    "hn-front-5b162fe5"
+    "zenn-claudecode-96bf9561",
+    "zenn-3dprinter-d5f31088",
+    "zenn-3dprinter-4e41c17d"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-top-399a9412",
-        "nhk-top-c808583e",
-        "nhk-world-3cb9a3d9",
-        "nhk-world-304bb617"
+        "zenn-denshi-a8464fc6",
+        "zenn-denshi-744821e7",
+        "zenn-3dprinter-71a995d5"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": []
+    },
+    {
+      "id": "repair",
+      "title": "直す",
       "articleIds": [
-        "hn-front-4791e325"
+        "hackaday-repair-933b6edd"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "systems",
+      "title": "仕組みにする・残す",
       "articleIds": [
-        "gtrends-jp-a50f89b5",
-        "gtrends-jp-9e834854",
-        "gtrends-jp-690669b8"
+        "zenn-claudecode-0ce072e8",
+        "zenn-claudecode-7e77be2a"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-04f14804"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hn-front-a95965e9",
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-11-30T12:24:47.000Z",
+      "id": "zenn-claudecode-96bf9561",
+      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-01T05:59:46.000Z",
       "summaryJa": [
-        "Nvdriver is a clean-room, open-source Rust Linux k",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
+        "Claude Code が作業する様子を見ていると、目的のファイルにたどり着くまでに結構時間を使っているように感じました。",
+        "そこで、.",
+        "claude/rules/ にキーワード→ファイルパスマップを置き、マップあり・なしで計測しました。"
       ],
-      "category": "tech",
+      "category": "workflow",
       "keywords": [
-        "Nvdriver",
-        "clean",
-        "room",
-        "source",
-        "Rust"
+        "Claude",
+        "Code",
+        "パフォーマンス向上",
+        "ファイル特定が約25秒→約8秒に短縮した"
       ],
       "heat": {
-        "temperature": 85,
-        "signals": {
-          "hnPoints": 644,
-          "hatebuCount": 0,
-          "ageHours": 8,
-          "crossSources": 1,
-          "velocity": 81.7
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-00b83024",
-      "title": "t-wadaさん「ソフトウェア開発のいまとこれからを考える」社内講演会 - SmartHR Tech Blog",
-      "url": "https://tech.smarthr.jp/entry/2026/11/30/132234",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-11-30T04:33:07.000Z",
-      "summaryJa": [
-        "集合写真（各々が思うライオンのポーズで撮影） こんにちは、品質保証本部プロダクト基盤ユニット の osuna です。",
-        "2026年の7月にQAエンジニア(QAE)として入社し、現在は認証・認可基盤の開発チームで、インプロセスQAをしています！",
-        "2026年11月16日（月）に和田卓人さん（以後、t-wadaさん）をお招きし、社内講演会を開."
-      ],
-      "category": "programming",
-      "keywords": [
-        "wadaさん",
-        "ソフトウェア開発のいまとこれからを考える",
-        "社内講演会",
-        "SmartHR"
-      ],
-      "heat": {
-        "temperature": 82,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 157,
-          "ageHours": 16,
-          "crossSources": 1,
-          "velocity": 10
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-5b162fe5",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-11-30T13:00:19.000Z",
-      "summaryJa": [
-        "I built an LLM where Gemini 4 wrote the initial we",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
-      "keywords": [
-        "LLM",
-        "Gemini",
-        "wrote",
-        "initial",
-        "weights"
-      ],
-      "heat": {
-        "temperature": 84,
-        "signals": {
-          "hnPoints": 416,
-          "hatebuCount": 0,
-          "ageHours": 7,
-          "crossSources": 1,
-          "velocity": 57.1
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-399a9412",
-      "title": "フィリピンのドゥテルテ前大統領ICCで初公判 無罪主張",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84034",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-11-30T19:19:59.000Z",
-      "summaryJa": [
-        "違法薬物をめぐる強硬な取り締まりを主導し、80人以上を殺害したなどとして人道に対する罪に問われているフィリピンのドゥテルテ前大統領の初公判がICC＝国際刑事裁判",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "無罪主張"
-      ],
-      "heat": {
-        "temperature": 60,
+        "temperature": 56,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 14,
           "crossSources": 2,
           "velocity": 0
         }
@@ -260,28 +178,27 @@
       "image": null
     },
     {
-      "id": "nhk-top-c808583e",
-      "title": "浜岡原発不正は最も深刻なレベルの規定違反 規制庁が評価方針",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83995",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-11-30T20:01:27.000Z",
+      "id": "zenn-3dprinter-d5f31088",
+      "title": "通気性マシマシの丸い植木鉢をPETGでつくりました",
+      "url": "https://zenn.dev/ux_xu/articles/hachi-3d-print",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-01T15:34:28.000Z",
       "summaryJa": [
-        "中部電力が浜岡原子力発電所の審査でデータを改ざんしていた問題について、原子力規制庁は立ち入り検査の結果、原発の保安規定への違反が最も深刻なレベルにあたると評価す",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
+        "おうちで育てている観葉植物のオリヅルランが子株をつけて増殖したので、 鉢を3Dプリンタでつくって10月ぐらいに植えてみました。",
+        "お部屋に置くので、（ときどきこぼしてしまったときのダメージを減らすためにも）土ではなく、石を使うハイドロカルチャー的な育て方をしています。",
+        "最近気に入っているのが、セラミスという多孔質で保水性と通気性に優れた人工培養土です。"
       ],
-      "category": "news",
+      "category": "3dprint",
       "keywords": [
-        "浜岡原発不正は最も深刻なレベルの規定違反",
-        "規制庁が評価方針"
+        "3dprint"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 4,
           "crossSources": 1,
           "velocity": 0
         }
@@ -289,29 +206,29 @@
       "image": null
     },
     {
-      "id": "nhk-world-3cb9a3d9",
-      "title": "核兵器禁止条約 初の再検討会議 サーロー節子さんも訴え",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84037",
-      "source": "NHKニュース 国際",
-      "sourceId": "nhk-world",
-      "publishedAt": "2026-11-30T19:00:36.000Z",
+      "id": "zenn-3dprinter-4e41c17d",
+      "title": "子ども向けおもちゃに「5段階DR（設計審査）」を導入！ソラリスと印刷保留の決断",
+      "url": "https://zenn.dev/sunwood_ai_labs/articles/20261114-nekoneko-07-solaris-dr-and-print-hold",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-11-19T15:11:22.000Z",
       "summaryJa": [
-        "核兵器の開発や保有、使用などを禁止した、核兵器禁止条約の運用状況などを確認する初めての再検討会議が始まり、広島の被爆者で条約の成立に尽力したサーロー節子さんが、",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
+        "前回の「v09・傾斜ボンネット版」のミニカーをベースに、今回は子ども向けのおもちゃとしてさらに本気で作り込んでみたお話です。",
+        "全長を約60 mmにサイズアップし、タイヤを大きくして、赤・白・濃緑の3色マルチカラーで仕上げた新モデルが 「NKM-X12A ソラリス」（Solaris）です",
+        "見た目が良くなっただけでなく、このプロジェクトから 5段階のDR（Design Review：設計審査）を本格導入し、最終データができあがったあとも「安全基準を"
       ],
-      "category": "news",
+      "category": "3dprint",
       "keywords": [
-        "核兵器禁止条約",
-        "初の再検討会議",
-        "サーロー節子さんも訴え"
+        "子ども向けおもちゃに",
+        "5段階DR",
+        "設計審査"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 40,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 293,
           "crossSources": 1,
           "velocity": 0
         }
@@ -319,21 +236,237 @@
       "image": null
     },
     {
-      "id": "nhk-world-304bb617",
-      "title": "ウクライナ汚職捜査機関トップが来日“国際社会の支援金守る”",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261130de83998",
-      "source": "NHKニュース 国際",
-      "sourceId": "nhk-world",
-      "publishedAt": "2026-11-30T17:47:03.000Z",
+      "id": "zenn-denshi-a8464fc6",
+      "title": "家にWi-Fiがなくても大丈夫。スマホのテザリングでESP32をネットにつなぐ",
+      "url": "https://zenn.dev/rucky/articles/2ac23ed7347d40",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-11-29T11:00:05.000Z",
       "summaryJa": [
-        "ロシアによる軍事侵攻を受けるウクライナで汚職の捜査や対策を指揮する機関のトップが来日し、日本の関係機関と連携して捜査手法の高度化に取り組む考えを示しました。",
-        "出典: NHKニュース 国際",
+        "前回は温湿度センサーで、部屋の温度と湿度をPCに表示しました。",
+        "今回は、測った値をスマホに通知する準備として、ESP32をWi-Fiにつなぎます。",
+        "ただ、私の家には固定のWi-Fiがありません。"
+      ],
+      "category": "make",
+      "keywords": [
+        "家にWi",
+        "Fiがなくても大丈夫"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 57,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-744821e7",
+      "title": "LINE Notify終了後に、ESP32からLINEへ通知する方法(Messaging API)",
+      "url": "https://zenn.dev/rucky/articles/88f5925e65beeb",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-01T11:00:11.000Z",
+      "summaryJa": [
+        "前回、ESP32をWi-Fiにつなぎました。",
+        "今回はいよいよ、ESP32からスマホのLINEに通知を送ります。",
+        "以前は「LINE Notify」というサービスを使えば、簡単にLINEへ通知できました。"
+      ],
+      "category": "make",
+      "keywords": [
+        "LINE",
+        "Notify終了後に",
+        "ESP32からLINEへ通知する方法",
+        "Messaging",
+        "API"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-71a995d5",
+      "title": "M5Stack StopWatchで作る自作スマートウォッチ",
+      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-11-30T15:00:08.000Z",
+      "summaryJa": [
+        "この記事はjig.",
+        "jp Advent Calendar 2026の12月1日分の記事です。",
+        "こんにちは。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "M5Stack"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 29,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-repair-933b6edd",
+      "title": "Repairing a Much-Abused Sony Zoom Lens",
+      "url": "https://hackaday.com/2026/12/01/repairing-a-much-abused-sony-zoom-lens/",
+      "source": "Hackaday Repair Hacks",
+      "sourceId": "hackaday-repair",
+      "publishedAt": "2026-12-01T09:00:06.000Z",
+      "summaryJa": [
+        "Although lenses for DSLRs and similar cameras are pretty hefty and solid, they’r",
+        "Case in point the …read more",
         "詳細は元記事を参照してください。"
       ],
-      "category": "news",
+      "category": "repair",
       "keywords": [
-        "ウクライナ汚職捜査機関トップが来日",
-        "国際社会の支援金守る"
+        "Repairing",
+        "Abused",
+        "Sony",
+        "Zoom",
+        "Lens"
+      ],
+      "heat": {
+        "temperature": 57,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-0ce072e8",
+      "title": "Claude Codeを夜中に回す前にやっておく、お金の安全装置まとめ",
+      "url": "https://zenn.dev/saihu/articles/6eaee60a1fb059",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-01T10:21:31.000Z",
+      "summaryJa": [
+        "Claude Codeを寝ている間に回すようになってから、朝いちばんに気になるのは「ちゃんと終わったか」より「いくら使ったか」になりました。",
+        "自分がやっている対策を、月額プランとAPIキーに分けてまとめます。",
+        "ここを間違えると、下の対策が全部ずれます。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Codeを夜中に回す前にやっておく"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-7e77be2a",
+      "title": "--forward-subagent-text と --include-hook-events の使い方 — サブエージェントとフックを追う",
+      "url": "https://zenn.dev/joinclass/articles/forward-subagent-text-include-20261111092613-20872",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-01T09:21:59.000Z",
+      "summaryJa": [
+        "claude -p を無人で回していると、「サブエージェントが中で何を考えて何を返したのか」「設定したフックが本当に実行されたのか」が最終結果だけでは分かりませ",
+        "この2つのフラグは、--output-format stream-json の出力にその情報を足すためのものです。",
+        "--forward-subagent-text: サブエージェントの テキストブロックと thinking ブロック を、parent_tool_use_id "
+      ],
+      "category": "workflow",
+      "keywords": [
+        "forward",
+        "subagent",
+        "text",
+        "include",
+        "hook"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-04f14804",
+      "title": "Museの異常な愛情 または私は如何にして心配するのを止めてAIに管理されるようになったか - 脳髄にアイスピック",
+      "url": "https://lobotomy.hatenadiary.org/entry/2026/12/01/083549",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-11-30T23:49:04.000Z",
+      "summaryJa": [
+        "以前、今はもう凍結されたXのアカウントで「巴マミの姿をしたベイマックスができたら、人類はもう滅ぶよね」なんて話をしたことがある。",
+        "この発言がよくわからない人のために説明すると、ベイマックスとは人間に常に寄りそってくれるマシュマロマンみたいな外見のロボットである。",
+        "ベイマックスは知らないけどマシュマロ."
+      ],
+      "category": "programming",
+      "keywords": [
+        "Museの異常な愛情",
+        "脳髄にアイスピック"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 620,
+          "ageHours": 20,
+          "crossSources": 1,
+          "velocity": 30.8
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-6edb6109",
+      "title": "shorepine/tulipcc — The Tulip Creative Computer and AMYboard - portable Python synthesizers",
+      "url": "https://github.com/shorepine/tulipcc",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-01T16:28:14Z",
+      "summaryJa": [
+        "The Tulip Creative Computer and AMYboard - portable Python synthesizers",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "shorepine/tulipcc",
+        "Tulip",
+        "Creative",
+        "Computer",
+        "AMYboard"
       ],
       "heat": {
         "temperature": 54,
@@ -347,157 +480,7 @@
       },
       "image": null
     },
-    {
-      "id": "hn-front-4791e325",
-      "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
-      "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-11-30T15:30:16.000Z",
-      "summaryJa": [
-        "Georgia Waffle House cuts cooling energy use 40% w",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
-      "keywords": [
-        "Georgia",
-        "Waffle",
-        "House",
-        "cuts",
-        "cooling"
-      ],
-      "heat": {
-        "temperature": 77,
-        "signals": {
-          "hnPoints": 185,
-          "hatebuCount": 0,
-          "ageHours": 5,
-          "crossSources": 1,
-          "velocity": 38.6
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-a50f89b5",
-      "title": "スーパームーン",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%A0%E3%83%BC%E3%83%B3",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-11-30T20:00:00.000Z",
-      "summaryJa": [
-        "スーパームーン",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "スーパームーン"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-9e834854",
-      "title": "高嶋 ちさ子",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%AB%98%E5%B6%8B%20%E3%81%A1%E3%81%95%E5%AD%90",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-11-30T20:00:00.000Z",
-      "summaryJa": [
-        "高嶋 ちさ子",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "高嶋"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-690669b8",
-      "title": "配当",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%85%8D%E5%BD%93",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-11-30T19:50:00.000Z",
-      "summaryJa": [
-        "配当",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "配当"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    }
-  ],
-  "hiddenGem": {
-    "article": {
-      "id": "github-gems-1388008e",
-      "title": "cncjs/cncjs — A web-based interface for CNC milling controller running Grbl, Marlin, Smoothieware, or TinyG.",
-      "url": "https://github.com/cncjs/cncjs",
-      "source": "GitHub 小さなOSS",
-      "sourceId": "github-gems",
-      "publishedAt": "2026-11-30T15:08:13Z",
-      "summaryJa": [
-        "A web-based interface for CNC milling controller running Grbl, Marlin, Smoothiew",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "oss",
-      "keywords": [
-        "cncjs/cncjs",
-        "web",
-        "based",
-        "interface",
-        "CNC"
-      ],
-      "heat": {
-        "temperature": 53,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 5,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    "reason": "WebベースでCNCを制御するインターフェースは、自作工作のハブとして最適です。物理的な切削加工を自分のブラウザから操作する体験は、次に作りたい装置への確実な足がかりになります。"
+    "reason": "ポータブルなPythonシンセサイザーは、RE:DRIVEシリーズのような自作筐体への組み込みに最適です。コンパクトな道具作りを好む読者にこそ触れてほしい逸品です。"
   },
   "unavailableSources": []
 }
