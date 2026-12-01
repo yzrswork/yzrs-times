@@ -22,6 +22,13 @@
       "edition": "midday",
       "theme": "手元の試行と検証の足跡",
       "path": "issues/2026-12-02-midday.json"
+    },
+    {
+      "issueNo": 290,
+      "date": "2026-12-02",
+      "edition": "morning",
+      "theme": "身体の拡張と再構築の工学",
+      "path": "issues/2026-12-02-morning.json"
     }
   ]
 }

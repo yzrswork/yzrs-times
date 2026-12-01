@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 289,
-  "edition": "midday",
-  "editionTitle": "Midday Edition",
+  "issueNo": 290,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
   "date": "2026-12-02",
   "dateDisplay": "Wednesday, December 2, 2026",
-  "pressTimeJst": "2026-12-02 12:00",
-  "generatedAt": "2026-12-01T19:55:25.278Z",
+  "pressTimeJst": "2026-12-02 05:00",
+  "generatedAt": "2026-12-01T20:17:45.369Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,12 +14,12 @@
     "promptHash": "de8431bb"
   },
   "theme": {
-    "title": "手元の試行と検証の足跡",
-    "note": "AIとの共働による開発の最適化と、3Dプリンタや電子工作を通じた物理的な試行錯誤の記録を軸に編成しました。"
+    "title": "身体の拡張と再構築の工学",
+    "note": "AIを用いた体質管理や、RAGの再評価など、技術が手元に寄り添い個人の基盤を書き換える兆しに焦点を当てる。"
   },
   "editorial": {
-    "comment": "Claude Codeのファイルパスマップ記事は今週やってみるべき最適化です。まずはよく触るファイルのパスとキーワードを.claude/rules/にまとめて、応答速度がどれだけ変わるか計測してみてください。",
-    "passedOver": "Amazon ErgoやAnthropicの規約変更ニュースは、作り手の手元に直接結びつかないため見送りました。",
+    "comment": "遺伝子検査とサプリメント設計の記事は今週やってみるべきです。自分の体質をデータ化し、何を補うかを自分で制御する手順は、作業場の最適化に通じます。まずは簡易的な体調記録から始めて、変化を追うログを残してみてください。",
+    "passedOver": "情勢不安や事件関連のニュースが多数ありましたが、今回は作り手の視点で読める技術系記事を優先しました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
@@ -39,409 +39,391 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 60622,
-        "priceJpy": 9753684,
-        "change24hPct": 4.3,
+        "priceUsd": 60485,
+        "priceJpy": 9725833,
+        "change24hPct": 4.33,
         "sparkline7d": [
-          59827.16,
-          60047.36,
-          61264.23,
-          59700.66,
-          58595.94,
-          59119.58,
-          60470.89
+          59619.08,
+          60374.15,
+          61355.38,
+          59811.67,
+          58465.58,
+          59033.34,
+          60723.5
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1688.25,
-        "priceJpy": 271628,
-        "change24hPct": 3.93,
+        "priceUsd": 1685.71,
+        "priceJpy": 271057,
+        "change24hPct": 3.98,
         "sparkline7d": [
-          1677.61,
-          1685.01,
-          1720.35,
-          1656.15,
-          1620.4,
-          1638.63,
-          1680.68
+          1672,
+          1690.52,
+          1726.63,
+          1657.88,
+          1614.24,
+          1638.33,
+          1688.77
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.126001,
-        "priceJpy": 20.27,
-        "change24hPct": 3.86,
+        "priceUsd": 0.125951,
+        "priceJpy": 20.25,
+        "change24hPct": 3.72,
         "sparkline7d": [
-          0.124303,
-          0.127838,
-          0.128348,
-          0.124444,
-          0.120801,
-          0.122177,
-          0.126259
+          0.123491,
+          0.127917,
+          0.12815,
+          0.124361,
+          0.120405,
+          0.122437,
+          0.126404
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 213.79,
-        "priceJpy": 34398,
-        "change24hPct": 3.13,
+        "priceUsd": 213.36,
+        "priceJpy": 34308,
+        "change24hPct": 2.88,
         "sparkline7d": [
-          195.34,
-          204.06,
-          217.62,
-          207.88,
-          204.72,
-          208.46,
-          213.65
+          194.38,
+          205.48,
+          216.19,
+          206.79,
+          203.71,
+          208.52,
+          215.01
         ]
       }
     ]
   },
   "top": [
-    "zenn-claudecode-96bf9561",
-    "zenn-3dprinter-d5f31088",
-    "zenn-3dprinter-4e41c17d"
+    "hatebu-it-77cb424d",
+    "hatebu-it-0abed804",
+    "nhk-top-36bc4c08"
   ],
   "sections": [
     {
-      "id": "make",
-      "title": "作る",
+      "id": "news",
+      "title": "時事",
       "articleIds": [
-        "zenn-denshi-a8464fc6",
-        "zenn-denshi-744821e7",
-        "zenn-3dprinter-71a995d5"
+        "nhk-top-5b7d2688",
+        "nhk-top-a9c28bd6"
       ]
     },
     {
-      "id": "3d-printing",
-      "title": "3Dプリンタ",
-      "articleIds": []
-    },
-    {
-      "id": "repair",
-      "title": "直す",
+      "id": "tech",
+      "title": "世界のテック",
       "articleIds": [
-        "hackaday-repair-933b6edd"
+        "hatebu-it-a65b128a",
+        "hn-front-d2e12079"
       ]
     },
     {
-      "id": "systems",
-      "title": "仕組みにする・残す",
+      "id": "trends",
+      "title": "トレンド",
       "articleIds": [
-        "zenn-claudecode-0ce072e8",
-        "zenn-claudecode-7e77be2a"
-      ]
-    },
-    {
-      "id": "tech-buzz",
-      "title": "技術の話題",
-      "articleIds": [
-        "hatebu-it-04f14804"
+        "gtrends-jp-4d0e6579",
+        "gtrends-jp-5f7b212b",
+        "gtrends-jp-ba0b2292"
       ]
     }
   ],
   "articles": [
     {
-      "id": "zenn-claudecode-96bf9561",
-      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
-      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-01T05:59:46.000Z",
-      "summaryJa": [
-        "Claude Code が作業する様子を見ていると、目的のファイルにたどり着くまでに結構時間を使っているように感じました。",
-        "そこで、.",
-        "claude/rules/ にキーワード→ファイルパスマップを置き、マップあり・なしで計測しました。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "Claude",
-        "Code",
-        "パフォーマンス向上",
-        "ファイル特定が約25秒→約8秒に短縮した"
-      ],
-      "heat": {
-        "temperature": 56,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 14,
-          "crossSources": 2,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-3dprinter-d5f31088",
-      "title": "通気性マシマシの丸い植木鉢をPETGでつくりました",
-      "url": "https://zenn.dev/ux_xu/articles/hachi-3d-print",
-      "source": "Zenn 3Dプリンター",
-      "sourceId": "zenn-3dprinter",
-      "publishedAt": "2026-12-01T15:34:28.000Z",
-      "summaryJa": [
-        "おうちで育てている観葉植物のオリヅルランが子株をつけて増殖したので、 鉢を3Dプリンタでつくって10月ぐらいに植えてみました。",
-        "お部屋に置くので、（ときどきこぼしてしまったときのダメージを減らすためにも）土ではなく、石を使うハイドロカルチャー的な育て方をしています。",
-        "最近気に入っているのが、セラミスという多孔質で保水性と通気性に優れた人工培養土です。"
-      ],
-      "category": "3dprint",
-      "keywords": [
-        "3dprint"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 4,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-3dprinter-4e41c17d",
-      "title": "子ども向けおもちゃに「5段階DR（設計審査）」を導入！ソラリスと印刷保留の決断",
-      "url": "https://zenn.dev/sunwood_ai_labs/articles/20261114-nekoneko-07-solaris-dr-and-print-hold",
-      "source": "Zenn 3Dプリンター",
-      "sourceId": "zenn-3dprinter",
-      "publishedAt": "2026-11-19T15:11:22.000Z",
-      "summaryJa": [
-        "前回の「v09・傾斜ボンネット版」のミニカーをベースに、今回は子ども向けのおもちゃとしてさらに本気で作り込んでみたお話です。",
-        "全長を約60 mmにサイズアップし、タイヤを大きくして、赤・白・濃緑の3色マルチカラーで仕上げた新モデルが 「NKM-X12A ソラリス」（Solaris）です",
-        "見た目が良くなっただけでなく、このプロジェクトから 5段階のDR（Design Review：設計審査）を本格導入し、最終データができあがったあとも「安全基準を"
-      ],
-      "category": "3dprint",
-      "keywords": [
-        "子ども向けおもちゃに",
-        "5段階DR",
-        "設計審査"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 293,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-denshi-a8464fc6",
-      "title": "家にWi-Fiがなくても大丈夫。スマホのテザリングでESP32をネットにつなぐ",
-      "url": "https://zenn.dev/rucky/articles/2ac23ed7347d40",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-11-29T11:00:05.000Z",
-      "summaryJa": [
-        "前回は温湿度センサーで、部屋の温度と湿度をPCに表示しました。",
-        "今回は、測った値をスマホに通知する準備として、ESP32をWi-Fiにつなぎます。",
-        "ただ、私の家には固定のWi-Fiがありません。"
-      ],
-      "category": "make",
-      "keywords": [
-        "家にWi",
-        "Fiがなくても大丈夫"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 57,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-denshi-744821e7",
-      "title": "LINE Notify終了後に、ESP32からLINEへ通知する方法(Messaging API)",
-      "url": "https://zenn.dev/rucky/articles/88f5925e65beeb",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-01T11:00:11.000Z",
-      "summaryJa": [
-        "前回、ESP32をWi-Fiにつなぎました。",
-        "今回はいよいよ、ESP32からスマホのLINEに通知を送ります。",
-        "以前は「LINE Notify」というサービスを使えば、簡単にLINEへ通知できました。"
-      ],
-      "category": "make",
-      "keywords": [
-        "LINE",
-        "Notify終了後に",
-        "ESP32からLINEへ通知する方法",
-        "Messaging",
-        "API"
-      ],
-      "heat": {
-        "temperature": 52,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 9,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-3dprinter-71a995d5",
-      "title": "M5Stack StopWatchで作る自作スマートウォッチ",
-      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
-      "source": "Zenn 3Dプリンター",
-      "sourceId": "zenn-3dprinter",
-      "publishedAt": "2026-11-30T15:00:08.000Z",
-      "summaryJa": [
-        "この記事はjig.",
-        "jp Advent Calendar 2026の12月1日分の記事です。",
-        "こんにちは。"
-      ],
-      "category": "3dprint",
-      "keywords": [
-        "M5Stack"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 29,
-          "crossSources": 2,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-repair-933b6edd",
-      "title": "Repairing a Much-Abused Sony Zoom Lens",
-      "url": "https://hackaday.com/2026/12/01/repairing-a-much-abused-sony-zoom-lens/",
-      "source": "Hackaday Repair Hacks",
-      "sourceId": "hackaday-repair",
-      "publishedAt": "2026-12-01T09:00:06.000Z",
-      "summaryJa": [
-        "Although lenses for DSLRs and similar cameras are pretty hefty and solid, they’r",
-        "Case in point the …read more",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "repair",
-      "keywords": [
-        "Repairing",
-        "Abused",
-        "Sony",
-        "Zoom",
-        "Lens"
-      ],
-      "heat": {
-        "temperature": 57,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 11,
-          "crossSources": 2,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-claudecode-0ce072e8",
-      "title": "Claude Codeを夜中に回す前にやっておく、お金の安全装置まとめ",
-      "url": "https://zenn.dev/saihu/articles/6eaee60a1fb059",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-01T10:21:31.000Z",
-      "summaryJa": [
-        "Claude Codeを寝ている間に回すようになってから、朝いちばんに気になるのは「ちゃんと終わったか」より「いくら使ったか」になりました。",
-        "自分がやっている対策を、月額プランとAPIキーに分けてまとめます。",
-        "ここを間違えると、下の対策が全部ずれます。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "Claude",
-        "Codeを夜中に回す前にやっておく"
-      ],
-      "heat": {
-        "temperature": 52,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 10,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-claudecode-7e77be2a",
-      "title": "--forward-subagent-text と --include-hook-events の使い方 — サブエージェントとフックを追う",
-      "url": "https://zenn.dev/joinclass/articles/forward-subagent-text-include-20261111092613-20872",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-01T09:21:59.000Z",
-      "summaryJa": [
-        "claude -p を無人で回していると、「サブエージェントが中で何を考えて何を返したのか」「設定したフックが本当に実行されたのか」が最終結果だけでは分かりませ",
-        "この2つのフラグは、--output-format stream-json の出力にその情報を足すためのものです。",
-        "--forward-subagent-text: サブエージェントの テキストブロックと thinking ブロック を、parent_tool_use_id "
-      ],
-      "category": "workflow",
-      "keywords": [
-        "forward",
-        "subagent",
-        "text",
-        "include",
-        "hook"
-      ],
-      "heat": {
-        "temperature": 52,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 11,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-04f14804",
-      "title": "Museの異常な愛情 または私は如何にして心配するのを止めてAIに管理されるようになったか - 脳髄にアイスピック",
-      "url": "https://lobotomy.hatenadiary.org/entry/2026/12/01/083549",
+      "id": "hatebu-it-77cb424d",
+      "title": "たった2万円で10年脳が若返った？自宅で完結！遺伝子検査×AI＝自分専用サプリメント設計を作る全手順｜木谷 一登／Kitani Kazuto",
+      "url": "https://note.com/kitaniwine/n/ne4885124453c",
       "source": "はてなブックマーク テクノロジー",
       "sourceId": "hatebu-it",
-      "publishedAt": "2026-11-30T23:49:04.000Z",
+      "publishedAt": "2026-12-01T03:11:46.000Z",
       "summaryJa": [
-        "以前、今はもう凍結されたXのアカウントで「巴マミの姿をしたベイマックスができたら、人類はもう滅ぶよね」なんて話をしたことがある。",
-        "この発言がよくわからない人のために説明すると、ベイマックスとは人間に常に寄りそってくれるマシュマロマンみたいな外見のロボットである。",
-        "ベイマックスは知らないけどマシュマロ."
+        "※本記事にはアフィリエイトリンク（PR）が含まれます。",
+        "※本記事は個人の実践記録であり、医療アドバイスではありません。",
+        "疾患のある方、服薬中の方は、サプリメントの導入前に医師・薬剤師にご相談ください。"
       ],
       "category": "programming",
       "keywords": [
-        "Museの異常な愛情",
-        "脳髄にアイスピック"
+        "一登／Kitani",
+        "Kazuto"
       ],
       "heat": {
-        "temperature": 82,
+        "temperature": 80,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 620,
-          "ageHours": 20,
+          "hatebuCount": 298,
+          "ageHours": 17,
           "crossSources": 1,
-          "velocity": 30.8
+          "velocity": 17.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-0abed804",
+      "title": "「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全 - Qiita",
+      "url": "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-01T01:46:40.000Z",
+      "summaryJa": [
+        "🎤 はじめに 「RAGは死んだ（RAG is dead）」 SNSで定期的に流れてきますよねこのワード。",
+        "RAGは今年も何度も死にましたが、気づけば新しいRAGはどんどん増えています。",
+        "先にネタバレしておくと、これは新しいRAGが登場する時のお決まりの謳い文句で、毎年やっている閉店セールみたいなものです。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "RAGは死んだ",
+        "←むしろ増えてね",
+        "2026年RAG大全",
+        "Qiita"
+      ],
+      "heat": {
+        "temperature": 79,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 168,
+          "ageHours": 19,
+          "crossSources": 1,
+          "velocity": 9.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-36bc4c08",
+      "title": "へその緒つながったまま胎児の肺手術成功 国内初 大阪大",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84705",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-01T19:52:09.000Z",
+      "summaryJa": [
+        "重い肺の病気で出産直後に呼吸不全を起こすおそれがある胎児に対し、自発呼吸が始まる前のへその緒がつながった状態で手術を行い、治療することに国内で初めて成功したと大",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "国内初",
+        "大阪大"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-5b7d2688",
+      "title": "北朝鮮キム総書記 習主席と関係発展を確認 対米も議論か",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de84745",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-01T19:45:00.000Z",
+      "summaryJa": [
+        "中国を国賓として訪問している北朝鮮のキム・ジョンウン（金正恩）総書記は1日に習近平国家主席と会談し、両国の伝統的な友好関係をさらに発展させる考えを確認しました。",
+        "トランプ大統領がキム総書記との会談に…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "北朝鮮キム総書記",
+        "習主席と関係発展を確認",
+        "対米も議論か"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-a9c28bd6",
+      "title": "円相場 一時1ドル＝160円台後半に FRBの利上げ観測で",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de84751",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-01T18:35:18.000Z",
+      "summaryJa": [
+        "1日のニューヨーク外国為替市場では、アメリカのFRB＝連邦準備制度理事会が今後も利上げを進めるとの観測を背景に、円を売ってドルを買う動きが進み、円相場は一時、1",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "円相場",
+        "一時1ドル＝160円台後半に",
+        "FRBの利上げ観測で"
+      ],
+      "heat": {
+        "temperature": 59,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-a65b128a",
+      "title": "ソフトウェアファクトリーのセカンドシステム症候群 - ちなみに",
+      "url": "https://blog.nishimu.land/entry/2026/11/28/140708",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-01T08:00:03.000Z",
+      "summaryJa": [
+        "最近、各社がかっこいいソフトウェアファクトリーを作っては見せてくれるのだけれど、ソフトウェアファクトリーを作ること自体が目的になっていないか、と思っています。",
+        "本来は SDLC（開発のプロセス）を見直そうという話だったはずなのに、いつの間にかソフトウェアファクトリーという製品を作る話に置き換わっている.",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "programming"
+      ],
+      "heat": {
+        "temperature": 79,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 98,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-d2e12079",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-01T16:55:20.000Z",
+      "summaryJa": [
+        "Ty 1.0: Fast Python type checker and language serv",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Ty",
+        "Fast",
+        "Python",
+        "type",
+        "checker"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 215,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 63.7
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-4d0e6579",
+      "title": "玉川徹",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E7%8E%89%E5%B7%9D%E5%BE%B9",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-01T20:00:00.000Z",
+      "summaryJa": [
+        "玉川徹",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "玉川徹"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-5f7b212b",
+      "title": "朝倉未来",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%9C%9D%E5%80%89%E6%9C%AA%E6%9D%A5",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-01T20:00:00.000Z",
+      "summaryJa": [
+        "朝倉未来",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "朝倉未来"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-ba0b2292",
+      "title": "フリーエージェント",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%95%E3%83%AA%E3%83%BC%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-01T19:40:00.000Z",
+      "summaryJa": [
+        "フリーエージェント",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "フリーエージェント"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
         }
       },
       "image": null
@@ -449,38 +431,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-6edb6109",
-      "title": "shorepine/tulipcc — The Tulip Creative Computer and AMYboard - portable Python synthesizers",
-      "url": "https://github.com/shorepine/tulipcc",
+      "id": "github-gems-7c19f251",
+      "title": "FluidSynth/fluidsynth — Software synthesizer based on the SoundFont 2 specifications",
+      "url": "https://github.com/FluidSynth/fluidsynth",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-01T16:28:14Z",
+      "publishedAt": "2026-12-01T19:20:06Z",
       "summaryJa": [
-        "The Tulip Creative Computer and AMYboard - portable Python synthesizers",
+        "Software synthesizer based on the SoundFont 2 specifications",
         "出典: GitHub 小さなOSS",
         "詳細は元記事を参照してください。"
       ],
       "category": "oss",
       "keywords": [
-        "shorepine/tulipcc",
-        "Tulip",
-        "Creative",
-        "Computer",
-        "AMYboard"
+        "Software",
+        "synthesizer",
+        "based",
+        "SoundFont",
+        "specifications"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 55,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 3,
+          "ageHours": 1,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "ポータブルなPythonシンセサイザーは、RE:DRIVEシリーズのような自作筐体への組み込みに最適です。コンパクトな道具作りを好む読者にこそ触れてほしい逸品です。"
+    "reason": "RE:DRIVE制作で扱う小型オーディオ機器の音源合成に最適です。SoundFont 2仕様を扱えるため、古い筐体を活かした楽器制作の幅が広がります。"
   },
   "unavailableSources": []
 }

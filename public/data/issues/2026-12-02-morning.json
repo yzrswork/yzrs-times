@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 290,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-02",
+  "dateDisplay": "Wednesday, December 2, 2026",
+  "pressTimeJst": "2026-12-02 05:00",
+  "generatedAt": "2026-12-01T20:17:45.369Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptHash": "de8431bb"
+  },
+  "theme": {
+    "title": "身体の拡張と再構築の工学",
+    "note": "AIを用いた体質管理や、RAGの再評価など、技術が手元に寄り添い個人の基盤を書き換える兆しに焦点を当てる。"
+  },
+  "editorial": {
+    "comment": "遺伝子検査とサプリメント設計の記事は今週やってみるべきです。自分の体質をデータ化し、何を補うかを自分で制御する手順は、作業場の最適化に通じます。まずは簡易的な体調記録から始めて、変化を追うログを残してみてください。",
+    "passedOver": "情勢不安や事件関連のニュースが多数ありましたが、今回は作り手の視点で読める技術系記事を優先しました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "晴れ",
+    "icon": "sunny",
+    "tempMax": 17,
+    "tempMin": 10,
+    "precipChancePct": 34
+  },
+  "market": {
+    "fearGreed": {
+      "value": 12,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 60485,
+        "priceJpy": 9725833,
+        "change24hPct": 4.33,
+        "sparkline7d": [
+          59619.08,
+          60374.15,
+          61355.38,
+          59811.67,
+          58465.58,
+          59033.34,
+          60723.5
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1685.71,
+        "priceJpy": 271057,
+        "change24hPct": 3.98,
+        "sparkline7d": [
+          1672,
+          1690.52,
+          1726.63,
+          1657.88,
+          1614.24,
+          1638.33,
+          1688.77
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.125951,
+        "priceJpy": 20.25,
+        "change24hPct": 3.72,
+        "sparkline7d": [
+          0.123491,
+          0.127917,
+          0.12815,
+          0.124361,
+          0.120405,
+          0.122437,
+          0.126404
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 213.36,
+        "priceJpy": 34308,
+        "change24hPct": 2.88,
+        "sparkline7d": [
+          194.38,
+          205.48,
+          216.19,
+          206.79,
+          203.71,
+          208.52,
+          215.01
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-77cb424d",
+    "hatebu-it-0abed804",
+    "nhk-top-36bc4c08"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-5b7d2688",
+        "nhk-top-a9c28bd6"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hatebu-it-a65b128a",
+        "hn-front-d2e12079"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-4d0e6579",
+        "gtrends-jp-5f7b212b",
+        "gtrends-jp-ba0b2292"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-77cb424d",
+      "title": "たった2万円で10年脳が若返った？自宅で完結！遺伝子検査×AI＝自分専用サプリメント設計を作る全手順｜木谷 一登／Kitani Kazuto",
+      "url": "https://note.com/kitaniwine/n/ne4885124453c",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-01T03:11:46.000Z",
+      "summaryJa": [
+        "※本記事にはアフィリエイトリンク（PR）が含まれます。",
+        "※本記事は個人の実践記録であり、医療アドバイスではありません。",
+        "疾患のある方、服薬中の方は、サプリメントの導入前に医師・薬剤師にご相談ください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "一登／Kitani",
+        "Kazuto"
+      ],
+      "heat": {
+        "temperature": 80,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 298,
+          "ageHours": 17,
+          "crossSources": 1,
+          "velocity": 17.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-0abed804",
+      "title": "「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全 - Qiita",
+      "url": "https://qiita.com/kikuziro/items/580da6efb303b01d9ec0",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-01T01:46:40.000Z",
+      "summaryJa": [
+        "🎤 はじめに 「RAGは死んだ（RAG is dead）」 SNSで定期的に流れてきますよねこのワード。",
+        "RAGは今年も何度も死にましたが、気づけば新しいRAGはどんどん増えています。",
+        "先にネタバレしておくと、これは新しいRAGが登場する時のお決まりの謳い文句で、毎年やっている閉店セールみたいなものです。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "RAGは死んだ",
+        "←むしろ増えてね",
+        "2026年RAG大全",
+        "Qiita"
+      ],
+      "heat": {
+        "temperature": 79,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 168,
+          "ageHours": 19,
+          "crossSources": 1,
+          "velocity": 9.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-36bc4c08",
+      "title": "へその緒つながったまま胎児の肺手術成功 国内初 大阪大",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84705",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-01T19:52:09.000Z",
+      "summaryJa": [
+        "重い肺の病気で出産直後に呼吸不全を起こすおそれがある胎児に対し、自発呼吸が始まる前のへその緒がつながった状態で手術を行い、治療することに国内で初めて成功したと大",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "国内初",
+        "大阪大"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-5b7d2688",
+      "title": "北朝鮮キム総書記 習主席と関係発展を確認 対米も議論か",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de84745",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-01T19:45:00.000Z",
+      "summaryJa": [
+        "中国を国賓として訪問している北朝鮮のキム・ジョンウン（金正恩）総書記は1日に習近平国家主席と会談し、両国の伝統的な友好関係をさらに発展させる考えを確認しました。",
+        "トランプ大統領がキム総書記との会談に…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "北朝鮮キム総書記",
+        "習主席と関係発展を確認",
+        "対米も議論か"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-a9c28bd6",
+      "title": "円相場 一時1ドル＝160円台後半に FRBの利上げ観測で",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de84751",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-01T18:35:18.000Z",
+      "summaryJa": [
+        "1日のニューヨーク外国為替市場では、アメリカのFRB＝連邦準備制度理事会が今後も利上げを進めるとの観測を背景に、円を売ってドルを買う動きが進み、円相場は一時、1",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "円相場",
+        "一時1ドル＝160円台後半に",
+        "FRBの利上げ観測で"
+      ],
+      "heat": {
+        "temperature": 59,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-a65b128a",
+      "title": "ソフトウェアファクトリーのセカンドシステム症候群 - ちなみに",
+      "url": "https://blog.nishimu.land/entry/2026/11/28/140708",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-01T08:00:03.000Z",
+      "summaryJa": [
+        "最近、各社がかっこいいソフトウェアファクトリーを作っては見せてくれるのだけれど、ソフトウェアファクトリーを作ること自体が目的になっていないか、と思っています。",
+        "本来は SDLC（開発のプロセス）を見直そうという話だったはずなのに、いつの間にかソフトウェアファクトリーという製品を作る話に置き換わっている.",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "programming"
+      ],
+      "heat": {
+        "temperature": 79,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 98,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-d2e12079",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-01T16:55:20.000Z",
+      "summaryJa": [
+        "Ty 1.0: Fast Python type checker and language serv",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Ty",
+        "Fast",
+        "Python",
+        "type",
+        "checker"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 215,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 63.7
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-4d0e6579",
+      "title": "玉川徹",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E7%8E%89%E5%B7%9D%E5%BE%B9",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-01T20:00:00.000Z",
+      "summaryJa": [
+        "玉川徹",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "玉川徹"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-5f7b212b",
+      "title": "朝倉未来",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%9C%9D%E5%80%89%E6%9C%AA%E6%9D%A5",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-01T20:00:00.000Z",
+      "summaryJa": [
+        "朝倉未来",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "朝倉未来"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-ba0b2292",
+      "title": "フリーエージェント",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%95%E3%83%AA%E3%83%BC%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-01T19:40:00.000Z",
+      "summaryJa": [
+        "フリーエージェント",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "フリーエージェント"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-7c19f251",
+      "title": "FluidSynth/fluidsynth — Software synthesizer based on the SoundFont 2 specifications",
+      "url": "https://github.com/FluidSynth/fluidsynth",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-01T19:20:06Z",
+      "summaryJa": [
+        "Software synthesizer based on the SoundFont 2 specifications",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "Software",
+        "synthesizer",
+        "based",
+        "SoundFont",
+        "specifications"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "RE:DRIVE制作で扱う小型オーディオ機器の音源合成に最適です。SoundFont 2仕様を扱えるため、古い筐体を活かした楽器制作の幅が広がります。"
+  },
+  "unavailableSources": []
+}
