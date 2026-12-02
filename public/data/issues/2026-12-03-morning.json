@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 291,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-03",
+  "dateDisplay": "Thursday, December 3, 2026",
+  "pressTimeJst": "2026-12-03 05:00",
+  "generatedAt": "2026-12-02T16:04:56.947Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "de8431bb"
+  },
+  "theme": {
+    "title": "手元で解体する日常の仕組み",
+    "note": "朝の5分で、廃棄の梱包ハックから宇宙の分析、技術基盤の刷新までを素早く巡る編成です。"
+  },
+  "editorial": {
+    "comment": "液晶モニターをゴミ袋2枚で処分する梱包手順の記事は今週やってみるべきです。作業場に眠る壊れたディスプレイや大型パーツの整理手順を把握することで、作業スペースを一気に確保できます。まずは手元の不用品を1点選んで梱包の試算をしてみてください。 —— YZRS Times 編集長",
+    "passedOver": "他社の個人情報漏えい速報やエンタメ系のゴシップ記事は、手元で動かす仕組みや作例のきっかけにならないため見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "曇り",
+    "icon": "cloudy",
+    "tempMax": 20,
+    "tempMin": 10,
+    "precipChancePct": 6
+  },
+  "market": {
+    "fearGreed": {
+      "value": 12,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 59620,
+        "priceJpy": 9588246,
+        "change24hPct": -2.34,
+        "sparkline7d": [
+          58302.09,
+          60662.34,
+          59871.67,
+          59255.71,
+          60026.77,
+          61242.97,
+          59564.49
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1665.87,
+        "priceJpy": 267911,
+        "change24hPct": -2.07,
+        "sparkline7d": [
+          1647.13,
+          1702.92,
+          1661.11,
+          1642.4,
+          1671.88,
+          1709.84,
+          1668.85
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.12261,
+        "priceJpy": 19.72,
+        "change24hPct": -3.35,
+        "sparkline7d": [
+          0.121781,
+          0.127496,
+          0.126863,
+          0.122817,
+          0.122378,
+          0.125638,
+          0.123248
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 213.91,
+        "priceJpy": 34401,
+        "change24hPct": -1.88,
+        "sparkline7d": [
+          194.64,
+          209.32,
+          207.03,
+          210.64,
+          210.82,
+          215.98,
+          214.05
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-9031640c",
+    "nhk-top-943d3033",
+    "hatebu-it-a7bf1f66"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-9c9f54ed",
+        "nhk-top-54cc7e19",
+        "nhk-world-d2c673ed"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hatebu-it-0cf20454",
+        "hn-front-bc2b360b"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-692e7948",
+        "gtrends-jp-732cce56",
+        "gtrends-jp-1472e0bf"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-9031640c",
+      "title": "【特集】 壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ",
+      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-01T21:14:40.000Z",
+      "summaryJa": [
+        "【特集】 壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "特集",
+        "壊れた27型液晶モニターを0円で処分",
+        "梱包は40Lゴミ袋2枚で済んだ"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 736,
+          "ageHours": 19,
+          "crossSources": 1,
+          "velocity": 39.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-943d3033",
+      "title": "小惑星の砂から生命に不可欠なリンの化合物を検出",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85334",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-02T16:01:26.000Z",
+      "summaryJa": [
+        "NASA＝アメリカ航空宇宙局の探査機が持ち帰った小惑星の砂から、生命に不可欠なリンの化合物が検出されたと、日本を中心とする国際研究グループが発表しました。",
+        "グループによりますと、こうした化合物が地球外の…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "news"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-a7bf1f66",
+      "title": "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2161046.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-02T08:29:15.000Z",
+      "summaryJa": [
+        "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "人気フレームワーク",
+        "Laravel",
+        "AI時代の開発も見据える"
+      ],
+      "heat": {
+        "temperature": 81,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 97,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 12.8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-9c9f54ed",
+      "title": "ことしの検索大賞に「りくりゅう」 俳優部門では中島歩さんも",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85337",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-02T15:02:27.000Z",
+      "summaryJa": [
+        "インターネットの大手検索サイトでことし最も検索数が伸びた人物や作品などを表彰する「検索大賞」が発表され、フィギュアスケートの三浦璃来選手と木原龍一選手のペアの愛",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "俳優部門では中島歩さんも"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-54cc7e19",
+      "title": "肥満症の飲み薬「オルホルグリプロン」国内での製造販売を了承",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85345",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-02T14:25:00.000Z",
+      "summaryJa": [
+        "厚生労働省の専門家部会はアメリカの製薬会社の日本法人が申請していた肥満症の飲み薬について国内での製造販売を認めることを了承しました。",
+        "今後正式に承認されれば、食欲を抑えるなどの作用がある「GLP-1受容…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "肥満症の飲み薬",
+        "オルホルグリプロン",
+        "国内での製造販売を了承"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-d2c673ed",
+      "title": "台湾との窓口機関「日本台湾交流協会」 個人情報約5万件漏えい",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85330",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-02T13:29:00.000Z",
+      "summaryJa": [
+        "日本の台湾との窓口機関である日本台湾交流協会のホームページが外部から不正アクセスを受け、名前やパスポート番号など、およそ5万件の個人情報が漏えいしたことがわかり",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "台湾との窓口機関",
+        "日本台湾交流協会",
+        "個人情報約5万件漏えい"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-0cf20454",
+      "title": "アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった",
+      "url": "https://wirelesswire.jp/2026/12/95023/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-02T07:37:22.000Z",
+      "summaryJa": [
+        "コンピュータを買ったら、まず何をするか。",
+        "必要なアプリケーションをインストールする。",
+        "考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わっていない。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "アプリがすべて生成されるOS",
+        "AIはついにOSそのものを変えてしまった"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 178,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 21
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-bc2b360b",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-02T08:41:23.000Z",
+      "summaryJa": [
+        "CellGemma – Model built to help accelerate discove",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "CellGemma",
+        "Model",
+        "help",
+        "accelerate",
+        "discovery"
+      ],
+      "heat": {
+        "temperature": 81,
+        "signals": {
+          "hnPoints": 429,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 58
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-692e7948",
+      "title": "qrコード",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=qr%E3%82%B3%E3%83%BC%E3%83%89",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-02T15:10:00.000Z",
+      "summaryJa": [
+        "qrコード",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "qrコード"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-732cce56",
+      "title": "配信 者 ハイパー ゲーム 大会",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%85%8D%E4%BF%A1%20%E8%80%85%20%E3%83%8F%E3%82%A4%E3%83%91%E3%83%BC%20%E3%82%B2%E3%83%BC%E3%83%A0%20%E5%A4%A7%E4%BC%9A",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-02T15:30:00.000Z",
+      "summaryJa": [
+        "配信 者 ハイパー ゲーム 大会",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "配信",
+        "ハイパー",
+        "ゲーム",
+        "大会"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-1472e0bf",
+      "title": "からあげくん",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%81%8B%E3%82%89%E3%81%82%E3%81%92%E3%81%8F%E3%82%93",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-02T15:00:00.000Z",
+      "summaryJa": [
+        "からあげくん",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "trends"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-72020fc8",
+      "title": "abey79/vpype — The Swiss-Army-knife command-line tool for plotter vector graphics.",
+      "url": "https://github.com/abey79/vpype",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-01T15:05:28Z",
+      "summaryJa": [
+        "The Swiss-Army-knife command-line tool for plotter vector graphics.",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "abey79/vpype",
+        "Swiss",
+        "Army",
+        "knife",
+        "command"
+      ],
+      "heat": {
+        "temperature": 47,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 25,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "ペンプロッターのパス調整やベクター加工をコマンドラインで一発処理できる汎用ツールです。RE:DRIVEなどの自作筐体への印字や加工データの仕込みにすぐ使えます。"
+  },
+  "unavailableSources": []
+}

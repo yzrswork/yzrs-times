@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-c4b62849",
-      "url": "https://github.com/runkids/skillshare",
-      "date": "2026-11-02"
-    },
-    {
-      "id": "indieblog-9e15b67e",
-      "url": "https://www.jonashietala.se/blog/2026/06/26/designing_a_personal_pebble_watchface?utm_source=indieblog.page&utm_medium=random&utm_campaign=indieblog.page",
-      "date": "2026-11-02"
-    },
-    {
       "id": "show-hn-538721fb",
       "url": "https://hackerbooks.org",
       "date": "2026-11-03"
@@ -310,6 +300,11 @@
       "id": "github-gems-7c19f251",
       "url": "https://github.com/FluidSynth/fluidsynth",
       "date": "2026-12-02"
+    },
+    {
+      "id": "github-gems-72020fc8",
+      "url": "https://github.com/abey79/vpype",
+      "date": "2026-12-03"
     }
   ]
 }
