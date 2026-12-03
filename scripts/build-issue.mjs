@@ -9,6 +9,7 @@ import { rank, sourcesForEdition } from './rank.mjs';
 import { edit } from './edit.mjs';
 import * as store from './store.mjs';
 import { jstDateStr, jstDateDisplay, sha256 } from './util.mjs';
+import { scheduleWindowCheck } from './schedule-window.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -30,6 +31,12 @@ async function main() {
   if (!sourcesConfig || !editionConfig) {
     console.error(`設定ファイルが読めません: sources.json / editions/${editionArg}.json`);
     process.exit(1);
+  }
+
+  const windowCheck = scheduleWindowCheck(editionArg, now);
+  if (!windowCheck.allowed) {
+    console.log(`予備のschedule起動が発行時間帯の外です（${windowCheck.hhmm} JST、許可は ${windowCheck.window.start}〜${windowCheck.window.end}）。スキップします。`);
+    process.exit(0);
   }
 
   const existing = store.findExistingIssue(date, editionArg);
