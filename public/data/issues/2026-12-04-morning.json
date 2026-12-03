@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 293,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-04",
+  "dateDisplay": "Friday, December 4, 2026",
+  "pressTimeJst": "2026-12-04 05:00",
+  "generatedAt": "2026-12-03T20:17:44.845Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "promptHash": "de8431bb"
+  },
+  "theme": {
+    "title": "耐量子暗号の波及と、検証可能な環境づくり",
+    "note": "米政府の勧告を受けた暗号技術の移行と、型付きプログラミングによる検証の動きが交差する朝です。"
+  },
+  "editorial": {
+    "comment": "「プログラマのためのLean 4入門」を今週やってみるべきです。環境構築なしでブラウザから動かせるため、プログラムの正しさを型で証明する体験を週末の数時間で手軽に試せます。まずは小さな関数の仕様を記述し、論理が通る快感を味わってみてください。 —— YZRS Times 編集長",
+    "passedOver": "各社の不正アクセスや情報漏えいに関する速報が多数ありましたが、個別企業のお詫びや続報となるため、本日の紙面では見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "快晴",
+    "icon": "sunny",
+    "tempMax": 14,
+    "tempMin": 9,
+    "precipChancePct": 0
+  },
+  "market": {
+    "fearGreed": {
+      "value": 13,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 52883,
+        "priceJpy": 8504576,
+        "change24hPct": -11.5,
+        "sparkline7d": [
+          60662.34,
+          59871.67,
+          59255.71,
+          59650.64,
+          61242.97,
+          59564.49,
+          51801.85
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1613.31,
+        "priceJpy": 259451,
+        "change24hPct": -3.86,
+        "sparkline7d": [
+          1702.92,
+          1661.11,
+          1642.4,
+          1662.89,
+          1709.84,
+          1668.85,
+          1577.11
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.117154,
+        "priceJpy": 18.84,
+        "change24hPct": -4.55,
+        "sparkline7d": [
+          0.127496,
+          0.126863,
+          0.122817,
+          0.122042,
+          0.125638,
+          0.123248,
+          0.115695
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 203.82,
+        "priceJpy": 32778,
+        "change24hPct": -5.41,
+        "sparkline7d": [
+          209.32,
+          207.03,
+          210.64,
+          210.66,
+          215.98,
+          214.05,
+          203.33
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-0aa0fb8a",
+    "hn-front-4ba2fffa",
+    "hatebu-it-ef0f96fa"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-65a4068c",
+        "nhk-world-3c49ed21",
+        "nhk-top-df850c60"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hn-front-777c1eae"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-1e17d47e",
+        "gtrends-jp-503ebcd2",
+        "gtrends-jp-eed682f0"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-0aa0fb8a",
+      "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-03T08:37:10.000Z",
+      "summaryJa": [
+        "8社が支持を示した勧告は、米国家サイバー長官室（ONCD）、米国家安全保障局（NSA）、米サイバーセキュリティ・インフラセキュリティ庁（CISA）の3機関が共同",
+        "米企業が開発した最先端AIモデルにより、未解決だった高度な数学問題の一部が解かれ、現在使われている一部の暗号技術の安全性に影響を.",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "米政府勧告",
+        "Anthropic",
+        "OpenAIなど米大手8社が",
+        "強く支持",
+        "CloudflareのCEO"
+      ],
+      "heat": {
+        "temperature": 87,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 170,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 14.6
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-4ba2fffa",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-03T12:26:38.000Z",
+      "summaryJa": [
+        "Cloudflare will be fully post-quantum in 2027",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Cloudflare",
+        "fully",
+        "post",
+        "quantum"
+      ],
+      "heat": {
+        "temperature": 87,
+        "signals": {
+          "hnPoints": 639,
+          "hatebuCount": 19,
+          "ageHours": 8,
+          "crossSources": 2,
+          "velocity": 81.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-ef0f96fa",
+      "title": "プログラマのためのLean 4入門",
+      "url": "https://sakurada.github.io/lean-for-programmers/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-03T04:22:49.000Z",
+      "summaryJa": [
+        "プログラマのためのLean 4入門型のあるプログラミングから定理証明へ環境構築なし・Lean 4 Web で手を動かしながら、カリー＝ハワード対応、型推論、タク",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "プログラマのためのLean",
+        "4入門"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 169,
+          "ageHours": 16,
+          "crossSources": 1,
+          "velocity": 10.6
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-65a4068c",
+      "title": "“高市首相から「財務省なぎ倒すの手伝って」\" 自民議員が説明",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86010",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-03T15:22:10.000Z",
+      "summaryJa": [
+        "高市総理大臣は3日、自民党の議員連盟から介護報酬の引き上げなどの要望を受けました。",
+        "このあと要望した議員は、記者団に対し、高市総理大臣が「財務省をなぎ倒すのを手伝ってほしい」と述べて、介護現場で働く人の…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "高市首相から",
+        "財務省なぎ倒すの手伝って",
+        "自民議員が説明"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-3c49ed21",
+      "title": "核兵器禁止条約会議議長「核の傘はリスク」参加働きかけ強化",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86030",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-03T20:01:50.000Z",
+      "summaryJa": [
+        "国連で開かれている核兵器禁止条約の初めての再検討会議の議長がNHKなどのインタビューに応じ「核の傘はリスクを生む」と述べ、日本を含む条約に参加していない国々への",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "核兵器禁止条約会議議長",
+        "核の傘はリスク",
+        "参加働きかけ強化"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-df850c60",
+      "title": "安保3文書有識者報告書 非核三原則の理念維持を 見直し意見も",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261203de86007",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-03T19:41:20.000Z",
+      "summaryJa": [
+        "安全保障関連の3文書の改定に向けた政府の有識者会議は近くとりまとめる報告書で、非核三原則について、政策上の方針として堅持してきたことに触れ、こうした基本理念の維",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "安保3文書有識者報告書",
+        "見直し意見も"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-777c1eae",
+      "title": "NixOS 26.11 Released",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-03T19:24:34.000Z",
+      "summaryJa": [
+        "NixOS 26.11 Released",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "NixOS",
+        "Released"
+      ],
+      "heat": {
+        "temperature": 80,
+        "signals": {
+          "hnPoints": 69,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 77.8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-1e17d47e",
+      "title": "大河ドラマ",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%A4%A7%E6%B2%B3%E3%83%89%E3%83%A9%E3%83%9E",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-03T20:00:00.000Z",
+      "summaryJa": [
+        "大河ドラマ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "大河ドラマ"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-503ebcd2",
+      "title": "u17 ワールドカップ 2026",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=u17%20%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%82%AB%E3%83%83%E3%83%97%202026",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-03T19:50:00.000Z",
+      "summaryJa": [
+        "u17 ワールドカップ 2026",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "u17",
+        "ワールドカップ"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-eed682f0",
+      "title": "ひよっこ",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%81%B2%E3%82%88%E3%81%A3%E3%81%93",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-03T19:10:00.000Z",
+      "summaryJa": [
+        "ひよっこ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "trends"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-f6ae6f69",
+      "title": "usetrmnl/trmnl-firmware — TRMNL ePaper device firmware",
+      "url": "https://github.com/usetrmnl/trmnl-firmware",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-03T18:45:26Z",
+      "summaryJa": [
+        "TRMNL ePaper device firmware",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "usetrmnl/trmnl",
+        "firmware",
+        "TRMNL",
+        "ePaper",
+        "device"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "手元の電子工作で活用できるePaper端末のオープンソースファームウェアです。小型ディスプレイを使った自作ガジェットに組み込むことで、情報の常時表示をすっきりと実現できます。"
+  },
+  "unavailableSources": []
+}

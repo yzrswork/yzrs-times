@@ -43,6 +43,13 @@
       "edition": "midday",
       "theme": "手元の試行を加速させる、エージェントとの協調",
       "path": "issues/2026-12-03-midday.json"
+    },
+    {
+      "issueNo": 293,
+      "date": "2026-12-04",
+      "edition": "morning",
+      "theme": "耐量子暗号の波及と、検証可能な環境づくり",
+      "path": "issues/2026-12-04-morning.json"
     }
   ]
 }
