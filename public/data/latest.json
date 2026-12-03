@@ -1,193 +1,172 @@
 {
   "schemaVersion": 1,
-  "issueNo": 291,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 292,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2026-12-03",
   "dateDisplay": "Thursday, December 3, 2026",
-  "pressTimeJst": "2026-12-03 05:00",
-  "generatedAt": "2026-12-02T16:04:56.947Z",
+  "pressTimeJst": "2026-12-03 12:00",
+  "generatedAt": "2026-12-03T01:05:29.349Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
-    "model": "gemini-3.5-flash",
+    "model": "gemini-3.1-flash-lite",
     "promptHash": "de8431bb"
   },
   "theme": {
-    "title": "手元で解体する日常の仕組み",
-    "note": "朝の5分で、廃棄の梱包ハックから宇宙の分析、技術基盤の刷新までを素早く巡る編成です。"
+    "title": "手元の試行を加速させる、エージェントとの協調",
+    "note": "AIエージェントをただの生成器として終わらせず、物理的な造形や開発の改善にどう組み込むか。その実践的な知見を集めました。"
   },
   "editorial": {
-    "comment": "液晶モニターをゴミ袋2枚で処分する梱包手順の記事は今週やってみるべきです。作業場に眠る壊れたディスプレイや大型パーツの整理手順を把握することで、作業スペースを一気に確保できます。まずは手元の不用品を1点選んで梱包の試算をしてみてください。 —— YZRS Times 編集長",
-    "passedOver": "他社の個人情報漏えい速報やエンタメ系のゴシップ記事は、手元で動かす仕組みや作例のきっかけにならないため見送りました。",
+    "comment": "「設計データが迷子にならない！開発コードネーム配下へのリビジョン統一ルール」を今週やってみるべきです。リポジトリの整理は後回しになりがちですが、3Dプリンタで試作を繰り返す際にフォルダ構造を定義しておくだけで、数週間後の自分の混乱を劇的に減らせます。まずは進行中のプロジェクトを1つ選んで、名前付けのルールを決めてみてください。 —— YZRS Times 編集長",
+    "passedOver": "技術者の訃報を自動レコメンドするSNSのUIの是非。作り手にとって重要だが、連日の報道は紙面のノイズとなるため見送る。",
     "signature": "—— YZRS Times 編集長"
   },
-  "weather": {
-    "location": "Tokyo",
-    "summary": "曇り",
-    "icon": "cloudy",
-    "tempMax": 20,
-    "tempMin": 10,
-    "precipChancePct": 6
-  },
+  "weather": null,
   "market": {
     "fearGreed": {
-      "value": 12,
+      "value": 13,
       "label": "Extreme Fear"
     },
     "coins": [
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 59620,
-        "priceJpy": 9588246,
-        "change24hPct": -2.34,
+        "priceUsd": 59277,
+        "priceJpy": 9535619,
+        "change24hPct": -0.81,
         "sparkline7d": [
-          58302.09,
-          60662.34,
-          59871.67,
-          59255.71,
-          60026.77,
-          61242.97,
-          59564.49
+          60447.39,
+          61351.33,
+          59536.57,
+          58914.53,
+          58863.02,
+          60612.29,
+          58890.49
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1665.87,
-        "priceJpy": 267911,
-        "change24hPct": -2.07,
+        "priceUsd": 1659.66,
+        "priceJpy": 266981,
+        "change24hPct": -0.25,
         "sparkline7d": [
-          1647.13,
-          1702.92,
-          1661.11,
-          1642.4,
-          1671.88,
-          1709.84,
-          1668.85
-        ]
-      },
-      {
-        "id": "stellar",
-        "symbol": "XLM",
-        "priceUsd": 0.12261,
-        "priceJpy": 19.72,
-        "change24hPct": -3.35,
-        "sparkline7d": [
-          0.121781,
-          0.127496,
-          0.126863,
-          0.122817,
-          0.122378,
-          0.125638,
-          0.123248
+          1694.94,
+          1730.24,
+          1651.82,
+          1633.34,
+          1633.64,
+          1688.03,
+          1645.41
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 213.91,
-        "priceJpy": 34401,
-        "change24hPct": -1.88,
+        "priceUsd": 215.07,
+        "priceJpy": 34597,
+        "change24hPct": 1.06,
         "sparkline7d": [
-          194.64,
-          209.32,
-          207.03,
-          210.64,
-          210.82,
-          215.98,
-          214.05
+          206.7,
+          214.33,
+          206.13,
+          205.71,
+          209.03,
+          213.73,
+          213.63
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.121152,
+        "priceJpy": 19.49,
+        "change24hPct": -1.71,
+        "sparkline7d": [
+          0.128567,
+          0.128484,
+          0.123871,
+          0.121495,
+          0.121461,
+          0.12604,
+          0.120885
         ]
       }
     ]
   },
   "top": [
-    "hatebu-it-9031640c",
-    "nhk-top-943d3033",
-    "hatebu-it-a7bf1f66"
+    "zenn-claudecode-8fb4160b",
+    "zenn-claudecode-6cdb49f6",
+    "zenn-3dprinter-d38e5078"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-top-9c9f54ed",
-        "nhk-top-54cc7e19",
-        "nhk-world-d2c673ed"
+        "zenn-denshi-490385c3",
+        "zenn-denshi-304dbb38",
+        "hackaday-e64bc528"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
       "articleIds": [
-        "hatebu-it-0cf20454",
-        "hn-front-bc2b360b"
+        "zenn-3dprinter-91ba5056"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "repair",
+      "title": "直す",
       "articleIds": [
-        "gtrends-jp-692e7948",
-        "gtrends-jp-732cce56",
-        "gtrends-jp-1472e0bf"
+        "hackaday-repair-149c5416"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-ec51f73f"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-99331643",
+        "hatebu-it-f7bd2b49"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hatebu-it-9031640c",
-      "title": "【特集】 壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ",
-      "url": "https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-01T21:14:40.000Z",
+      "id": "zenn-claudecode-8fb4160b",
+      "title": "【アドベントカレンダー2日目】参考画像 1 枚から、分解できるロボットの生き物を Claude に 3 体作らせた",
+      "url": "https://zenn.dev/kamijoharuto/articles/cutaway-robot-creatures",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-02T15:40:50.000Z",
       "summaryJa": [
-        "【特集】 壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
+        "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！",
+        "今日はアドカレの2日目ということで、昨日の3本と合わせて合計6本のブログが出る予定です。",
+        "1日やってみて、ほとんど人手で1日3本を書くのは大変だとわかりました。"
       ],
-      "category": "programming",
+      "category": "workflow",
       "keywords": [
-        "特集",
-        "壊れた27型液晶モニターを0円で処分",
-        "梱包は40Lゴミ袋2枚で済んだ"
+        "アドベントカレンダー2日目",
+        "参考画像",
+        "枚から",
+        "Claude",
+        "体作らせた"
       ],
       "heat": {
-        "temperature": 84,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 736,
-          "ageHours": 19,
-          "crossSources": 1,
-          "velocity": 39.1
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-943d3033",
-      "title": "小惑星の砂から生命に不可欠なリンの化合物を検出",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85334",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-02T16:01:26.000Z",
-      "summaryJa": [
-        "NASA＝アメリカ航空宇宙局の探査機が持ち帰った小惑星の砂から、生命に不可欠なリンの化合物が検出されたと、日本を中心とする国際研究グループが発表しました。",
-        "グループによりますと、こうした化合物が地球外の…",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "news"
-      ],
-      "heat": {
-        "temperature": 55,
+        "temperature": 52,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 9,
           "crossSources": 1,
           "velocity": 0
         }
@@ -195,57 +174,31 @@
       "image": null
     },
     {
-      "id": "hatebu-it-a7bf1f66",
-      "title": "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2161046.html",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-02T08:29:15.000Z",
+      "id": "zenn-claudecode-6cdb49f6",
+      "title": "ChatGPT・Claude Code・Muse に専用のクラウドPCを持たせてみた（PCを閉じても動き続ける）",
+      "url": "https://zenn.dev/benlaier/articles/8e443317ea24fb",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-02T18:35:59.000Z",
       "summaryJa": [
-        "人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
+        "筆者は box を開発している Simular の社員です。",
+        "社員の立場から、実際の使い方をできるだけ正直に書きます。",
+        "ChatGPT や Claude Code に作業を頼んでいて、こんなことを思ったことはありませんか？"
       ],
-      "category": "programming",
+      "category": "workflow",
       "keywords": [
-        "人気フレームワーク",
-        "Laravel",
-        "AI時代の開発も見据える"
+        "ChatGPT",
+        "Claude",
+        "Code",
+        "Muse",
+        "PCを閉じても動き続ける"
       ],
       "heat": {
-        "temperature": 81,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 97,
-          "ageHours": 8,
-          "crossSources": 1,
-          "velocity": 12.8
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-9c9f54ed",
-      "title": "ことしの検索大賞に「りくりゅう」 俳優部門では中島歩さんも",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85337",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-02T15:02:27.000Z",
-      "summaryJa": [
-        "インターネットの大手検索サイトでことし最も検索数が伸びた人物や作品などを表彰する「検索大賞」が発表され、フィギュアスケートの三浦璃来選手と木原龍一選手のペアの愛",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "俳優部門では中島歩さんも"
-      ],
-      "heat": {
-        "temperature": 55,
+        "temperature": 53,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 6,
           "crossSources": 1,
           "velocity": 0
         }
@@ -253,29 +206,116 @@
       "image": null
     },
     {
-      "id": "nhk-top-54cc7e19",
-      "title": "肥満症の飲み薬「オルホルグリプロン」国内での製造販売を了承",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85345",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-02T14:25:00.000Z",
+      "id": "zenn-3dprinter-d38e5078",
+      "title": "設計データが迷子にならない！開発コードネーム配下へのリビジョン統一ルール",
+      "url": "https://zenn.dev/sunwood_ai_labs/articles/20261114-nekoneko-10-revision-rule-and-readme",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-11-23T03:12:28.000Z",
       "summaryJa": [
-        "厚生労働省の専門家部会はアメリカの製薬会社の日本法人が申請していた肥満症の飲み薬について国内での製造販売を認めることを了承しました。",
-        "今後正式に承認されれば、食欲を抑えるなどの作用がある「GLP-1受容…",
+        "3DプリンターやCADで試作を重ねていると、「あれ、さっきの修正前のモデルどこにいったっけ？",
+        "」「どの版を印刷して、なぜこの形に変えたんだっけ？",
+        "」と迷子になることがよくあります。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "3dprint"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 238,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-490385c3",
+      "title": "ChatGPTでラジコンのカナード制御を作った：センサーは読めるのにサーボが動かない",
+      "url": "https://zenn.dev/baker/articles/8d12000a702b5a",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-11-28T08:26:18.000Z",
+      "summaryJa": [
+        "「AIを使うと、コード開発はどこまでできるんだろう？",
+        "」 それを試したくて、ラジコンのラファールに載せるカナード制御プログラムをChatGPTと作ってみました。",
+        "カナードは機首の近くにある小さな翼です。"
+      ],
+      "category": "make",
+      "keywords": [
+        "make"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 113,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-304dbb38",
+      "title": "簡単な回路だと油断したら、ハマり続けた話　～ｽﾀｯｸﾁｬﾝおでかけバージョン試作記～",
+      "url": "https://zenn.dev/mar_a/articles/3270cb5753ac25",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-11-27T12:21:39.000Z",
+      "summaryJa": [
+        "今、ｽﾀｯｸﾁｬﾝおでかけバージョンを開発中なんだ。",
+        "この記事は、その試作でハマったことの記録だよ。",
+        "実は、記事も本体もまだ試作段階で、完成はしていない。"
+      ],
+      "category": "make",
+      "keywords": [
+        "簡単な回路だと油断したら",
+        "ハマり続けた話"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 133,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-e64bc528",
+      "title": "Budget Synth Build Simplifies Sound Theory",
+      "url": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-02T21:00:53.000Z",
+      "summaryJa": [
+        "Many a hacker has picked up a musical instrument, and the crossover between Musi",
+        "Still, a Peek or a Poke into music theory has the …read more",
         "詳細は元記事を参照してください。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "肥満症の飲み薬",
-        "オルホルグリプロン",
-        "国内での製造販売を了承"
+        "Budget",
+        "Synth",
+        "Simplifies",
+        "Sound",
+        "Theory"
       ],
       "heat": {
         "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 2,
+          "ageHours": 4,
           "crossSources": 1,
           "velocity": 0
         }
@@ -283,179 +323,155 @@
       "image": null
     },
     {
-      "id": "nhk-world-d2c673ed",
-      "title": "台湾との窓口機関「日本台湾交流協会」 個人情報約5万件漏えい",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261202de85330",
-      "source": "NHKニュース 国際",
-      "sourceId": "nhk-world",
-      "publishedAt": "2026-12-02T13:29:00.000Z",
+      "id": "zenn-3dprinter-91ba5056",
+      "title": "なぜ開発に7時間半以上かかったのか？AIに自分の「遅延原因」を徹底調査させた話",
+      "url": "https://zenn.dev/sunwood_ai_labs/articles/20261114-nekoneko-09-delay-investigation",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-11-22T03:10:56.000Z",
       "summaryJa": [
-        "日本の台湾との窓口機関である日本台湾交流協会のホームページが外部から不正アクセスを受け、名前やパスポート番号など、およそ5万件の個人情報が漏えいしたことがわかり",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
+        "第7回・第8回でお届けした「ソラリス」と「月面探査ローバー」の2つのプロジェクトですが、実は裏側でどちらも完了までに 7時間前後〜7時間半以上 という長い時間が",
+        "「AI に任せているのに、なんでこんなに時間がかかっているんだろう？",
+        "どこかで無限ループやバグが起きていないかな？"
       ],
-      "category": "news",
+      "category": "3dprint",
       "keywords": [
-        "台湾との窓口機関",
-        "日本台湾交流協会",
-        "個人情報約5万件漏えい"
+        "遅延原因"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 40,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
+          "ageHours": 262,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-repair-149c5416",
+      "title": "Dead VFD replaced by LEDs in Vintage Tuner",
+      "url": "https://hackaday.com/2026/12/02/dead-vfd-replaced-by-leds-in-vintage-tuner/",
+      "source": "Hackaday Repair Hacks",
+      "sourceId": "hackaday-repair",
+      "publishedAt": "2026-12-03T00:00:41.000Z",
+      "summaryJa": [
+        "Although vacuum fluorescent displays (VFDs) are really pleasant to look at and a",
+        "So too for …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "repair",
+      "keywords": [
+        "Dead",
+        "VFD",
+        "replaced",
+        "LEDs",
+        "Vintage"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-ec51f73f",
+      "title": "陳腐化したClaude Codeハーネスを特定して削る方法——公式の判断基準・標準コマンドと、コミュニティの実践知を整理する",
+      "url": "https://zenn.dev/aoken/articles/5a39ef896e70f7",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-02T15:00:09.000Z",
+      "summaryJa": [
+        "前回の連載「2026年のClaude Codeハーネスを振り返る」では、Anthropicの一次情報をもとに、ハーネス設計の重心が**「足し算」から「引き算」へ",
+        "ただ、いざ自作しているハーネス（CLAUDE.",
+        "md、Skills、Hooks、プラグインなど）を前にすると、「引き算が大事なのは分かったが、手元にある設定のうち**『今のモデルならもう不要なもの』がどれか分"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "陳腐化したClaude",
+        "Codeハーネスを特定して削る方法",
+        "公式の判断基準",
+        "標準コマンドと",
+        "コミュニティの実践知を整理する"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-99331643",
+      "title": "Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった - Qiita",
+      "url": "https://qiita.com/yuyanz/items/157311f02ee40910fc22",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-02T15:22:54.000Z",
+      "summaryJa": [
+        "はじめに Copilotに日程調整メールを書いてもらう。",
+        "⇒「あ、候補日には曜日も入れてほしい」とダメ出しをする。",
+        "⇒その場では直る。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "Microsoft",
+        "次の仕事に活かす仕組みがとてもよかった",
+        "Qiita"
+      ],
+      "heat": {
+        "temperature": 88,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 192,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 19.8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-f7bd2b49",
+      "title": "フィジカルAIに「結局、何を任せたらいい？」　デモに惑わされず、本質を見抜け",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/03/news032.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-02T22:34:04.000Z",
+      "summaryJa": [
+        "フィジカルAIに「結局、何を任せたらいい？",
+        "」 デモに惑わされず、本質を見抜け：TechLIVE「月刊フィジカルAI」（1/2 ページ） AIはもはや、完全にビジネスや日常生活の一部になった。",
+        "日頃の業務の中で使いこなしていても、次々に出てくる新しい用語に「正直、理解が追いついていない」という読者も多いのではないか。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "フィジカルAIに",
+        "結局",
+        "何を任せたらいい",
+        "デモに惑わされず",
+        "本質を見抜け"
+      ],
+      "heat": {
+        "temperature": 86,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 18,
           "ageHours": 3,
           "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-0cf20454",
-      "title": "アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった",
-      "url": "https://wirelesswire.jp/2026/12/95023/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-02T07:37:22.000Z",
-      "summaryJa": [
-        "コンピュータを買ったら、まず何をするか。",
-        "必要なアプリケーションをインストールする。",
-        "考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わっていない。"
-      ],
-      "category": "programming",
-      "keywords": [
-        "アプリがすべて生成されるOS",
-        "AIはついにOSそのものを変えてしまった"
-      ],
-      "heat": {
-        "temperature": 85,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 178,
-          "ageHours": 8,
-          "crossSources": 1,
-          "velocity": 21
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-bc2b360b",
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "url": "https://deepmind.google/models/gemma/cellgemma/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-02T08:41:23.000Z",
-      "summaryJa": [
-        "CellGemma – Model built to help accelerate discove",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
-      "keywords": [
-        "CellGemma",
-        "Model",
-        "help",
-        "accelerate",
-        "discovery"
-      ],
-      "heat": {
-        "temperature": 81,
-        "signals": {
-          "hnPoints": 429,
-          "hatebuCount": 0,
-          "ageHours": 7,
-          "crossSources": 1,
-          "velocity": 58
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-692e7948",
-      "title": "qrコード",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=qr%E3%82%B3%E3%83%BC%E3%83%89",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-02T15:10:00.000Z",
-      "summaryJa": [
-        "qrコード",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "qrコード"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-732cce56",
-      "title": "配信 者 ハイパー ゲーム 大会",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%85%8D%E4%BF%A1%20%E8%80%85%20%E3%83%8F%E3%82%A4%E3%83%91%E3%83%BC%20%E3%82%B2%E3%83%BC%E3%83%A0%20%E5%A4%A7%E4%BC%9A",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-02T15:30:00.000Z",
-      "summaryJa": [
-        "配信 者 ハイパー ゲーム 大会",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "配信",
-        "ハイパー",
-        "ゲーム",
-        "大会"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-1472e0bf",
-      "title": "からあげくん",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%81%8B%E3%82%89%E3%81%82%E3%81%92%E3%81%8F%E3%82%93",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-02T15:00:00.000Z",
-      "summaryJa": [
-        "からあげくん",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "trends"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
+          "velocity": 7.1
         }
       },
       "image": null
@@ -463,38 +479,39 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-72020fc8",
-      "title": "abey79/vpype — The Swiss-Army-knife command-line tool for plotter vector graphics.",
-      "url": "https://github.com/abey79/vpype",
-      "source": "GitHub 小さなOSS",
-      "sourceId": "github-gems",
-      "publishedAt": "2026-12-01T15:05:28Z",
+      "id": "show-hn-538721fb",
+      "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
+      "url": "https://hackerbooks.org",
+      "source": "Show HN",
+      "sourceId": "show-hn",
+      "publishedAt": "2026-11-01T15:58:28.000Z",
       "summaryJa": [
-        "The Swiss-Army-knife command-line tool for plotter vector graphics.",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
+        "Saw Karpathy&#x27;s HackerTube and wanted the same thing for books.",
+        "So I had Claude build one (Opus 5.",
+        "5)."
       ],
-      "category": "oss",
+      "category": "tech",
       "keywords": [
-        "abey79/vpype",
-        "Swiss",
-        "Army",
-        "knife",
-        "command"
+        "HackerBooks",
+        "HackerTube",
+        "books",
+        "mentioned"
       ],
       "heat": {
-        "temperature": 47,
+        "temperature": 82,
         "signals": {
-          "hnPoints": 0,
+          "hnPoints": 1870,
           "hatebuCount": 0,
-          "ageHours": 25,
+          "ageHours": 753,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 2.5
         }
       },
       "image": null
     },
-    "reason": "ペンプロッターのパス調整やベクター加工をコマンドラインで一発処理できる汎用ツールです。RE:DRIVEなどの自作筐体への印字や加工データの仕込みにすぐ使えます。"
+    "reason": "HNの膨大なコメント欄から書籍情報だけを抽出し、Claudeでまとめた発想が素晴らしいです。手元の情報の集積を「ツール」に昇華させる試みは、や印工務店としても見習うべきです。"
   },
-  "unavailableSources": []
+  "unavailableSources": [
+    "Weather"
+  ]
 }

@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "show-hn-538721fb",
-      "url": "https://hackerbooks.org",
-      "date": "2026-11-03"
-    },
-    {
-      "id": "github-gems-57d55110",
-      "url": "https://github.com/goniszewski/grimoire",
-      "date": "2026-11-03"
-    },
-    {
       "id": "github-gems-aef1d765",
       "url": "https://github.com/jgromes/RadioLib",
       "date": "2026-11-04"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-72020fc8",
       "url": "https://github.com/abey79/vpype",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "show-hn-538721fb",
+      "url": "https://hackerbooks.org",
       "date": "2026-12-03"
     }
   ]

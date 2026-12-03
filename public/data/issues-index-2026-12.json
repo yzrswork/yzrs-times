@@ -36,6 +36,13 @@
       "edition": "morning",
       "theme": "手元で解体する日常の仕組み",
       "path": "issues/2026-12-03-morning.json"
+    },
+    {
+      "issueNo": 292,
+      "date": "2026-12-03",
+      "edition": "midday",
+      "theme": "手元の試行を加速させる、エージェントとの協調",
+      "path": "issues/2026-12-03-midday.json"
     }
   ]
 }

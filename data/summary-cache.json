@@ -1,105 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "b9197b873957814a": {
-      "url": "https://github.com/audacity/audacity/releases/tag/Audacity-4.0.0",
-      "summaryJa": [
-        "Audacity 4.0",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-03T20:20:18.715Z"
-    },
-    "6276728f30d4c965": {
-      "url": "https://www.itmedia.co.jp/aiplus/article/2609/04/2000001152/",
-      "summaryJa": [
-        "日本時間の2026年9月4日午前0時40分現在、複数のAIサービスで障害が発生しており、接続しにくい、もしくは接続できない状態となっている。",
-        "少なくとも、米OpenAIの「ChatGPT」、米Anthropicの「Claude」、米SpaceXAIの「Grok」で障害が報告されている。",
-        "ClaudeとGrokは3日午後10時30分ごろから、ChatGPTは4日午前0時前ご."
-      ],
-      "cachedAt": "2026-09-03T20:20:18.715Z"
-    },
-    "dcf738e8a2f026a1": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260903de48057",
-      "summaryJa": [
-        "台風や秋雨前線の影響で各地に発達した雨雲がかかり、九州南部や近畿などで局地的に激しい雨が降っています。",
-        "鹿児島県と宮崎県、大分県、高知県では、4日の夜にかけて、線状降水帯が発生して、大雨災害の危険度…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-03T20:20:18.715Z"
-    },
-    "9849fe2e61d30cd4": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260904de48062",
-      "summaryJa": [
-        "ノーベル賞のパロディーとしてユニークな研究に贈られることしの「イグ・ノーベル賞」の受賞者が発表され、日本からは、上手に鼻をかむ方法を科学的に分析したとして、旭川",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-03T20:20:18.715Z"
-    },
-    "c6e2f804c1ffa17e": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260903de48030",
-      "summaryJa": [
-        "全米で最大の学区であるニューヨーク市は、新年度から公立の小中学校などに通う子どもたちによる生成AIの利用を原則として禁止すると発表しました。",
-        "期間は2027年までの1年間で、効果を検証するとしています。",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-03T20:20:18.715Z"
-    },
-    "71931a9ec64efa51": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260904de48065",
-      "summaryJa": [
-        "アメリカの配車サービス大手「ウーバー」とイギリスのスタートアップ企業は首都ロンドンで初めて自動運転タクシーの運行を始めました。",
-        "両社は東京都内でも年内に試験運行を始めるとしています。",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-03T20:20:18.715Z"
-    },
-    "530ef0d932eeeb78": {
-      "url": "https://news.yahoo.co.jp/pickup/6594140?source=rss",
-      "summaryJa": [
-        "九州で記録的大雨の恐れ 厳重警戒",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-03T20:20:18.715Z"
-    },
-    "9e8c2e19ff2bd74d": {
-      "url": "https://tech-blog.monotaro.com/entry/2026/09/03/090000",
-      "summaryJa": [
-        "課題の発端：E2Eテストが並列実行できなかった 備考 データベースだけが分身できない なぜ自前で作ったのか 発想の転換：MySQL の下を工夫する ZFSの機能",
-        ".",
-        "."
-      ],
-      "cachedAt": "2026-09-03T20:20:18.715Z"
-    },
-    "6d9d6ccfb133d0f6": {
-      "url": "https://tech-blog.tabelog.com/entry/autonomous-ai-agent-pipeline-cost-verification_55",
-      "summaryJa": [
-        "はじめまして。",
-        "食べログカンパニー開発本部 飲食店プロダクト開発部 食べログノートチームの中内です。",
-        "本記事では、対話型をやめて1度実装タスクを指示することでPRまで作成するAIエージェントパイプラインを自作し、チームで運用した記録を紹介します。"
-      ],
-      "cachedAt": "2026-09-03T20:20:18.715Z"
-    },
-    "b837590e8bc38616": {
-      "url": "https://neil.fraser.name/news/2026/09/03/",
-      "summaryJa": [
-        ".name Termination",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-03T20:20:18.715Z"
-    },
-    "fdf81cd48dae084b": {
-      "url": "https://satoweb.net/2026/09/p-18390/",
-      "summaryJa": [
-        "とりあえずWordPressを設置していた某ドメイン 特に重要な記事が入っているわけでもなく、ほぼ放置状態。",
-        "時たまSSL生きてるかみているだけだったもの 月が替わったので確認したときにやられていることに気づく。",
-        "「Hacked by CoupDeGrace」は、2026年8月中旬頃から日本の複数のWordPressサイトなどで相次いで確認されて."
-      ],
-      "cachedAt": "2026-09-03T20:20:18.715Z"
-    },
     "8e145041fae47bf3": {
       "url": "https://mathstodon.xyz/@JordiGH/117209252363385093",
       "summaryJa": [
@@ -15462,6 +15363,105 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-02T16:06:45.991Z"
+    },
+    "8fb4160bbe41c91c": {
+      "url": "https://zenn.dev/kamijoharuto/articles/cutaway-robot-creatures",
+      "summaryJa": [
+        "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！",
+        "今日はアドカレの2日目ということで、昨日の3本と合わせて合計6本のブログが出る予定です。",
+        "1日やってみて、ほとんど人手で1日3本を書くのは大変だとわかりました。"
+      ],
+      "cachedAt": "2026-12-03T01:09:43.317Z"
+    },
+    "6cdb49f62ac8a5cc": {
+      "url": "https://zenn.dev/benlaier/articles/8e443317ea24fb",
+      "summaryJa": [
+        "筆者は box を開発している Simular の社員です。",
+        "社員の立場から、実際の使い方をできるだけ正直に書きます。",
+        "ChatGPT や Claude Code に作業を頼んでいて、こんなことを思ったことはありませんか？"
+      ],
+      "cachedAt": "2026-12-03T01:09:43.317Z"
+    },
+    "d38e50786f2f98f2": {
+      "url": "https://zenn.dev/sunwood_ai_labs/articles/20261114-nekoneko-10-revision-rule-and-readme",
+      "summaryJa": [
+        "3DプリンターやCADで試作を重ねていると、「あれ、さっきの修正前のモデルどこにいったっけ？",
+        "」「どの版を印刷して、なぜこの形に変えたんだっけ？",
+        "」と迷子になることがよくあります。"
+      ],
+      "cachedAt": "2026-12-03T01:09:43.317Z"
+    },
+    "490385c38b4bbb4b": {
+      "url": "https://zenn.dev/baker/articles/8d12000a702b5a",
+      "summaryJa": [
+        "「AIを使うと、コード開発はどこまでできるんだろう？",
+        "」 それを試したくて、ラジコンのラファールに載せるカナード制御プログラムをChatGPTと作ってみました。",
+        "カナードは機首の近くにある小さな翼です。"
+      ],
+      "cachedAt": "2026-12-03T01:09:43.317Z"
+    },
+    "304dbb380edec4a8": {
+      "url": "https://zenn.dev/mar_a/articles/3270cb5753ac25",
+      "summaryJa": [
+        "今、ｽﾀｯｸﾁｬﾝおでかけバージョンを開発中なんだ。",
+        "この記事は、その試作でハマったことの記録だよ。",
+        "実は、記事も本体もまだ試作段階で、完成はしていない。"
+      ],
+      "cachedAt": "2026-12-03T01:09:43.317Z"
+    },
+    "e64bc5282cf8f5d9": {
+      "url": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory/",
+      "summaryJa": [
+        "Many a hacker has picked up a musical instrument, and the crossover between Musi",
+        "Still, a Peek or a Poke into music theory has the …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-03T01:09:43.317Z"
+    },
+    "91ba5056008a9288": {
+      "url": "https://zenn.dev/sunwood_ai_labs/articles/20261114-nekoneko-09-delay-investigation",
+      "summaryJa": [
+        "第7回・第8回でお届けした「ソラリス」と「月面探査ローバー」の2つのプロジェクトですが、実は裏側でどちらも完了までに 7時間前後〜7時間半以上 という長い時間が",
+        "「AI に任せているのに、なんでこんなに時間がかかっているんだろう？",
+        "どこかで無限ループやバグが起きていないかな？"
+      ],
+      "cachedAt": "2026-12-03T01:09:43.317Z"
+    },
+    "149c54169b349f57": {
+      "url": "https://hackaday.com/2026/12/02/dead-vfd-replaced-by-leds-in-vintage-tuner/",
+      "summaryJa": [
+        "Although vacuum fluorescent displays (VFDs) are really pleasant to look at and a",
+        "So too for …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-03T01:09:43.317Z"
+    },
+    "ec51f73fcdd9aebf": {
+      "url": "https://zenn.dev/aoken/articles/5a39ef896e70f7",
+      "summaryJa": [
+        "前回の連載「2026年のClaude Codeハーネスを振り返る」では、Anthropicの一次情報をもとに、ハーネス設計の重心が**「足し算」から「引き算」へ",
+        "ただ、いざ自作しているハーネス（CLAUDE.",
+        "md、Skills、Hooks、プラグインなど）を前にすると、「引き算が大事なのは分かったが、手元にある設定のうち**『今のモデルならもう不要なもの』がどれか分"
+      ],
+      "cachedAt": "2026-12-03T01:09:43.317Z"
+    },
+    "993316436b1cc33f": {
+      "url": "https://qiita.com/yuyanz/items/157311f02ee40910fc22",
+      "summaryJa": [
+        "はじめに Copilotに日程調整メールを書いてもらう。",
+        "⇒「あ、候補日には曜日も入れてほしい」とダメ出しをする。",
+        "⇒その場では直る。"
+      ],
+      "cachedAt": "2026-12-03T01:09:43.317Z"
+    },
+    "f7bd2b49b869f33e": {
+      "url": "https://www.itmedia.co.jp/business/articles/2612/03/news032.html",
+      "summaryJa": [
+        "フィジカルAIに「結局、何を任せたらいい？",
+        "」 デモに惑わされず、本質を見抜け：TechLIVE「月刊フィジカルAI」（1/2 ページ） AIはもはや、完全にビジネスや日常生活の一部になった。",
+        "日頃の業務の中で使いこなしていても、次々に出てくる新しい用語に「正直、理解が追いついていない」という読者も多いのではないか。"
+      ],
+      "cachedAt": "2026-12-03T01:09:43.318Z"
     }
   }
 }
