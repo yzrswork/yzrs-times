@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-aef1d765",
-      "url": "https://github.com/jgromes/RadioLib",
-      "date": "2026-11-04"
-    },
-    {
-      "id": "github-gems-a10a4428",
-      "url": "https://github.com/ace-trump-tech/MindPaw",
-      "date": "2026-11-04"
-    },
-    {
       "id": "github-gems-c4db0d0b",
       "url": "https://github.com/raspberrypi/rpi-imager",
       "date": "2026-11-05"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-f6ae6f69",
       "url": "https://github.com/usetrmnl/trmnl-firmware",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "github-gems-ac0e96d5",
+      "url": "https://github.com/dmellok/tesserae",
       "date": "2026-12-04"
     }
   ]

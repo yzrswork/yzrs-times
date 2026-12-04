@@ -50,6 +50,13 @@
       "edition": "morning",
       "theme": "耐量子暗号の波及と、検証可能な環境づくり",
       "path": "issues/2026-12-04-morning.json"
+    },
+    {
+      "issueNo": 294,
+      "date": "2026-12-04",
+      "edition": "midday",
+      "theme": "型の定義と、手元で動かす物理の仕組み",
+      "path": "issues/2026-12-04-midday.json"
     }
   ]
 }

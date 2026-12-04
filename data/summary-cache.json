@@ -15381,6 +15381,96 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-03T20:21:28.963Z"
+    },
+    "a419cec21de721d8": {
+      "url": "https://zenn.dev/fast_snake57/articles/b714e16bcab89e",
+      "summaryJa": [
+        "AIに仕事を頼むたびに、頼み方から考えていませんか。",
+        "「議事録っぽくまとめて。",
+        "決定事項とTODOを分けて」 「ビジネスメールっぽく、丁寧に」 「このメモをCSVにして。"
+      ],
+      "cachedAt": "2026-12-04T02:48:46.642Z"
+    },
+    "569828ba19aa82e7": {
+      "url": "https://hackaday.com/2026/11/15/printing-smooth-upper-surfaces-with-a-non-planar-slicer/",
+      "summaryJa": [
+        "One of the most tantalizing prospects for 3D printing has been non-planar printi",
+        "出典: Hackaday 3D Printer Hacks",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-04T02:48:46.642Z"
+    },
+    "f7ac6c2a5c255099": {
+      "url": "https://zenn.dev/rucky/articles/c05c051ddc36fd",
+      "summaryJa": [
+        "電子工作を始めて約1週間。",
+        "ついに、最初の目標だった作品が完成しました。",
+        "部屋の湿度が40%を下回ると、スマホのLINEに通知が届く温湿度計です。"
+      ],
+      "cachedAt": "2026-12-04T02:48:46.642Z"
+    },
+    "4999da0bed568b76": {
+      "url": "https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/",
+      "summaryJa": [
+        "Clocks: The Ultimate Hack?",
+        "That might be debatable, especially depending on who you ask.",
+        "But when you add VFDs and vintage silicon to the mix?"
+      ],
+      "cachedAt": "2026-12-04T02:48:46.642Z"
+    },
+    "8d958d67dc56469e": {
+      "url": "https://zenn.dev/piroft28/articles/3a9c833a64e11a",
+      "summaryJa": [
+        "電子工作で音声を再生したい場合、手軽に利用できるモジュールの一つに「DFPlayer Mini」があります。",
+        "DFPlayer Miniは、microSDカードに保存されたMP3ファイルなどを再生することができる小型の音声再生モジュールです。",
+        "マイコンからUART通信を使用して、音声の再生・停止・音量調整などを制御することができます。"
+      ],
+      "cachedAt": "2026-12-04T02:48:46.642Z"
+    },
+    "f168b5fbd80aa2d0": {
+      "url": "https://hackaday.com/2026/11/20/how-would-you-break-this-flexible-petg/",
+      "summaryJa": [
+        "Polymaker has a new PETG formulation they bill as “unbreakable”, sold as G-Flex.",
+        "Aside from the questionable choice of name, it certainly looks like good stuff i",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-04T02:48:46.642Z"
+    },
+    "4f0f22b171553d6e": {
+      "url": "https://zenn.dev/ryuji_kokawa/articles/53da2f4ac8f8f9",
+      "summaryJa": [
+        "本記事は、noteのマガジン「TrustScope開発ログ｜AI駆動開発とセキュリティ」で公開した記事のクロスポストです。",
+        "はじめまして。",
+        "鳳エンジニアリングの粉川です。"
+      ],
+      "cachedAt": "2026-12-04T02:48:46.643Z"
+    },
+    "08e64603295951f8": {
+      "url": "https://zenn.dev/genda_jp/articles/7d3f3761f996eb",
+      "summaryJa": [
+        "AIと一緒に何かを作っていると、作業の記録がどんどん増えていきます。",
+        "計画のメモ、AIへの依頼文、試して捨てた案、途中の画面写真、ログ。",
+        "こうした記録は作業を続けるうえでは欠かせませんが、そのまま外に出してよいものばかりではありません。"
+      ],
+      "cachedAt": "2026-12-04T02:48:46.643Z"
+    },
+    "2520220c9f521430": {
+      "url": "https://tech.iimon.co.jp/entry/2026/12/04",
+      "summaryJa": [
+        "こんにちは！",
+        "iimonでCTOをしているもりごです。",
+        "本記事はiimon Advent Calendar 2026４日目の記事となります！"
+      ],
+      "cachedAt": "2026-12-04T02:48:46.643Z"
+    },
+    "7e2258c27f963b23": {
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "summaryJa": [
+        "Author here.",
+        "I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, firs",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-04T02:48:46.643Z"
     }
   }
 }

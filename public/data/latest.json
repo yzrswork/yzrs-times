@@ -1,256 +1,266 @@
 {
   "schemaVersion": 1,
-  "issueNo": 293,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 294,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2026-12-04",
   "dateDisplay": "Friday, December 4, 2026",
-  "pressTimeJst": "2026-12-04 05:00",
-  "generatedAt": "2026-12-03T20:17:44.845Z",
+  "pressTimeJst": "2026-12-04 12:00",
+  "generatedAt": "2026-12-04T02:47:34.197Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
-    "model": "gemini-flash-lite-latest",
+    "model": "gemini-3.5-flash",
     "promptHash": "de8431bb"
   },
   "theme": {
-    "title": "耐量子暗号の波及と、検証可能な環境づくり",
-    "note": "米政府の勧告を受けた暗号技術の移行と、型付きプログラミングによる検証の動きが交差する朝です。"
+    "title": "型の定義と、手元で動かす物理の仕組み",
+    "note": "AIエージェントに手順の型を仕込みつつ、手元のマイコンや3Dプリンタで実動する仕組みを作る試行が集まりました。"
   },
   "editorial": {
-    "comment": "「プログラマのためのLean 4入門」を今週やってみるべきです。環境構築なしでブラウザから動かせるため、プログラムの正しさを型で証明する体験を週末の数時間で手軽に試せます。まずは小さな関数の仕様を記述し、論理が通る快感を味わってみてください。 —— YZRS Times 編集長",
-    "passedOver": "各社の不正アクセスや情報漏えいに関する速報が多数ありましたが、個別企業のお詫びや続報となるため、本日の紙面では見送りました。",
+    "comment": "今週は「SKILL.mdで業務の型を覚えさせる」を試してみるのがおすすめです。普段AIへ頼む際に繰り返し入力している依頼文や出力フォーマットをテキストファイル1枚に定義しておくだけで、プロンプト作りの迷いが消えます。まずは頻繁に行う要約やメモ整理の手順化から着手してみると、作業効率の変化をすぐ実感できます。 —— YZRS Times 編集長",
+    "passedOver": "Qwen4などの大型LLM発表ニュースや警察庁推奨アプリの解説記事は、読者の手元の作業に直接つながる実験録を優先するため見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
     "summary": "快晴",
     "icon": "sunny",
-    "tempMax": 14,
+    "tempMax": 15,
     "tempMin": 9,
     "precipChancePct": 0
   },
   "market": {
     "fearGreed": {
-      "value": 13,
+      "value": 6,
       "label": "Extreme Fear"
     },
     "coins": [
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 52883,
-        "priceJpy": 8504576,
-        "change24hPct": -11.5,
+        "priceUsd": 51800,
+        "priceJpy": 8332316,
+        "change24hPct": -12.66,
         "sparkline7d": [
-          60662.34,
-          59871.67,
-          59255.71,
-          59650.64,
-          61242.97,
-          59564.49,
-          51801.85
+          60657.35,
+          59686.33,
+          58595.94,
+          59119.58,
+          60688.77,
+          59591.5,
+          52809.69
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1613.31,
-        "priceJpy": 259451,
-        "change24hPct": -3.86,
+        "priceUsd": 1589.1,
+        "priceJpy": 255618,
+        "change24hPct": -4.27,
         "sparkline7d": [
-          1702.92,
-          1661.11,
-          1642.4,
-          1662.89,
-          1709.84,
-          1668.85,
-          1577.11
-        ]
-      },
-      {
-        "id": "stellar",
-        "symbol": "XLM",
-        "priceUsd": 0.117154,
-        "priceJpy": 18.84,
-        "change24hPct": -4.55,
-        "sparkline7d": [
-          0.127496,
-          0.126863,
-          0.122817,
-          0.122042,
-          0.125638,
-          0.123248,
-          0.115695
+          1699.64,
+          1654.89,
+          1620.4,
+          1638.63,
+          1685.77,
+          1671.96,
+          1609.49
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 203.82,
-        "priceJpy": 32778,
-        "change24hPct": -5.41,
+        "priceUsd": 204.01,
+        "priceJpy": 32817,
+        "change24hPct": -4.89,
         "sparkline7d": [
-          209.32,
-          207.03,
-          210.64,
-          210.66,
-          215.98,
-          214.05,
-          203.33
+          212.15,
+          206.36,
+          204.72,
+          208.46,
+          216.43,
+          216.43,
+          207.56
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.115192,
+        "priceJpy": 18.53,
+        "change24hPct": -4.6,
+        "sparkline7d": [
+          0.126885,
+          0.124161,
+          0.120801,
+          0.122177,
+          0.125846,
+          0.122594,
+          0.117387
         ]
       }
     ]
   },
   "top": [
-    "hatebu-it-0aa0fb8a",
-    "hn-front-4ba2fffa",
-    "hatebu-it-ef0f96fa"
+    "zenn-claudecode-a419cec2",
+    "hackaday-3dp-569828ba",
+    "zenn-denshi-f7ac6c2a"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-top-65a4068c",
-        "nhk-world-3c49ed21",
-        "nhk-top-df850c60"
+        "hackaday-4999da0b",
+        "zenn-denshi-8d958d67"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
       "articleIds": [
-        "hn-front-777c1eae"
+        "hackaday-3dp-f168b5fb"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "repair",
+      "title": "直す",
+      "articleIds": []
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
       "articleIds": [
-        "gtrends-jp-1e17d47e",
-        "gtrends-jp-503ebcd2",
-        "gtrends-jp-eed682f0"
+        "zenn-claudecode-4f0f22b1",
+        "zenn-claudecode-08e64603"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-2520220c",
+        "hn-front-3c4ec007"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hatebu-it-0aa0fb8a",
-      "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-03T08:37:10.000Z",
+      "id": "zenn-claudecode-a419cec2",
+      "title": "AIに毎回指示を書くのはもうやめた。SKILL.mdで業務の型を覚えさせる",
+      "url": "https://zenn.dev/fast_snake57/articles/b714e16bcab89e",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-03T15:58:21.000Z",
       "summaryJa": [
-        "8社が支持を示した勧告は、米国家サイバー長官室（ONCD）、米国家安全保障局（NSA）、米サイバーセキュリティ・インフラセキュリティ庁（CISA）の3機関が共同",
-        "米企業が開発した最先端AIモデルにより、未解決だった高度な数学問題の一部が解かれ、現在使われている一部の暗号技術の安全性に影響を.",
-        "."
+        "AIに仕事を頼むたびに、頼み方から考えていませんか。",
+        "「議事録っぽくまとめて。",
+        "決定事項とTODOを分けて」 「ビジネスメールっぽく、丁寧に」 「このメモをCSVにして。"
       ],
-      "category": "programming",
+      "category": "workflow",
       "keywords": [
-        "米政府勧告",
-        "Anthropic",
-        "OpenAIなど米大手8社が",
-        "強く支持",
-        "CloudflareのCEO"
+        "AIに毎回指示を書くのはもうやめた",
+        "SKILL.mdで業務の型を覚えさせる"
       ],
       "heat": {
-        "temperature": 87,
+        "temperature": 52,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 170,
-          "ageHours": 12,
+          "hatebuCount": 0,
+          "ageHours": 11,
           "crossSources": 1,
-          "velocity": 14.6
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "hn-front-4ba2fffa",
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-03T12:26:38.000Z",
+      "id": "hackaday-3dp-569828ba",
+      "title": "Printing Smooth Upper Surfaces with a Non-Planar Slicer",
+      "url": "https://hackaday.com/2026/11/15/printing-smooth-upper-surfaces-with-a-non-planar-slicer/",
+      "source": "Hackaday 3D Printer Hacks",
+      "sourceId": "hackaday-3dp",
+      "publishedAt": "2026-11-15T15:00:54.000Z",
       "summaryJa": [
-        "Cloudflare will be fully post-quantum in 2027",
-        "出典: Hacker News",
+        "One of the most tantalizing prospects for 3D printing has been non-planar printi",
+        "出典: Hackaday 3D Printer Hacks",
         "詳細は元記事を参照してください。"
       ],
-      "category": "tech",
+      "category": "3dprint",
       "keywords": [
-        "Cloudflare",
-        "fully",
-        "post",
-        "quantum"
+        "Printing",
+        "Smooth",
+        "Upper",
+        "Surfaces",
+        "Non"
       ],
       "heat": {
-        "temperature": 87,
-        "signals": {
-          "hnPoints": 639,
-          "hatebuCount": 19,
-          "ageHours": 8,
-          "crossSources": 2,
-          "velocity": 81.4
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-ef0f96fa",
-      "title": "プログラマのためのLean 4入門",
-      "url": "https://sakurada.github.io/lean-for-programmers/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-03T04:22:49.000Z",
-      "summaryJa": [
-        "プログラマのためのLean 4入門型のあるプログラミングから定理証明へ環境構築なし・Lean 4 Web で手を動かしながら、カリー＝ハワード対応、型推論、タク",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "programming",
-      "keywords": [
-        "プログラマのためのLean",
-        "4入門"
-      ],
-      "heat": {
-        "temperature": 82,
+        "temperature": 40,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 169,
+          "hatebuCount": 0,
+          "ageHours": 444,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-f7ac6c2a",
+      "title": "部屋が乾燥したらLINEで教えてくれる温湿度計をESP32で作った",
+      "url": "https://zenn.dev/rucky/articles/c05c051ddc36fd",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-03T11:00:05.000Z",
+      "summaryJa": [
+        "電子工作を始めて約1週間。",
+        "ついに、最初の目標だった作品が完成しました。",
+        "部屋の湿度が40%を下回ると、スマホのLINEに通知が届く温湿度計です。"
+      ],
+      "category": "make",
+      "keywords": [
+        "make"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
           "ageHours": 16,
           "crossSources": 1,
-          "velocity": 10.6
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "nhk-top-65a4068c",
-      "title": "“高市首相から「財務省なぎ倒すの手伝って」\" 自民議員が説明",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86010",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-03T15:22:10.000Z",
+      "id": "hackaday-4999da0b",
+      "title": "Vintage VFDs Meet Vintage ICs in Modern Clock Build",
+      "url": "https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-04T00:00:36.000Z",
       "summaryJa": [
-        "高市総理大臣は3日、自民党の議員連盟から介護報酬の引き上げなどの要望を受けました。",
-        "このあと要望した議員は、記者団に対し、高市総理大臣が「財務省をなぎ倒すのを手伝ってほしい」と述べて、介護現場で働く人の…",
-        "詳細は元記事を参照してください。"
+        "Clocks: The Ultimate Hack?",
+        "That might be debatable, especially depending on who you ask.",
+        "But when you add VFDs and vintage silicon to the mix?"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "高市首相から",
-        "財務省なぎ倒すの手伝って",
-        "自民議員が説明"
+        "Vintage",
+        "VFDs",
+        "Meet",
+        "ICs",
+        "Modern"
       ],
       "heat": {
-        "temperature": 53,
+        "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 5,
+          "ageHours": 3,
           "crossSources": 1,
           "velocity": 0
         }
@@ -258,174 +268,177 @@
       "image": null
     },
     {
-      "id": "nhk-world-3c49ed21",
-      "title": "核兵器禁止条約会議議長「核の傘はリスク」参加働きかけ強化",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261204de86030",
-      "source": "NHKニュース 国際",
-      "sourceId": "nhk-world",
-      "publishedAt": "2026-12-03T20:01:50.000Z",
+      "id": "zenn-denshi-8d958d67",
+      "title": "DFPlayer Miniの制御仕様を読み解く",
+      "url": "https://zenn.dev/piroft28/articles/3a9c833a64e11a",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-03T09:23:23.000Z",
       "summaryJa": [
-        "国連で開かれている核兵器禁止条約の初めての再検討会議の議長がNHKなどのインタビューに応じ「核の傘はリスクを生む」と述べ、日本を含む条約に参加していない国々への",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
+        "電子工作で音声を再生したい場合、手軽に利用できるモジュールの一つに「DFPlayer Mini」があります。",
+        "DFPlayer Miniは、microSDカードに保存されたMP3ファイルなどを再生することができる小型の音声再生モジュールです。",
+        "マイコンからUART通信を使用して、音声の再生・停止・音量調整などを制御することができます。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "核兵器禁止条約会議議長",
-        "核の傘はリスク",
-        "参加働きかけ強化"
+        "DFPlayer",
+        "Miniの制御仕様を読み解く"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 50,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
+          "ageHours": 17,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3dp-f168b5fb",
+      "title": "How Would You Break This Flexible PETG?",
+      "url": "https://hackaday.com/2026/11/20/how-would-you-break-this-flexible-petg/",
+      "source": "Hackaday 3D Printer Hacks",
+      "sourceId": "hackaday-3dp",
+      "publishedAt": "2026-11-20T19:30:21.000Z",
+      "summaryJa": [
+        "Polymaker has a new PETG formulation they bill as “unbreakable”, sold as G-Flex.",
+        "Aside from the questionable choice of name, it certainly looks like good stuff i",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Break",
+        "Flexible",
+        "PETG"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 319,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-4f0f22b1",
+      "title": "Claude Codeにやらかされて学んだ、CLAUDE.mdに書いておくべき3つの禁止ルール",
+      "url": "https://zenn.dev/ryuji_kokawa/articles/53da2f4ac8f8f9",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-03T15:31:24.000Z",
+      "summaryJa": [
+        "本記事は、noteのマガジン「TrustScope開発ログ｜AI駆動開発とセキュリティ」で公開した記事のクロスポストです。",
+        "はじめまして。",
+        "鳳エンジニアリングの粉川です。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Codeにやらかされて学んだ"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-08e64603",
+      "title": "AIと一緒に作る公開前提の成果物：作業記録と公開物の取り扱い方",
+      "url": "https://zenn.dev/genda_jp/articles/7d3f3761f996eb",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-03T15:02:05.000Z",
+      "summaryJa": [
+        "AIと一緒に何かを作っていると、作業の記録がどんどん増えていきます。",
+        "計画のメモ、AIへの依頼文、試して捨てた案、途中の画面写真、ログ。",
+        "こうした記録は作業を続けるうえでは欠かせませんが、そのまま外に出してよいものばかりではありません。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "workflow"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-2520220c",
+      "title": "社内の1,183件のPRと不具合チケットから、どんな時にバグが起きやすいのか調べてみた - iimon TECH BLOG",
+      "url": "https://tech.iimon.co.jp/entry/2026/12/04",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-04T01:32:03.000Z",
+      "summaryJa": [
+        "こんにちは！",
+        "iimonでCTOをしているもりごです。",
+        "本記事はiimon Advent Calendar 2026４日目の記事となります！"
+      ],
+      "category": "programming",
+      "keywords": [
+        "社内の1",
+        "183件のPRと不具合チケットから",
+        "iimon"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 15,
           "ageHours": 1,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 11.9
         }
       },
       "image": null
     },
     {
-      "id": "nhk-top-df850c60",
-      "title": "安保3文書有識者報告書 非核三原則の理念維持を 見直し意見も",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261203de86007",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-03T19:41:20.000Z",
-      "summaryJa": [
-        "安全保障関連の3文書の改定に向けた政府の有識者会議は近くとりまとめる報告書で、非核三原則について、政策上の方針として堅持してきたことに触れ、こうした基本理念の維",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "安保3文書有識者報告書",
-        "見直し意見も"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-777c1eae",
-      "title": "NixOS 26.11 Released",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "id": "hn-front-3c4ec007",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
       "source": "Hacker News",
       "sourceId": "hn-front",
-      "publishedAt": "2026-12-03T19:24:34.000Z",
+      "publishedAt": "2026-12-04T00:55:48.000Z",
       "summaryJa": [
-        "NixOS 26.11 Released",
-        "出典: Hacker News",
+        "Author here.",
+        "I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, firs",
         "詳細は元記事を参照してください。"
       ],
       "category": "tech",
       "keywords": [
-        "NixOS",
-        "Released"
+        "quit",
+        "big",
+        "AI"
       ],
       "heat": {
-        "temperature": 80,
+        "temperature": 85,
         "signals": {
-          "hnPoints": 69,
+          "hnPoints": 110,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 2,
           "crossSources": 1,
-          "velocity": 77.8
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-1e17d47e",
-      "title": "大河ドラマ",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%A4%A7%E6%B2%B3%E3%83%89%E3%83%A9%E3%83%9E",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-03T20:00:00.000Z",
-      "summaryJa": [
-        "大河ドラマ",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "大河ドラマ"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-503ebcd2",
-      "title": "u17 ワールドカップ 2026",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=u17%20%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%82%AB%E3%83%83%E3%83%97%202026",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-03T19:50:00.000Z",
-      "summaryJa": [
-        "u17 ワールドカップ 2026",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "u17",
-        "ワールドカップ"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-eed682f0",
-      "title": "ひよっこ",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%81%B2%E3%82%88%E3%81%A3%E3%81%93",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-03T19:10:00.000Z",
-      "summaryJa": [
-        "ひよっこ",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "trends"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
+          "velocity": 59
         }
       },
       "image": null
@@ -433,38 +446,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-f6ae6f69",
-      "title": "usetrmnl/trmnl-firmware — TRMNL ePaper device firmware",
-      "url": "https://github.com/usetrmnl/trmnl-firmware",
+      "id": "github-gems-ac0e96d5",
+      "title": "dmellok/tesserae — E-ink dashboard companion. Compose dashboards in a browser, render server-side, and push to e-ink panels over REST or MQTT.",
+      "url": "https://github.com/dmellok/tesserae",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-03T18:45:26Z",
+      "publishedAt": "2026-12-04T02:42:04Z",
       "summaryJa": [
-        "TRMNL ePaper device firmware",
-        "出典: GitHub 小さなOSS",
+        "E-ink dashboard companion.",
+        "Compose dashboards in a browser, render server-side, and push to e-ink panels ov",
         "詳細は元記事を参照してください。"
       ],
       "category": "oss",
       "keywords": [
-        "usetrmnl/trmnl",
-        "firmware",
-        "TRMNL",
-        "ePaper",
-        "device"
+        "dmellok/tesserae",
+        "ink",
+        "dashboard",
+        "companion",
+        "Compose"
       ],
       "heat": {
         "temperature": 55,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 2,
+          "ageHours": 1,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "手元の電子工作で活用できるePaper端末のオープンソースファームウェアです。小型ディスプレイを使った自作ガジェットに組み込むことで、情報の常時表示をすっきりと実現できます。"
+    "reason": "ブラウザで作成した画面をサーバー描画し、E-ink端末に一括配信できるダッシュボード構築基盤です。RE:DRIVEなどの卓上端末制作において、表示処理の省電力化とデザイン自由度を両立させる手がかりになります。"
   },
   "unavailableSources": []
 }
