@@ -57,6 +57,13 @@
       "edition": "midday",
       "theme": "型の定義と、手元で動かす物理の仕組み",
       "path": "issues/2026-12-04-midday.json"
+    },
+    {
+      "issueNo": 295,
+      "date": "2026-12-05",
+      "edition": "morning",
+      "theme": "指示のスケールと、結果の検証",
+      "path": "issues/2026-12-05-morning.json"
     }
   ]
 }

@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 295,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-05",
+  "dateDisplay": "Saturday, December 5, 2026",
+  "pressTimeJst": "2026-12-05 05:00",
+  "generatedAt": "2026-12-04T20:17:43.748Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "de8431bb"
+  },
+  "theme": {
+    "title": "指示のスケールと、結果の検証",
+    "note": "AIへの委任や自動化を進める中で、任せる目標の大きさと手元で結果を確かめる仕組みの重要性を見つめ直します。"
+  },
+  "editorial": {
+    "comment": "今週は「AIエージェントへの依頼で目標規模を10倍に設定し、テストコードで自動検証させる仕組み」を試すのがおすすめです。頼むタスクの範囲をあえて大きくし、失敗した際にどこで止まるかを自動テストで炙り出すと、エージェントへの正確な命令ルールが見えてきます。まずは小さな自作ツールのリファクタリングから実験してみると新しい発見があります。 —— YZRS Times 編集長",
+    "passedOver": "LINEヤフーの無断情報送信や楽天証券の漏えい報告など、複数の情報管理・事故に関する速報は見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "曇り",
+    "icon": "cloudy",
+    "tempMax": 16,
+    "tempMin": 6,
+    "precipChancePct": 3
+  },
+  "market": {
+    "fearGreed": {
+      "value": 6,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 48248,
+        "priceJpy": 7751744,
+        "change24hPct": -8.7,
+        "sparkline7d": [
+          59860.95,
+          59331.45,
+          60400.26,
+          60628.43,
+          59565.87,
+          52766.18,
+          48966.91
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1532.04,
+        "priceJpy": 246144,
+        "change24hPct": -4.95,
+        "sparkline7d": [
+          1669.62,
+          1646.13,
+          1674.3,
+          1701.74,
+          1663.78,
+          1569.04,
+          1539.78
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.110097,
+        "priceJpy": 17.69,
+        "change24hPct": -6.1,
+        "sparkline7d": [
+          0.127141,
+          0.123447,
+          0.122465,
+          0.124692,
+          0.122915,
+          0.117154,
+          0.110235
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 192.03,
+        "priceJpy": 30852,
+        "change24hPct": -5.67,
+        "sparkline7d": [
+          206.86,
+          211.32,
+          212.08,
+          215.28,
+          211.68,
+          205.83,
+          193.04
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-eacb1f55",
+    "nhk-top-0da48437",
+    "hn-front-4bcda255"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-e3ad7872",
+        "nhk-top-f6dba068",
+        "nhk-world-f9d67e3d"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hatebu-it-c09e1967",
+        "hn-front-6ffd0f0b",
+        "hatebu-it-23ed2867"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-09cc149d",
+        "gtrends-jp-bb131429"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-eacb1f55",
+      "title": "AIエージェントの限界を決めるのは「頼む側の野心」　Claude Code開発者が説く、10倍の目標と検証の作り方 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/04/5897.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-04T00:54:52.000Z",
+      "summaryJa": [
+        "AnthropicでClaude Codeの開発に携わるAddy Osmani氏が、「Your Ambition is your Agent's Bottlen",
+        "投稿は日本時間2026年12月2日16時19分。",
+        "12月4日8時半時点で表示回数は約334万回に達しています。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "AIエージェントの限界を決めるのは",
+        "頼む側の野心",
+        "Claude",
+        "Code開発者が説く",
+        "10倍の目標と検証の作り方"
+      ],
+      "heat": {
+        "temperature": 80,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 300,
+          "ageHours": 19,
+          "crossSources": 1,
+          "velocity": 15.5
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-0da48437",
+      "title": "トランプ大統領 “フアンCEO 会社を去る理由は見当たらず”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86663",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-04T20:11:06.000Z",
+      "summaryJa": [
+        "アメリカの半導体大手「エヌビディア」のジェンスン・フアンCEOが、連邦議会上院の公聴会で行った証言について、トランプ大統領は「彼が会社を去らなければならないよう",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "トランプ大統領",
+        "フアンCEO",
+        "会社を去る理由は見当たらず"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-4bcda255",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-04T16:00:11.000Z",
+      "summaryJa": [
+        "Did AI rediscover a cryptographic attack NSA had k",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "AI",
+        "rediscover",
+        "cryptographic",
+        "attack",
+        "NSA"
+      ],
+      "heat": {
+        "temperature": 90,
+        "signals": {
+          "hnPoints": 499,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 116.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-e3ad7872",
+      "title": "「ノーベルウィーク」前に晩さん会のシェフとパティシエを発表",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86659",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-04T20:07:08.000Z",
+      "summaryJa": [
+        "スウェーデンのストックホルムでノーベル賞の受賞者を祝福する「ノーベルウィーク」が現地時間の6日から始まるのを前に、授賞式の後の晩さん会の料理やデザートを担当する",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "ノーベルウィーク",
+        "前に晩さん会のシェフとパティシエを発表"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-f6dba068",
+      "title": "入学金「二重払い」問題 負担軽減策とった大学は2割余",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86661",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-04T20:04:09.000Z",
+      "summaryJa": [
+        "進学先以外の大学にも入学金を支払ういわゆる「二重払い」が受験生の負担となる中、入学金の返還などの対策をとった大学は2割あまりにとどまっていたことが文部科学省の調",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "入学金",
+        "二重払い",
+        "問題",
+        "負担軽減策とった大学は2割余"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-f9d67e3d",
+      "title": "米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86660",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-04T15:41:00.000Z",
+      "summaryJa": [
+        "円相場や株価に影響を及ぼすアメリカの雇用統計が4日発表され、11月の農業分野以外の就業者は10月から減少し市場の予想を大きく下回りました。",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "米雇用統計",
+        "就業者数減少に転じる",
+        "市場予想下回り円高ドル安に"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-c09e1967",
+      "title": "ふと思い立って確定申告をAIに任せたらあっという間に終わって最高→けっこう間違っていたらしく人間の税理士に私が怒られています「現代の寓話」",
+      "url": "https://togetter.com/li/2778630",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-04T11:39:27.000Z",
+      "summaryJa": [
+        "野溝のみぞう🎯11/23技術書典21「し20」 @nomizooone 去年くらいまでは確定申告のためにヒイヒイ言っていましたが。",
+        "ふと思い立って領収書の処理をAIに任せたらあっという間に終わって最高。",
+        "ついでにお金の管理は全て任せます。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "現代の寓話"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 73,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 8.5
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-6ffd0f0b",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-04T18:03:19.000Z",
+      "summaryJa": [
+        "Claude still falls for old jailbreak exploits",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Claude",
+        "falls",
+        "old",
+        "jailbreak",
+        "exploits"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 144,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 64.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-23ed2867",
+      "title": "世の中の理系学部生は「どれだけ頑張っても月1000円のAIに何もかも負けている」という事実にどう折り合いをつけているのか？→AIによって今後の理系や文系のあり方が議論に",
+      "url": "https://togetter.com/li/2778513",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-04T06:57:40.000Z",
+      "summaryJa": [
+        "。",
+        "枕 @910mkr 世の中の理系学部生は、どれだけ頑張っても月1000円のAIに何もかも負けているという事実にどう折り合いをつけているのか気になる 俺は化学系だ",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "世の中の理系学部生は"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 252,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 18.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-09cc149d",
+      "title": "相葉 雅紀",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E7%9B%B8%E8%91%89%20%E9%9B%85%E7%B4%80",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-04T19:10:00.000Z",
+      "summaryJa": [
+        "相葉 雅紀",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "相葉",
+        "雅紀"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-bb131429",
+      "title": "久保凛",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E4%B9%85%E4%BF%9D%E5%87%9B",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-04T19:10:00.000Z",
+      "summaryJa": [
+        "久保凛",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "久保凛"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-a95196ff",
+      "title": "openclaw/wacli — WhatsApp CLI: sync, search, send",
+      "url": "https://github.com/openclaw/wacli",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-04T20:11:38Z",
+      "summaryJa": [
+        "WhatsApp CLI: sync, search, send",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "openclaw/wacli",
+        "WhatsApp",
+        "CLI",
+        "sync",
+        "search"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "ターミナル上でメッセージの同期や検索、送信を行える実用的なコマンドラインツールです。ブラウザを開かずにテキストとして会話を処理したい作り手にとって、作業の文脈を途切れさせない魅力があります。"
+  },
+  "unavailableSources": []
+}
