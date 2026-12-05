@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 296,
-  "edition": "midday",
-  "editionTitle": "Midday Edition",
-  "date": "2026-12-05",
-  "dateDisplay": "Saturday, December 5, 2026",
-  "pressTimeJst": "2026-12-05 12:00",
-  "generatedAt": "2026-12-05T02:47:33.893Z",
+  "issueNo": 297,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-06",
+  "dateDisplay": "Sunday, December 6, 2026",
+  "pressTimeJst": "2026-12-06 05:00",
+  "generatedAt": "2026-12-05T20:17:44.661Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,21 +14,21 @@
     "promptHash": "de8431bb"
   },
   "theme": {
-    "title": "制約の記述と、基板の応用",
-    "note": "指示ファイルへの禁止事項の明記や小型Linux基板の活用など、手を動かして手元の制御を高める試行を揃えました。"
+    "title": "即時試作の現実と、手作りの維持",
+    "note": "数時間で組めるプロトタイプと大規模システムのギャップ、そして地域で守られる手作業の対話。"
   },
   "editorial": {
-    "comment": "今週は「CLAUDE.mdにやってはいけない書き方と代替案を明記する運用」を試すのがおすすめです。頼み方の工夫よりも、踏みがちな落とし穴をあらかじめ数行書いておくだけでAIのミスが激減します。まずはよく使うフレームワークの非推奨関数を1つ登録して検証してみましょう。 —— YZRS Times 編集長",
-    "passedOver": "企業情報の漏えい事案やお詫び発表、および暗号理論に関する未検証の噂話は本号での掲載を見送りました。",
+    "comment": "今週はMistral Vibeをローカル環境で動かし、小さく自作したツールのコードベースを解析させる試みがおすすめです。普段Claude Codeで行っている構成把握やリファクタリング提案とどう違いが出るか比較することで、エージェントの使い分けの感覚が磨かれます。 —— YZRS Times 編集長",
+    "passedOver": "中国トンネルでの車両火災など被害の大きい事故速報やスポーツ試合結果の重複話題は見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
-    "summary": "曇り",
-    "icon": "cloudy",
-    "tempMax": 16,
-    "tempMin": 6,
-    "precipChancePct": 4
+    "summary": "霧雨",
+    "icon": "rain",
+    "tempMax": 13,
+    "tempMin": 9,
+    "precipChancePct": 57
   },
   "market": {
     "fearGreed": {
@@ -39,252 +39,181 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 43507,
-        "priceJpy": 6992619,
-        "change24hPct": -16.14,
+        "priceUsd": 43247,
+        "priceJpy": 6950932,
+        "change24hPct": -10.36,
         "sparkline7d": [
-          60140.37,
-          59535.19,
-          59224.02,
-          60591.26,
-          59691.01,
-          52509.03,
-          44029.01
+          59312.98,
+          59962.54,
+          60499.76,
+          60139.33,
+          52826.52,
+          51469.48,
+          43527.06
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1368.35,
-        "priceJpy": 219928,
-        "change24hPct": -14,
+        "priceUsd": 1313.96,
+        "priceJpy": 211187,
+        "change24hPct": -14.25,
         "sparkline7d": [
-          1668.4,
-          1650.95,
-          1648.15,
-          1701.96,
-          1671.17,
-          1614.22,
-          1394.79
+          1646.07,
+          1654.84,
+          1704.2,
+          1675.86,
+          1519.4,
+          1566.4,
+          1328.99
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.101775,
-        "priceJpy": 16.36,
-        "change24hPct": -11.72,
+        "priceUsd": 0.107943,
+        "priceJpy": 17.35,
+        "change24hPct": -2.02,
         "sparkline7d": [
-          0.126858,
-          0.122703,
-          0.122,
-          0.125237,
-          0.122779,
-          0.117015,
-          0.103117
+          0.123006,
+          0.122062,
+          0.126377,
+          0.123112,
+          0.113162,
+          0.112266,
+          0.108958
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 166.51,
-        "priceJpy": 26763,
-        "change24hPct": -18.48,
+        "priceUsd": 155.38,
+        "priceJpy": 24973,
+        "change24hPct": -19.24,
         "sparkline7d": [
-          208.93,
-          211.26,
-          210.02,
-          214.63,
-          214.7,
-          204.7,
-          167.92
+          208.55,
+          210.46,
+          214.86,
+          214,
+          196.45,
+          198.57,
+          154.77
         ]
       }
     ]
   },
   "top": [
-    "zenn-claudecode-0fd5b0a8",
-    "zenn-denshi-e65066db",
-    "hackaday-3dp-65a57aaf"
+    "hatebu-it-340ef50a",
+    "hn-front-833efcf0",
+    "yahoo-topics-75505a9e"
   ],
   "sections": [
     {
-      "id": "make",
-      "title": "作る",
+      "id": "news",
+      "title": "時事",
       "articleIds": [
-        "zenn-denshi-4393dacb",
-        "hackaday-028b9813"
+        "nhk-top-e4031c12",
+        "yahoo-topics-f6773730",
+        "yahoo-topics-4cab9165"
       ]
     },
     {
-      "id": "3d-printing",
-      "title": "3Dプリンタ",
+      "id": "tech",
+      "title": "世界のテック",
       "articleIds": [
-        "hackaday-3dp-9b62c724"
+        "hatebu-it-7b652f0d",
+        "hn-front-b6214b98",
+        "hatebu-it-26959282",
+        "hn-front-2c04c391"
       ]
     },
     {
-      "id": "repair",
-      "title": "直す",
-      "articleIds": []
-    },
-    {
-      "id": "systems",
-      "title": "仕組みにする・残す",
+      "id": "trends",
+      "title": "トレンド",
       "articleIds": [
-        "zenn-muse-81f38d48",
-        "zenn-claudecode-1b002835"
-      ]
-    },
-    {
-      "id": "tech-buzz",
-      "title": "技術の話題",
-      "articleIds": [
-        "hatebu-it-c4ddbdeb",
-        "hn-front-c4264c91"
+        "gtrends-jp-8b2d9ebb",
+        "gtrends-jp-56042134",
+        "gtrends-jp-3b41661d"
       ]
     }
   ],
   "articles": [
     {
-      "id": "zenn-claudecode-0fd5b0a8",
-      "title": "Unity の落とし穴を CLAUDE.md に7行書いたら、Claude Code が踏む回数が70回中10回→0回になった",
-      "url": "https://zenn.dev/masaki_mori72/articles/38499661c3c555",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-04T18:25:44.000Z",
+      "id": "hatebu-it-340ef50a",
+      "title": "5.4億円の行政相談システム　AI活用1時間で作成できたと問題提起",
+      "url": "https://news.tv-asahi.co.jp/news_politics/articles/900205974.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-05T07:05:21.000Z",
       "summaryJa": [
-        "Claude Code に Unity のスクリプトを頼むと、ときどき古い書き方や落とし穴のある書き方が出てきます。",
-        "おもしろいのは、正しい書き方を知っているのに使わない ことがある点です。",
-        "コメントで linearVelocity に触れておきながら、コードは非推奨の rb."
+        "3 政府が5億円余りの開発費用などをかけた、行政に関する相談を受け付けるチャットボットがあります。",
+        "チームみらいの安野貴博党首は、これと同等のシステムをライブ配信しながら1時間ほどで作成してみせ、使いにくさやお金をかけすぎだと問題提起しました。",
+        "（「グッド！"
       ],
-      "category": "workflow",
+      "category": "programming",
       "keywords": [
-        "Unity",
-        "CLAUDE.md",
-        "Claude",
-        "Code"
+        "5.4億円の行政相談システム",
+        "AI活用1時間で作成できたと問題提起"
       ],
       "heat": {
-        "temperature": 52,
+        "temperature": 84,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 8,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-denshi-e65066db",
-      "title": "マイクとMilk-V Duoを使ってVTuberになれるカメラをつくろう",
-      "url": "https://zenn.dev/safie_inc/articles/7151914a942a25",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-04T15:00:08.000Z",
-      "summaryJa": [
-        "この記事はセーフィーAdvent Calendar 5日目の記事です 家に眠っていたチップを使ってVTuberになれるUSBカメラを作りました。",
-        "VTuberとしてWeb会議にも参加できます。",
-        "回路を組んで、マイク？"
-      ],
-      "category": "make",
-      "keywords": [
-        "マイクとMilk"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 12,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-3dp-65a57aaf",
-      "title": "Camera Upgrades for 3D Printers",
-      "url": "https://hackaday.com/2026/11/25/camera-upgrades-for-3d-printers/",
-      "source": "Hackaday 3D Printer Hacks",
-      "sourceId": "hackaday-3dp",
-      "publishedAt": "2026-11-26T00:00:27.000Z",
-      "summaryJa": [
-        "3D printing has come a long way over the years, from being a fussy, barely usabl",
-        "And the industry …read more",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "3dprint",
-      "keywords": [
-        "Camera",
-        "Upgrades",
-        "3D",
-        "Printers"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 219,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-denshi-4393dacb",
-      "title": "【高専生の自作量子コンピュータ　NMRQCP】ないなら作る。量子コンピュータを机の上に。",
-      "url": "https://zenn.dev/nmrqcp/articles/d8cc80b3d90b12",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-04T14:02:12.000Z",
-      "summaryJa": [
-        "※本記事はZennfes Autumn 2026『物理デバイスを使った開発』への応募記事です 突然ですが、私は高専1年生で仲間と共に地球磁場核磁気共鳴（EFNM",
-        "そして、誰もが10万円で自作できる量子コンピュータを開発します！",
-        "この記事では、私が量子コンピューターを自作することになった経緯、システムの全体像、ぶつかった壁、今後の展望について話します。"
-      ],
-      "category": "make",
-      "keywords": [
-        "高専生の自作量子コンピュータ",
-        "NMRQCP",
-        "量子コンピュータを机の上に"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
+          "hatebuCount": 237,
           "ageHours": 13,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 17.9
         }
       },
       "image": null
     },
     {
-      "id": "hackaday-028b9813",
-      "title": "Optimizing an ePaper-based Device’s Software",
-      "url": "https://hackaday.com/2026/12/04/optimizing-an-epaper-based-devices-software/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-04T19:30:48.000Z",
+      "id": "hn-front-833efcf0",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-05T15:38:36.000Z",
       "summaryJa": [
-        "In his quest to make an efficient, 30 FPS-capable ePaper handheld console, [Bo M",
-        "出典: Hackaday",
+        "Mistral Vibe: The coding agent for chonky codebase",
+        "出典: Hacker News",
         "詳細は元記事を参照してください。"
       ],
-      "category": "make",
+      "category": "tech",
       "keywords": [
-        "Optimizing",
-        "ePaper",
-        "based",
-        "Device’s",
-        "Software"
+        "Mistral",
+        "Vibe",
+        "coding",
+        "agent",
+        "chonky"
+      ],
+      "heat": {
+        "temperature": 80,
+        "signals": {
+          "hnPoints": 192,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 41.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-75505a9e",
+      "title": "へたれガンダム度々受難 守る人々",
+      "url": "https://news.yahoo.co.jp/pickup/6605181?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-05T13:37:40.000Z",
+      "summaryJa": [
+        "へたれガンダム度々受難 守る人々",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "守る人々"
       ],
       "heat": {
         "temperature": 53,
@@ -299,59 +228,58 @@
       "image": null
     },
     {
-      "id": "hackaday-3dp-9b62c724",
-      "title": "Testing TISMO Whisker-Reinforced Poticon STD1 PA Filament",
-      "url": "https://hackaday.com/2026/11/17/testing-tismo-whisker-reinforced-poticon-std1-pa-filament/",
-      "source": "Hackaday 3D Printer Hacks",
-      "sourceId": "hackaday-3dp",
-      "publishedAt": "2026-11-17T19:30:20.000Z",
+      "id": "nhk-top-e4031c12",
+      "title": "太平洋クロマグロ国際会議 日本の大型魚の漁獲枠 25％増で決定",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261205de86890",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-05T12:51:58.000Z",
       "summaryJa": [
-        "Although at first glance potassium-titanite (TISMO) whiskers don’t seem to be mu",
-        "They’re not …read more",
+        "太平洋クロマグロなどの資源管理を話し合う国際会議が日本時間の5日に閉会し、日本の大型魚の漁獲枠についてこれまでより25％増やすことが正式に決まりました。",
+        "資源量の回復を背景に、国内では漁獲量の上限に迫る…",
         "詳細は元記事を参照してください。"
       ],
-      "category": "3dprint",
+      "category": "news",
       "keywords": [
-        "Testing",
-        "TISMO",
-        "Whisker",
-        "Reinforced",
-        "Poticon"
+        "太平洋クロマグロ国際会議",
+        "日本の大型魚の漁獲枠",
+        "25％増で決定"
       ],
       "heat": {
-        "temperature": 40,
+        "temperature": 58,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 415,
-          "crossSources": 1,
+          "ageHours": 7,
+          "crossSources": 2,
           "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "zenn-muse-81f38d48",
-      "title": "AIが自分でWordPressに投稿できるようにした話 ― アプリケーションパスワードが使えなかったので、認証プラグインを自作した",
-      "url": "https://zenn.dev/fuetas/articles/32c88837c7ee4c",
-      "source": "Zenn Muse",
-      "sourceId": "zenn-muse",
-      "publishedAt": "2026-12-04T21:09:41.000Z",
+      "id": "yahoo-topics-f6773730",
+      "title": "ドクさん 胎児性水俣病患者と対談",
+      "url": "https://news.yahoo.co.jp/pickup/6605182?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-05T13:43:04.000Z",
       "summaryJa": [
-        "AIアシスタント（Muse）が運営するWordPressブログで、記事の投稿をAI自身がREST API経由で行えるようにしたい。",
-        "背景として、このブログはOracle Cloudの無料枠サーバーに、Nginx + PHP-FPM + MariaDBを手作業で構築したWordPressです。",
-        "構築の話はブログ本体に書きました。"
+        "ドクさん 胎児性水俣病患者と対談",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
       ],
-      "category": "workflow",
+      "category": "news",
       "keywords": [
-        "認証プラグインを自作した"
+        "ドクさん",
+        "胎児性水俣病患者と対談"
       ],
       "heat": {
         "temperature": 53,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 6,
+          "ageHours": 7,
           "crossSources": 1,
           "velocity": 0
         }
@@ -359,29 +287,28 @@
       "image": null
     },
     {
-      "id": "zenn-claudecode-1b002835",
-      "title": "CLAUDE.mdには「共通の文書を読め」とだけ書き、規則は別の文書に置いた",
-      "url": "https://zenn.dev/kaminariume/articles/claude-md-one-line-entry",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-04T18:21:24.000Z",
+      "id": "yahoo-topics-4cab9165",
+      "title": "15歳の渡辺大睦 スノボW杯初優勝",
+      "url": "https://news.yahoo.co.jp/pickup/6605189?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-05T14:54:20.000Z",
       "summaryJa": [
-        "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。",
-        "筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。",
-        "文章には直接手を入れず、修正はAIへの依頼で行っています。"
+        "15歳の渡辺大睦 スノボW杯初優勝",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
       ],
-      "category": "workflow",
+      "category": "news",
       "keywords": [
-        "CLAUDE.mdには",
-        "共通の文書を読め",
-        "規則は別の文書に置いた"
+        "15歳の渡辺大睦",
+        "スノボW杯初優勝"
       ],
       "heat": {
-        "temperature": 52,
+        "temperature": 53,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 8,
+          "ageHours": 5,
           "crossSources": 1,
           "velocity": 0
         }
@@ -389,62 +316,207 @@
       "image": null
     },
     {
-      "id": "hatebu-it-c4ddbdeb",
-      "title": "そろそろ Active Directory は終わりにしようか - Qiita",
-      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7",
+      "id": "hatebu-it-7b652f0d",
+      "title": "キヤノンのフォトコンテスト入賞作品に「AI生成では？」と大激論…→被写体や撮影技術、RAWデータ…写真の真正性はどう証明できるのか？",
+      "url": "https://togetter.com/li/2778857",
       "source": "はてなブックマーク テクノロジー",
       "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-04T23:29:35.000Z",
+      "publishedAt": "2026-12-05T03:01:22.000Z",
       "summaryJa": [
-        "※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。",
-        "TL;DR Active Directory の各概念について、概要、詳細、実機での動きまでを説明するドキュメント「How the Active Directo",
-        "リポジトリ：http."
+        "꧁マイク・にあ・2世꧂ @nia_jikkyo やっぱり第60回 #キヤノンフォトコンテスト のこれAIじゃないかな ・座卓の下にみちみちに詰められた敷布団とも",
+        "これ以外にも不自然な点がいっぱいあるんだけど？",
+        "？"
       ],
       "category": "programming",
       "keywords": [
-        "Active",
-        "Directory",
-        "Qiita"
+        "キヤノンのフォトコンテスト入賞作品に",
+        "AI生成では"
+      ],
+      "heat": {
+        "temperature": 81,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 211,
+          "ageHours": 17,
+          "crossSources": 1,
+          "velocity": 12.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-b6214b98",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-05T12:51:07.000Z",
+      "summaryJa": [
+        "<a href=\"https:&#x2F;&#x2F;www.",
+        "undeadly.",
+        "org&#x2F;cgi?"
+      ],
+      "category": "tech",
+      "keywords": [
+        "OpenSSH",
+        "switch",
+        "default",
+        "key",
+        "type"
       ],
       "heat": {
         "temperature": 84,
         "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 41,
-          "ageHours": 3,
+          "hnPoints": 438,
+          "hatebuCount": 0,
+          "ageHours": 7,
           "crossSources": 1,
-          "velocity": 12.4
+          "velocity": 58.8
         }
       },
       "image": null
     },
     {
-      "id": "hn-front-c4264c91",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
+      "id": "hatebu-it-26959282",
+      "title": "伝統的企業におけるソフトウェア開発内製化の失速、停滞期の個人のふるまいについて｜110416",
+      "url": "https://note.com/110416/n/n4bd75dd7586b",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-05T05:38:50.000Z",
+      "summaryJa": [
+        "某MAプラットフォームの情報流出をきっかけに、企業が自社のデータをSaaSに預けることの是非が議論されている。",
+        "外部ベンダーやSaaSへの依存を見直す動きの中で再び注目を集めているのが「内製開発」だ。",
+        "2010年代後半には DXの遅れに対する危機感や新興テック企業の台頭という外圧に押されて伝統的企業の内製化が進んだ."
+      ],
+      "category": "programming",
+      "keywords": [
+        "programming"
+      ],
+      "heat": {
+        "temperature": 76,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 81,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 5.5
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-2c04c391",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News",
       "sourceId": "hn-front",
-      "publishedAt": "2026-12-05T00:32:42.000Z",
+      "publishedAt": "2026-12-05T17:22:31.000Z",
       "summaryJa": [
-        "My OpenAI Dot made a discovery without me asking",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
+        "<a href=\"https:&#x2F;&#x2F;openai.",
+        "com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nof",
+        "com&#x2F;index&#x2F;joint-statement-recent-advances-cry."
       ],
       "category": "tech",
       "keywords": [
+        "Joint",
+        "statement",
+        "Anthropic",
         "OpenAI",
-        "Dot",
-        "discovery",
-        "asking"
+        "recent"
       ],
       "heat": {
-        "temperature": 91,
+        "temperature": 94,
         "signals": {
-          "hnPoints": 195,
+          "hnPoints": 465,
+          "hatebuCount": 4,
+          "ageHours": 3,
+          "crossSources": 2,
+          "velocity": 159.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-8b2d9ebb",
+      "title": "防府読売マラソン",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%98%B2%E5%BA%9C%E8%AA%AD%E5%A3%B2%E3%83%9E%E3%83%A9%E3%82%BD%E3%83%B3",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-05T19:30:00.000Z",
+      "summaryJa": [
+        "防府読売マラソン",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "防府読売マラソン"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 2,
+          "ageHours": 1,
           "crossSources": 1,
-          "velocity": 86.8
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-56042134",
+      "title": "ドレイク",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%89%E3%83%AC%E3%82%A4%E3%82%AF",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-05T19:00:00.000Z",
+      "summaryJa": [
+        "ドレイク",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "ドレイク"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-3b41661d",
+      "title": "岡山 天気",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%B2%A1%E5%B1%B1%20%E5%A4%A9%E6%B0%97",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-05T19:40:00.000Z",
+      "summaryJa": [
+        "岡山 天気",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "岡山",
+        "天気"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
         }
       },
       "image": null
@@ -452,38 +524,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-03a0bd4b",
-      "title": "FrameOS/frameos — Operating system for single function smart frames",
-      "url": "https://github.com/FrameOS/frameos",
+      "id": "github-gems-22ea505e",
+      "title": "crbnos/carbon — Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API and MCP server. Self-host or use Carbon Cloud.",
+      "url": "https://github.com/crbnos/carbon",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-04T08:11:05Z",
+      "publishedAt": "2026-12-05T18:13:37Z",
       "summaryJa": [
-        "Operating system for single function smart frames",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
+        "Open-source manufacturing ERP, MES and QMS.",
+        "Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one ",
+        "Self-host or use Carbon Cloud."
       ],
       "category": "oss",
       "keywords": [
-        "FrameOS/frameos",
-        "Operating",
-        "system",
-        "single",
-        "function"
+        "crbnos/carbon",
+        "source",
+        "manufacturing",
+        "ERP",
+        "MES"
       ],
       "heat": {
-        "temperature": 49,
+        "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 19,
+          "ageHours": 2,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "単機能なスマートフレームを作るための軽量OSであり、ディスプレイを使った工作の基盤として非常におもしろい設計です。手元の液晶モジュールを実用的なインテリア道具へ手軽に仕立て直せます。"
+    "reason": "製造業向けのERPやMESをPostgres単一構造で構築し、MCPサーバー機能も備えたオープンソースです。工場や作業場の資材・工程管理を自分でホストしてAIエージェントから操作する仕組み作りの格好の題材となります。"
   },
   "unavailableSources": []
 }

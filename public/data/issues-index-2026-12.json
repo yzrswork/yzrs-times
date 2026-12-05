@@ -71,6 +71,13 @@
       "edition": "midday",
       "theme": "制約の記述と、基板の応用",
       "path": "issues/2026-12-05-midday.json"
+    },
+    {
+      "issueNo": 297,
+      "date": "2026-12-06",
+      "edition": "morning",
+      "theme": "即時試作の現実と、手作りの維持",
+      "path": "issues/2026-12-06-morning.json"
     }
   ]
 }
