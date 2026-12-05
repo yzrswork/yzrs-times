@@ -64,6 +64,13 @@
       "edition": "morning",
       "theme": "指示のスケールと、結果の検証",
       "path": "issues/2026-12-05-morning.json"
+    },
+    {
+      "issueNo": 296,
+      "date": "2026-12-05",
+      "edition": "midday",
+      "theme": "制約の記述と、基板の応用",
+      "path": "issues/2026-12-05-midday.json"
     }
   ]
 }
