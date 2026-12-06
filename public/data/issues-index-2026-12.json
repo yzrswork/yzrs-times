@@ -78,6 +78,13 @@
       "edition": "morning",
       "theme": "即時試作の現実と、手作りの維持",
       "path": "issues/2026-12-06-morning.json"
+    },
+    {
+      "issueNo": 298,
+      "date": "2026-12-06",
+      "edition": "midday",
+      "theme": "文脈の目録と、手元の試作",
+      "path": "issues/2026-12-06-midday.json"
     }
   ]
 }

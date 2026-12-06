@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-51d2e4d8",
-      "url": "https://github.com/kube-vip/kube-vip",
-      "date": "2026-11-06"
-    },
-    {
-      "id": "github-gems-c56cc1a2",
-      "url": "https://github.com/evancohen/smart-mirror",
-      "date": "2026-11-06"
-    },
-    {
       "id": "github-gems-f9f3b3d1",
       "url": "https://github.com/raphaelameaume/fragment",
       "date": "2026-11-07"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-22ea505e",
       "url": "https://github.com/crbnos/carbon",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "indieblog-9eb29586",
+      "url": "http://giovanni.curlybrackets.it/sdl-adventure-game/2026/07/17/one-manifest-per-adventure.html?utm_source=indieblog.page&utm_medium=random&utm_campaign=indieblog.page",
       "date": "2026-12-06"
     }
   ]

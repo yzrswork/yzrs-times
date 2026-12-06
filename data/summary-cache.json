@@ -1,69 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "d3be7802bd74b908": {
-      "url": "https://github.com/zedeus/nitter",
-      "summaryJa": [
-        "Following legal advice, the Nitter project will co",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-06T20:19:14.896Z"
-    },
-    "2915d05f0f93e6ac": {
-      "url": "https://github.com/microsoft/tgrep",
-      "summaryJa": [
-        "You signed in with another tab or window.",
-        "Reload to refresh your session.",
-        "You signed out in another tab or window."
-      ],
-      "cachedAt": "2026-09-06T20:19:14.896Z"
-    },
-    "8bd7d162ebe7d6a0": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260907de48631",
-      "summaryJa": [
-        "秋雨前線が北上している影響で、伊豆諸島や関東南部では大雨となり、気象庁は午前4時15分、東京・伊豆諸島の新島村に「レベル5土砂災害特別警報」を発表しました。",
-        "重大な土砂災害がすでに発生している可能性が…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-06T20:19:14.896Z"
-    },
-    "19fb4c885c50519a": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260904de48248",
-      "summaryJa": [
-        "ヒトの細胞の中では、DNAの情報をもとに体に必要なさまざまな物質が作り出されていますが、こうした物質を安定して作るカギとなるたんぱく質を特定したと、東京大学など",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-06T20:19:14.896Z"
-    },
-    "3dd0c51cdc5a8856": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260906de48458",
-      "summaryJa": [
-        "ネパールと中国の国境付近で起きた大規模な土石流で、ネパール側では6日も、水力発電所のトンネルに取り残されている人たちの捜索が続いています。",
-        "土石流で道路や橋が寸断されるなか、軍の部隊が川に仮設の橋を設…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-06T20:19:14.896Z"
-    },
-    "65e8057c918af653": {
-      "url": "https://www.phoronix.com/news/Asahi-Linux-Official-M3",
-      "summaryJa": [
-        "Asahi Linux Now Officially Supports Apple M3 Macs ",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-06T20:19:14.896Z"
-    },
-    "3205952eee96593b": {
-      "url": "https://ktrmnm.jp/blog/2026-09-05-madoc-intro/",
-      "summaryJa": [
-        "Markdownを入力してPDFやHTMLを出力するmadoc というツールを作った。",
-        "このツールはほぼ完全にAIで作られている。",
-        "MarkdownをHTMLに変換し、画面共有している様子 使い方 madoc html input."
-      ],
-      "cachedAt": "2026-09-06T20:19:14.896Z"
-    },
     "2cfe7e0a9cc6d3f8": {
       "url": "https://austinhenley.com/blog/python1024.html",
       "summaryJa": [
@@ -15534,6 +15471,114 @@
         "Self-host or use Carbon Cloud."
       ],
       "cachedAt": "2026-12-05T20:18:08.491Z"
+    },
+    "a2f58dfbc7e68202": {
+      "url": "https://zenn.dev/rimulab9/articles/876a5d769beba6",
+      "summaryJa": [
+        "僕の生活の記録（予定・日記・食事・体重・お金）は、今は Muse にすべて丸投げしています！",
+        "僕がやることはなく、普段通りの生活を送るだけです。",
+        "この記事では、次の3つを順番に書きます。"
+      ],
+      "cachedAt": "2026-12-06T02:48:00.509Z"
+    },
+    "4e5750373474dfea": {
+      "url": "https://zenn.dev/satokokit/books/ai-denshi-kousaku",
+      "summaryJa": [
+        "Claude Code と一緒に FM 音源ボードの回路図・基板・ファームウェア・書き込みページを作り、手はんだで組んで検品し、販売するまでの記録。",
+        "AI がどこでまちがえたか、人が何を確かめたかを、失敗も含めて書きます。",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-06T02:48:00.509Z"
+    },
+    "72311d04e32f92ec": {
+      "url": "https://zenn.dev/genda_jp/articles/8b0774f25f12a6",
+      "summaryJa": [
+        "CLAUDE.",
+        "mdやAGENTS.",
+        "mdのような指示ファイルは、使っているうちにどんどん長くなります。"
+      ],
+      "cachedAt": "2026-12-06T02:48:00.509Z"
+    },
+    "eb7900094ed3cb0a": {
+      "url": "https://zenn.dev/piroft28/articles/39441c5a81bccc",
+      "summaryJa": [
+        "Raspberry Piにタッチパネル付きのHDMI液晶を接続したところ、映像は正常に表示されるものの、タッチパネルが動作しないという問題が発生しました。",
+        "また、タッチパネルを認識させた後も、座標の反転や画面端でのタッチ検出不良といった問題が発生しました。",
+        "本記事では、以下の3つの問題について、調査方法および対処方法を紹介します。"
+      ],
+      "cachedAt": "2026-12-06T02:48:00.509Z"
+    },
+    "bfcc7e986aa2b0db": {
+      "url": "https://zenn.dev/nyoronyoro1123/articles/5d628d0f674fe3",
+      "summaryJa": [
+        "最近、BLEやWi-Fiを使った電子工作をする機会が増えてきました。",
+        "自分で基板を設計するとなると、電源回路をどう組むか、起動時にどのピンの状態に気をつけるか、プログラムを書き込むためにどのピンを確保するかなど、配線を決める前に押",
+        "今回は、ESP32-C3-WROOM-02（以下、「モジュール」とします）を題材に、データシートに記載された仕様や推奨条件が実際の回路にどう反映されているのか、"
+      ],
+      "cachedAt": "2026-12-06T02:48:00.510Z"
+    },
+    "fdc3f6125250f52c": {
+      "url": "https://zenn.dev/usagi1975/articles/2026-11-14-008_verification_report",
+      "summaryJa": [
+        "マニュアルのINDEXへ 対象文書（2026-11-14 取得，日本語ページ．本文は大半が英語のまま「進行中の翻訳」） 成果物: README（日本語の統合マニ",
+        ".",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-06T02:48:00.510Z"
+    },
+    "aa5ae2a59a347ad8": {
+      "url": "https://hackaday.com/2026/11/17/a-pen-plotter-to-draw-you-up-on-the-wall/",
+      "summaryJa": [
+        "Back in our day you were told not to draw on the walls; nowadays we have robots ",
+        "0 by [Nik Ivanov].",
+        "If the name doesn’t give …read more"
+      ],
+      "cachedAt": "2026-12-06T02:48:00.510Z"
+    },
+    "cdb7e5972989706a": {
+      "url": "https://hackaday.com/2026/12/05/dont-forget-the-test-points/",
+      "summaryJa": [
+        "I just spent an hour awkwardly debugging a project before I gave in and hooked u",
+        "And of course, once I did so, all of …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-06T02:48:00.510Z"
+    },
+    "7c083ec5a8041c0d": {
+      "url": "https://zenn.dev/kaz_hira/articles/local-llm-librarian-24gb-mac",
+      "summaryJa": [
+        "M4 / 24GB の MacBook で、Obsidian の Vault(ノート約1,200本)の整理をローカルLLMに任せています。",
+        "考える仕事は Claude Code、実装は Codex、長文の読み比べは Gemini とクラウドに回していて、ローカルに残しているのは、ノートの中身を外に出",
+        "半年ほど回してみて、ローカルLLMは司書さんのような使い方なら 24GB でもかなり使える、というのが今の感触です。"
+      ],
+      "cachedAt": "2026-12-06T02:48:00.510Z"
+    },
+    "f07c4e118e878cb9": {
+      "url": "https://speakerdeck.com/clockmaker/261205-ai-slop",
+      "summaryJa": [
+        "AIが生成したHTMLコードを読むと、不要な属性や回りくどい処理が目につきます。",
+        "とっくにサポートの切れた古いブラウザ向けのフィールバックのコード。",
+        "アクセシビリティ対応のコードが逆にスクリーンリーダーに過剰で、かえって操作しにくくなることも。"
+      ],
+      "cachedAt": "2026-12-06T02:48:00.510Z"
+    },
+    "8eddceffee2a1ce5": {
+      "url": "https://toolbox.rss.here.now/",
+      "summaryJa": [
+        "RSS Still Works",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-06T02:48:00.510Z"
+    },
+    "9eb29586b5f0624f": {
+      "url": "http://giovanni.curlybrackets.it/sdl-adventure-game/2026/07/17/one-manifest-per-adventure.html?utm_source=indieblog.page&utm_medium=random&utm_campaign=indieblog.page",
+      "summaryJa": [
+        "SDL Adventure Game - One Manifest per Adventure",
+        "出典: indieblog.page（個人ブログ）",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-06T02:48:00.510Z"
     }
   }
 }
