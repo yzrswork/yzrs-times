@@ -85,6 +85,13 @@
       "edition": "midday",
       "theme": "文脈の目録と、手元の試作",
       "path": "issues/2026-12-06-midday.json"
+    },
+    {
+      "issueNo": 299,
+      "date": "2026-12-07",
+      "edition": "morning",
+      "theme": "機械との共生と基盤の再考",
+      "path": "issues/2026-12-07-morning.json"
     }
   ]
 }
