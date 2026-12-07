@@ -1,78 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "7a9c622c42a299ef": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260908de48908",
-      "summaryJa": [
-        "ロシアの無人機による攻撃が相次ぐウクライナで、使われなくなった漁業用の網を再利用して、被害を防ぐための対策が進められています。",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-07T20:20:16.433Z"
-    },
-    "8493d613fc03cf26": {
-      "url": "https://lax-skyline.parcelscope.net/",
-      "summaryJa": [
-        "Watch Los Angeles get built, one building at a tim",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-07T20:20:16.433Z"
-    },
-    "008bf02f942b1b87": {
-      "url": "https://zenn.dev/yamitake/articles/adr-decision-over-context",
-      "summaryJa": [
-        "はじめに 先に言っておくと、僕はADR（Architecture Decision Record）を全否定するつもりはありません。",
-        "設計の判断を残しておくのは、明らかに価値があります。",
-        "ただ、ADRの話になると必ず「経緯を丁寧に残そう」という方向に進みがちです。"
-      ],
-      "cachedAt": "2026-09-07T20:20:16.433Z"
-    },
-    "e95db0468b6f7860": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260908de48909",
-      "summaryJa": [
-        "気象庁は、午前4時に、東京の伊豆諸島に発表していた「レベル5土砂災害特別警報」を「レベル4土砂災害危険警報」に切り替えました。",
-        "記録的な大雨で土砂災害の危険度は高い状態が続いているため、引き続き安全な場…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-07T20:20:16.433Z"
-    },
-    "730d0aa3a6d166ae": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260908de48905",
-      "summaryJa": [
-        "EU＝ヨーロッパ連合のフォンデアライエン委員長はデンマークの自治領のグリーンランドを訪問し、総額2億ユーロの投資パッケージを発表しました。",
-        "アメリカのトランプ政権がグリーンランドの領有に意欲を示すなか、…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-07T20:20:16.433Z"
-    },
-    "896d5ab0a01daf18": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260907de48811",
-      "summaryJa": [
-        "職員に対する重大なパワハラ行為が認められた横浜市の山中市長の辞職が、7日、市議会の本会議で同意されました。",
-        "議会後、山中市長は任期途中での辞職を謝罪した一方、辞職に伴う選挙への対応については態度を明らか…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-07T20:20:16.433Z"
-    },
-    "f65bd5f6dff1b208": {
-      "url": "https://github.com/iczelia/bzip3",
-      "summaryJa": [
-        "bzip3",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-07T20:20:16.433Z"
-    },
-    "4eff56a3d31741a6": {
-      "url": "https://www.techno-edge.net/article/2026/09/07/5471.html",
-      "summaryJa": [
-        "1週間の気になる生成AI技術・研究をいくつかピックアップして解説する連載「生成AIウィークリー」から、特に興味深いAI技術や研究にスポットライトを当てる生成AI",
-        "今回は、AIエージェントを社内で一番怠惰だけど優秀なベテランエンジニアのように変身させる拡張ツール「ponytail」（ポニーテール）を取.",
-        "."
-      ],
-      "cachedAt": "2026-09-07T20:20:16.433Z"
-    },
     "09b311ac21ec4c03": {
       "url": "https://levtech.jp/media/detail_923/",
       "summaryJa": [
@@ -15579,6 +15507,87 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-06T20:21:09.887Z"
+    },
+    "c82bdb1fe58d8310": {
+      "url": "https://zenn.dev/wakimichidev/articles/um7700-phonebook-3-protocol",
+      "summaryJa": [
+        "この回は、Zenn の 24 時間あたりの投稿数の上限に当たったため、第 1 回・第 2 回より 1 日遅れての公開になりました。",
+        "OKI の構内 PHS 子機 UM7700 の電話帳を、Mac から読み書きできるようにした記録の最終回です。",
+        "前回までで、電話機と Mac のあいだに送る線と受ける線がそろい、電話機が 122500 baud で、行の末尾にバイトの和を付けて話すことが分かりました。"
+      ],
+      "cachedAt": "2026-12-07T02:47:55.847Z"
+    },
+    "bbb4cd31b513d37e": {
+      "url": "https://zenn.dev/genda_jp/articles/c216b2e632f38d",
+      "summaryJa": [
+        "AIと長い作業をしていると、前の会話で決めたことをAIが覚えていない場面に出会います。",
+        "AIツールのメモリー機能や過去の会話の検索を使えば、前の会話の内容をある程度は引き継げます。",
+        "ただ、何を覚えておくかはAIが決めるので、あとで必要になった細部が残っているとは限りません。"
+      ],
+      "cachedAt": "2026-12-07T02:47:55.847Z"
+    },
+    "0199aca1b3186b11": {
+      "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
+      "summaryJa": [
+        "Modern CGI and green screens have led most movie studios to abandon traditional ",
+        "However, certain mediums persist during the takeover of 3D animation, with some ",
+        "Stop …read more"
+      ],
+      "cachedAt": "2026-12-07T02:47:55.848Z"
+    },
+    "16ac1b39d35c2f9b": {
+      "url": "https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/",
+      "summaryJa": [
+        "For the price, Miniware’s range of soldering irons and hot plates are solid enou",
+        "But like so many gadgets today, their capabilities are arbitrarily limited by th",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-07T02:47:55.848Z"
+    },
+    "698bbba9f9906523": {
+      "url": "https://zenn.dev/piroft28/articles/407af8d0687b7a",
+      "summaryJa": [
+        "組み込み機器や電子工作において、ボタン（スイッチ）による入力は最も基本的なユーザーインターフェースの一つです。",
+        "ボタン入力と聞くと、マイコンのGPIOにスイッチを接続し、High/Lowを読み取る方法を思い浮かべる方が多いと思います。",
+        "しかし、ボタンの数が増えたり、マイコンのGPIO数に制約があったりする場合には、別の入力方式を採用することで、使用するGPIO数や部品コストを削減できる場合があ"
+      ],
+      "cachedAt": "2026-12-07T02:47:55.848Z"
+    },
+    "76bb29d98d370b73": {
+      "url": "https://zenn.dev/biscuit/articles/llm-wiki-muse-grokbot-trial",
+      "summaryJa": [
+        "これまで私は、AI・テクノロジー系のニュース収集と知識蓄積の仕組み「LLM Wiki」を、Claude Code の Routines + Obsidian +",
+        "GitHubリポジトリにMarkdownファイルを置いてGitで管理し、定期実行の Claude Code の Routines で収集・蓄積して、読むときは ",
+        "LLM Wiki 自体は Andrej Karpathy が公開した gist を原典とするパターンで、raw（素材）・wiki（統合された知識）・schema"
+      ],
+      "cachedAt": "2026-12-07T02:47:55.848Z"
+    },
+    "c2879900fc05eb6c": {
+      "url": "https://zenn.dev/aoken/articles/618c6be10941ea",
+      "summaryJa": [
+        "前回の記事で、Claude Code の Auto Memory について整理しました。",
+        "前回は「コードに答えがあることは記憶させず、守らせたいルールはハーネス（フックや権限設定）に寄せ、永続的な前提は Git 管理された CLAUDE.",
+        "md などに置く」という考え方を軸に、Auto Memory は主にハーネスへ昇格させる前の材料置き場くらいになりそう、という所感をまとめました。"
+      ],
+      "cachedAt": "2026-12-07T02:47:55.848Z"
+    },
+    "a009dcb5e160e208": {
+      "url": "https://tech.findy.co.jp/entry/2026/12/07/070000",
+      "summaryJa": [
+        "こんにちは。",
+        "ファインディ株式会社でアプリケーションエンジニアをしている西村です。",
+        "ファインディのエンジニアはClaude CodeのUltraまたはMaxプランを利用しています。"
+      ],
+      "cachedAt": "2026-12-07T02:47:55.848Z"
+    },
+    "f8be83219af83378": {
+      "url": "https://levtech.jp/media/detail_976/",
+      "summaryJa": [
+        "西澤誠也 理化学研究所 計算科学研究センター 複合系気候科学研究チーム／次世代計算基盤アプリケーション開発ユニット 上級研究員。",
+        "京都大学大学院理学研究科博士課程修了。",
+        "大気物理・気象シミュレーションを専門とし、気象・気候モデリング基盤「SCALE」の開発やGPU対応に携わる。"
+      ],
+      "cachedAt": "2026-12-07T02:47:55.848Z"
     }
   }
 }

@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 300,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-07",
+  "dateDisplay": "Monday, December 7, 2026",
+  "pressTimeJst": "2026-12-07 12:00",
+  "generatedAt": "2026-12-07T02:47:32.717Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "de8431bb"
+  },
+  "theme": {
+    "title": "規格の解析と記録の定着",
+    "note": "旧型機器の独自通信を自力で紐解く工作から、AIエージェントの文脈をリポジトリで管理する工夫まで、手元の検証で構造を整える記事を集めました。"
+  },
+  "editorial": {
+    "comment": "今週は構内PHSの通信プロトコル解析の記事を参考に、手元にある古い電子機器やレトロガジェットのシリアル通信をキャプチャして独自フォーマットの解読に挑戦してみてください。動かなくなった道具を現代のPCから操作できた瞬間の達成感は格別です。",
+    "passedOver": "ジョーシスの不正アクセスに関するニュースをはじめ、他社の被害速報や続報は作り手の手元での試行に直接つながらないため今回は見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "弱い雨",
+    "icon": "rain",
+    "tempMax": 13,
+    "tempMin": 11,
+    "precipChancePct": 100
+  },
+  "market": {
+    "fearGreed": {
+      "value": 6,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 46932,
+        "priceJpy": 7552497,
+        "change24hPct": 7.29,
+        "sparkline7d": [
+          59889.34,
+          60391.01,
+          59645.55,
+          52451.14,
+          50687.32,
+          43168.98,
+          46153.76
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1456.71,
+        "priceJpy": 234418,
+        "change24hPct": 6.6,
+        "sparkline7d": [
+          1653.15,
+          1696.5,
+          1666.54,
+          1546.8,
+          1555.49,
+          1318.29,
+          1430.16
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.120065,
+        "priceJpy": 19.32,
+        "change24hPct": 5.23,
+        "sparkline7d": [
+          0.12166,
+          0.125191,
+          0.122963,
+          0.114713,
+          0.111596,
+          0.109804,
+          0.118465
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 182.24,
+        "priceJpy": 29326,
+        "change24hPct": 13.23,
+        "sparkline7d": [
+          210.37,
+          215.93,
+          212.12,
+          199.37,
+          196.62,
+          154.81,
+          179.76
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-denshi-c82bdb1f",
+    "zenn-claudecode-bbb4cd31",
+    "hackaday-3dp-0199aca1"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "hackaday-16ac1b39",
+        "zenn-denshi-698bbba9"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": []
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": []
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-muse-76bb29d9",
+        "zenn-claudecode-c2879900"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-a009dcb5",
+        "hatebu-it-f8be8321"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-denshi-c82bdb1f",
+      "title": "構内 PHS の電話帳を Mac で読み書きしたい（3）電話帳転送の会話を解読する",
+      "url": "https://zenn.dev/wakimichidev/articles/um7700-phonebook-3-protocol",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-04T07:16:14.000Z",
+      "summaryJa": [
+        "この回は、Zenn の 24 時間あたりの投稿数の上限に当たったため、第 1 回・第 2 回より 1 日遅れての公開になりました。",
+        "OKI の構内 PHS 子機 UM7700 の電話帳を、Mac から読み書きできるようにした記録の最終回です。",
+        "前回までで、電話機と Mac のあいだに送る線と受ける線がそろい、電話機が 122500 baud で、行の末尾にバイトの和を付けて話すことが分かりました。"
+      ],
+      "category": "make",
+      "keywords": [
+        "構内",
+        "PHS",
+        "Mac",
+        "電話帳転送の会話を解読する"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 68,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-bbb4cd31",
+      "title": "AIの記憶をリポジトリに残す仕組み：会話が途切れても作業を続けるための記録とコミット",
+      "url": "https://zenn.dev/genda_jp/articles/c216b2e632f38d",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-06T15:01:05.000Z",
+      "summaryJa": [
+        "AIと長い作業をしていると、前の会話で決めたことをAIが覚えていない場面に出会います。",
+        "AIツールのメモリー機能や過去の会話の検索を使えば、前の会話の内容をある程度は引き継げます。",
+        "ただ、何を覚えておくかはAIが決めるので、あとで必要になった細部が残っているとは限りません。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "workflow"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3dp-0199aca1",
+      "title": "Stop Motion and Modern 3D Printing",
+      "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
+      "source": "Hackaday 3D Printer Hacks",
+      "sourceId": "hackaday-3dp",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
+      "summaryJa": [
+        "Modern CGI and green screens have led most movie studios to abandon traditional ",
+        "However, certain mediums persist during the takeover of 3D animation, with some ",
+        "Stop …read more"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Stop",
+        "Motion",
+        "Modern",
+        "3D",
+        "Printing"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 15,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-16ac1b39",
+      "title": "Open Firmware for Miniware Soldering Gear",
+      "url": "https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-06T18:00:00.000Z",
+      "summaryJa": [
+        "For the price, Miniware’s range of soldering irons and hot plates are solid enou",
+        "But like so many gadgets today, their capabilities are arbitrarily limited by th",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Firmware",
+        "Miniware",
+        "Soldering",
+        "Gear"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-698bbba9",
+      "title": "【組み込み・電子工作】ボタン入力方式の種類・仕組み・特徴まとめ",
+      "url": "https://zenn.dev/piroft28/articles/407af8d0687b7a",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-06T13:28:55.000Z",
+      "summaryJa": [
+        "組み込み機器や電子工作において、ボタン（スイッチ）による入力は最も基本的なユーザーインターフェースの一つです。",
+        "ボタン入力と聞くと、マイコンのGPIOにスイッチを接続し、High/Lowを読み取る方法を思い浮かべる方が多いと思います。",
+        "しかし、ボタンの数が増えたり、マイコンのGPIO数に制約があったりする場合には、別の入力方式を採用することで、使用するGPIO数や部品コストを削減できる場合があ"
+      ],
+      "category": "make",
+      "keywords": [
+        "組み込み",
+        "電子工作",
+        "ボタン入力方式の種類",
+        "仕組み",
+        "特徴まとめ"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-muse-76bb29d9",
+      "title": "LLM Wiki のニュース収集からスマホ閲覧まで、Grok Bot と Muse の Space 機能で試してみた",
+      "url": "https://zenn.dev/biscuit/articles/llm-wiki-muse-grokbot-trial",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-06T05:32:50.000Z",
+      "summaryJa": [
+        "これまで私は、AI・テクノロジー系のニュース収集と知識蓄積の仕組み「LLM Wiki」を、Claude Code の Routines + Obsidian +",
+        "GitHubリポジトリにMarkdownファイルを置いてGitで管理し、定期実行の Claude Code の Routines で収集・蓄積して、読むときは ",
+        "LLM Wiki 自体は Andrej Karpathy が公開した gist を原典とするパターンで、raw（素材）・wiki（統合された知識）・schema"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "LLM",
+        "Wiki",
+        "Grok",
+        "Bot",
+        "Muse"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 21,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-c2879900",
+      "title": "Claude Code サブエージェントのメモリ機能を調べてみた──仕様の注意点と「自分は使わないかも」と思った理由",
+      "url": "https://zenn.dev/aoken/articles/618c6be10941ea",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-06T15:00:05.000Z",
+      "summaryJa": [
+        "前回の記事で、Claude Code の Auto Memory について整理しました。",
+        "前回は「コードに答えがあることは記憶させず、守らせたいルールはハーネス（フックや権限設定）に寄せ、永続的な前提は Git 管理された CLAUDE.",
+        "md などに置く」という考え方を軸に、Auto Memory は主にハーネスへ昇格させる前の材料置き場くらいになりそう、という所感をまとめました。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "自分は使わないかも"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-a009dcb5",
+      "title": "480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog",
+      "url": "https://tech.findy.co.jp/entry/2026/12/07/070000",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-07T01:09:48.000Z",
+      "summaryJa": [
+        "こんにちは。",
+        "ファインディ株式会社でアプリケーションエンジニアをしている西村です。",
+        "ファインディのエンジニアはClaude CodeのUltraまたはMaxプランを利用しています。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "480回計測して分かった",
+        "Claude",
+        "Codeのトークン節約",
+        "Findy"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 14,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 8.6
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-f8be8321",
+      "title": "GPU時代の最先端計算に、なぜFortran？開発者が語る20万行のコード資産をAI時代につなぐ挑戦 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_976/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-07T01:35:28.000Z",
+      "summaryJa": [
+        "西澤誠也 理化学研究所 計算科学研究センター 複合系気候科学研究チーム／次世代計算基盤アプリケーション開発ユニット 上級研究員。",
+        "京都大学大学院理学研究科博士課程修了。",
+        "大気物理・気象シミュレーションを専門とし、気象・気候モデリング基盤「SCALE」の開発やGPU対応に携わる。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "GPU時代の最先端計算に",
+        "レバテックLAB"
+      ],
+      "heat": {
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 11,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 9.2
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-0957d799",
+      "title": "moltis-org/moltis — A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on your hardware.",
+      "url": "https://github.com/moltis-org/moltis",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-07T02:46:41Z",
+      "summaryJa": [
+        "A secure persistent personal agent server in Rust.",
+        "One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, W",
+        "Secure by design, runs on your hardware."
+      ],
+      "category": "oss",
+      "keywords": [
+        "moltis",
+        "org/moltis",
+        "secure",
+        "persistent",
+        "personal"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "Rustで構築された1バイナリの個人向けローカルエージェントサーバーであり、自分好みのサンドボックス環境で複数プロバイダのAIを安全に自作運用できます。セルフホストでエージェントを自由に拡張したい作り手に新しい刺激を与えてくれるツールです。"
+  },
+  "unavailableSources": []
+}

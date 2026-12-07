@@ -92,6 +92,13 @@
       "edition": "morning",
       "theme": "機械との共生と基盤の再考",
       "path": "issues/2026-12-07-morning.json"
+    },
+    {
+      "issueNo": 300,
+      "date": "2026-12-07",
+      "edition": "midday",
+      "theme": "規格の解析と記録の定着",
+      "path": "issues/2026-12-07-midday.json"
     }
   ]
 }

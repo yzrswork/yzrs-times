@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "issueNo": 299,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 300,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2026-12-07",
   "dateDisplay": "Monday, December 7, 2026",
-  "pressTimeJst": "2026-12-07 05:00",
-  "generatedAt": "2026-12-06T20:17:43.362Z",
+  "pressTimeJst": "2026-12-07 12:00",
+  "generatedAt": "2026-12-07T02:47:32.717Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3.5-flash",
     "promptHash": "de8431bb"
   },
   "theme": {
-    "title": "機械との共生と基盤の再考",
-    "note": "AIエージェントの運用と暗号インフラの変革期に、手元の技術基盤を見直すための紙面。"
+    "title": "規格の解析と記録の定着",
+    "note": "旧型機器の独自通信を自力で紐解く工作から、AIエージェントの文脈をリポジトリで管理する工夫まで、手元の検証で構造を整える記事を集めました。"
   },
   "editorial": {
-    "comment": "Museの利便性を高める仕組みを週末に組んでみてください。今の運用に新しいエージェントの連鎖を組み込み、定期メンテナンスのフローを整理するだけで、作業の余白が驚くほど生まれます。",
-    "passedOver": "イスラエル連立政権の協議報道など。他地域の政情不安に関する続報のため。",
+    "comment": "今週は構内PHSの通信プロトコル解析の記事を参考に、手元にある古い電子機器やレトロガジェットのシリアル通信をキャプチャして独自フォーマットの解読に挑戦してみてください。動かなくなった道具を現代のPCから操作できた瞬間の達成感は格別です。",
+    "passedOver": "ジョーシスの不正アクセスに関するニュースをはじめ、他社の被害速報や続報は作り手の手元での試行に直接つながらないため今回は見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
@@ -27,313 +27,208 @@
     "summary": "弱い雨",
     "icon": "rain",
     "tempMax": 13,
-    "tempMin": 12,
+    "tempMin": 11,
     "precipChancePct": 100
   },
   "market": {
     "fearGreed": {
-      "value": 8,
+      "value": 6,
       "label": "Extreme Fear"
     },
     "coins": [
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 46682,
-        "priceJpy": 7501563,
-        "change24hPct": 7.86,
+        "priceUsd": 46932,
+        "priceJpy": 7552497,
+        "change24hPct": 7.29,
         "sparkline7d": [
-          60416.44,
-          59551.73,
-          59810.76,
-          56088.33,
-          51187.21,
-          42899.35,
-          46049.99
+          59889.34,
+          60391.01,
+          59645.55,
+          52451.14,
+          50687.32,
+          43168.98,
+          46153.76
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1451.16,
-        "priceJpy": 233196,
-        "change24hPct": 10.32,
+        "priceUsd": 1456.71,
+        "priceJpy": 234418,
+        "change24hPct": 6.6,
         "sparkline7d": [
-          1667.55,
-          1663.67,
-          1663.72,
-          1575.19,
-          1567.2,
-          1309.54,
-          1443.5
+          1653.15,
+          1696.5,
+          1666.54,
+          1546.8,
+          1555.49,
+          1318.29,
+          1430.16
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.119722,
-        "priceJpy": 19.24,
-        "change24hPct": 10.89,
+        "priceUsd": 0.120065,
+        "priceJpy": 19.32,
+        "change24hPct": 5.23,
         "sparkline7d": [
-          0.123684,
-          0.124238,
-          0.12346,
-          0.116258,
-          0.11191,
-          0.105894,
-          0.118357
+          0.12166,
+          0.125191,
+          0.122963,
+          0.114713,
+          0.111596,
+          0.109804,
+          0.118465
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 180.9,
-        "priceJpy": 29069,
-        "change24hPct": 16.39,
+        "priceUsd": 182.24,
+        "priceJpy": 29326,
+        "change24hPct": 13.23,
         "sparkline7d": [
-          215.17,
-          212.75,
-          214.04,
-          201.94,
-          200.06,
-          152.88,
-          176.51
+          210.37,
+          215.93,
+          212.12,
+          199.37,
+          196.62,
+          154.81,
+          179.76
         ]
       }
     ]
   },
   "top": [
-    "hatebu-it-5926235f",
-    "hatebu-it-d9322806",
-    "hatebu-it-70b5be9a"
+    "zenn-denshi-c82bdb1f",
+    "zenn-claudecode-bbb4cd31",
+    "hackaday-3dp-0199aca1"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-top-d41c3cad",
-        "nhk-top-e56f44c0",
-        "nhk-top-a554be7f",
-        "nhk-top-94fe79f9"
+        "hackaday-16ac1b39",
+        "zenn-denshi-698bbba9"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": []
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": []
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
       "articleIds": [
-        "hn-front-68b768e3"
+        "zenn-muse-76bb29d9",
+        "zenn-claudecode-c2879900"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "tech-buzz",
+      "title": "技術の話題",
       "articleIds": [
-        "gtrends-jp-9bdcf00c",
-        "gtrends-jp-ecaeef0a",
-        "gtrends-jp-c8489298"
+        "hatebu-it-a009dcb5",
+        "hatebu-it-f8be8321"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hatebu-it-5926235f",
-      "title": "ただでさえ強いMuseにimozuruを導入して最高にしよう｜煮卵",
-      "url": "https://note.com/seasonedegg/n/n9e159a56c1df",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-06T04:34:05.000Z",
+      "id": "zenn-denshi-c82bdb1f",
+      "title": "構内 PHS の電話帳を Mac で読み書きしたい（3）電話帳転送の会話を解読する",
+      "url": "https://zenn.dev/wakimichidev/articles/um7700-phonebook-3-protocol",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-04T07:16:14.000Z",
       "summaryJa": [
-        "Muse、使ってますか？",
-        "ここ一ヶ月でめちゃくちゃ流行りましたね。",
-        "筆者はもう、生活のほぼ全てをMuseに任せています。"
+        "この回は、Zenn の 24 時間あたりの投稿数の上限に当たったため、第 1 回・第 2 回より 1 日遅れての公開になりました。",
+        "OKI の構内 PHS 子機 UM7700 の電話帳を、Mac から読み書きできるようにした記録の最終回です。",
+        "前回までで、電話機と Mac のあいだに送る線と受ける線がそろい、電話機が 122500 baud で、行の末尾にバイトの和を付けて話すことが分かりました。"
       ],
-      "category": "programming",
+      "category": "make",
       "keywords": [
-        "programming"
+        "構内",
+        "PHS",
+        "Mac",
+        "電話帳転送の会話を解読する"
       ],
       "heat": {
-        "temperature": 80,
+        "temperature": 40,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 136,
-          "ageHours": 16,
+          "hatebuCount": 0,
+          "ageHours": 68,
           "crossSources": 1,
-          "velocity": 8.6
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "hatebu-it-d9322806",
-      "title": "AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた - piyolog",
-      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/06/182337",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-06T10:14:53.000Z",
+      "id": "zenn-claudecode-bbb4cd31",
+      "title": "AIの記憶をリポジトリに残す仕組み：会話が途切れても作業を続けるための記録とコミット",
+      "url": "https://zenn.dev/genda_jp/articles/c216b2e632f38d",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-06T15:01:05.000Z",
       "summaryJa": [
-        "2026年12月5日、OpenAIとAnthropicは両社の研究者がインターネットを守る暗号の一部の弱点をそれぞれ別に見つけたと公表しました。",
-        "これに先立ち米政府は耐量子暗号への移行の加速を求め、ブラウザや認証局も対応を前倒ししています。",
-        "ここでは関連する情報をまとめます。"
+        "AIと長い作業をしていると、前の会話で決めたことをAIが覚えていない場面に出会います。",
+        "AIツールのメモリー機能や過去の会話の検索を使えば、前の会話の内容をある程度は引き継げます。",
+        "ただ、何を覚えておくかはAIが決めるので、あとで必要になった細部が残っているとは限りません。"
       ],
-      "category": "programming",
+      "category": "workflow",
       "keywords": [
-        "piyolog"
+        "workflow"
       ],
       "heat": {
-        "temperature": 84,
+        "temperature": 51,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 114,
-          "ageHours": 10,
+          "hatebuCount": 0,
+          "ageHours": 12,
           "crossSources": 1,
-          "velocity": 11.3
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "hatebu-it-70b5be9a",
-      "title": "業務理解をSkill化し、二度と考えなくてよい状態へ。開発投資に充てる割合を50%増やした話 - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/solve-once-never-again",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-06T02:31:23.000Z",
+      "id": "hackaday-3dp-0199aca1",
+      "title": "Stop Motion and Modern 3D Printing",
+      "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
+      "source": "Hackaday 3D Printer Hacks",
+      "sourceId": "hackaday-3dp",
+      "publishedAt": "2026-12-06T12:00:00.000Z",
       "summaryJa": [
-        "※この記事は、2026 Speee Advent Calendar6日目の記事です。",
-        "昨日の記事はこちら こんにちは。",
-        "DX事業本部、開発基盤グループの川田と申します。"
+        "Modern CGI and green screens have led most movie studios to abandon traditional ",
+        "However, certain mediums persist during the takeover of 3D animation, with some ",
+        "Stop …read more"
       ],
-      "category": "programming",
+      "category": "3dprint",
       "keywords": [
-        "業務理解をSkill化し",
-        "二度と考えなくてよい状態へ",
-        "開発投資に充てる割合を50%増やした話",
-        "Speee",
-        "DEVELOPER"
-      ],
-      "heat": {
-        "temperature": 83,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 219,
-          "ageHours": 18,
-          "crossSources": 1,
-          "velocity": 12.3
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-d41c3cad",
-      "title": "前橋 緊急銃猟でクマ1頭を駆除 専門家「他自治体も対策を」",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261206de87329",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-06T20:10:19.000Z",
-      "summaryJa": [
-        "前橋市の市街地に出没し、地下水路にいることが確認されていたクマが、6日地下水路から逃げ出し、その後、「緊急銃猟」で駆除されました。",
-        "市はクマが逃げ出した経緯など一連の対応を検証することにしています。",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "前橋",
-        "緊急銃猟でクマ1頭を駆除",
-        "専門家"
+        "Stop",
+        "Motion",
+        "Modern",
+        "3D",
+        "Printing"
       ],
       "heat": {
         "temperature": 55,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-e56f44c0",
-      "title": "今週国会の会期末 消費税法案 成立に向けぎりぎりまで協議へ",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261207de87403",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-06T20:02:42.000Z",
-      "summaryJa": [
-        "国会の会期末が5日後に迫る中、与党側は食料品の消費税減税関連法案の成立に全力を挙げ、引き続き野党に賛同を呼びかける方針です。",
-        "これに対して野党側は法案を修正するよう求めるなど、与野党の隔たりは埋まってお…",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "今週国会の会期末",
-        "消費税法案",
-        "成立に向けぎりぎりまで協議へ"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-a554be7f",
-      "title": "前線の影響で九州北部は大雨 土砂災害に厳重警戒を",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261206de86923",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-06T13:54:33.000Z",
-      "summaryJa": [
-        "前線の影響で西日本には発達した雨雲が流れ込み、九州北部は大雨となっていて、熊本県では「レベル4土砂災害危険警報」が発表されている地域があります。",
-        "気象庁は、土砂災害に厳重に警戒するよう呼びかけています。",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "前線の影響で九州北部は大雨"
-      ],
-      "heat": {
-        "temperature": 53,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 6,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-94fe79f9",
-      "title": "ノーベル化学賞 そ※合憲三さんが現地の日本人の学校を訪問",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261206de86915",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-06T10:16:00.000Z",
-      "summaryJa": [
-        "ノーベル賞の授賞式に出席するため、スウェーデンのストックホルムを訪れている東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんが現地の日本人の学校を訪れ、子",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "ノーベル化学賞"
-      ],
-      "heat": {
-        "temperature": 57,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 10,
+          "ageHours": 15,
           "crossSources": 2,
           "velocity": 0
         }
@@ -341,109 +236,211 @@
       "image": null
     },
     {
-      "id": "hn-front-68b768e3",
-      "title": "Local models are good enough now",
-      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-06T12:32:50.000Z",
+      "id": "hackaday-16ac1b39",
+      "title": "Open Firmware for Miniware Soldering Gear",
+      "url": "https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-06T18:00:00.000Z",
       "summaryJa": [
-        "Local models are good enough now",
-        "出典: Hacker News",
+        "For the price, Miniware’s range of soldering irons and hot plates are solid enou",
+        "But like so many gadgets today, their capabilities are arbitrarily limited by th",
         "詳細は元記事を参照してください。"
       ],
-      "category": "tech",
+      "category": "make",
       "keywords": [
-        "Local",
-        "models",
-        "enough"
+        "Firmware",
+        "Miniware",
+        "Soldering",
+        "Gear"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-698bbba9",
+      "title": "【組み込み・電子工作】ボタン入力方式の種類・仕組み・特徴まとめ",
+      "url": "https://zenn.dev/piroft28/articles/407af8d0687b7a",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-06T13:28:55.000Z",
+      "summaryJa": [
+        "組み込み機器や電子工作において、ボタン（スイッチ）による入力は最も基本的なユーザーインターフェースの一つです。",
+        "ボタン入力と聞くと、マイコンのGPIOにスイッチを接続し、High/Lowを読み取る方法を思い浮かべる方が多いと思います。",
+        "しかし、ボタンの数が増えたり、マイコンのGPIO数に制約があったりする場合には、別の入力方式を採用することで、使用するGPIO数や部品コストを削減できる場合があ"
+      ],
+      "category": "make",
+      "keywords": [
+        "組み込み",
+        "電子工作",
+        "ボタン入力方式の種類",
+        "仕組み",
+        "特徴まとめ"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-muse-76bb29d9",
+      "title": "LLM Wiki のニュース収集からスマホ閲覧まで、Grok Bot と Muse の Space 機能で試してみた",
+      "url": "https://zenn.dev/biscuit/articles/llm-wiki-muse-grokbot-trial",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-06T05:32:50.000Z",
+      "summaryJa": [
+        "これまで私は、AI・テクノロジー系のニュース収集と知識蓄積の仕組み「LLM Wiki」を、Claude Code の Routines + Obsidian +",
+        "GitHubリポジトリにMarkdownファイルを置いてGitで管理し、定期実行の Claude Code の Routines で収集・蓄積して、読むときは ",
+        "LLM Wiki 自体は Andrej Karpathy が公開した gist を原典とするパターンで、raw（素材）・wiki（統合された知識）・schema"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "LLM",
+        "Wiki",
+        "Grok",
+        "Bot",
+        "Muse"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 21,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-c2879900",
+      "title": "Claude Code サブエージェントのメモリ機能を調べてみた──仕様の注意点と「自分は使わないかも」と思った理由",
+      "url": "https://zenn.dev/aoken/articles/618c6be10941ea",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-06T15:00:05.000Z",
+      "summaryJa": [
+        "前回の記事で、Claude Code の Auto Memory について整理しました。",
+        "前回は「コードに答えがあることは記憶させず、守らせたいルールはハーネス（フックや権限設定）に寄せ、永続的な前提は Git 管理された CLAUDE.",
+        "md などに置く」という考え方を軸に、Auto Memory は主にハーネスへ昇格させる前の材料置き場くらいになりそう、という所感をまとめました。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "自分は使わないかも"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-a009dcb5",
+      "title": "480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog",
+      "url": "https://tech.findy.co.jp/entry/2026/12/07/070000",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-07T01:09:48.000Z",
+      "summaryJa": [
+        "こんにちは。",
+        "ファインディ株式会社でアプリケーションエンジニアをしている西村です。",
+        "ファインディのエンジニアはClaude CodeのUltraまたはMaxプランを利用しています。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "480回計測して分かった",
+        "Claude",
+        "Codeのトークン節約",
+        "Findy"
       ],
       "heat": {
         "temperature": 82,
         "signals": {
-          "hnPoints": 420,
-          "hatebuCount": 0,
-          "ageHours": 8,
-          "crossSources": 1,
-          "velocity": 54.2
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-9bdcf00c",
-      "title": "野田クリスタル",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%87%8E%E7%94%B0%E3%82%AF%E3%83%AA%E3%82%B9%E3%82%BF%E3%83%AB",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-06T18:20:00.000Z",
-      "summaryJa": [
-        "野田クリスタル",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "野田クリスタル"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
           "hnPoints": 0,
-          "hatebuCount": 0,
+          "hatebuCount": 14,
           "ageHours": 2,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 8.6
         }
       },
       "image": null
     },
     {
-      "id": "gtrends-jp-ecaeef0a",
-      "title": "矢口真里",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E7%9F%A2%E5%8F%A3%E7%9C%9F%E9%87%8C",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-06T18:40:00.000Z",
+      "id": "hatebu-it-f8be8321",
+      "title": "GPU時代の最先端計算に、なぜFortran？開発者が語る20万行のコード資産をAI時代につなぐ挑戦 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_976/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-07T01:35:28.000Z",
       "summaryJa": [
-        "矢口真里",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
+        "西澤誠也 理化学研究所 計算科学研究センター 複合系気候科学研究チーム／次世代計算基盤アプリケーション開発ユニット 上級研究員。",
+        "京都大学大学院理学研究科博士課程修了。",
+        "大気物理・気象シミュレーションを専門とし、気象・気候モデリング基盤「SCALE」の開発やGPU対応に携わる。"
       ],
-      "category": "trends",
+      "category": "programming",
       "keywords": [
-        "矢口真里"
+        "GPU時代の最先端計算に",
+        "レバテックLAB"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 83,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 2,
+          "hatebuCount": 11,
+          "ageHours": 1,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 9.2
         }
       },
       "image": null
-    },
-    {
-      "id": "gtrends-jp-c8489298",
-      "title": "miss king / ミス キング",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=miss%20king%20%2F%20%E3%83%9F%E3%82%B9%20%E3%82%AD%E3%83%B3%E3%82%B0",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-06T19:50:00.000Z",
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-0957d799",
+      "title": "moltis-org/moltis — A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on your hardware.",
+      "url": "https://github.com/moltis-org/moltis",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-07T02:46:41Z",
       "summaryJa": [
-        "miss king / ミス キング",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
+        "A secure persistent personal agent server in Rust.",
+        "One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, W",
+        "Secure by design, runs on your hardware."
       ],
-      "category": "trends",
+      "category": "oss",
       "keywords": [
-        "miss",
-        "king",
-        "ミス",
-        "キング"
+        "moltis",
+        "org/moltis",
+        "secure",
+        "persistent",
+        "personal"
       ],
       "heat": {
         "temperature": 55,
@@ -456,42 +453,8 @@
         }
       },
       "image": null
-    }
-  ],
-  "hiddenGem": {
-    "article": {
-      "id": "github-gems-e84918d8",
-      "title": "croffasia/itsaplan — ⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
-      "url": "https://github.com/croffasia/itsaplan",
-      "source": "GitHub 小さなOSS",
-      "sourceId": "github-gems",
-      "publishedAt": "2026-12-06T17:56:22Z",
-      "summaryJa": [
-        "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane.",
-        "Project management and issue tracking where teams and AI agents work side by sid",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "oss",
-      "keywords": [
-        "croffasia/itsaplan",
-        "source",
-        "self",
-        "hosted",
-        "alternative"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 2,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
     },
-    "reason": "AIエージェントと人間が対等に並走するプロジェクト管理ツールです。自前ホスティング可能なので、社内だけでなく個人の実験場に組み込める点が魅力です。"
+    "reason": "Rustで構築された1バイナリの個人向けローカルエージェントサーバーであり、自分好みのサンドボックス環境で複数プロバイダのAIを安全に自作運用できます。セルフホストでエージェントを自由に拡張したい作り手に新しい刺激を与えてくれるツールです。"
   },
   "unavailableSources": []
 }
