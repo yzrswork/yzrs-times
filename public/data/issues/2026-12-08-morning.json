@@ -1,0 +1,534 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 301,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-08",
+  "dateDisplay": "Tuesday, December 8, 2026",
+  "pressTimeJst": "2026-12-08 05:00",
+  "generatedAt": "2026-12-07T20:17:42.915Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "即興の画面表現と検証の感触",
+    "note": "AIを用いた即座のゲーム生成やレトロゲーム風UIの導入など、手元でアイデアを素早く形にして画面上の感触を確かめる試みが際立つ紙面です。"
+  },
+  "editorial": {
+    "comment": "今週は『Materia-UI』を使って、手元のWebダッシュボードやマイコン制御画面をFF7のメニュー画面風に仕立て直す工作を試してみてください。普段の味気ないシステムUIが一気にゲームのコンソールのような手触りに変わり、開発のテンションが格段に上がります。 —— YZRS Times 編集長",
+    "passedOver": "DoorDashの過去の大規模情報漏洩通知や楽天の会員情報流出報道、TeamViewerの脆弱性などセキュリティ関連のニュースが複数ありましたが、個人の作業場ですぐ対処できる内容を優先し見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "雨",
+    "icon": "rain",
+    "tempMax": 21,
+    "tempMin": 11,
+    "precipChancePct": 100
+  },
+  "market": {
+    "fearGreed": {
+      "value": 6,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 47592,
+        "priceJpy": 7631939,
+        "change24hPct": 1.86,
+        "sparkline7d": [
+          58045.83,
+          59632.82,
+          59309.49,
+          50508.09,
+          44035.56,
+          45939.73,
+          47491.32
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1455.9,
+        "priceJpy": 233472,
+        "change24hPct": 0.32,
+        "sparkline7d": [
+          1622.1,
+          1661.87,
+          1661.69,
+          1544.25,
+          1398.18,
+          1424.04,
+          1456.11
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.122039,
+        "priceJpy": 19.57,
+        "change24hPct": 1.83,
+        "sparkline7d": [
+          0.121251,
+          0.123538,
+          0.121032,
+          0.112486,
+          0.106472,
+          0.119379,
+          0.12244
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 187.99,
+        "priceJpy": 30146,
+        "change24hPct": 3.88,
+        "sparkline7d": [
+          206.9,
+          212.28,
+          213.74,
+          198.21,
+          162.07,
+          173.89,
+          186.78
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-e1390c74",
+    "hn-front-7d54c22b",
+    "hatebu-it-c98a6bed"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-c3420ffe",
+        "nhk-top-1298527c",
+        "nhk-world-1655d7dd"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hn-front-f3eaaa96",
+        "hatebu-it-274f1c42",
+        "hn-front-6efe1a74",
+        "hn-front-b0580623"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-83a17210",
+        "gtrends-jp-b3fb0ec0"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-e1390c74",
+      "title": "Google、言葉だけでゲームを作れるAI「Pillowfort」公開　日本でも無料",
+      "url": "https://japan.cnet.com/article/35255941/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-07T06:42:49.000Z",
+      "summaryJa": [
+        "Pillowfortはブラウザー上で動作し、個人のGoogleアカウントでログインすれば無料で試せる。",
+        "ただし、ヘルプによると、ゲームの生成回数には週単位とセッション単位で上限がある。",
+        "ゲームのアイデアを文章で伝えるほか、手描きのスケッチや自作の画像を取り込んで制作を始めることもできる。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "Google",
+        "言葉だけでゲームを作れるAI",
+        "Pillowfort",
+        "公開",
+        "日本でも無料"
+      ],
+      "heat": {
+        "temperature": 86,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 171,
+          "ageHours": 14,
+          "crossSources": 1,
+          "velocity": 12.6
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-7d54c22b",
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "url": "https://www.materia-ui.com/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-07T14:32:15.000Z",
+      "summaryJa": [
+        "Materia-UI: A Final Fantasy VII UI component libra",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Materia",
+        "UI",
+        "Final",
+        "Fantasy",
+        "VII"
+      ],
+      "heat": {
+        "temperature": 89,
+        "signals": {
+          "hnPoints": 627,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 108.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-c98a6bed",
+      "title": "フォルダーを掴んで離さないアプリはどれ？ 「エクスプローラー」が教えてくれるように",
+      "url": "https://forest.watch.impress.co.jp/docs/news/insiderpre/2162381.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-07T08:32:06.000Z",
+      "summaryJa": [
+        "フォルダーを掴んで離さないアプリはどれ？ 「エクスプローラー」が教えてくれるように",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "フォルダーを掴んで離さないアプリはどれ",
+        "エクスプローラー"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 109,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 9.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-c3420ffe",
+      "title": "スペースXとテスラが経営統合の協議打ち切り 条件合意できず",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88069",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-07T18:50:44.000Z",
+      "summaryJa": [
+        "アメリカの実業家、イーロン・マスク氏がともにCEOを務める、宇宙開発やAI事業を展開する「スペースX」と、EV＝電気自動車メーカー「テスラ」は、経営統合に向けた",
+        "実現すれ…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "条件合意できず"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-1298527c",
+      "title": "なでしこジャパンは世界5位 W杯の抽せんは「ポット1」に",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261207de88019",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-07T12:51:29.000Z",
+      "summaryJa": [
+        "サッカー女子の最新の世界ランキングが発表され、日本代表「なでしこジャパン」は前回と変わらず5位でした。",
+        "今月11日に行われるワールドカップブラジル大会の組み合わせ抽せんでは、ランキングの上位8チームが入…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "W杯の抽せんは",
+        "ポット1"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-1655d7dd",
+      "title": "花王 パーム油の海外調達先めぐり 第三者機関調査受け見解公表",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261207de88041",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-07T14:42:14.000Z",
+      "summaryJa": [
+        "日用品大手の花王は、香港の投資ファンドが環境や人権上の問題を指摘していた原材料のパーム油などの海外の調達先について、第三者機関による調査結果を受けた見解を公表し",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "花王",
+        "パーム油の海外調達先めぐり",
+        "第三者機関調査受け見解公表"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-f3eaaa96",
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-07T17:00:54.000Z",
+      "summaryJa": [
+        "They are vibecoding in the field",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "vibecoding",
+        "field"
+      ],
+      "heat": {
+        "temperature": 86,
+        "signals": {
+          "hnPoints": 187,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 57
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-274f1c42",
+      "title": "富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」　開発者が説明",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-07T06:59:21.000Z",
+      "summaryJa": [
+        "富士通が12月4日に発表したフルスクラッチ国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」について、「蒸留は一切行っていない」と、開発",
+        "一部で蒸留を疑う声があったが、直接否定した形だ。",
+        "PHOTON 35B A3Bは、Transformerベースのオープンウェイ."
+      ],
+      "category": "programming",
+      "keywords": [
+        "富士通のフルスクラッチ国産モデルは",
+        "蒸留を一切行っていない",
+        "開発者が説明"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 150,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 11.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-6efe1a74",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition – Cohere",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-07T19:49:54.000Z",
+      "summaryJa": [
+        "Cohere Transcribe 2: Open-Weight Speech Recognitio",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Cohere",
+        "Transcribe",
+        "Weight",
+        "Speech",
+        "Recognition"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 24,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 48
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-b0580623",
+      "title": "Little Snitch 7 is available",
+      "url": "https://www.obdev.at/products/littlesnitch/index.html",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-07T16:35:15.000Z",
+      "summaryJa": [
+        "Little Snitch 7 is available",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Little",
+        "Snitch",
+        "available"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 173,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 46.7
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-83a17210",
+      "title": "ちいかわセブンイレブンコラボ",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%E3%82%BB%E3%83%96%E3%83%B3%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3%E3%82%B3%E3%83%A9%E3%83%9C",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-07T17:50:00.000Z",
+      "summaryJa": [
+        "ちいかわセブンイレブンコラボ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "trends"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-b3fb0ec0",
+      "title": "九条の大罪",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E4%B9%9D%E6%9D%A1%E3%81%AE%E5%A4%A7%E7%BD%AA",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-07T16:10:00.000Z",
+      "summaryJa": [
+        "九条の大罪",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "九条の大罪"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-2052a202",
+      "title": "greghesp/ha-bambulab — A Home Assistant Integration for Bambu Lab Printers",
+      "url": "https://github.com/greghesp/ha-bambulab",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-07T18:03:58Z",
+      "summaryJa": [
+        "A Home Assistant Integration for Bambu Lab Printers",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "greghesp/ha",
+        "bambulab",
+        "Home",
+        "Assistant",
+        "Integration"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "Home AssistantからBambu Lab製プリンタの印刷進捗や温度を統合監視できる連携機能です。作業場のダッシュボードに組み込めば、A1 miniの稼働状態をスマートに把握できます。"
+  },
+  "unavailableSources": []
+}

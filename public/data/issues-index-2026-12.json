@@ -99,6 +99,13 @@
       "edition": "midday",
       "theme": "規格の解析と記録の定着",
       "path": "issues/2026-12-07-midday.json"
+    },
+    {
+      "issueNo": 301,
+      "date": "2026-12-08",
+      "edition": "morning",
+      "theme": "即興の画面表現と検証の感触",
+      "path": "issues/2026-12-08-morning.json"
     }
   ]
 }
