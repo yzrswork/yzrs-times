@@ -113,6 +113,13 @@
       "edition": "midday",
       "theme": "仕様の探求とコードによる立体化",
       "path": "issues/2026-12-08-midday.json"
+    },
+    {
+      "issueNo": 303,
+      "date": "2026-12-09",
+      "edition": "morning",
+      "theme": "数理の探求と自動制御の地平",
+      "path": "issues/2026-12-09-morning.json"
     }
   ]
 }

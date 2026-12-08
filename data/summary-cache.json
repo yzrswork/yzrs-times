@@ -1,87 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "6caecbaec8883e4a": {
-      "url": "https://bensimms.moe/reverse-engineering-scooter/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-09T02:49:15.857Z"
-    },
-    "0f8457002c966b92": {
-      "url": "https://zenn.dev/gemcook/articles/herdr-worktree-parallel",
-      "summaryJa": [
-        "こんにちは、村中（@wage790）です。",
-        "関西でバックエンド・クラウドインフラのエンジニアをしています。",
-        "普段の開発でClaude Codeを1つだけ動かしていると、その応答をただ待つ時間ができてしまいます。"
-      ],
-      "cachedAt": "2026-09-09T02:49:15.857Z"
-    },
-    "a9e40bcc77117409": {
-      "url": "https://github.com/argonautlabsai/deltafin",
-      "summaryJa": [
-        "Kimi K3 (2.8T) at 1 token/s on a MacBook Pro, stre",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-09T02:49:15.857Z"
-    },
-    "4406eb82a480fa71": {
-      "url": "https://nishantjosh.dev/blogs/how-to-build-a-fking-printer/",
-      "summaryJa": [
-        "How to build a printer",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-09T02:49:15.857Z"
-    },
-    "c5715939fa5800a1": {
-      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2139162.html",
-      "summaryJa": [
-        "Windows 3.1時代の「プログラムマネージャ」、令和に復活！ レトロでエモい／Windows ",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-09T02:49:15.857Z"
-    },
-    "4713419bc3699bf1": {
-      "url": "https://zenn.dev/tellernovel_inc/articles/57b223dd4b8f5d",
-      "summaryJa": [
-        "こんにちは！",
-        "テラーノベルでiOS/Android/Webとフロントエンド周りを担当している @kazutoyo です！",
-        "Opus 4."
-      ],
-      "cachedAt": "2026-09-09T02:49:15.857Z"
-    },
-    "4f4cf44e762458da": {
-      "url": "https://qiita.com/songchong/items/8b48962aa6d5408abe86?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "「うちのシステムも MCP に対応すべきか」 「これからは API ではなく MCP なのか」 ——こうした声を聞くことが増えました。",
-        "しかし、流行しているからといって安易に飛びつくのは危険です。",
-        "そこで編集部では、両側の一次仕様書の突き合わせと、IT連携マップ で公開して."
-      ],
-      "cachedAt": "2026-09-09T02:49:15.857Z"
-    },
-    "82625c7f9dc5c0dc": {
-      "url": "https://yui.dev/blog/minesweeper-in-247-bytes",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-09T02:49:15.857Z"
-    },
-    "59229dfbc2655ba0": {
-      "url": "https://labs.quansight.org/blog/teaching-numpys-ufuncs-new-tricks",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-09T02:49:15.858Z"
-    },
     "ee76e654c75f3b0b": {
       "url": "https://www.itmedia.co.jp/news/article/2609/09/2000001308/",
       "summaryJa": [
@@ -15606,6 +15525,114 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-08T02:47:52.061Z"
+    },
+    "ec6fc739f664a3d2": {
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "summaryJa": [
+        "On Donald Knuth’s lecture “Claude and The Art of C",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-08T20:18:20.139Z"
+    },
+    "704b87d761778608": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261209de88724",
+      "summaryJa": [
+        "JR東日本は、都内を走る山手線について、今後、自動運転の導入を進め、2035年ごろまでに、運転士なしでの運行を目指すと発表しました。",
+        "実現すれば、都市部の主要な路線では世界初だとしています。",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-08T20:18:20.139Z"
+    },
+    "11a646ee7c862081": {
+      "url": "https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html",
+      "summaryJa": [
+        "数学の難問「リーマン予想」を人工知能（AI）を使って証明したと発表した米数学者レベント・アルポゲ氏（34）が8日（日本時間）、今度は「ABC予想」など数論の難問",
+        "成果は10…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-08T20:18:20.140Z"
+    },
+    "6b1f9b18ea5cd690": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88665",
+      "summaryJa": [
+        "大規模な防衛装備品の展示会が8日から韓国で始まり、参加した企業が各国の軍関係者らにAIを利用した防衛装備品などをアピールしました。",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-08T20:18:20.140Z"
+    },
+    "3e415bc0f36db6d9": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88635",
+      "summaryJa": [
+        "皇后さまは9日、63歳の誕生日を迎えられました。",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-08T20:18:20.140Z"
+    },
+    "86a2e1ef5de6043f": {
+      "url": "https://news.yahoo.co.jp/pickup/6605525?source=rss",
+      "summaryJa": [
+        "立憲 民主改革に再結集呼びかけ",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-08T20:18:20.140Z"
+    },
+    "55ed14c4b695246a": {
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news039.html",
+      "summaryJa": [
+        "1年前の12月に公開したヒット記事を振り返る： ITmedia ビジネスオンラインが2025年12月に公開した記事で、反響が大きかった記事を編集部が厳選して再掲",
+        "初出は2025年12月3日、文中の記述は掲載当時のまま。",
+        "「私たちの組織にとってのKPIは『睡眠時間』だった」――。"
+      ],
+      "cachedAt": "2026-12-08T20:18:20.140Z"
+    },
+    "7541fb58d53559cd": {
+      "url": "https://hatena.co.jp/press/release/entry/2026/12/08/120000",
+      "summaryJa": [
+        "株式会社はてな（代表取締役社長：栗栖義臣／本社所在地：京都市中京区）は、株式会社KADOKAWA（本社所在地：東京都千代田区、以下「KADOKAWA」）と共同開",
+        "「RIKU」は、2026年8月よりク.",
+        "."
+      ],
+      "cachedAt": "2026-12-08T20:18:20.140Z"
+    },
+    "d6a7d71e89cf754a": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%BA%E3%83%AA%E3%83%BC%E3%82%B0",
+      "summaryJa": [
+        "チャンピオンズリーグ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-08T20:18:20.140Z"
+    },
+    "90fec80ebf150d5d": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%9C%AC%E7%94%B0%E7%9C%9F%E5%87%9C",
+      "summaryJa": [
+        "本田真凜",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-08T20:18:20.140Z"
+    },
+    "43304a050818ce1e": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=wowow",
+      "summaryJa": [
+        "wowow",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-08T20:18:20.140Z"
+    },
+    "714ba14fe67b16fc": {
+      "url": "https://github.com/protoloft/klipper_z_calibration",
+      "summaryJa": [
+        "Klipper plugin for self-calibrating z-offset",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-08T20:18:20.140Z"
     }
   }
 }

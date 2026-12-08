@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 302,
-  "edition": "midday",
-  "editionTitle": "Midday Edition",
-  "date": "2026-12-08",
-  "dateDisplay": "Tuesday, December 8, 2026",
-  "pressTimeJst": "2026-12-08 12:00",
-  "generatedAt": "2026-12-08T02:47:30.606Z",
+  "issueNo": 303,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-09",
+  "dateDisplay": "Wednesday, December 9, 2026",
+  "pressTimeJst": "2026-12-09 05:00",
+  "generatedAt": "2026-12-08T20:17:45.870Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,21 +14,21 @@
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "仕様の探求とコードによる立体化",
-    "note": "画面の制御コマンドを探り当て、コードから立体を吐き出す。手元の小さな実験が仕組みに変わる瞬間を集めた。"
+    "title": "数理の探求と自動制御の地平",
+    "note": "AIによる高度な理論証明から身近な交通自動化まで、知能と制御の記述が進む今日の動きを整理した紙面。"
   },
   "editorial": {
-    "comment": "今週は OpenSCAD と Claude Code を組み合わせて、プログラミング感覚で3Dモデルを設計・スライスする実験を試してみてください。仕様をコードで定義してコマンド一発でモデルを生成・修正する流れを作ると、小物作りやケース試作の速度が劇的に上がります。 —— YZRS Times 編集長",
-    "passedOver": "HashiCorpのCI乗っ取りなどサプライチェーン攻撃の緊急速報や汎用的なエンジニア実態調査は紙面の趣旨に合わせ見送りました。",
+    "comment": "今週は Donald Knuth 氏の講義論考を踏まえ、Claude Code を使って自作コードの構造化やテストケース作成を対話的に試してみてください。ロジックの意図をAIと再整理することで、プログラムの抜け漏れや改善点が見えてきます。 —— YZRS Times 編集長",
+    "passedOver": "HashiCorpのCIシステムに関するセキュリティ更新や、欧州サッカー等のトレンド検索は、手元の工作や開発への直接的影響が少ないため掲載を見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
-    "summary": "雨",
+    "summary": "強い霧雨",
     "icon": "rain",
-    "tempMax": 20,
-    "tempMin": 11,
-    "precipChancePct": 100
+    "tempMax": 13,
+    "tempMin": 8,
+    "precipChancePct": 98
   },
   "market": {
     "fearGreed": {
@@ -39,319 +39,158 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 46990,
-        "priceJpy": 7538381,
-        "change24hPct": 0.17,
+        "priceUsd": 47740,
+        "priceJpy": 7675490,
+        "change24hPct": 0.44,
         "sparkline7d": [
-          59343.59,
-          59857.26,
-          52859.38,
-          51907.74,
-          43296.32,
-          46747.13,
-          46936
+          60612.29,
+          58890.49,
+          51990.4,
+          44804.58,
+          44904.78,
+          46508.65,
+          47600.53
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1431.88,
-        "priceJpy": 229712,
-        "change24hPct": -1.7,
+        "priceUsd": 1439.18,
+        "priceJpy": 231389,
+        "change24hPct": -1.1,
         "sparkline7d": [
-          1657.28,
-          1668.61,
-          1525.99,
-          1580.84,
-          1312.25,
-          1450.86,
-          1433.8
+          1688.03,
+          1645.41,
+          1587.9,
+          1408.48,
+          1411.44,
+          1451.66,
+          1439.15
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.122306,
-        "priceJpy": 19.62,
-        "change24hPct": 1.99,
+        "priceUsd": 0.122388,
+        "priceJpy": 19.68,
+        "change24hPct": 0.25,
         "sparkline7d": [
-          0.123546,
-          0.123521,
-          0.112871,
-          0.113166,
-          0.107736,
-          0.120604,
-          0.122497
+          0.12604,
+          0.120885,
+          0.114884,
+          0.106079,
+          0.114345,
+          0.122362,
+          0.122853
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 184.56,
-        "priceJpy": 29608,
-        "change24hPct": 1.37,
+        "priceUsd": 186.32,
+        "priceJpy": 29956,
+        "change24hPct": -0.93,
         "sparkline7d": [
-          211.76,
-          214.14,
-          196.27,
-          199.46,
-          154.92,
-          182.29,
-          184.38
+          213.73,
+          213.63,
+          202.76,
+          169.01,
+          172.62,
+          184.03,
+          186.51
         ]
       }
     ]
   },
   "top": [
-    "zenn-3dprinter-411b0c2b",
-    "zenn-denshi-13dcf12a",
-    "zenn-muse-64b1d19a"
+    "hn-front-28a0f203",
+    "nhk-top-704b87d7",
+    "hatebu-it-11a646ee"
   ],
   "sections": [
     {
-      "id": "make",
-      "title": "作る",
+      "id": "news",
+      "title": "時事",
       "articleIds": [
-        "hackaday-bb3d1e34",
-        "zenn-3dprinter-d6453814"
+        "nhk-world-6b1f9b18",
+        "nhk-top-3e415bc0",
+        "yahoo-topics-86a2e1ef"
       ]
     },
     {
-      "id": "3d-printing",
-      "title": "3Dプリンタ",
+      "id": "tech",
+      "title": "世界のテック",
       "articleIds": [
-        "zenn-3dprinter-b10a067b"
+        "hatebu-it-55ed14c4",
+        "hatebu-it-7541fb58"
       ]
     },
     {
-      "id": "repair",
-      "title": "直す",
-      "articleIds": []
-    },
-    {
-      "id": "systems",
-      "title": "仕組みにする・残す",
+      "id": "trends",
+      "title": "トレンド",
       "articleIds": [
-        "zenn-claudecode-33e7c4ec",
-        "zenn-claudecode-59985d2d"
-      ]
-    },
-    {
-      "id": "tech-buzz",
-      "title": "技術の話題",
-      "articleIds": [
-        "hatebu-it-94947f1f",
-        "hn-front-60cad03d"
+        "gtrends-jp-d6a7d71e",
+        "gtrends-jp-90fec80e",
+        "gtrends-jp-43304a05"
       ]
     }
   ],
   "articles": [
     {
-      "id": "zenn-3dprinter-411b0c2b",
-      "title": "Claude Code で 3D プリントするモノを設計する——OpenSCAD × Bambu Lab でどこまで自動化できたか",
-      "url": "https://zenn.dev/long910/articles/2026-12-08-claude-code-3d-printing",
-      "source": "Zenn 3Dプリンター",
-      "sourceId": "zenn-3dprinter",
-      "publishedAt": "2026-12-08T00:00:06.000Z",
+      "id": "hn-front-28a0f203",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-08T14:48:53.000Z",
       "summaryJa": [
-        "3D プリンタ（Bambu Lab P1S）で印刷する小物（ダーツボード用の LED リングや、ねじ蓋ケースなど）を、Claude Code に設計させる仕組み",
-        "ポイントは「AI に CAD ソフトを操作させる」のではなく、形をコードで書く CAD（OpenSCAD）を使い、設計からスライスまでをコマンドとリポジトリのル",
-        "こうすると Claude は普段のプログラミングと同じように「コードを書く → ビルドする → 結果を見る → 直す」を回せます。"
-      ],
-      "category": "3dprint",
-      "keywords": [
-        "Claude",
-        "Code",
-        "3D",
-        "プリントするモノを設計する",
-        "OpenSCAD"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 3,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-denshi-13dcf12a",
-      "title": "CO5300 の AMOLED を MADCTL で 180° 回した。「資料に無い」は調べようがないことではなかった",
-      "url": "https://zenn.dev/maruhana/articles/smartwatch-co5300-hard-flip-madctl",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-07T10:01:12.000Z",
-      "summaryJa": [
-        "ひとことで言うと：腕時計をケースに組んだら画面が上下逆さまだったので、描いた中身を逆の順に送って直していた。",
-        "あとで本来の機能を試したら、使えないと思っていた設定値はあっさり見つかり、画面を 1 枚送る時間が 4 分の 1 ほど短くなった。",
-        "使えないと決めたのは自分で、確かめてはいなかった。"
-      ],
-      "category": "make",
-      "keywords": [
-        "CO5300",
-        "AMOLED",
-        "MADCTL",
-        "回した",
-        "資料に無い"
-      ],
-      "heat": {
-        "temperature": 50,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 17,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-muse-64b1d19a",
-      "title": "個人開発者が無料のスーパーレビューアを手に入れた話",
-      "url": "https://zenn.dev/mojamoja/articles/mascot-mcp-pair-programming",
-      "source": "Zenn Muse",
-      "sourceId": "zenn-muse",
-      "publishedAt": "2026-12-07T15:10:57.000Z",
-      "summaryJa": [
-        "一人で開発していると、レビュー相手がいない。",
-        "AI に実装を任せるようになって作業は速くなった。",
-        "でも、実装したのと同じ AI に「レビューして」と頼んでも、自分の仮説を自分で肯定するだけのことが多い。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "workflow"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 12,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-bb3d1e34",
-      "title": "Our Favorite Atompunk Nipkow Drum Wristwatch",
-      "url": "https://hackaday.com/2026/12/07/our-favorite-atompunk-nipkow-drum-wristwatch/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-07T12:00:58.000Z",
-      "summaryJa": [
-        "Granted, we’ve only ever seen one atomic-age Nipkow-drum-based wristwatch, but e",
-        "[Sebastian Kraus]’s stunning timepiece is a beautiful mix …read more",
+        "On Donald Knuth’s lecture “Claude and The Art of C",
+        "出典: Hacker News",
         "詳細は元記事を参照してください。"
       ],
-      "category": "make",
+      "category": "tech",
       "keywords": [
-        "Favorite",
-        "Atompunk",
-        "Nipkow",
-        "Drum",
-        "Wristwatch"
+        "Donald",
+        "Knuth’s",
+        "lecture",
+        "Claude",
+        "Art"
       ],
       "heat": {
-        "temperature": 50,
+        "temperature": 82,
         "signals": {
-          "hnPoints": 0,
+          "hnPoints": 436,
           "hatebuCount": 0,
-          "ageHours": 15,
+          "ageHours": 5,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 79.5
         }
       },
       "image": null
     },
     {
-      "id": "zenn-3dprinter-d6453814",
-      "title": "銅テープ基板とnRF52840で「BLE切替器」を自作した——ペアリング上限を回避するまでに越えた実機の壁",
-      "url": "https://zenn.dev/frogworks404/articles/3c9ec1e729bb6b",
-      "source": "Zenn 3Dプリンター",
-      "sourceId": "zenn-3dprinter",
-      "publishedAt": "2026-12-08T00:00:07.000Z",
+      "id": "nhk-top-704b87d7",
+      "title": "JR山手線で自動運転導入へ 2035年頃までに運転士なし目指す",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261209de88724",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-08T20:08:13.000Z",
       "summaryJa": [
-        "キーボードやマウスにこだわりはありますか？",
-        "私はあります。",
-        "ただ、こだわって選んだお気に入りのデバイスほど、使いたいPCの台数に追いつかないんですよね。"
+        "JR東日本は、都内を走る山手線について、今後、自動運転の導入を進め、2035年ごろまでに、運転士なしでの運行を目指すと発表しました。",
+        "実現すれば、都市部の主要な路線では世界初だとしています。",
+        "詳細は元記事を参照してください。"
       ],
-      "category": "3dprint",
+      "category": "news",
       "keywords": [
-        "銅テープ基板とnRF52840で",
-        "BLE切替器"
-      ],
-      "heat": {
-        "temperature": 59,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 3,
-          "crossSources": 2,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-3dprinter-b10a067b",
-      "title": "パラメトリックポチ袋 with Muse",
-      "url": "https://zenn.dev/optimisuke/articles/parametric-pochi-muse",
-      "source": "Zenn 3Dプリンター",
-      "sourceId": "zenn-3dprinter",
-      "publishedAt": "2026-12-07T11:50:05.000Z",
-      "summaryJa": [
-        "みなさん、来年のお年玉準備しました？",
-        "今回、お年玉を入れる小さな封筒、ポチ袋を、ミューズくんと3Dプリンターで作りました。",
-        "出てくるのは、厚さ0."
-      ],
-      "category": "3dprint",
-      "keywords": [
-        "パラメトリックポチ袋",
-        "Muse"
+        "JR山手線で自動運転導入へ",
+        "2035年頃までに運転士なし目指す"
       ],
       "heat": {
         "temperature": 55,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 15,
-          "crossSources": 2,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-claudecode-33e7c4ec",
-      "title": "Claude Code に任せている間、何をしているか分からない問題を、ブラウザの3Dオフィスで見えるようにした",
-      "url": "https://zenn.dev/kon_kon/articles/48490525a04153",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-07T15:10:06.000Z",
-      "summaryJa": [
-        "Claude Code に作業を任せている間、何が起きているか見えない、という困りごとを、ブラウザの画面で見守るツール「Mimamori」でどう解いたかの記事で",
-        "画面で何が見えるか、どう動くか、入れ方とやめ方を順に説明します。",
-        "何ができて何ができないかも、仕組みと合わせて書きます。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "Claude",
-        "Code",
-        "ブラウザの3Dオフィスで見えるようにした"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 12,
+          "ageHours": 1,
           "crossSources": 1,
           "velocity": 0
         }
@@ -359,91 +198,261 @@
       "image": null
     },
     {
-      "id": "zenn-claudecode-59985d2d",
-      "title": "AIのモデルに頼らない手順書の設計：機械判定できる確認項目と作業の停止条件",
-      "url": "https://zenn.dev/genda_jp/articles/1bb15ae90b32aa",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-07T15:01:05.000Z",
-      "summaryJa": [
-        "AIに渡す手順書に「適切に調べる」「必要に応じて確認する」と書いていないでしょうか。",
-        "賢いモデルなら意図をくみ取って動いてくれますが、モデルを替えたり同じモデルでも会話が変わったりすると、「適切に」の受け取り方が変わります。",
-        "昨日はうまくいった手順が、今日は違う動きをすることもあります。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "workflow"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 12,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-94947f1f",
-      "title": "作業を外注するのをやめて、AI に「作りたい状態」を渡そう - Tabelog Tech Blog",
-      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261208",
+      "id": "hatebu-it-11a646ee",
+      "title": "ABC予想もAIで証明か　リーマン予想を解いた米数学者がXに投稿：朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVD80R46VD8DIFI001M.html",
       "source": "はてなブックマーク テクノロジー",
       "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-08T00:43:47.000Z",
+      "publishedAt": "2026-12-08T04:14:55.000Z",
       "summaryJa": [
-        "この記事は 食べログ Advent Calendar 2026 の8日目の記事です🎅🎄 「全然イメージできてないじゃん。",
-        "ちゃんと AI 使えてる？",
-        "」 上司にそう言われ、参考にと渡されたのは、上司がプライベートで作って使っている「SV モード」という仕組みでした。"
+        "数学の難問「リーマン予想」を人工知能（AI）を使って証明したと発表した米数学者レベント・アルポゲ氏（34）が8日（日本時間）、今度は「ABC予想」など数論の難問",
+        "成果は10…",
+        "詳細は元記事を参照してください。"
       ],
       "category": "programming",
       "keywords": [
-        "作業を外注するのをやめて",
-        "AI",
-        "作りたい状態",
-        "Tabelog"
+        "ABC予想もAIで証明か"
       ],
       "heat": {
-        "temperature": 84,
+        "temperature": 80,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 14,
-          "ageHours": 2,
+          "hatebuCount": 160,
+          "ageHours": 16,
           "crossSources": 1,
-          "velocity": 6.8
+          "velocity": 10
         }
       },
       "image": null
     },
     {
-      "id": "hn-front-60cad03d",
-      "title": "Thank You HN: Six Years of Mathematics",
-      "url": "https://news.ycombinator.com/item?id=50798828",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-07T18:46:09.000Z",
+      "id": "nhk-world-6b1f9b18",
+      "title": "韓国で防衛装備品の大規模展示会 各国にAIなどアピール",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88665",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-08T13:04:00.000Z",
       "summaryJa": [
-        "Six years ago, the HN comment <a href=\"https:&#x2F;&#x2F;news.",
-        "ycombinator.",
-        "com&#x2F;item?"
+        "大規模な防衛装備品の展示会が8日から韓国で始まり、参加した企業が各国の軍関係者らにAIを利用した防衛装備品などをアピールしました。",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
       ],
-      "category": "tech",
+      "category": "news",
       "keywords": [
-        "Thank",
-        "Six",
-        "Years",
-        "Mathematics"
+        "韓国で防衛装備品の大規模展示会",
+        "各国にAIなどアピール"
       ],
       "heat": {
-        "temperature": 88,
+        "temperature": 53,
         "signals": {
-          "hnPoints": 692,
+          "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 8,
+          "ageHours": 7,
           "crossSources": 1,
-          "velocity": 86.3
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-3e415bc0",
+      "title": "皇后さま 63歳の誕生日",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88635",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-08T15:02:20.000Z",
+      "summaryJa": [
+        "皇后さまは9日、63歳の誕生日を迎えられました。",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "皇后さま",
+        "63歳の誕生日"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-86a2e1ef",
+      "title": "立憲 民主改革に再結集呼びかけ",
+      "url": "https://news.yahoo.co.jp/pickup/6605525?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-08T14:12:32.000Z",
+      "summaryJa": [
+        "立憲 民主改革に再結集呼びかけ",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "立憲",
+        "民主改革に再結集呼びかけ"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-55ed14c4",
+      "title": "「KPIは睡眠時間」──オードリー・タンに聞く、日本企業の生産性が上がらない根本原因",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/08/news039.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-07T22:12:00.000Z",
+      "summaryJa": [
+        "1年前の12月に公開したヒット記事を振り返る： ITmedia ビジネスオンラインが2025年12月に公開した記事で、反響が大きかった記事を編集部が厳選して再掲",
+        "初出は2025年12月3日、文中の記述は掲載当時のまま。",
+        "「私たちの組織にとってのKPIは『睡眠時間』だった」――。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "KPIは睡眠時間",
+        "──オードリー",
+        "タンに聞く",
+        "日本企業の生産性が上がらない根本原因"
+      ],
+      "heat": {
+        "temperature": 81,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 423,
+          "ageHours": 22,
+          "crossSources": 1,
+          "velocity": 19.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-7541fb58",
+      "title": "はてなとKADOKAWAが共同開発する次世代小説エディタ「RIKU」、誰でも無料で始められるオープンβテストを開始 - プレスリリース - 株式会社はてな",
+      "url": "https://hatena.co.jp/press/release/entry/2026/12/08/120000",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-08T04:52:17.000Z",
+      "summaryJa": [
+        "株式会社はてな（代表取締役社長：栗栖義臣／本社所在地：京都市中京区）は、株式会社KADOKAWA（本社所在地：東京都千代田区、以下「KADOKAWA」）と共同開",
+        "「RIKU」は、2026年8月よりク.",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "RIKU",
+        "プレスリリース",
+        "株式会社はてな"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 208,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 13.5
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-d6a7d71e",
+      "title": "チャンピオンズリーグ",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%BA%E3%83%AA%E3%83%BC%E3%82%B0",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-08T19:40:00.000Z",
+      "summaryJa": [
+        "チャンピオンズリーグ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "チャンピオンズリーグ"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-90fec80e",
+      "title": "本田真凜",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%9C%AC%E7%94%B0%E7%9C%9F%E5%87%9C",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-08T19:50:00.000Z",
+      "summaryJa": [
+        "本田真凜",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "本田真凜"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-43304a05",
+      "title": "wowow",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=wowow",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-08T19:50:00.000Z",
+      "summaryJa": [
+        "wowow",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "wowow"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
         }
       },
       "image": null
@@ -451,38 +460,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-f328dbeb",
-      "title": "ZimengXiong/PancakeSlicer — Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, with non-planar slicing. Docker (amd64/arm64) + desktop.",
-      "url": "https://github.com/ZimengXiong/PancakeSlicer",
+      "id": "github-gems-3ca728ab",
+      "title": "protoloft/klipper_z_calibration — Klipper plugin for self-calibrating z-offset",
+      "url": "https://github.com/protoloft/klipper_z_calibration",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-07T17:22:29Z",
+      "publishedAt": "2026-10-05T21:05:45Z",
       "summaryJa": [
-        "Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, wi",
-        "Docker (amd64/arm64) + desktop.",
+        "Klipper plugin for self-calibrating z-offset",
+        "出典: GitHub 小さなOSS",
         "詳細は元記事を参照してください。"
       ],
       "category": "oss",
       "keywords": [
-        "Self",
-        "hosted",
-        "3D",
-        "printing",
-        "slicer"
+        "Klipper",
+        "plugin",
+        "self",
+        "calibrating",
+        "offset"
       ],
       "heat": {
-        "temperature": 52,
+        "temperature": 40,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 9,
+          "ageHours": 1535,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "OrcaSlicerをベースにWeb UIで操作でき、非平面スライスまで試せるセルフホスト用スライサーです。ブラウザ越しにプリント準備を完結させたい作業環境に新たな選択肢を与えてくれます。"
+    "reason": "3Dプリンタのファーストレイヤー調整を自動化するKlipper用プラグインです。手動でのノズル隙間測定の手間を省き、プリント開始の精度を大幅に高めてくれます。"
   },
   "unavailableSources": []
 }
