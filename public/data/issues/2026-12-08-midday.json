@@ -1,0 +1,488 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 302,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-08",
+  "dateDisplay": "Tuesday, December 8, 2026",
+  "pressTimeJst": "2026-12-08 12:00",
+  "generatedAt": "2026-12-08T02:47:30.606Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "仕様の探求とコードによる立体化",
+    "note": "画面の制御コマンドを探り当て、コードから立体を吐き出す。手元の小さな実験が仕組みに変わる瞬間を集めた。"
+  },
+  "editorial": {
+    "comment": "今週は OpenSCAD と Claude Code を組み合わせて、プログラミング感覚で3Dモデルを設計・スライスする実験を試してみてください。仕様をコードで定義してコマンド一発でモデルを生成・修正する流れを作ると、小物作りやケース試作の速度が劇的に上がります。 —— YZRS Times 編集長",
+    "passedOver": "HashiCorpのCI乗っ取りなどサプライチェーン攻撃の緊急速報や汎用的なエンジニア実態調査は紙面の趣旨に合わせ見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "雨",
+    "icon": "rain",
+    "tempMax": 20,
+    "tempMin": 11,
+    "precipChancePct": 100
+  },
+  "market": {
+    "fearGreed": {
+      "value": 7,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 46990,
+        "priceJpy": 7538381,
+        "change24hPct": 0.17,
+        "sparkline7d": [
+          59343.59,
+          59857.26,
+          52859.38,
+          51907.74,
+          43296.32,
+          46747.13,
+          46936
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1431.88,
+        "priceJpy": 229712,
+        "change24hPct": -1.7,
+        "sparkline7d": [
+          1657.28,
+          1668.61,
+          1525.99,
+          1580.84,
+          1312.25,
+          1450.86,
+          1433.8
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.122306,
+        "priceJpy": 19.62,
+        "change24hPct": 1.99,
+        "sparkline7d": [
+          0.123546,
+          0.123521,
+          0.112871,
+          0.113166,
+          0.107736,
+          0.120604,
+          0.122497
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 184.56,
+        "priceJpy": 29608,
+        "change24hPct": 1.37,
+        "sparkline7d": [
+          211.76,
+          214.14,
+          196.27,
+          199.46,
+          154.92,
+          182.29,
+          184.38
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-3dprinter-411b0c2b",
+    "zenn-denshi-13dcf12a",
+    "zenn-muse-64b1d19a"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "hackaday-bb3d1e34",
+        "zenn-3dprinter-d6453814"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "zenn-3dprinter-b10a067b"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": []
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-33e7c4ec",
+        "zenn-claudecode-59985d2d"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-94947f1f",
+        "hn-front-60cad03d"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-3dprinter-411b0c2b",
+      "title": "Claude Code で 3D プリントするモノを設計する——OpenSCAD × Bambu Lab でどこまで自動化できたか",
+      "url": "https://zenn.dev/long910/articles/2026-12-08-claude-code-3d-printing",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-08T00:00:06.000Z",
+      "summaryJa": [
+        "3D プリンタ（Bambu Lab P1S）で印刷する小物（ダーツボード用の LED リングや、ねじ蓋ケースなど）を、Claude Code に設計させる仕組み",
+        "ポイントは「AI に CAD ソフトを操作させる」のではなく、形をコードで書く CAD（OpenSCAD）を使い、設計からスライスまでをコマンドとリポジトリのル",
+        "こうすると Claude は普段のプログラミングと同じように「コードを書く → ビルドする → 結果を見る → 直す」を回せます。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Claude",
+        "Code",
+        "3D",
+        "プリントするモノを設計する",
+        "OpenSCAD"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-13dcf12a",
+      "title": "CO5300 の AMOLED を MADCTL で 180° 回した。「資料に無い」は調べようがないことではなかった",
+      "url": "https://zenn.dev/maruhana/articles/smartwatch-co5300-hard-flip-madctl",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-07T10:01:12.000Z",
+      "summaryJa": [
+        "ひとことで言うと：腕時計をケースに組んだら画面が上下逆さまだったので、描いた中身を逆の順に送って直していた。",
+        "あとで本来の機能を試したら、使えないと思っていた設定値はあっさり見つかり、画面を 1 枚送る時間が 4 分の 1 ほど短くなった。",
+        "使えないと決めたのは自分で、確かめてはいなかった。"
+      ],
+      "category": "make",
+      "keywords": [
+        "CO5300",
+        "AMOLED",
+        "MADCTL",
+        "回した",
+        "資料に無い"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 17,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-muse-64b1d19a",
+      "title": "個人開発者が無料のスーパーレビューアを手に入れた話",
+      "url": "https://zenn.dev/mojamoja/articles/mascot-mcp-pair-programming",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-07T15:10:57.000Z",
+      "summaryJa": [
+        "一人で開発していると、レビュー相手がいない。",
+        "AI に実装を任せるようになって作業は速くなった。",
+        "でも、実装したのと同じ AI に「レビューして」と頼んでも、自分の仮説を自分で肯定するだけのことが多い。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "workflow"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-bb3d1e34",
+      "title": "Our Favorite Atompunk Nipkow Drum Wristwatch",
+      "url": "https://hackaday.com/2026/12/07/our-favorite-atompunk-nipkow-drum-wristwatch/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-07T12:00:58.000Z",
+      "summaryJa": [
+        "Granted, we’ve only ever seen one atomic-age Nipkow-drum-based wristwatch, but e",
+        "[Sebastian Kraus]’s stunning timepiece is a beautiful mix …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Favorite",
+        "Atompunk",
+        "Nipkow",
+        "Drum",
+        "Wristwatch"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-d6453814",
+      "title": "銅テープ基板とnRF52840で「BLE切替器」を自作した——ペアリング上限を回避するまでに越えた実機の壁",
+      "url": "https://zenn.dev/frogworks404/articles/3c9ec1e729bb6b",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-08T00:00:07.000Z",
+      "summaryJa": [
+        "キーボードやマウスにこだわりはありますか？",
+        "私はあります。",
+        "ただ、こだわって選んだお気に入りのデバイスほど、使いたいPCの台数に追いつかないんですよね。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "銅テープ基板とnRF52840で",
+        "BLE切替器"
+      ],
+      "heat": {
+        "temperature": 59,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-b10a067b",
+      "title": "パラメトリックポチ袋 with Muse",
+      "url": "https://zenn.dev/optimisuke/articles/parametric-pochi-muse",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-07T11:50:05.000Z",
+      "summaryJa": [
+        "みなさん、来年のお年玉準備しました？",
+        "今回、お年玉を入れる小さな封筒、ポチ袋を、ミューズくんと3Dプリンターで作りました。",
+        "出てくるのは、厚さ0."
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "パラメトリックポチ袋",
+        "Muse"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 15,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-33e7c4ec",
+      "title": "Claude Code に任せている間、何をしているか分からない問題を、ブラウザの3Dオフィスで見えるようにした",
+      "url": "https://zenn.dev/kon_kon/articles/48490525a04153",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-07T15:10:06.000Z",
+      "summaryJa": [
+        "Claude Code に作業を任せている間、何が起きているか見えない、という困りごとを、ブラウザの画面で見守るツール「Mimamori」でどう解いたかの記事で",
+        "画面で何が見えるか、どう動くか、入れ方とやめ方を順に説明します。",
+        "何ができて何ができないかも、仕組みと合わせて書きます。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "ブラウザの3Dオフィスで見えるようにした"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-59985d2d",
+      "title": "AIのモデルに頼らない手順書の設計：機械判定できる確認項目と作業の停止条件",
+      "url": "https://zenn.dev/genda_jp/articles/1bb15ae90b32aa",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-07T15:01:05.000Z",
+      "summaryJa": [
+        "AIに渡す手順書に「適切に調べる」「必要に応じて確認する」と書いていないでしょうか。",
+        "賢いモデルなら意図をくみ取って動いてくれますが、モデルを替えたり同じモデルでも会話が変わったりすると、「適切に」の受け取り方が変わります。",
+        "昨日はうまくいった手順が、今日は違う動きをすることもあります。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "workflow"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-94947f1f",
+      "title": "作業を外注するのをやめて、AI に「作りたい状態」を渡そう - Tabelog Tech Blog",
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261208",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-08T00:43:47.000Z",
+      "summaryJa": [
+        "この記事は 食べログ Advent Calendar 2026 の8日目の記事です🎅🎄 「全然イメージできてないじゃん。",
+        "ちゃんと AI 使えてる？",
+        "」 上司にそう言われ、参考にと渡されたのは、上司がプライベートで作って使っている「SV モード」という仕組みでした。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "作業を外注するのをやめて",
+        "AI",
+        "作りたい状態",
+        "Tabelog"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 14,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 6.8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-60cad03d",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-07T18:46:09.000Z",
+      "summaryJa": [
+        "Six years ago, the HN comment <a href=\"https:&#x2F;&#x2F;news.",
+        "ycombinator.",
+        "com&#x2F;item?"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Thank",
+        "Six",
+        "Years",
+        "Mathematics"
+      ],
+      "heat": {
+        "temperature": 88,
+        "signals": {
+          "hnPoints": 692,
+          "hatebuCount": 0,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 86.3
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-f328dbeb",
+      "title": "ZimengXiong/PancakeSlicer — Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, with non-planar slicing. Docker (amd64/arm64) + desktop.",
+      "url": "https://github.com/ZimengXiong/PancakeSlicer",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-07T17:22:29Z",
+      "summaryJa": [
+        "Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, wi",
+        "Docker (amd64/arm64) + desktop.",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "Self",
+        "hosted",
+        "3D",
+        "printing",
+        "slicer"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "OrcaSlicerをベースにWeb UIで操作でき、非平面スライスまで試せるセルフホスト用スライサーです。ブラウザ越しにプリント準備を完結させたい作業環境に新たな選択肢を与えてくれます。"
+  },
+  "unavailableSources": []
+}

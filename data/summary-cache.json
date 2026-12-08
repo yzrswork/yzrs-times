@@ -1,87 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "d3a385d8a0fbb591": {
-      "url": "https://qiita.com/maeda-niku18/items/b633dda178c505461080",
-      "summaryJa": [
-        "AI画像生成の「AIっぽさ」を消すための画風プロンプト集（38スタイル＋テンプレート） ChatGPT（GPT Image）で資料やWebサイト用のイラストを作",
-        "線が均一すぎる、グラデーションが滑らかすぎる、顔が整いすぎている、背景に意味のない小物が増える。",
-        "要するに、AIが生成した."
-      ],
-      "cachedAt": "2026-09-08T20:21:10.863Z"
-    },
-    "a51ffee67ed20a4c": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260909de49198",
-      "summaryJa": [
-        "秋雨前線の活動が活発になり、東海では8日、線状降水帯が発生して浸水や冠水の被害が相次いだほか、庄内川には一時、レベル5氾濫特別警報が発表されました。",
-        "この時間も四国で激しい雨が降るなど、西日本と東日本の…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-08T20:21:10.863Z"
-    },
-    "c443374d407fd71e": {
-      "url": "https://www.itmedia.co.jp/news/article/2609/08/2000000887/",
-      "summaryJa": [
-        "AI需要に伴い注目度が高まるデータセンター。",
-        "昨今は環境問題の表出に伴い電力消費や排熱なども問題視されているが、こうした議論のたびに「排熱でお湯を沸かして温泉にすればいいのでは」といったアイデアが注目を集め",
-        "実は、データセンターの排熱を使った足湯は岐阜県に存在しており、英国では屋."
-      ],
-      "cachedAt": "2026-09-08T20:21:10.863Z"
-    },
-    "1aa75715dae7ba77": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260908de49182",
-      "summaryJa": [
-        "名古屋市教育委員会は、大雨による道路の冠水や河川の増水がみられること、複数の学校の校舎で浸水被害が出ていること、引き続き警報級の大雨の可能性があることなどから、",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-08T20:21:10.863Z"
-    },
-    "bf9285a9e0b24f3a": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260908de49163",
-      "summaryJa": [
-        "ネパールと中国の国境付近で起きた土石流で、行方不明者の捜索にあたっているネパール軍は、土石流の被害を受けた複数の水力発電所のトンネルにいまも120人以上が取り残",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-08T20:21:10.863Z"
-    },
-    "c67235fa0b28c616": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260908de49147",
-      "summaryJa": [
-        "ウクライナの首都キーウでは、7日から8日にかけてロシアによる大規模な攻撃でこれまでに2人が死亡しました。",
-        "一方、ロシア側は、ウクライナによる攻撃であわせて3人が死亡したと発表し、アメリカの特使らが両国の…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-08T20:21:10.863Z"
-    },
-    "eec0b9283ec8234a": {
-      "url": "https://togetter.com/li/2743006",
-      "summaryJa": [
-        "岡安モフモフ（アーガイル社長）＠ChatGPT/Gemini/ClaudeなどLLMでサービス作る人 @shields_pikes @Dr_Emmett こうい",
-        "そして、商品化まで自分でやる。",
-        "人気のIPでこういうのを出して欲しかったら、絶対にこういう企画案を形にして表に出しちゃダメ。"
-      ],
-      "cachedAt": "2026-09-08T20:21:10.863Z"
-    },
-    "53b838b64d34ccb0": {
-      "url": "https://gigazine.net/news/20260908-lg-smat-tv-spy/",
-      "summaryJa": [
-        "LGのスマートテレビがローカルネットワークをスキャンしてスマートフォンや周辺機器を特定していることが判明しました。",
-        "画面をオフにした状態でテレビがマイク音声を録音できることも確認され、その後インターネットに再接続するとデータをアップロードしていたことも分かりました。",
-        "216,000,000 Spy TVs | The LG Smart."
-      ],
-      "cachedAt": "2026-09-08T20:21:10.863Z"
-    },
-    "1665bd83c9f79f90": {
-      "url": "https://readbeanicecream.surge.sh/2026/04/17/you-dont-need-a-tech-stack-you-just-need-a-text-editor/?utm_source=indieblog.page&utm_medium=random&utm_campaign=indieblog.page",
-      "summaryJa": [
-        "https://readbeanicecream.surge.sh/2026/04/17/you-d",
-        "出典: indieblog.page（個人ブログ）",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-08T20:21:10.863Z"
-    },
     "6caecbaec8883e4a": {
       "url": "https://bensimms.moe/reverse-engineering-scooter/",
       "summaryJa": [
@@ -15588,6 +15507,105 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-07T20:18:14.544Z"
+    },
+    "411b0c2b8f68bca9": {
+      "url": "https://zenn.dev/long910/articles/2026-12-08-claude-code-3d-printing",
+      "summaryJa": [
+        "3D プリンタ（Bambu Lab P1S）で印刷する小物（ダーツボード用の LED リングや、ねじ蓋ケースなど）を、Claude Code に設計させる仕組み",
+        "ポイントは「AI に CAD ソフトを操作させる」のではなく、形をコードで書く CAD（OpenSCAD）を使い、設計からスライスまでをコマンドとリポジトリのル",
+        "こうすると Claude は普段のプログラミングと同じように「コードを書く → ビルドする → 結果を見る → 直す」を回せます。"
+      ],
+      "cachedAt": "2026-12-08T02:47:52.061Z"
+    },
+    "13dcf12af3d3a564": {
+      "url": "https://zenn.dev/maruhana/articles/smartwatch-co5300-hard-flip-madctl",
+      "summaryJa": [
+        "ひとことで言うと：腕時計をケースに組んだら画面が上下逆さまだったので、描いた中身を逆の順に送って直していた。",
+        "あとで本来の機能を試したら、使えないと思っていた設定値はあっさり見つかり、画面を 1 枚送る時間が 4 分の 1 ほど短くなった。",
+        "使えないと決めたのは自分で、確かめてはいなかった。"
+      ],
+      "cachedAt": "2026-12-08T02:47:52.061Z"
+    },
+    "64b1d19a7e0756b4": {
+      "url": "https://zenn.dev/mojamoja/articles/mascot-mcp-pair-programming",
+      "summaryJa": [
+        "一人で開発していると、レビュー相手がいない。",
+        "AI に実装を任せるようになって作業は速くなった。",
+        "でも、実装したのと同じ AI に「レビューして」と頼んでも、自分の仮説を自分で肯定するだけのことが多い。"
+      ],
+      "cachedAt": "2026-12-08T02:47:52.061Z"
+    },
+    "bb3d1e348afc0aa4": {
+      "url": "https://hackaday.com/2026/12/07/our-favorite-atompunk-nipkow-drum-wristwatch/",
+      "summaryJa": [
+        "Granted, we’ve only ever seen one atomic-age Nipkow-drum-based wristwatch, but e",
+        "[Sebastian Kraus]’s stunning timepiece is a beautiful mix …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-08T02:47:52.061Z"
+    },
+    "d64538143881b743": {
+      "url": "https://zenn.dev/frogworks404/articles/3c9ec1e729bb6b",
+      "summaryJa": [
+        "キーボードやマウスにこだわりはありますか？",
+        "私はあります。",
+        "ただ、こだわって選んだお気に入りのデバイスほど、使いたいPCの台数に追いつかないんですよね。"
+      ],
+      "cachedAt": "2026-12-08T02:47:52.061Z"
+    },
+    "b10a067be854e561": {
+      "url": "https://zenn.dev/optimisuke/articles/parametric-pochi-muse",
+      "summaryJa": [
+        "みなさん、来年のお年玉準備しました？",
+        "今回、お年玉を入れる小さな封筒、ポチ袋を、ミューズくんと3Dプリンターで作りました。",
+        "出てくるのは、厚さ0."
+      ],
+      "cachedAt": "2026-12-08T02:47:52.061Z"
+    },
+    "33e7c4ec22a8296a": {
+      "url": "https://zenn.dev/kon_kon/articles/48490525a04153",
+      "summaryJa": [
+        "Claude Code に作業を任せている間、何が起きているか見えない、という困りごとを、ブラウザの画面で見守るツール「Mimamori」でどう解いたかの記事で",
+        "画面で何が見えるか、どう動くか、入れ方とやめ方を順に説明します。",
+        "何ができて何ができないかも、仕組みと合わせて書きます。"
+      ],
+      "cachedAt": "2026-12-08T02:47:52.061Z"
+    },
+    "59985d2d756711a6": {
+      "url": "https://zenn.dev/genda_jp/articles/1bb15ae90b32aa",
+      "summaryJa": [
+        "AIに渡す手順書に「適切に調べる」「必要に応じて確認する」と書いていないでしょうか。",
+        "賢いモデルなら意図をくみ取って動いてくれますが、モデルを替えたり同じモデルでも会話が変わったりすると、「適切に」の受け取り方が変わります。",
+        "昨日はうまくいった手順が、今日は違う動きをすることもあります。"
+      ],
+      "cachedAt": "2026-12-08T02:47:52.061Z"
+    },
+    "94947f1fe89d2b69": {
+      "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261208",
+      "summaryJa": [
+        "この記事は 食べログ Advent Calendar 2026 の8日目の記事です🎅🎄 「全然イメージできてないじゃん。",
+        "ちゃんと AI 使えてる？",
+        "」 上司にそう言われ、参考にと渡されたのは、上司がプライベートで作って使っている「SV モード」という仕組みでした。"
+      ],
+      "cachedAt": "2026-12-08T02:47:52.061Z"
+    },
+    "cc002c2bf9a00d55": {
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "summaryJa": [
+        "Six years ago, the HN comment <a href=\"https:&#x2F;&#x2F;news.",
+        "ycombinator.",
+        "com&#x2F;item?"
+      ],
+      "cachedAt": "2026-12-08T02:47:52.061Z"
+    },
+    "500e16cd9be8cac7": {
+      "url": "https://github.com/ZimengXiong/PancakeSlicer",
+      "summaryJa": [
+        "Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, wi",
+        "Docker (amd64/arm64) + desktop.",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-08T02:47:52.061Z"
     }
   }
 }

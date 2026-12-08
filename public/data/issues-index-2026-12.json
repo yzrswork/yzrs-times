@@ -106,6 +106,13 @@
       "edition": "morning",
       "theme": "即興の画面表現と検証の感触",
       "path": "issues/2026-12-08-morning.json"
+    },
+    {
+      "issueNo": 302,
+      "date": "2026-12-08",
+      "edition": "midday",
+      "theme": "仕様の探求とコードによる立体化",
+      "path": "issues/2026-12-08-midday.json"
     }
   ]
 }
