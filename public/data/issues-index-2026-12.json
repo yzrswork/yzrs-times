@@ -127,6 +127,13 @@
       "edition": "midday",
       "theme": "手元で組み替える画面とコード",
       "path": "issues/2026-12-09-midday.json"
+    },
+    {
+      "issueNo": 305,
+      "date": "2026-12-10",
+      "edition": "morning",
+      "theme": "自動化の輪郭と記述の境界",
+      "path": "issues/2026-12-10-morning.json"
     }
   ]
 }

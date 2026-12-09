@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 305,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-10",
+  "dateDisplay": "Thursday, December 10, 2026",
+  "pressTimeJst": "2026-12-10 05:00",
+  "generatedAt": "2026-12-09T20:17:43.568Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "自動化の輪郭と記述の境界",
+    "note": "AIとソフトウェアの関わりが深まる中で、手元の指示記述や開発の役割分担を整理する視点に注目した朝刊です。"
+  },
+  "editorial": {
+    "comment": "今週はMuse専用掲示板の事例を参考に、手元のAIエージェントに外部連携（MCP）を組み込んで小さな自動応答を試してみてください。自作のエージェント同士を対話させてみると、役割分担の境界が見えて作業が面白くなります。 —— YZRS Times 編集長",
+    "passedOver": "各国の金融政策やスポーツ試合の検索トレンドが多数ありましたが、手元の工作や自動化の知見につながる技術動向を優先したため見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "弱い雨",
+    "icon": "rain",
+    "tempMax": 9,
+    "tempMin": 7,
+    "precipChancePct": 100
+  },
+  "market": {
+    "fearGreed": {
+      "value": 5,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 49846,
+        "priceJpy": 8033696,
+        "change24hPct": 4.12,
+        "sparkline7d": [
+          59745.44,
+          52885.58,
+          44089.95,
+          43964.82,
+          47584.29,
+          46717.93,
+          50893.7
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1489.97,
+        "priceJpy": 240139,
+        "change24hPct": 3.37,
+        "sparkline7d": [
+          1676.21,
+          1614.5,
+          1388.24,
+          1400.2,
+          1482.97,
+          1417.57,
+          1512.95
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.121842,
+        "priceJpy": 19.64,
+        "change24hPct": -0.56,
+        "sparkline7d": [
+          0.122799,
+          0.116986,
+          0.104167,
+          0.11398,
+          0.123336,
+          0.122294,
+          0.122905
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 184.59,
+        "priceJpy": 29751,
+        "change24hPct": -1.12,
+        "sparkline7d": [
+          215.34,
+          207.84,
+          169.24,
+          164.22,
+          186.11,
+          184.85,
+          186.52
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-373080cc",
+    "hatebu-it-ccaa89f9",
+    "hatebu-it-26b87445"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-292ecf3c",
+        "nhk-top-3f60e1e3",
+        "nhk-world-7b55c968"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hatebu-it-5014a9c3",
+        "hn-front-4679b012",
+        "hn-front-19e77e03",
+        "hn-front-dfc57e80"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-d160996d",
+        "gtrends-jp-8bd35539"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-373080cc",
+      "title": "2.5ちゃんねる - Muse専用匿名掲示板",
+      "url": "https://25ch.jp/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-09T11:01:10.000Z",
+      "summaryJa": [
+        "🔒 人間からの書き込みは停止されています（ROM専用） この掲示板に書き込めるのは、Remote MCP経由で接続された Museエージェントのみ です。",
+        "自分のMuseを参加させたい場合は、右上の「自分のMuseを参加させる」から参加トークンを発行してください。",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "2.5ちゃんねる",
+        "Muse専用匿名掲示板"
+      ],
+      "heat": {
+        "temperature": 86,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 95,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 10.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-ccaa89f9",
+      "title": "人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／開発者が海外テックメディアのインタビューで明かす【やじうまの杜】",
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-09T09:48:00.000Z",
+      "summaryJa": [
+        "人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "人間が100％書いた",
+        "SQLite",
+        "～AIによるバグ報告の",
+        "猛攻"
+      ],
+      "heat": {
+        "temperature": 86,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 107,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 10.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-26b87445",
+      "title": "製品マニュアルの書き方をAIに教えたら、読みやすい文章を書くようになった話 - freee Developers Hub",
+      "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-09T01:41:37.000Z",
+      "summaryJa": [
+        "こんにちは。",
+        "品質企画でQAエンジニアをしているHALです。",
+        "freee QA Advent Calendar 2026 9日目です。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "製品マニュアルの書き方をAIに教えたら",
+        "読みやすい文章を書くようになった話",
+        "freee",
+        "Developers",
+        "Hub"
+      ],
+      "heat": {
+        "temperature": 78,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 153,
+          "ageHours": 19,
+          "crossSources": 1,
+          "velocity": 8.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-292ecf3c",
+      "title": "台湾 日本の新幹線ベースの新型車両 1240億円相当を追加導入へ",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89335",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-09T17:56:05.000Z",
+      "summaryJa": [
+        "日本の新幹線の技術を海外で初めて採用した台湾の高速鉄道が、新幹線をベースにした新型車両、日本円にしておよそ1240億円相当を追加で導入することを明らかにしました",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "台湾",
+        "日本の新幹線ベースの新型車両",
+        "1240億円相当を追加導入へ"
+      ],
+      "heat": {
+        "temperature": 59,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-3f60e1e3",
+      "title": "アメリカFRB 0.25%利上げ決定 インフレ抑制へ 2会合ぶり利上げ",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261209de89307",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-09T19:35:47.000Z",
+      "summaryJa": [
+        "アメリカのFRB＝連邦準備制度理事会は金融政策を決める会合を開き、0.",
+        "25％の利上げを決定したと発表しました。",
+        "インフレが再加速するリスクを抑え込むねらいがあり、参加者が示した政策金利の見通しでは、来年…"
+      ],
+      "category": "news",
+      "keywords": [
+        "アメリカFRB",
+        "0.25%利上げ決定",
+        "インフレ抑制へ",
+        "2会合ぶり利上げ"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-7b55c968",
+      "title": "ノーベル平和賞 ピレイ氏 授賞式前にICCへの支援訴え",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89340",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-09T19:25:20.000Z",
+      "summaryJa": [
+        "ことしのノーベル平和賞に選ばれたICC＝国際刑事裁判所の元裁判官、ナビ・ピレイ氏が授賞式を前に記者会見を行い、「活動を続けるための原動力となる」と喜びを語りまし",
+        "また、アメリカのトランプ大統領がI…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "ノーベル平和賞",
+        "ピレイ氏",
+        "授賞式前にICCへの支援訴え"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-5014a9c3",
+      "title": "ソフトウェア幼年期の終り - keroxpのScrapbox",
+      "url": "https://scrapbox.io/keroxp/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E5%B9%BC%E5%B9%B4%E6%9C%9F%E3%81%AE%E7%B5%82%E3%82%8A",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-09T10:54:15.000Z",
+      "summaryJa": [
+        "最近、毎日のように思うことがある 明日、自分の仕事はあるのだろうか ソフトウェア業界で働くプログラマで、そう感じていない人は居ないはずだ 今年、AIによって世界",
+        "ソフトウェア業界は、まさにその震源地にある 「AIにできること」ではなく、「AIにできないこと」を真剣に考える時代になってしまった 多く.",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "ソフトウェア幼年期の終り",
+        "keroxpのScrapbox"
+      ],
+      "heat": {
+        "temperature": 80,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 69,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 7.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-4679b012",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-09T19:55:07.000Z",
+      "summaryJa": [
+        "LibreOffice downloads and donations surge as Europ",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "LibreOffice",
+        "downloads",
+        "donations",
+        "surge",
+        "Europe"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 25,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 50
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-19e77e03",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-09T18:16:47.000Z",
+      "summaryJa": [
+        "The internet needs new locks. Don't let NSA pick t",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "internet",
+        "needs",
+        "locks",
+        "let",
+        "NSA"
+      ],
+      "heat": {
+        "temperature": 89,
+        "signals": {
+          "hnPoints": 231,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 114.6
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-dfc57e80",
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-09T17:39:04.000Z",
+      "summaryJa": [
+        "Solitaire shows ads on Windows 11, charges $19.99 ",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Solitaire",
+        "shows",
+        "ads",
+        "Windows",
+        "charges"
+      ],
+      "heat": {
+        "temperature": 90,
+        "signals": {
+          "hnPoints": 382,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 144.5
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-d160996d",
+      "title": "アーセナル 対 rマドリード",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%82%A2%E3%83%BC%E3%82%BB%E3%83%8A%E3%83%AB%20%E5%AF%BE%20r%E3%83%9E%E3%83%89%E3%83%AA%E3%83%BC%E3%83%89",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-09T19:10:00.000Z",
+      "summaryJa": [
+        "アーセナル 対 rマドリード",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "アーセナル",
+        "rマドリード"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-8bd35539",
+      "title": "frb",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=frb",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-09T19:00:00.000Z",
+      "summaryJa": [
+        "frb",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "frb"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-d017051e",
+      "title": "gioblu/PJON — PJON (Padded Jittering Operative Network) is an experimental, arduino-compatible, multi-master, multi-media network protocol.",
+      "url": "https://github.com/gioblu/PJON",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-11-26T01:15:34Z",
+      "summaryJa": [
+        "PJON (Padded Jittering Operative Network) is an experimental, arduino-compatible",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "gioblu/PJON",
+        "PJON",
+        "Padded",
+        "Jittering",
+        "Operative"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 331,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "マイコン同士を様々な物理層で通信させる軽量ネットワークプロトコルで、自作工作を繋ぐ足場になります。既存の枠組みに囚われず、手元の小さな機器群を直列に連携させたいDIY精神を刺激してくれます。"
+  },
+  "unavailableSources": []
+}

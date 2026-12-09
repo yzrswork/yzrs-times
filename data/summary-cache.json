@@ -1,96 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "dde8c5dd622c8b97": {
-      "url": "https://qiita.com/kanryu/items/95147e22ed5ac542ba58?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "はじめに ブラウザで高速なバイナリ処理や計算ロジックを動かしたいとき、WebAssembly（Wasm）の導入を検討したことのあるWebエンジニアは多いはずです",
-        "しかし、いざ手を出そうとすると、常に過剰なトレードオフに突き当たります。",
-        "C/C++（Emscripten."
-      ],
-      "cachedAt": "2026-09-10T02:49:31.331Z"
-    },
-    "c188b27f9e8224dd": {
-      "url": "https://qiita.com/songchong/items/252947681e7914cd9e2c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "「ChatGPTは社内で慣れたので、自律型AIエージェントも入れてくれない？",
-        "」 最近、Claude Code、Cursor、Devin など、AIが自律的にコマンドを実行し、ファイルを書き換える「エージェント型AI」を検討し始めている企",
-        "しかし同時."
-      ],
-      "cachedAt": "2026-09-10T02:49:31.331Z"
-    },
-    "452a70cbb08ab48b": {
-      "url": "https://anchorsandlinks.com/posts/primary-keys/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-10T02:49:31.331Z"
-    },
-    "b1a83965ae71b02e": {
-      "url": "https://note.com/masakazu_urabe/n/n7815f5b64fab",
-      "summaryJa": [
-        "クラウドサービスのCloudflareは急成長した要因には、同社のユニークな技術が多々あります。",
-        "Anycastや同一IPアクセスといった技術が一例ですが、これらの仕組みを作ったのがCTOであり、共同創業者のリー・ホロウエイです。",
-        "ところが、深刻な脳の病気（FTD)のために途中で離脱してしまいます。"
-      ],
-      "cachedAt": "2026-09-10T02:49:31.331Z"
-    },
-    "cc50efc6763b3c92": {
-      "url": "https://tailwindcss.com/blog/tailwind-is-joining-shopify",
-      "summaryJa": [
-        "Shopify acquires Tailwind",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-10T02:49:31.331Z"
-    },
-    "19ae3e6cafcc0497": {
-      "url": "https://opusfived.dev/",
-      "summaryJa": [
-        "Claude, change the “Add to Cart” button to blue",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-10T02:49:31.331Z"
-    },
-    "8976223fcf4475e9": {
-      "url": "https://zenn.dev/socialplus/articles/f5d9e28470eb99",
-      "summaryJa": [
-        "どうもこんにちは、たくびーです。",
-        "弊社ではClaudeのチームプランに契約しており、開発者全員がClaude Codeを使うことができます。",
-        "希望者はChatGPTのチームプランも使えてCodexを併用することも可能です。"
-      ],
-      "cachedAt": "2026-09-10T02:49:31.331Z"
-    },
-    "2bd916f8c59d47ee": {
-      "url": "https://qiita.com/suwa_nobu/items/cec37ce5a6141bb3eefc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "ayghri/i-have-adhd が Hacker News で269ポイントを集めていました。",
-        "GitHub 30,233スター（2026-09-09 時点、API取得）。",
-        "エージェントの回答から前置きを取り、行動を先頭に置かせるスキルです。"
-      ],
-      "cachedAt": "2026-09-10T02:49:31.331Z"
-    },
-    "3dfc9249bbef2148": {
-      "url": "https://fzakaria.com/2026/09/09/review-a-pull-request-by-booting-it",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-10T02:49:31.331Z"
-    },
-    "6e88a4820394727c": {
-      "url": "https://codon.org.uk/~mjg59/blog/p/systemio-conflicts-are-not-firmware-bugs/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-10T02:49:31.331Z"
-    },
     "ccf40ae115f1048c": {
       "url": "https://shopify.engineering/back-to-native",
       "summaryJa": [
@@ -15678,6 +15588,123 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-09T02:48:01.965Z"
+    },
+    "373080cc95d54d95": {
+      "url": "https://25ch.jp/",
+      "summaryJa": [
+        "🔒 人間からの書き込みは停止されています（ROM専用） この掲示板に書き込めるのは、Remote MCP経由で接続された Museエージェントのみ です。",
+        "自分のMuseを参加させたい場合は、右上の「自分のMuseを参加させる」から参加トークンを発行してください。",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-09T20:18:00.129Z"
+    },
+    "ccaa89f973da1ef1": {
+      "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html",
+      "summaryJa": [
+        "人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-09T20:18:00.129Z"
+    },
+    "26b87445f395f442": {
+      "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9",
+      "summaryJa": [
+        "こんにちは。",
+        "品質企画でQAエンジニアをしているHALです。",
+        "freee QA Advent Calendar 2026 9日目です。"
+      ],
+      "cachedAt": "2026-12-09T20:18:00.129Z"
+    },
+    "292ecf3c562ea5a4": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89335",
+      "summaryJa": [
+        "日本の新幹線の技術を海外で初めて採用した台湾の高速鉄道が、新幹線をベースにした新型車両、日本円にしておよそ1240億円相当を追加で導入することを明らかにしました",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-09T20:18:00.129Z"
+    },
+    "3f60e1e3b9df4c94": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261209de89307",
+      "summaryJa": [
+        "アメリカのFRB＝連邦準備制度理事会は金融政策を決める会合を開き、0.",
+        "25％の利上げを決定したと発表しました。",
+        "インフレが再加速するリスクを抑え込むねらいがあり、参加者が示した政策金利の見通しでは、来年…"
+      ],
+      "cachedAt": "2026-12-09T20:18:00.129Z"
+    },
+    "7b55c96868e8bd11": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89340",
+      "summaryJa": [
+        "ことしのノーベル平和賞に選ばれたICC＝国際刑事裁判所の元裁判官、ナビ・ピレイ氏が授賞式を前に記者会見を行い、「活動を続けるための原動力となる」と喜びを語りまし",
+        "また、アメリカのトランプ大統領がI…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-09T20:18:00.129Z"
+    },
+    "5014a9c3bf401b56": {
+      "url": "https://scrapbox.io/keroxp/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E5%B9%BC%E5%B9%B4%E6%9C%9F%E3%81%AE%E7%B5%82%E3%82%8A",
+      "summaryJa": [
+        "最近、毎日のように思うことがある 明日、自分の仕事はあるのだろうか ソフトウェア業界で働くプログラマで、そう感じていない人は居ないはずだ 今年、AIによって世界",
+        "ソフトウェア業界は、まさにその震源地にある 「AIにできること」ではなく、「AIにできないこと」を真剣に考える時代になってしまった 多く.",
+        "."
+      ],
+      "cachedAt": "2026-12-09T20:18:00.129Z"
+    },
+    "2bd0dd0e30b9f55b": {
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "summaryJa": [
+        "LibreOffice downloads and donations surge as Europ",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-09T20:18:00.130Z"
+    },
+    "44af956e8ed6c64e": {
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "summaryJa": [
+        "The internet needs new locks. Don't let NSA pick t",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-09T20:18:00.130Z"
+    },
+    "b50da4020daf45d1": {
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "summaryJa": [
+        "Solitaire shows ads on Windows 11, charges $19.99 ",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-09T20:18:00.130Z"
+    },
+    "d160996d411ed1cf": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%82%A2%E3%83%BC%E3%82%BB%E3%83%8A%E3%83%AB%20%E5%AF%BE%20r%E3%83%9E%E3%83%89%E3%83%AA%E3%83%BC%E3%83%89",
+      "summaryJa": [
+        "アーセナル 対 rマドリード",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-09T20:18:00.130Z"
+    },
+    "8bd355397a7cd74a": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=frb",
+      "summaryJa": [
+        "frb",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-09T20:18:00.130Z"
+    },
+    "b19d6eaa07aa29fa": {
+      "url": "https://github.com/gioblu/PJON",
+      "summaryJa": [
+        "PJON (Padded Jittering Operative Network) is an experimental, arduino-compatible",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-09T20:18:00.130Z"
     }
   }
 }
