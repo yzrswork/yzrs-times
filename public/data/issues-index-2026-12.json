@@ -120,6 +120,13 @@
       "edition": "morning",
       "theme": "数理の探求と自動制御の地平",
       "path": "issues/2026-12-09-morning.json"
+    },
+    {
+      "issueNo": 304,
+      "date": "2026-12-09",
+      "edition": "midday",
+      "theme": "手元で組み替える画面とコード",
+      "path": "issues/2026-12-09-midday.json"
     }
   ]
 }

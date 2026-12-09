@@ -1,78 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "ee76e654c75f3b0b": {
-      "url": "https://www.itmedia.co.jp/news/article/2609/09/2000001308/",
-      "summaryJa": [
-        "鹿児島県指宿市で開催するフルマラソン大会のポスターを巡り、X上で「生成AIで制作したのではないか」との指摘が相次いでいる。",
-        "公式サイトの説明では「鹿児島県内でイベントポスター等作品を多数描かれているイラストレーター」が手掛けたとしていたが、大会事務局は9月8日、制作過程で生成AIを利",
-        "."
-      ],
-      "cachedAt": "2026-09-09T20:20:22.953Z"
-    },
-    "ab4778be752a922d": {
-      "url": "https://zenn.dev/tan_go238/books/project-management-textbook",
-      "summaryJa": [
-        "内製・プロダクト組織のための実践ガイド。",
-        "計画は外れる前提で立て、要件を軽く扱わず、言われていないことを扱う。",
-        "立ち上げから要件定義、計画、チーム、実行、運用、そして終わらせ方までを全42章で扱う。"
-      ],
-      "cachedAt": "2026-09-09T20:20:22.953Z"
-    },
-    "178f0066f9e3ce3a": {
-      "url": "https://www.sankei.com/article/20260909-YXTSWA7BWZA6VI3SCMGOQ3YMSM/",
-      "summaryJa": [
-        "米オープンAIを経て米アンソロピックに勤務していた英国出身の人工知能（AI）研究者、ジェーコブ・コクソン氏（27）が8日、アンソロピックを退社したと、X（旧ツイ",
-        "「どちらの会社も責任を持って行動していない」と、自らを改良する自己改善型AIの開発競争を批判している。",
-        "コクソン氏は「彼らは."
-      ],
-      "cachedAt": "2026-09-09T20:20:22.953Z"
-    },
-    "f3552729158c26a5": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260910de49416",
-      "summaryJa": [
-        "中東のホルムズ海峡を巡り、アメリカとイランの攻撃の応酬で船舶を狙った攻撃が相次ぎ、さらなる応酬と被害が懸念されます。",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-09T20:20:22.953Z"
-    },
-    "49297a915c353fee": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260909de49406",
-      "summaryJa": [
-        "ロシアの攻撃を受けたウクライナ北部のチョルノービリ原子力発電所で、安定的な電力供給のための大規模な太陽光発電設備が日本の支援で完成し、9日、記念式典が開かれまし",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-09T20:20:22.953Z"
-    },
-    "660b04664806a1b5": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260909de49405",
-      "summaryJa": [
-        "ドイツで極右団体と認定された政党「ドイツのための選択肢」の党首が、議席を大きく伸ばした州議会選挙後、はじめて連邦議会で演説し、政府の移民政策を厳しく批判しました",
-        "ドイツでは9月、さらに2つの地方選挙が…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-09T20:20:22.953Z"
-    },
-    "0a27670444c9f728": {
-      "url": "https://desertant.com/blog/introducing-desert-ant-labs/",
-      "summaryJa": [
-        "Desert Ant Labs: local, fast models that run on de",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-09T20:20:22.953Z"
-    },
-    "a82f785b642ac68f": {
-      "url": "https://news.yahoo.co.jp/pickup/6594796?source=rss",
-      "summaryJa": [
-        "星のカービィ新作 ニンダイまとめ",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-09T20:20:22.953Z"
-    },
     "dde8c5dd622c8b97": {
       "url": "https://qiita.com/kanryu/items/95147e22ed5ac542ba58?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "summaryJa": [
@@ -15633,6 +15561,123 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-08T20:18:20.140Z"
+    },
+    "f87a0eb7877387eb": {
+      "url": "https://zenn.dev/kkc/articles/tk-eink-memo-terminal",
+      "summaryJa": [
+        "ノートPCの上に、E Inkの小さな端末が置いてあります。",
+        "カウントダウンタイマーとtodo、大きな時計と日付を表示するだけの端末です。",
+        "最初からこういうものを作るつもりだったわけではありません。"
+      ],
+      "cachedAt": "2026-12-09T02:48:01.965Z"
+    },
+    "471bebd7ef6a065c": {
+      "url": "https://zenn.dev/daisuke7/articles/95d0107862f93c",
+      "summaryJa": [
+        "Garmin の腕時計の文字盤に Muse のアバター「おちゃ」が住みついた。",
+        "サーバーに置いたセリフを吹き出しでしゃべり、しゃべっている間はノート PC をカタカタ叩くアニメーションをする。",
+        "実機（vívoactive 5）。"
+      ],
+      "cachedAt": "2026-12-09T02:48:01.965Z"
+    },
+    "a3ce2d90ee3bfbbe": {
+      "url": "https://zenn.dev/kei_macos_cli/articles/602c8a2165d677",
+      "summaryJa": [
+        "Claude Code や Codex CLI、Cursor Agent に長めのリファクタリングや結合テストを任せて席を外すと、実務では次の 2 つの問題が同",
+        "macOS のアイドルスリープによる切断：画面ロックや数分の無操作でユーザー空間がサスペンドされ、LLM API のストリーミング通信や踏み台サーバー向けの S",
+        "--dangerously-skip-permissions のジレンマ：離席中の [y/N] 承認待ちを避けるために無制限の自動承認フラグを有効にすると."
+      ],
+      "cachedAt": "2026-12-09T02:48:01.965Z"
+    },
+    "0ea495c83a185df3": {
+      "url": "https://zenn.dev/yadevloper/articles/06e4db51996ab7",
+      "summaryJa": [
+        "自分のGBAカセットのセーブデータをPCに保存する読み取り機を作っている。",
+        "1号機はユニバーサル基板とエナメル線の手配線で始めたが、32本中3本をつないだところで止めた。",
+        "2号機は基板メーカーに発注するプリント基板にして、設計を tscircuit で TypeScript のコードとして書いた。"
+      ],
+      "cachedAt": "2026-12-09T02:48:01.965Z"
+    },
+    "ecb03035654f4e0c": {
+      "url": "https://hackaday.com/2026/12/08/making-sense-of-rp2350-dma-data-requests/",
+      "summaryJa": [
+        "An experience that any advanced embedded developer can likely commiserate with i",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-09T02:48:01.965Z"
+    },
+    "e0e214f6deb55ddb": {
+      "url": "https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/",
+      "summaryJa": [
+        "The SwitchBot Home Dashboard is a simple and relatively affordable way to get pe",
+        "5 inch electronic paper display.",
+        "But like so many gadgets these days …read more"
+      ],
+      "cachedAt": "2026-12-09T02:48:01.965Z"
+    },
+    "7196597a0f6322f6": {
+      "url": "https://zenn.dev/martina/articles/06ec73ca7c688a",
+      "summaryJa": [
+        "A detailed cutaway can show several floors without showing whether the stairs co",
+        "Pick one connection and follow it from the lower floor, up the stair, across the",
+        "That gives you a manageable inspection task."
+      ],
+      "cachedAt": "2026-12-09T02:48:01.965Z"
+    },
+    "76b9c7ca2ecea462": {
+      "url": "https://zenn.dev/yadevloper/articles/11d3f616884329",
+      "summaryJa": [
+        "ジャンクのゲームボーイカラー（GBC）を、AliExpressで買ったIPS液晶キットに替えた。",
+        "つないだら起動音は鳴るのに画面が真っ暗だった。",
+        "原因と、どこにどうつないだかをまとめる。"
+      ],
+      "cachedAt": "2026-12-09T02:48:01.965Z"
+    },
+    "823e6efdbe916a86": {
+      "url": "https://zenn.dev/aoken/articles/177ba4efd94977",
+      "summaryJa": [
+        "Claude Code の .",
+        "claude/rules/（paths: フロントマター付き）を使っていて、正直なところ「少し使いづらいな」と感じていました。",
+        "特定のフォルダやファイルを対象にするといっても、実際に行う作業は毎回バラバラです。"
+      ],
+      "cachedAt": "2026-12-09T02:48:01.965Z"
+    },
+    "41484c193308ee7a": {
+      "url": "https://zenn.dev/kndtolilly/articles/mtwtom-vim-linguistics",
+      "summaryJa": [
+        "Zedを開いてもVim、Obsidianでメモを書いてもVim、VS Codeでも、ブラウザでも、シェルでもVim。",
+        "最近、Vim本体を一度も起動していない日でも、Vimを使っていることに気づきました。",
+        "これはもう「エディタ」ではなく、ひとつの言語なのではないか。"
+      ],
+      "cachedAt": "2026-12-09T02:48:01.965Z"
+    },
+    "aec72927a4c4465a": {
+      "url": "https://tech.speee.jp/entry/think-before-you-automate%3A",
+      "summaryJa": [
+        "※この記事は Speee Advent Calendar 2026 の 9日目の記事です。",
+        "こんにちは、Speeeの連結子会社Re:Factでプロダクトマネージャーをしている嶋です。",
+        "去年、商談の議事メモ作成をAIで自動化しました。"
+      ],
+      "cachedAt": "2026-12-09T02:48:01.965Z"
+    },
+    "679f9e4dd7f3d0bc": {
+      "url": "https://note.com/ochyai/n/n6dbd84e7de99",
+      "summaryJa": [
+        "落合陽一です．今日は，心から思っていることを一つだけ書く．みんなに，自分のエージェントを自分で作ってほしい． 先に書いておく．作り方は，落合陽一塾で一緒にやって",
+        ".",
+        "."
+      ],
+      "cachedAt": "2026-12-09T02:48:01.965Z"
+    },
+    "242ec01aa151a454": {
+      "url": "https://github.com/KlipperScreen/KlipperScreen",
+      "summaryJa": [
+        "GUI for Klipper",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-09T02:48:01.965Z"
     }
   }
 }

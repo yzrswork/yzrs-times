@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 304,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-09",
+  "dateDisplay": "Wednesday, December 9, 2026",
+  "pressTimeJst": "2026-12-09 12:00",
+  "generatedAt": "2026-12-09T02:47:35.332Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "手元で組み替える画面とコード",
+    "note": "小さく試すディスプレイ工作からAIエージェントの最適化まで、手を動かして作り替える知見が集まりました。"
+  },
+  "editorial": {
+    "comment": "今週は Garmin の文字盤に Muse を住み着かせる試みを真似て、手元の E-ink や小型液晶に AI の状態を表示させてみてください。表示器があるだけでエージェントへの愛着が湧き、運用のアイデアが広がります。 —— YZRS Times 編集長",
+    "passedOver": "大手サービスの個人情報漏洩速報や一般的な暗号・投資ニュースなど、手元のものづくりに直接繋がらない話題は見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "弱い雨",
+    "icon": "rain",
+    "tempMax": 13,
+    "tempMin": 8,
+    "precipChancePct": 99
+  },
+  "market": {
+    "fearGreed": {
+      "value": 5,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 47124,
+        "priceJpy": 7580751,
+        "change24hPct": 0.34,
+        "sparkline7d": [
+          59641.08,
+          56813.63,
+          50444.82,
+          42239.7,
+          46671.32,
+          47644.96,
+          47341.06
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1416.66,
+        "priceJpy": 227896,
+        "change24hPct": -1.06,
+        "sparkline7d": [
+          1659.31,
+          1583.34,
+          1545.12,
+          1294.46,
+          1451.46,
+          1456.21,
+          1428.2
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.121168,
+        "priceJpy": 19.49,
+        "change24hPct": -0.95,
+        "sparkline7d": [
+          0.122536,
+          0.116655,
+          0.111548,
+          0.104866,
+          0.119544,
+          0.122483,
+          0.121962
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 184.49,
+        "priceJpy": 29678,
+        "change24hPct": -0.06,
+        "sparkline7d": [
+          212.16,
+          205.04,
+          198.34,
+          154.25,
+          177.02,
+          187.34,
+          187.47
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-denshi-f87a0eb7",
+    "zenn-muse-471bebd7",
+    "zenn-claudecode-a3ce2d90"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "zenn-denshi-0ea495c8",
+        "hackaday-ecb03035",
+        "hackaday-e0e214f6"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "zenn-3dprinter-7196597a"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": [
+        "zenn-denshi-76b9c7ca"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-823e6efd",
+        "zenn-obsidian-41484c19"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-aec72927",
+        "hatebu-it-679f9e4d"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-denshi-f87a0eb7",
+      "title": "EPUB端末を作ろうとして、MQTTメモ表示端末になった話",
+      "url": "https://zenn.dev/kkc/articles/tk-eink-memo-terminal",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-08T22:34:20.000Z",
+      "summaryJa": [
+        "ノートPCの上に、E Inkの小さな端末が置いてあります。",
+        "カウントダウンタイマーとtodo、大きな時計と日付を表示するだけの端末です。",
+        "最初からこういうものを作るつもりだったわけではありません。"
+      ],
+      "category": "make",
+      "keywords": [
+        "EPUB端末を作ろうとして",
+        "MQTTメモ表示端末になった話"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-muse-471bebd7",
+      "title": "Muse CharmっぽくアバターをGarminで出してみた",
+      "url": "https://zenn.dev/daisuke7/articles/95d0107862f93c",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-08T15:37:13.000Z",
+      "summaryJa": [
+        "Garmin の腕時計の文字盤に Muse のアバター「おちゃ」が住みついた。",
+        "サーバーに置いたセリフを吹き出しでしゃべり、しゃべっている間はノート PC をカタカタ叩くアニメーションをする。",
+        "実機（vívoactive 5）。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Muse"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-a3ce2d90",
+      "title": "Macロック中もClaude CodeとSSH/tmuxを維持し安全にリモート承認する設計",
+      "url": "https://zenn.dev/kei_macos_cli/articles/602c8a2165d677",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-08T13:42:52.000Z",
+      "summaryJa": [
+        "Claude Code や Codex CLI、Cursor Agent に長めのリファクタリングや結合テストを任せて席を外すと、実務では次の 2 つの問題が同",
+        "macOS のアイドルスリープによる切断：画面ロックや数分の無操作でユーザー空間がサスペンドされ、LLM API のストリーミング通信や踏み台サーバー向けの S",
+        "--dangerously-skip-permissions のジレンマ：離席中の [y/N] 承認待ちを避けるために無制限の自動承認フラグを有効にすると."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Macロック中もClaude"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-0ea495c8",
+      "title": "GBAカセットの読み取り機の基板を、tscircuitでコードから設計した",
+      "url": "https://zenn.dev/yadevloper/articles/06e4db51996ab7",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-08T13:34:01.000Z",
+      "summaryJa": [
+        "自分のGBAカセットのセーブデータをPCに保存する読み取り機を作っている。",
+        "1号機はユニバーサル基板とエナメル線の手配線で始めたが、32本中3本をつないだところで止めた。",
+        "2号機は基板メーカーに発注するプリント基板にして、設計を tscircuit で TypeScript のコードとして書いた。"
+      ],
+      "category": "make",
+      "keywords": [
+        "tscircuitでコードから設計した"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-ecb03035",
+      "title": "Making Sense of RP2350 DMA Data Requests",
+      "url": "https://hackaday.com/2026/12/08/making-sense-of-rp2350-dma-data-requests/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-08T16:30:00.000Z",
+      "summaryJa": [
+        "An experience that any advanced embedded developer can likely commiserate with i",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Sense",
+        "RP2350",
+        "DMA",
+        "Data",
+        "Requests"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-e0e214f6",
+      "title": "Careful Cuts Hack the SwitchBot Dashboard",
+      "url": "https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-08T12:00:57.000Z",
+      "summaryJa": [
+        "The SwitchBot Home Dashboard is a simple and relatively affordable way to get pe",
+        "5 inch electronic paper display.",
+        "But like so many gadgets these days …read more"
+      ],
+      "category": "make",
+      "keywords": [
+        "Careful",
+        "Cuts",
+        "Hack",
+        "SwitchBot",
+        "Dashboard"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-7196597a",
+      "title": "A Building Cutaway Needs an Interior Continuity Check",
+      "url": "https://zenn.dev/martina/articles/06ec73ca7c688a",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-11-17T08:08:44.000Z",
+      "summaryJa": [
+        "A detailed cutaway can show several floors without showing whether the stairs co",
+        "Pick one connection and follow it from the lower floor, up the stair, across the",
+        "That gives you a manageable inspection task."
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Cutaway",
+        "Needs",
+        "Interior",
+        "Continuity",
+        "Check"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 523,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-76b9c7ca",
+      "title": "GBCのIPSキットで画面が真っ暗なとき：緑の線を電源につなぐ手順",
+      "url": "https://zenn.dev/yadevloper/articles/11d3f616884329",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-08T04:38:25.000Z",
+      "summaryJa": [
+        "ジャンクのゲームボーイカラー（GBC）を、AliExpressで買ったIPS液晶キットに替えた。",
+        "つないだら起動音は鳴るのに画面が真っ暗だった。",
+        "原因と、どこにどうつないだかをまとめる。"
+      ],
+      "category": "make",
+      "keywords": [
+        "make"
+      ],
+      "heat": {
+        "temperature": 48,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 22,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-823e6efd",
+      "title": "Claude Code の .claude/rules/ をやめて全部 Skills に寄せようと思ったけど、思い直した話",
+      "url": "https://zenn.dev/aoken/articles/177ba4efd94977",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-08T15:00:07.000Z",
+      "summaryJa": [
+        "Claude Code の .",
+        "claude/rules/（paths: フロントマター付き）を使っていて、正直なところ「少し使いづらいな」と感じていました。",
+        "特定のフォルダやファイルを対象にするといっても、実際に行う作業は毎回バラバラです。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "claude/rules/",
+        "Skills",
+        "思い直した話"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-obsidian-41484c19",
+      "title": "Vimの言語学 ── Vimは英語の語順で話す",
+      "url": "https://zenn.dev/kndtolilly/articles/mtwtom-vim-linguistics",
+      "source": "Zenn Obsidian",
+      "sourceId": "zenn-obsidian",
+      "publishedAt": "2026-12-08T17:02:38.000Z",
+      "summaryJa": [
+        "Zedを開いてもVim、Obsidianでメモを書いてもVim、VS Codeでも、ブラウザでも、シェルでもVim。",
+        "最近、Vim本体を一度も起動していない日でも、Vimを使っていることに気づきました。",
+        "これはもう「エディタ」ではなく、ひとつの言語なのではないか。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Vimの言語学",
+        "Vimは英語の語順で話す"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-aec72927",
+      "title": "AI自動化の「成功事例」はなぜ失敗だったのか。業務をAIに置き換える前に、立ち止まって考えた話 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/think-before-you-automate%3A",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-09T02:35:09.000Z",
+      "summaryJa": [
+        "※この記事は Speee Advent Calendar 2026 の 9日目の記事です。",
+        "こんにちは、Speeeの連結子会社Re:Factでプロダクトマネージャーをしている嶋です。",
+        "去年、商談の議事メモ作成をAIで自動化しました。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "AI自動化の",
+        "成功事例",
+        "業務をAIに置き換える前に",
+        "立ち止まって考えた話",
+        "Speee"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 8,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 16
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-679f9e4d",
+      "title": "自分のエージェントは，自分で作ってほしい．｜落合陽一",
+      "url": "https://note.com/ochyai/n/n6dbd84e7de99",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-08T14:22:25.000Z",
+      "summaryJa": [
+        "落合陽一です．今日は，心から思っていることを一つだけ書く．みんなに，自分のエージェントを自分で作ってほしい． 先に書いておく．作り方は，落合陽一塾で一緒にやって",
+        ".",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "programming"
+      ],
+      "heat": {
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 209,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 16.8
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-48a459bd",
+      "title": "KlipperScreen/KlipperScreen — GUI for Klipper",
+      "url": "https://github.com/KlipperScreen/KlipperScreen",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-08T00:50:13Z",
+      "summaryJa": [
+        "GUI for Klipper",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "GUI",
+        "Klipper"
+      ],
+      "heat": {
+        "temperature": 47,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 26,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "3Dプリンタの運用画面をタッチパネル液晶で拡張できる定番GUI環境です。小型ディスプレイを使った制御卓の構築に役立ちます。"
+  },
+  "unavailableSources": []
+}
