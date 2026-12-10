@@ -93,6 +93,38 @@
       "optional": true
     },
     {
+      "id": "hackaday-r2r",
+      "name": "Hackaday Right to Repair",
+      "type": "rss",
+      "url": "https://hackaday.com/tag/right-to-repair/feed/",
+      "lang": "en",
+      "optional": true
+    },
+    {
+      "id": "hackaday-3dp-tag",
+      "name": "Hackaday 3D Printing",
+      "type": "rss",
+      "url": "https://hackaday.com/tag/3d-printing/feed/",
+      "lang": "en",
+      "optional": true
+    },
+    {
+      "id": "ifixit-news",
+      "name": "iFixit News",
+      "type": "rss",
+      "url": "https://www.ifixit.com/News/rss",
+      "lang": "en",
+      "optional": true
+    },
+    {
+      "id": "qiita-3dprinter",
+      "name": "Qiita 3Dプリンター",
+      "type": "rss",
+      "url": "https://qiita.com/tags/3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC/feed",
+      "lang": "ja",
+      "optional": true
+    },
+    {
       "id": "zenn-denshi",
       "name": "Zenn 電子工作",
       "type": "rss",

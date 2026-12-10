@@ -6,8 +6,8 @@
   "topCount": 3,
   "sections": [
     { "id": "make", "title": "作る", "sources": ["hackaday", "zenn-denshi"], "max": 3 },
-    { "id": "3d-printing", "title": "3Dプリンタ", "sources": ["zenn-3dprinter", "hackaday-3dp"], "max": 2 },
-    { "id": "repair", "title": "直す", "sources": ["hackaday-repair"], "max": 2 },
+    { "id": "3d-printing", "title": "3Dプリンタ", "sources": ["zenn-3dprinter", "hackaday-3dp", "hackaday-3dp-tag", "qiita-3dprinter"], "max": 2 },
+    { "id": "repair", "title": "直す", "sources": ["hackaday-repair", "hackaday-r2r", "ifixit-news"], "max": 2 },
     { "id": "systems", "title": "仕組みにする・残す", "sources": ["zenn-claudecode", "zenn-muse", "zenn-obsidian"], "max": 3 },
     { "id": "tech-buzz", "title": "技術の話題", "sources": ["zenn-trend", "hatebu-it", "hn-front"], "max": 2 }
   ],

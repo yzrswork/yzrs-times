@@ -28,8 +28,19 @@ test('個別トピックのフィードは、同じサイトの汎用フィー�
   const before = (a, b) => assert.ok(ids.indexOf(a) < ids.indexOf(b), `${a} は ${b} より前に置く`);
   before('hackaday-3dp', 'hackaday');
   before('hackaday-repair', 'hackaday');
+  before('hackaday-r2r', 'hackaday');
+  before('hackaday-3dp-tag', 'hackaday');
   for (const topic of ['zenn-3dprinter', 'zenn-denshi', 'zenn-claudecode', 'zenn-muse', 'zenn-obsidian']) {
     before(topic, 'zenn-trend');
+  }
+});
+
+test('昼刊の欄は、どれも2つ以上のソースから取る（1本だけだと、そのフィードが止まった週に欄が空く）', () => {
+  // 2026-12 の昼刊で「直す」が空になった。ソースが Hackaday Repair Hacks の1本だけで、
+  // 最新の投稿（12-03）まで30日以内に載せ終えていたため、候補が0本だった。
+  const midday = editions.find((e) => e.edition === 'midday');
+  for (const s of midday.sections) {
+    assert.ok(new Set(s.sources).size >= 2, `昼刊「${s.title}」のソースが ${s.sources.length} 本しかない`);
   }
 });
 

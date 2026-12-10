@@ -123,8 +123,8 @@
 | 欄 | ソース |
 |---|---|
 | 作る | Hackaday、Zenn 電子工作 |
-| 3Dプリンタ | Zenn 3dprinter、Hackaday 3D Printer Hacks |
-| 直す | Hackaday Repair Hacks |
+| 3Dプリンタ | Zenn 3dprinter、Hackaday 3D Printer Hacks（2026-12-11 に Hackaday 3d-printing タグ、Qiita 3Dプリンターを追加） |
+| 直す | Hackaday Repair Hacks（2026-12-11 に Hackaday right-to-repair タグ、iFixit News を追加） |
 | 仕組みにする・残す | Zenn Claude Code / Muse / Obsidian |
 | 技術の話題 | Zenn トレンド、はてブ テクノロジー、Hacker News |
 
@@ -157,3 +157,13 @@
 
 - 進行中の制作（RE:DRIVE）の節に「E-ink・小型ディスプレイ機器は工作もソフトも優先して拾う」
 - AIエージェント活用の節に「Muse の Space を活用する情報は優先して拾う」。複数AIの分担・連携を重く見る案は owner 判断で保留
+
+## 追記（2026-12-11）: 昼刊の「直す」「3Dプリンタ」のソースを足す
+
+12/10 の昼刊で「直す」と「3Dプリンタ」が空になった（12/08 も「直す」が空）。原因は供給の不足で、編集AIの判断ではない。
+
+- 「直す」のソースは Hackaday Repair Hacks の1本だけだった。フィードの7件は最新が 12/03 で、再掲防止（過去30日）によりすべて候補から外れ、候補が0本だった。
+- 「3Dプリンタ」は未掲載の候補が2本だけで、そのうち1本が一面に回ると欄が空いた。Zenn の「3dプリンター」トピックは既存の「3dprinter」と20件中19件が同じで、足しても増えない。
+- 追加: 「直す」に Hackaday right-to-repair タグと iFixit News、「3Dプリンタ」に Hackaday 3d-printing タグと Qiita 3Dプリンター。どれも rss・optional・fail-soft。Hackaday のタグは汎用の `hackaday` より前に置いた（並び順の規則）。
+- 12/11 時点の候補の本数（AIに渡る手前）: 「直す」0 から 6、「3Dプリンタ」2 から 6。候補の総数（30）は変えていないので、他の欄は 9〜10 から 6 になった（各欄とも上限の2倍以上）。
+- 昼刊の欄はどれも2つ以上のソースから取る、を test/sources-config.test.mjs で固定した。新しい記事がない日に欄が空になるのが正しい挙動、という 11/30 の方針は変えていない。
