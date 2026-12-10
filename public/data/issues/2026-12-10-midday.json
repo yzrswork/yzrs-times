@@ -1,0 +1,452 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 306,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-10",
+  "dateDisplay": "Thursday, December 10, 2026",
+  "pressTimeJst": "2026-12-10 12:00",
+  "generatedAt": "2026-12-10T02:47:34.524Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "触感の計測と構造の可視化",
+    "note": "機械に指先の感覚を与える実験やCoreXY機構の可視化、エージェントを手元に馴染ませる運用術が集まりました。"
+  },
+  "editorial": {
+    "comment": "今週はCoreXYの動きを目で理解できる3Dプリントデモ機構を刷ってみてください。A1 miniの造形サイズにも収まるので、ベルトの張りやギアの連動を手元で組み上げるだけで運動メカニズムの面白さを再発見できます。 —— YZRS Times 編集長",
+    "passedOver": "Notionの情報漏洩関連ニュース。運用ルールの変更や対応発表が相次ぎましたが、手元で動かす工作や仕組化の話題を優先して見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "雨",
+    "icon": "rain",
+    "tempMax": 9,
+    "tempMin": 7,
+    "precipChancePct": 100
+  },
+  "market": {
+    "fearGreed": {
+      "value": 5,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 48921,
+        "priceJpy": 7880819,
+        "change24hPct": 3.77,
+        "sparkline7d": [
+          59465.94,
+          51471.88,
+          44333.7,
+          46030.53,
+          47431.06,
+          47462.88,
+          49749.06
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1479.92,
+        "priceJpy": 238406,
+        "change24hPct": 4.42,
+        "sparkline7d": [
+          1665.94,
+          1546.4,
+          1390.54,
+          1417.03,
+          1447.29,
+          1433.85,
+          1496.95
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.122261,
+        "priceJpy": 19.7,
+        "change24hPct": 0.87,
+        "sparkline7d": [
+          0.121162,
+          0.112857,
+          0.106844,
+          0.118332,
+          0.121708,
+          0.12182,
+          0.122024
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 185.69,
+        "priceJpy": 29914,
+        "change24hPct": 0.63,
+        "sparkline7d": [
+          216.47,
+          200.58,
+          165.53,
+          173.69,
+          184.7,
+          187.21,
+          185.61
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-denshi-12f74205",
+    "hackaday-3dp-3fa4e001",
+    "hatebu-it-d67a4827"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "zenn-denshi-1f919863",
+        "zenn-denshi-61eb0b47"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": []
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": []
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-muse-4f7f7aea",
+        "zenn-claudecode-891d1848",
+        "zenn-claudecode-8bacf922"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-8919856c"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-denshi-12f74205",
+      "title": "圧力アレイ×エッジAIで「指先の感覚」を作る ― コンデンサ選別ロボット（SEN0704 × Solist-AI）",
+      "url": "https://zenn.dev/beavers_hive/articles/capacitor-sorter",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-07T02:58:33.000Z",
+      "summaryJa": [
+        "普段はコンデンサを列の先頭へ戻すロボットが、サイズの違うコンデンサ1個だけを別の箱へ入れました。",
+        "カメラで見分けているわけではありません。",
+        "「つかんだ感触」で見分けています。"
+      ],
+      "category": "make",
+      "keywords": [
+        "圧力アレイ×エッジAIで",
+        "指先の感覚",
+        "コンデンサ選別ロボット",
+        "SEN0704",
+        "Solist"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 72,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3dp-3fa4e001",
+      "title": "Printable CoreXY Demo Shows You The Ropes",
+      "url": "https://hackaday.com/2026/12/09/printable-corexy-demo-shows-you-the-ropes/",
+      "source": "Hackaday 3D Printer Hacks",
+      "sourceId": "hackaday-3dp",
+      "publishedAt": "2026-12-10T00:00:38.000Z",
+      "summaryJa": [
+        "Seems like all the cool kids are using CoreXY movement on their 3D printers, and",
+        "But for all the advantages CoreXY has over the “old school” Cartesian …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Printable",
+        "CoreXY",
+        "Demo",
+        "Shows",
+        "Ropes"
+      ],
+      "heat": {
+        "temperature": 59,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-d67a4827",
+      "title": "MuseとLinearで人生の進捗を管理する｜三雲岳斗",
+      "url": "https://note.com/nimbus_iii/n/nfb7f426b07f9",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-09T09:24:31.000Z",
+      "summaryJa": [
+        "ファティマを決して友人・恋人として扱うな！",
+        "ファティマは人ではない 〝物〟じゃ!",
+        "!"
+      ],
+      "category": "programming",
+      "keywords": [
+        "programming"
+      ],
+      "heat": {
+        "temperature": 81,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 365,
+          "ageHours": 17,
+          "crossSources": 1,
+          "velocity": 21
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-1f919863",
+      "title": "RC充放電回路を利用したGPIOによる簡易アナログ入力",
+      "url": "https://zenn.dev/piroft28/articles/5536085af8e60d",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-07T12:05:46.000Z",
+      "summaryJa": [
+        "マイコンでアナログ値を取得する場合、一般的にはADC（Analog to Digital Converter）を使用します。",
+        "しかし、Raspberry Pi Zero WやRaspberry Pi 3などには、汎用的なアナログ入力端子が搭載されていません。",
+        "このような場合、外付けのADCを使用する方法がありますが、抵抗とコンデンサを組み合わせたRC回路を使用することで、GPIOだけでも簡易的にアナログ的な変化を取得"
+      ],
+      "category": "make",
+      "keywords": [
+        "make"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 63,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-61eb0b47",
+      "title": "基板開発スキル（Claude）の備忘録 その１｜モデルとエフォート",
+      "url": "https://zenn.dev/ux_xu/articles/pcb-skill-bench",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-09T05:35:10.000Z",
+      "summaryJa": [
+        "この記事は ユカイ工学テックブログ アドベントカレンダー2026 の 7 日目の記事（前編）です。",
+        "Claude Code に、KiCad で基板を設計させるためのスキルを作っており、その備忘録を記事としてまとめました。",
+        "半年前ぐらいだと、回路図の視認性や配線のクロスしたところが勝手に結合されるなど、エレキ分野はまだまだかなという所感でした。"
+      ],
+      "category": "make",
+      "keywords": [
+        "基板開発スキル",
+        "Claude"
+      ],
+      "heat": {
+        "temperature": 48,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 21,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-muse-4f7f7aea",
+      "title": "『褒める』だけのAIスキルを作った話",
+      "url": "https://zenn.dev/tokusan/articles/praise-craft-skill",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-09T12:05:39.000Z",
+      "summaryJa": [
+        "引き継ぎメモをAIの質問で作るスキル「handover-interview」を作って、まず自分でテストしてみました。",
+        "家のことを題材に、AIの質問へ一問一答で答えていく形式です。",
+        "正直、ウンザリしました。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "褒める"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-891d1848",
+      "title": "Claude Code の会話履歴はどこに保存される？30日で消えるログを Markdown で残す",
+      "url": "https://zenn.dev/ashimanski/articles/99e0935a6290cf",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-09T16:50:10.000Z",
+      "summaryJa": [
+        "Claude Code の会話は、~/.",
+        "claude/projects//.",
+        "jsonl にセッションごとの JSONL として保存されています。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "Markdown"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-8bacf922",
+      "title": "git worktreeのディスク肥大化なしでClaude Code・Codex・SSHを並列tmux運用する設計",
+      "url": "https://zenn.dev/kei_macos_cli/articles/4e3cd65a1b3b17",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-09T16:01:45.000Z",
+      "summaryJa": [
+        "Claude Code・Codex CLI・Google Antigravity CLI（agy）・リモート Linux/GPU 向け SSH を同時に 4〜6",
+        "ところが、最近の AI エージェント向けデスクトップラッパーの多くは「1 タスク = 1 git worktree を自動生成」を強制します。",
+        "小規模なサンプルリポジトリなら快適でも、実務のモノレポや複数リポジトリ構成ではすぐに次の壁に当たります。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "git",
+        "Code",
+        "Codex",
+        "SSHを並列tmux運用する設計"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-8919856c",
+      "title": "Kodak、AI時代にマイクロフィルム復活　サイバー攻撃対策の需要受け製造再開へ",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003893/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-10T01:33:50.000Z",
+      "summaryJa": [
+        "マイクロフィルムは、文書や図面などを大幅に縮小して写真フィルムに記録するアナログの保存媒体だ。",
+        "新聞や歴史的資料、土地登記簿などの長期保存に使われてきた。",
+        "日本でも国立国会図書館などがマイクロフィルムで資料を保存している。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "Kodak",
+        "AI時代にマイクロフィルム復活",
+        "サイバー攻撃対策の需要受け製造再開へ"
+      ],
+      "heat": {
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 18,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 14.6
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-a10a4428",
+      "title": "ace-trump-tech/MindPaw — 🐕 MindPaw — 基于 ESP8266 的开源桌面四足机器狗，支持语音、手势、网页遥控、豆包 AI 对话与 PAD 情感交互。可选 AI Infra 网关，适合机器人入门、嵌入式 AI、边缘 Agent 与 HRI 研究。",
+      "url": "https://github.com/ace-trump-tech/MindPaw",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-10-15T01:13:38Z",
+      "summaryJa": [
+        "🐕 MindPaw — 基于 ESP8266 的开源桌面四足机器狗，支持语音、手势、网页遥控、豆包 AI 对话与 PAD 情感交互。",
+        "可选 AI Infra 网关，适合机器人入门、嵌入式 AI、边缘 Agent 与 HRI 研究。",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "ace",
+        "trump",
+        "tech/MindPaw",
+        "MindPaw",
+        "基于"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1346,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "ESP8266と小型サーボで組み立てる四足ロボットで、手元の工作熱を強烈に刺激してくれます。卓上に置ける物理的なAIの受け皿として、週末の工作テーマに最適です。"
+  },
+  "unavailableSources": []
+}

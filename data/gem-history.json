@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "show-hn-80cb349a",
-      "url": "https://john.fun/elevators",
-      "date": "2026-11-10"
-    },
-    {
-      "id": "github-gems-bf4a065d",
-      "url": "https://github.com/Vexa-ai/vexa",
-      "date": "2026-11-10"
-    },
-    {
       "id": "github-gems-8820f1db",
       "url": "https://github.com/okalachev/flix",
       "date": "2026-11-11"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-d017051e",
       "url": "https://github.com/gioblu/PJON",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "github-gems-a10a4428",
+      "url": "https://github.com/ace-trump-tech/MindPaw",
       "date": "2026-12-10"
     }
   ]

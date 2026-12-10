@@ -134,6 +134,13 @@
       "edition": "morning",
       "theme": "自動化の輪郭と記述の境界",
       "path": "issues/2026-12-10-morning.json"
+    },
+    {
+      "issueNo": 306,
+      "date": "2026-12-10",
+      "edition": "midday",
+      "theme": "触感の計測と構造の可視化",
+      "path": "issues/2026-12-10-midday.json"
     }
   ]
 }

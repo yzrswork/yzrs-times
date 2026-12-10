@@ -1,87 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "ccf40ae115f1048c": {
-      "url": "https://shopify.engineering/back-to-native",
-      "summaryJa": [
-        "Shopify moves back to Native from React Native",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-10T20:20:10.584Z"
-    },
-    "d44e6b23c072d5cc": {
-      "url": "https://zenn.dev/loglass/articles/7c140c6689d8c2",
-      "summaryJa": [
-        "この記事は毎週必ず記事がでるテックブログ Loglass Tech Blog Sprint の160週目の記事です！",
-        "4年連続達成まであと52週となりました！",
-        "ログラスの龍島(@hryushm)です。"
-      ],
-      "cachedAt": "2026-09-10T20:20:10.584Z"
-    },
-    "2076cbdbd673e236": {
-      "url": "https://gizmodo.com/this-nasa-color-trick-was-meant-for-mars-now-its-unveiling-rock-art-on-earth-2000809844",
-      "summaryJa": [
-        "NASA Color Trick Was Meant for Mars. Now It's Unve",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-10T20:20:10.584Z"
-    },
-    "bcfbaff272742839": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260911de49624",
-      "summaryJa": [
-        "イランの支援を受ける中東イエメンの反政府勢力は、ホルムズ海峡の代替ルートになっている紅海に面した地域で重要拠点を制圧するなど攻勢を強め、国際的な航路への影響が懸",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-10T20:20:10.584Z"
-    },
-    "f67e25e18e4fc408": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260911de49618",
-      "summaryJa": [
-        "10日のニューヨーク原油市場では、国際的な取り引きの指標となるWTIの先物価格が一時、1バレル＝100ドル台に上昇しおよそ4か月ぶりの高値水準となりました。",
-        "中東情勢をめぐり、アメリカとイランとの間…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-10T20:20:10.584Z"
-    },
-    "3b7dc19a8635da4d": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260910de49610",
-      "summaryJa": [
-        "EU＝ヨーロッパ連合の気象情報機関は、8月の世界の平均気温が観測史上最高を記録したことを明らかにしました。",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-10T20:20:10.584Z"
-    },
-    "95c9e0b146e036af": {
-      "url": "https://news.yahoo.co.jp/pickup/6594906?source=rss",
-      "summaryJa": [
-        "関東など 通勤時間帯に雷雨の恐れ",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-10T20:20:10.584Z"
-    },
-    "c3aba4d13cd3eb24": {
-      "url": "https://rustfoundation.org/media/guest-post-rust-is-tier-1-language-at-microsoft/",
-      "summaryJa": [
-        "Rust is tier-1 language at Microsoft",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-10T20:20:10.584Z"
-    },
-    "3fa091621b417673": {
-      "url": "https://github.com/dwgx/WindsurfAPI",
-      "summaryJa": [
-        "Turn Windsurf / Devin Desktop's 100+ AI models (Claude, GPT, Gemini, DeepSeek, K",
-        "Zero-dependency self-hosted reverse proxy for Claude Code, Cline & Cursor.",
-        "把 Windsurf/Devin 云端 100+ 模型变成三套兼容 API。"
-      ],
-      "cachedAt": "2026-09-10T20:20:10.584Z"
-    },
     "0783ad7db941269f": {
       "url": "https://qiita.com/kanryu/items/95147e22ed5ac542ba58",
       "summaryJa": [
@@ -15705,6 +15624,96 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-09T20:18:00.130Z"
+    },
+    "12f74205dd041c44": {
+      "url": "https://zenn.dev/beavers_hive/articles/capacitor-sorter",
+      "summaryJa": [
+        "普段はコンデンサを列の先頭へ戻すロボットが、サイズの違うコンデンサ1個だけを別の箱へ入れました。",
+        "カメラで見分けているわけではありません。",
+        "「つかんだ感触」で見分けています。"
+      ],
+      "cachedAt": "2026-12-10T02:48:43.348Z"
+    },
+    "3fa4e00169ea34ad": {
+      "url": "https://hackaday.com/2026/12/09/printable-corexy-demo-shows-you-the-ropes/",
+      "summaryJa": [
+        "Seems like all the cool kids are using CoreXY movement on their 3D printers, and",
+        "But for all the advantages CoreXY has over the “old school” Cartesian …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-10T02:48:43.348Z"
+    },
+    "d67a482727e35a63": {
+      "url": "https://note.com/nimbus_iii/n/nfb7f426b07f9",
+      "summaryJa": [
+        "ファティマを決して友人・恋人として扱うな！",
+        "ファティマは人ではない 〝物〟じゃ!",
+        "!"
+      ],
+      "cachedAt": "2026-12-10T02:48:43.349Z"
+    },
+    "1f919863577ca47d": {
+      "url": "https://zenn.dev/piroft28/articles/5536085af8e60d",
+      "summaryJa": [
+        "マイコンでアナログ値を取得する場合、一般的にはADC（Analog to Digital Converter）を使用します。",
+        "しかし、Raspberry Pi Zero WやRaspberry Pi 3などには、汎用的なアナログ入力端子が搭載されていません。",
+        "このような場合、外付けのADCを使用する方法がありますが、抵抗とコンデンサを組み合わせたRC回路を使用することで、GPIOだけでも簡易的にアナログ的な変化を取得"
+      ],
+      "cachedAt": "2026-12-10T02:48:43.349Z"
+    },
+    "61eb0b477a30e41c": {
+      "url": "https://zenn.dev/ux_xu/articles/pcb-skill-bench",
+      "summaryJa": [
+        "この記事は ユカイ工学テックブログ アドベントカレンダー2026 の 7 日目の記事（前編）です。",
+        "Claude Code に、KiCad で基板を設計させるためのスキルを作っており、その備忘録を記事としてまとめました。",
+        "半年前ぐらいだと、回路図の視認性や配線のクロスしたところが勝手に結合されるなど、エレキ分野はまだまだかなという所感でした。"
+      ],
+      "cachedAt": "2026-12-10T02:48:43.349Z"
+    },
+    "4f7f7aead0b113c5": {
+      "url": "https://zenn.dev/tokusan/articles/praise-craft-skill",
+      "summaryJa": [
+        "引き継ぎメモをAIの質問で作るスキル「handover-interview」を作って、まず自分でテストしてみました。",
+        "家のことを題材に、AIの質問へ一問一答で答えていく形式です。",
+        "正直、ウンザリしました。"
+      ],
+      "cachedAt": "2026-12-10T02:48:43.349Z"
+    },
+    "891d1848029a7a32": {
+      "url": "https://zenn.dev/ashimanski/articles/99e0935a6290cf",
+      "summaryJa": [
+        "Claude Code の会話は、~/.",
+        "claude/projects//.",
+        "jsonl にセッションごとの JSONL として保存されています。"
+      ],
+      "cachedAt": "2026-12-10T02:48:43.349Z"
+    },
+    "8bacf9222ece7ff2": {
+      "url": "https://zenn.dev/kei_macos_cli/articles/4e3cd65a1b3b17",
+      "summaryJa": [
+        "Claude Code・Codex CLI・Google Antigravity CLI（agy）・リモート Linux/GPU 向け SSH を同時に 4〜6",
+        "ところが、最近の AI エージェント向けデスクトップラッパーの多くは「1 タスク = 1 git worktree を自動生成」を強制します。",
+        "小規模なサンプルリポジトリなら快適でも、実務のモノレポや複数リポジトリ構成ではすぐに次の壁に当たります。"
+      ],
+      "cachedAt": "2026-12-10T02:48:43.349Z"
+    },
+    "8919856cefc97d4d": {
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003893/",
+      "summaryJa": [
+        "マイクロフィルムは、文書や図面などを大幅に縮小して写真フィルムに記録するアナログの保存媒体だ。",
+        "新聞や歴史的資料、土地登記簿などの長期保存に使われてきた。",
+        "日本でも国立国会図書館などがマイクロフィルムで資料を保存している。"
+      ],
+      "cachedAt": "2026-12-10T02:48:43.349Z"
+    },
+    "c8080f6a0ddde803": {
+      "url": "https://github.com/ace-trump-tech/MindPaw",
+      "summaryJa": [
+        "🐕 MindPaw — 基于 ESP8266 的开源桌面四足机器狗，支持语音、手势、网页遥控、豆包 AI 对话与 PAD 情感交互。",
+        "可选 AI Infra 网关，适合机器人入门、嵌入式 AI、边缘 Agent 与 HRI 研究。",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-10T02:48:43.349Z"
     }
   }
 }
