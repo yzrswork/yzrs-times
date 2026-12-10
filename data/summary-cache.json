@@ -1,87 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "0783ad7db941269f": {
-      "url": "https://qiita.com/kanryu/items/95147e22ed5ac542ba58",
-      "summaryJa": [
-        "TCPの初期ウィンドウサイズ（MTU 1500バイト基準）なら、最初の1〜2パケットでブラウザへ完全に届きます。",
-        "ネットワーク遅延は事実上ゼロ、V8などのエンジンによるJITコンパイルも一瞬で終わります。",
-        "動作デモはこんな感じです。"
-      ],
-      "cachedAt": "2026-09-11T02:48:30.480Z"
-    },
-    "02f68c9c821c7cbb": {
-      "url": "https://qiita.com/chaochire/items/aa972ad8152f7df900f4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "こんにちは ソーイ株式会社Webエンジニア2年目の村上です。",
-        "学生時代、講義で初めてArduino Unoというマイコンを使用した際、コードと電子部品を使ってこんなに形になる開発が自由で簡単にできるのかと衝撃を受けました。",
-        "当時を思い出して調べてみると、M5StickS3と."
-      ],
-      "cachedAt": "2026-09-11T02:48:30.480Z"
-    },
-    "1c9fc5047a9635c8": {
-      "url": "https://zenn.dev/mediba/articles/7d0d7d70678546",
-      "summaryJa": [
-        "はじめに 株式会社 mediba でフロントエンドエンジニアをしている中畑です。",
-        "弊社では Nuxt.",
-        "js から Next."
-      ],
-      "cachedAt": "2026-09-11T02:48:30.480Z"
-    },
-    "38839947c81c7dc7": {
-      "url": "https://forest.watch.impress.co.jp/docs/news/2139791.html",
-      "summaryJa": [
-        "商用も無料のPDF編集ソフト「PDF MARIN」が登場、黒く塗るだけではない本物の墨消しに対応／「",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-11T02:48:30.480Z"
-    },
-    "f54289327e600ba8": {
-      "url": "https://zenn.dev/kawasima/articles/souther-ddd-trilemma",
-      "summaryJa": [
-        "ドメインモデル貧血症はなぜ生まれるのか — Decision パターンで DDD トリレンマを解く は Domain model purity vs.",
-        "domain model completeness (DDD Trilemma)を非常に分かりやすく解説し、かつGoでこの循環を解消する方法として、domain",
-        "ただ、Decisionパターンはやはり実装上の課題をドメインモデルに持ち込んでしまうので、外部I/Oをdomainの外に置ける一方、決."
-      ],
-      "cachedAt": "2026-09-11T02:48:30.480Z"
-    },
-    "c58afa667d850217": {
-      "url": "https://qiita.com/chiitata/items/2c2ad3d8d7398b89aee8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "🐝 人間がやったのは、たった一言「作って」だけ。",
-        "あとは Buzz 上で暮らす3匹のAIエージェント（Fizz / Honey / Pollen）が、企画からコーディング、ドキュメント、本番デプロイ、そして検証",
-        "こ."
-      ],
-      "cachedAt": "2026-09-11T02:48:30.480Z"
-    },
-    "7040bcc06f184be9": {
-      "url": "https://devblogs.microsoft.com/oldnewthing/20260909-00/?p=112683",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-11T02:48:30.480Z"
-    },
-    "b1a144313eeff589": {
-      "url": "https://vale.rocks/posts/html-boilerplate",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-11T02:48:30.480Z"
-    },
-    "302f50f7ea4270e4": {
-      "url": "https://ersc.io/blog/what-comes-after-git",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-11T02:48:30.480Z"
-    },
     "c16f8aa40d2297b8": {
       "url": "https://nyosegawa.com/posts/qiita-writing-before-after-ai/",
       "summaryJa": [
@@ -15714,6 +15633,96 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-10T02:48:43.349Z"
+    },
+    "f11cb45cb5e64f07": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88371",
+      "summaryJa": [
+        "ことしのノーベル賞の授賞式がスウェーデンのストックホルムで行われ、化学賞に選ばれた東京理科大学栄誉教授のそ※合憲三さんがスウェーデン国王から記念のメダルと賞状を",
+        "※「そ」は石へんに夾",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-10T20:19:18.339Z"
+    },
+    "5d3a99e95dcdabfb": {
+      "url": "https://teleport.jp/dataiscity/feature-meta-muse-2/",
+      "summaryJa": [
+        "Facebookは、嫌ならやめればよかった。",
+        "MetaのAI「Muse」は違う。",
+        "使わない人も周りの人を通じて巻き込まれ、使う人にもMuseが何をするかは分からず、被害は店や取引先や見知らぬ人にまで及ぶ。"
+      ],
+      "cachedAt": "2026-12-10T20:19:18.339Z"
+    },
+    "a0e83ad3031d9b70": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89881",
+      "summaryJa": [
+        "ヨーロッパ中央銀行が発行を検討するデジタル通貨「デジタルユーロ」について、EU＝ヨーロッパ連合の加盟国とヨーロッパ議会は創設することで合意したと発表しました。",
+        "発行されれば、日本や欧米の主要な中央銀行で…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-10T20:19:18.339Z"
+    },
+    "fb7a69be9c694731": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de89915",
+      "summaryJa": [
+        "ノーベル平和賞の授賞式が行われ、ICC＝国際刑事裁判所の裁判官などを務めたナビ・ピレイ氏が「私は生涯を正義の追求にささげてきた。",
+        "正義こそが平和に不可欠だ」と演説し、法の支配の重要性を強調するとともに、…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-10T20:19:18.339Z"
+    },
+    "76a829e870c20d3b": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89847",
+      "summaryJa": [
+        "EU＝ヨーロッパ連合の気象情報機関は11月の世界の平均気温が、産業革命前の水準に比べて初めて2度を超えたと明らかにし、「人間の活動に起因した温暖化の傾向は続くだ",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-10T20:19:18.339Z"
+    },
+    "cb97825bf01ead38": {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "summaryJa": [
+        "Gemini Transcribe 1",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-10T20:19:18.339Z"
+    },
+    "70da61836f2ccaec": {
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "summaryJa": [
+        "Danish nonprofit Facebook alternative passed its t",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-10T20:19:18.339Z"
+    },
+    "aff4ebb8d9456656": {
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "summaryJa": [
+        "GitHub Sponsors took a $1k fee on a $1k donation",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-10T20:19:18.339Z"
+    },
+    "a24198bb693cd1aa": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E8%A3%9C%E5%8A%A9%E9%87%91",
+      "summaryJa": [
+        "補助金",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-10T20:19:18.339Z"
+    },
+    "48b0a8050f0ce483": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E7%B5%8C%E6%B8%88",
+      "summaryJa": [
+        "経済",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-10T20:19:18.339Z"
     }
   }
 }

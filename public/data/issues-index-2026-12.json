@@ -141,6 +141,13 @@
       "edition": "midday",
       "theme": "触感の計測と構造の可視化",
       "path": "issues/2026-12-10-midday.json"
+    },
+    {
+      "issueNo": 307,
+      "date": "2026-12-11",
+      "edition": "morning",
+      "theme": "標準の合意と個人の運用域",
+      "path": "issues/2026-12-11-morning.json"
     }
   ]
 }
