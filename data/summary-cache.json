@@ -1,69 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "c16f8aa40d2297b8": {
-      "url": "https://nyosegawa.com/posts/qiita-writing-before-after-ai/",
-      "summaryJa": [
-        "こんにちは！",
-        "逆瀬川ちゃん (@gyakuse) です！",
-        "今日は生成AI以前と以後でエンジニアが書く文章がどう変わったのかを、Qiitaの記事を数えて確かめた結果をまとめていきたいと思います。"
-      ],
-      "cachedAt": "2026-09-11T20:18:23.997Z"
-    },
-    "27d3981660ac3e51": {
-      "url": "https://mathandai.org/",
-      "summaryJa": [
-        "<a href=\"https:&#x2F;&#x2F;terrytao.",
-        "wordpress.",
-        "com&#x2F;2026&#x2F;09&#x2F;11&#x2F;a-severe-misalignment-of-ai-in-mathematics&#x"
-      ],
-      "cachedAt": "2026-09-11T20:18:23.997Z"
-    },
-    "a17a9b6a155d4842": {
-      "url": "https://earendil.com/posts/measuring-code-sloppiness/",
-      "summaryJa": [
-        "Measuring the sloppiness of code",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-11T20:18:23.997Z"
-    },
-    "e77c1d898a3d9bc1": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260912de49838",
-      "summaryJa": [
-        "2001年9月11日に起きたアメリカ同時多発テロ事件から25年となり、旅客機が激突したニューヨークのビルの跡地で、犠牲者を追悼する式典が行われました。",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-11T20:18:23.997Z"
-    },
-    "d2fc4aef23a5f029": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260911de49814",
-      "summaryJa": [
-        "多くの映画やドラマに出演したほか、独特の穏やかで優しい語り口を生かし、ナレーターとしても活躍した俳優の森本レオさんが今月4日、亡くなりました。",
-        "83歳でした。",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-11T20:18:23.997Z"
-    },
-    "51331d7306248e91": {
-      "url": "https://news.yahoo.co.jp/pickup/6594994?source=rss",
-      "summaryJa": [
-        "フーシ派が海峡周辺掌握 原油急騰",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-11T20:18:23.997Z"
-    },
-    "fdf69001b12f995a": {
-      "url": "https://www.unslop.news/",
-      "summaryJa": [
-        "Show HN: Hacker News, Without AI",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-11T20:18:23.998Z"
-    },
     "698a199c60da2210": {
       "url": "https://zenn.dev/bea4dev/articles/b7684e8d4c838e",
       "summaryJa": [
@@ -15723,6 +15660,114 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-10T20:19:18.339Z"
+    },
+    "13bd3cef6eae9257": {
+      "url": "https://zenn.dev/genda_jp/articles/20261205-claude-code-blender-keychain",
+      "summaryJa": [
+        "この記事は、GENDA Advent Calendar 2026シリーズ1 Day11の記事です。",
+        "子どもが家のホワイトボードに「かき氷ちゃん」というキャラクターを描いたので、ちょっと前に買ったBambu Lab A1 miniで形にしてみることにしました。",
+        "3Dモデリングは完全素人なので、Claude CodeとBlender MCPに手伝ってもらいました。"
+      ],
+      "cachedAt": "2026-12-11T02:48:08.669Z"
+    },
+    "6bd1a55fab184ee3": {
+      "url": "https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/",
+      "summaryJa": [
+        "The Cheap Yellow Display, or CYD as it has become known, is a Chinese smart home",
+        "…read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T02:48:08.669Z"
+    },
+    "713ec40a65bf647f": {
+      "url": "https://zenn.dev/miyan/articles/claude-md-write-guide-2026",
+      "summaryJa": [
+        "3ヶ月前に書いた CLAUDE.",
+        "md を最後に見直したのはいつだろうか。",
+        "Claude Code は今年に入って Auto Memory の強化、path-scoped rules、AGENTS."
+      ],
+      "cachedAt": "2026-12-11T02:48:08.669Z"
+    },
+    "01a6838e7e2d401a": {
+      "url": "https://zenn.dev/packet_explorer/articles/895eb8f97c9adf",
+      "summaryJa": [
+        "Arduino Unoを買って、最初のLチカでつまずく場所はだいたい3か所に集約されます。",
+        "スケッチ（コード）ではなく、配線と抵抗値の話です。",
+        "実機をはんだ付けする前にこの3つを確認しておくと、部品を無駄にせずに済みます。"
+      ],
+      "cachedAt": "2026-12-11T02:48:08.669Z"
+    },
+    "925bee61f3515bb0": {
+      "url": "https://hackaday.com/2026/12/10/a-kids-console-with-a-friendly-interface/",
+      "summaryJa": [
+        "When making an electronic appliance for young children, attention often has to b",
+        "Over the years we’ve seen a variety of music players using physical tokens …read",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T02:48:08.669Z"
+    },
+    "75e67f49e129d7a2": {
+      "url": "https://qiita.com/himajisan/items/07a0656260d5660fcc09",
+      "summaryJa": [
+        "はじめに Fusion の無料版は、複雑な形を作ると動きが遅くなります。",
+        "そこで、無料のオープンソース3D CAD「SolidCraft」で、Mini-Z用の8Tギヤを作れるか試しました。",
+        "操作の大半は、Claudeにコマンドで実行させています。"
+      ],
+      "cachedAt": "2026-12-11T02:48:08.669Z"
+    },
+    "6cbbbea8c76d3f87": {
+      "url": "https://hackaday.com/2026/09/30/apple-finally-made-airpods-repairable-sort-of/",
+      "summaryJa": [
+        "It’s been true for a while now that Apple’s AirPods have been effectively dispos",
+        "The moment that any …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T02:48:08.669Z"
+    },
+    "fe210bccf037eee0": {
+      "url": "https://www.ifixit.com/News/120899/introducing-workbench-take-better-care-of-your-stuff",
+      "summaryJa": [
+        "My friend Don’s Starbucks Barista used to greet him every morning with a whistle",
+        "One morning it gave a sad little hiss.",
+        "Then a click."
+      ],
+      "cachedAt": "2026-12-11T02:48:08.669Z"
+    },
+    "39b8c4cda9e9bbba": {
+      "url": "https://zenn.dev/oha_note/articles/cd68e8a1fcdde5",
+      "summaryJa": [
+        "この記事は、Claude Code のサンドボックスと GitHub の認証について、公式ドキュメントと手元での確認をもとに整理したメモです。",
+        "2026年12月時点の内容で、Claude Code の版によって動きが変わります。",
+        "正確な仕様は、末尾の「参考」にある公式ドキュメントを見てください。"
+      ],
+      "cachedAt": "2026-12-11T02:48:08.669Z"
+    },
+    "ee88adbf1ffdd554": {
+      "url": "https://forest.watch.impress.co.jp/docs/news/2163464.html",
+      "summaryJa": [
+        "「Cloudflare」の全APIを扱える「Cloudflare CLI」（cf）、v1.0が正式リ",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T02:48:08.669Z"
+    },
+    "3e873c8a8cfe441d": {
+      "url": "https://note.com/k_____n/n/nc51bc36b6918",
+      "summaryJa": [
+        "1.",
+        "導入：ある夜突然、自分のアカウントが「執行猶予2年」になった話先日、日付が変わって24:20頃、Discord公式から突然の通知が届き、アカウントに制限がかかっ",
+        "長年使ってきたが、警告の類を受けたのはこれが初めてだった。"
+      ],
+      "cachedAt": "2026-12-11T02:48:08.669Z"
+    },
+    "f41d4ef245108c91": {
+      "url": "https://speakerdeck.com/harunatsujita/railstokyo-7-keynote",
+      "summaryJa": [
+        "RailsTokyo#7 招待講演",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T02:48:08.669Z"
     }
   }
 }

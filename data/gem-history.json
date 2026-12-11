@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-8820f1db",
-      "url": "https://github.com/okalachev/flix",
-      "date": "2026-11-11"
-    },
-    {
-      "id": "indieblog-16c28525",
-      "url": "https://jiby.tech/post/solving-wordle-sqlite-entropy/?utm_source=indieblog.page&utm_medium=random&utm_campaign=indieblog.page",
-      "date": "2026-11-11"
-    },
-    {
       "id": "github-gems-0f91a454",
       "url": "https://github.com/awawa-dev/HyperHDR",
       "date": "2026-11-12"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-aef1d765",
       "url": "https://github.com/jgromes/RadioLib",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "github-gems-24c8dccc",
+      "url": "https://github.com/Botspot/pi-apps",
       "date": "2026-12-11"
     }
   ]

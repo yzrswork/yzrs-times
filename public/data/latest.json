@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 307,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 308,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2026-12-11",
   "dateDisplay": "Friday, December 11, 2026",
-  "pressTimeJst": "2026-12-11 05:00",
-  "generatedAt": "2026-12-10T20:17:44.080Z",
+  "pressTimeJst": "2026-12-11 12:00",
+  "generatedAt": "2026-12-11T02:47:31.855Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,12 +14,12 @@
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "標準の合意と個人の運用域",
-    "note": "制度や基盤が大規模に整備される一方で、手元の道具やAIエージェントの運用規約をどう自分でコントロールするかを考える朝。"
+    "title": "手元の着想を動かす変換の工夫",
+    "note": "子供の落書きの立体化から画面制御、AIの指示書整理まで、身近なアイデアを道具へ変える技法が集まりました。"
   },
   "editorial": {
-    "comment": "今週はRadioLibを使ってマイコン間での簡易な無線データ通信を試してみてください。ESP32などの手元にあるボードで各種無線モジュールを直感的に制御でき、自作の温湿度計や小型表示器をネットワーク化する実験が一気に進みます。 —— YZRS Times 編集長",
-    "passedOver": "CygamesやGMO、楽天証券など複数社で報じられた情報漏えいおよび脆弱性のニュースは、手元の開発・工作環境への即時影響が薄いため見送りました。",
+    "comment": "今週は、子供の落書きや手書きスケッチをClaude CodeとBlenderで立体化する試みを試してみてください。AIに3D CADの操作スクリプトを作らせることで、モデリングの手間をかけずに手元のアイデアやイラストを即座にキーホルダーなどの形に変換できます。刷り上がった立体物を手に取る楽しさを再発見できるはずです。 —— YZRS Times 編集長",
+    "passedOver": "GMOグローバルサインのサーバー不正アクセス事故やGitLabの脆弱性報告などセキュリティ関連のニュースが相次ぎましたが、手元の作製・修繕の時間を優先して紙面では見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
@@ -39,179 +39,254 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 47483,
-        "priceJpy": 7678460,
-        "change24hPct": -4.49,
+        "priceUsd": 46886,
+        "priceJpy": 7576446,
+        "change24hPct": -4.11,
         "sparkline7d": [
-          51338.81,
-          45365.09,
-          44121.41,
-          47865.23,
-          47514.48,
-          50537.04,
-          47397.62
+          52518.14,
+          44245.42,
+          44568.97,
+          46596.42,
+          46282.16,
+          50139.61,
+          47324.47
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1471.88,
-        "priceJpy": 238020,
-        "change24hPct": -0.97,
+        "priceUsd": 1451.76,
+        "priceJpy": 234593,
+        "change24hPct": -1.83,
         "sparkline7d": [
-          1568.84,
-          1412.19,
-          1391.31,
-          1489.13,
-          1449.26,
-          1521.63,
-          1462.97
+          1600.98,
+          1395.69,
+          1406.77,
+          1455.3,
+          1409.11,
+          1503.53,
+          1462.96
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.118633,
-        "priceJpy": 19.18,
-        "change24hPct": -2.56,
+        "priceUsd": 0.117074,
+        "priceJpy": 18.92,
+        "change24hPct": -4.16,
         "sparkline7d": [
-          0.114989,
-          0.103511,
-          0.113802,
-          0.119006,
-          0.123524,
-          0.125612,
-          0.118837
+          0.116666,
+          0.10564,
+          0.114682,
+          0.122543,
+          0.121327,
+          0.123204,
+          0.117904
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 183.3,
-        "priceJpy": 29642,
-        "change24hPct": -0.59,
+        "priceUsd": 182.44,
+        "priceJpy": 29480,
+        "change24hPct": -1.55,
         "sparkline7d": [
-          199.83,
-          172.71,
-          162.74,
-          184.74,
-          190.26,
-          192.28,
-          183.4
+          206.59,
+          169.58,
+          169.99,
+          184.27,
+          183.74,
+          187.57,
+          183.04
         ]
       }
     ]
   },
   "top": [
-    "nhk-top-f11cb45c",
-    "hatebu-it-5d3a99e9",
-    "nhk-world-a0e83ad3"
+    "zenn-3dprinter-13bd3cef",
+    "hackaday-6bd1a55f",
+    "zenn-claudecode-713ec40a"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-top-fb7a69be",
-        "nhk-world-76a829e8"
+        "zenn-denshi-01a6838e",
+        "hackaday-925bee61"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
       "articleIds": [
-        "hn-front-fc27636c",
-        "hn-front-5aa99e12",
-        "hn-front-408e1dc0"
+        "qiita-3dprinter-75e67f49"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "repair",
+      "title": "直す",
       "articleIds": [
-        "gtrends-jp-a24198bb",
-        "gtrends-jp-48b0a805"
+        "hackaday-r2r-6cbbbea8",
+        "ifixit-news-fe210bcc"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-39b8c4cd",
+        "hatebu-it-ee88adbf"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-3e873c8a",
+        "hatebu-it-f41d4ef2"
       ]
     }
   ],
   "articles": [
     {
-      "id": "nhk-top-f11cb45c",
-      "title": "そ※合憲三さんにノーベル賞のメダル授与",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261208de88371",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-10T16:35:09.000Z",
+      "id": "zenn-3dprinter-13bd3cef",
+      "title": "子どもの絵を3Dプリンターで印刷して楽しむ（Claude Code × Blender）",
+      "url": "https://zenn.dev/genda_jp/articles/20261205-claude-code-blender-keychain",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-10T22:00:06.000Z",
       "summaryJa": [
-        "ことしのノーベル賞の授賞式がスウェーデンのストックホルムで行われ、化学賞に選ばれた東京理科大学栄誉教授のそ※合憲三さんがスウェーデン国王から記念のメダルと賞状を",
-        "※「そ」は石へんに夾",
-        "詳細は元記事を参照してください。"
+        "この記事は、GENDA Advent Calendar 2026シリーズ1 Day11の記事です。",
+        "子どもが家のホワイトボードに「かき氷ちゃん」というキャラクターを描いたので、ちょっと前に買ったBambu Lab A1 miniで形にしてみることにしました。",
+        "3Dモデリングは完全素人なので、Claude CodeとBlender MCPに手伝ってもらいました。"
       ],
-      "category": "news",
+      "category": "3dprint",
       "keywords": [
-        "news"
+        "Claude",
+        "Code",
+        "Blender"
       ],
       "heat": {
-        "temperature": 59,
+        "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 4,
-          "crossSources": 2,
+          "ageHours": 5,
+          "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "hatebu-it-5d3a99e9",
-      "title": "【中編】Metaに、あなたの人生を預けていいのか。「嫌なら使わない」では、守れない — Data is CITY",
-      "url": "https://teleport.jp/dataiscity/feature-meta-muse-2/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-10T03:03:20.000Z",
+      "id": "hackaday-6bd1a55f",
+      "title": "The Cheap Yellow Display Becomes A Frequency Generator",
+      "url": "https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-11T00:00:05.000Z",
       "summaryJa": [
-        "Facebookは、嫌ならやめればよかった。",
-        "MetaのAI「Muse」は違う。",
-        "使わない人も周りの人を通じて巻き込まれ、使う人にもMuseが何をするかは分からず、被害は店や取引先や見知らぬ人にまで及ぶ。"
+        "The Cheap Yellow Display, or CYD as it has become known, is a Chinese smart home",
+        "…read more",
+        "詳細は元記事を参照してください。"
       ],
-      "category": "programming",
+      "category": "make",
       "keywords": [
-        "中編",
-        "Metaに",
-        "嫌なら使わない",
-        "守れない",
-        "Data"
+        "Cheap",
+        "Yellow",
+        "Display",
+        "Becomes",
+        "Frequency"
       ],
       "heat": {
-        "temperature": 80,
+        "temperature": 54,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 195,
-          "ageHours": 17,
+          "hatebuCount": 0,
+          "ageHours": 3,
           "crossSources": 1,
-          "velocity": 11.3
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "nhk-world-a0e83ad3",
-      "title": "「デジタルユーロ」創設で合意 中銀デジタル通貨は日米欧で初",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89881",
-      "source": "NHKニュース 国際",
-      "sourceId": "nhk-world",
-      "publishedAt": "2026-12-10T14:40:23.000Z",
+      "id": "zenn-claudecode-713ec40a",
+      "title": "CLAUDE.md 2026年12月版：何を書き、何を書かないか",
+      "url": "https://zenn.dev/miyan/articles/claude-md-write-guide-2026",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-10T14:11:47.000Z",
       "summaryJa": [
-        "ヨーロッパ中央銀行が発行を検討するデジタル通貨「デジタルユーロ」について、EU＝ヨーロッパ連合の加盟国とヨーロッパ議会は創設することで合意したと発表しました。",
-        "発行されれば、日本や欧米の主要な中央銀行で…",
+        "3ヶ月前に書いた CLAUDE.",
+        "md を最後に見直したのはいつだろうか。",
+        "Claude Code は今年に入って Auto Memory の強化、path-scoped rules、AGENTS."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "CLAUDE.md",
+        "2026年12月版：何を書き",
+        "何を書かないか"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-01a6838e",
+      "title": "Arduino入門で最初に転ぶ3か所を、ブラウザの配線シミュレータで先につぶす",
+      "url": "https://zenn.dev/packet_explorer/articles/895eb8f97c9adf",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-10T16:24:08.000Z",
+      "summaryJa": [
+        "Arduino Unoを買って、最初のLチカでつまずく場所はだいたい3か所に集約されます。",
+        "スケッチ（コード）ではなく、配線と抵抗値の話です。",
+        "実機をはんだ付けする前にこの3つを確認しておくと、部品を無駄にせずに済みます。"
+      ],
+      "category": "make",
+      "keywords": [
+        "ブラウザの配線シミュレータで先につぶす"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-925bee61",
+      "title": "A Kids’ Console With a Friendly Interface",
+      "url": "https://hackaday.com/2026/12/10/a-kids-console-with-a-friendly-interface/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-10T21:00:13.000Z",
+      "summaryJa": [
+        "When making an electronic appliance for young children, attention often has to b",
+        "Over the years we’ve seen a variety of music players using physical tokens …read",
         "詳細は元記事を参照してください。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "デジタルユーロ",
-        "創設で合意",
-        "中銀デジタル通貨は日米欧で初"
+        "Kids",
+        "Console",
+        "Friendly",
+        "Interface"
       ],
       "heat": {
         "temperature": 53,
@@ -226,60 +301,27 @@
       "image": null
     },
     {
-      "id": "nhk-top-fb7a69be",
-      "title": "ノーベル平和賞授賞式 ピレイ氏「正義こそが平和に不可欠」",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261211de89915",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-10T20:01:36.000Z",
+      "id": "qiita-3dprinter-75e67f49",
+      "title": "SolidCraftを試してみた",
+      "url": "https://qiita.com/himajisan/items/07a0656260d5660fcc09",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-12-09T21:59:15.000Z",
       "summaryJa": [
-        "ノーベル平和賞の授賞式が行われ、ICC＝国際刑事裁判所の裁判官などを務めたナビ・ピレイ氏が「私は生涯を正義の追求にささげてきた。",
-        "正義こそが平和に不可欠だ」と演説し、法の支配の重要性を強調するとともに、…",
-        "詳細は元記事を参照してください。"
+        "はじめに Fusion の無料版は、複雑な形を作ると動きが遅くなります。",
+        "そこで、無料のオープンソース3D CAD「SolidCraft」で、Mini-Z用の8Tギヤを作れるか試しました。",
+        "操作の大半は、Claudeにコマンドで実行させています。"
       ],
-      "category": "news",
+      "category": "general",
       "keywords": [
-        "ノーベル平和賞授賞式",
-        "ピレイ氏",
-        "正義こそが平和に不可欠"
+        "SolidCraftを試してみた"
       ],
       "heat": {
-        "temperature": 60,
+        "temperature": 46,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 2,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-world-76a829e8",
-      "title": "11月 世界平均気温 産業革命前と比べ初の2度超 EU気象情報機関",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261210de89847",
-      "source": "NHKニュース 国際",
-      "sourceId": "nhk-world",
-      "publishedAt": "2026-12-10T13:00:00.000Z",
-      "summaryJa": [
-        "EU＝ヨーロッパ連合の気象情報機関は11月の世界の平均気温が、産業革命前の水準に比べて初めて2度を超えたと明らかにし、「人間の活動に起因した温暖化の傾向は続くだ",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "11月",
-        "世界平均気温",
-        "産業革命前と比べ初の2度超",
-        "EU気象情報機関"
-      ],
-      "heat": {
-        "temperature": 53,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 7,
+          "ageHours": 29,
           "crossSources": 1,
           "velocity": 0
         }
@@ -287,150 +329,185 @@
       "image": null
     },
     {
-      "id": "hn-front-fc27636c",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-10T17:17:34.000Z",
+      "id": "hackaday-r2r-6cbbbea8",
+      "title": "Apple Finally Made AirPods Repairable… Sort Of",
+      "url": "https://hackaday.com/2026/09/30/apple-finally-made-airpods-repairable-sort-of/",
+      "source": "Hackaday Right to Repair",
+      "sourceId": "hackaday-r2r",
+      "publishedAt": "2026-09-30T18:30:48.000Z",
       "summaryJa": [
-        "Gemini Transcribe 1",
-        "出典: Hacker News",
+        "It’s been true for a while now that Apple’s AirPods have been effectively dispos",
+        "The moment that any …read more",
         "詳細は元記事を参照してください。"
       ],
-      "category": "tech",
+      "category": "general",
       "keywords": [
-        "Gemini",
-        "Transcribe"
+        "Apple",
+        "Finally",
+        "AirPods",
+        "Repairable",
+        "Sort"
       ],
       "heat": {
-        "temperature": 83,
+        "temperature": 40,
         "signals": {
-          "hnPoints": 261,
+          "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 3,
+          "ageHours": 1712,
           "crossSources": 1,
-          "velocity": 86.9
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "hn-front-5aa99e12",
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-10T11:14:54.000Z",
+      "id": "ifixit-news-fe210bcc",
+      "title": "Introducing Workbench: Take Better Care of Your Stuff",
+      "url": "https://www.ifixit.com/News/120899/introducing-workbench-take-better-care-of-your-stuff",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-12-10T13:30:00.000Z",
       "summaryJa": [
-        "Danish nonprofit Facebook alternative passed its t",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
+        "My friend Don’s Starbucks Barista used to greet him every morning with a whistle",
+        "One morning it gave a sad little hiss.",
+        "Then a click."
       ],
-      "category": "tech",
+      "category": "general",
       "keywords": [
-        "Danish",
-        "nonprofit",
-        "Facebook",
-        "alternative",
-        "passed"
+        "Introducing",
+        "Workbench",
+        "Take",
+        "Better",
+        "Care"
       ],
       "heat": {
-        "temperature": 80,
+        "temperature": 51,
         "signals": {
-          "hnPoints": 784,
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-39b8c4cd",
+      "title": "Claude Code のサンドボックスを ON にしたら、GitHub に SSH でつながらなくなった",
+      "url": "https://zenn.dev/oha_note/articles/cd68e8a1fcdde5",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-10T18:02:07.000Z",
+      "summaryJa": [
+        "この記事は、Claude Code のサンドボックスと GitHub の認証について、公式ドキュメントと手元での確認をもとに整理したメモです。",
+        "2026年12月時点の内容で、Claude Code の版によって動きが変わります。",
+        "正確な仕様は、末尾の「参考」にある公式ドキュメントを見てください。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "GitHub",
+        "SSH"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
           "hatebuCount": 0,
           "ageHours": 9,
           "crossSources": 1,
-          "velocity": 86.7
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-408e1dc0",
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-10T12:11:35.000Z",
-      "summaryJa": [
-        "GitHub Sponsors took a $1k fee on a $1k donation",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
-      "keywords": [
-        "GitHub",
-        "Sponsors",
-        "took",
-        "$1k",
-        "fee"
-      ],
-      "heat": {
-        "temperature": 87,
-        "signals": {
-          "hnPoints": 2661,
-          "hatebuCount": 0,
-          "ageHours": 8,
-          "crossSources": 1,
-          "velocity": 328.4
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-a24198bb",
-      "title": "補助金",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E8%A3%9C%E5%8A%A9%E9%87%91",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-10T20:00:00.000Z",
-      "summaryJa": [
-        "補助金",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "補助金"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "gtrends-jp-48b0a805",
-      "title": "経済",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E7%B5%8C%E6%B8%88",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-10T19:50:00.000Z",
+      "id": "hatebu-it-ee88adbf",
+      "title": "「Cloudflare」の全APIを扱える「Cloudflare CLI」（cf）、v1.0が正式リリース／人間とAIエージェントの両方に向けて設計、2,900超のコマンドを備える",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2163464.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-10T21:47:53.000Z",
       "summaryJa": [
-        "経済",
-        "出典: Google トレンド",
+        "「Cloudflare」の全APIを扱える「Cloudflare CLI」（cf）、v1.0が正式リ",
+        "出典: はてなブックマーク テクノロジー",
         "詳細は元記事を参照してください。"
       ],
-      "category": "trends",
+      "category": "programming",
       "keywords": [
-        "経済"
+        "Cloudflare",
+        "CLI",
+        "cf",
+        "900超のコマンドを備える"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 88,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
+          "hatebuCount": 56,
+          "ageHours": 5,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 11.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-3e873c8a",
+      "title": "かつてギークに愛されたDiscordはなぜ牙を剥くのか——大規模鯖の「巻き込み処分」とユーザーに逃げ場がない構造｜k_n",
+      "url": "https://note.com/k_____n/n/nc51bc36b6918",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-10T23:03:19.000Z",
+      "summaryJa": [
+        "1.",
+        "導入：ある夜突然、自分のアカウントが「執行猶予2年」になった話先日、日付が変わって24:20頃、Discord公式から突然の通知が届き、アカウントに制限がかかっ",
+        "長年使ってきたが、警告の類を受けたのはこれが初めてだった。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "大規模鯖の",
+        "巻き込み処分"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 29,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 7.8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-f41d4ef2",
+      "title": "AIを使って人の仕事を奪った話と、私の生存戦略",
+      "url": "https://speakerdeck.com/harunatsujita/railstokyo-7-keynote",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-10T11:58:33.000Z",
+      "summaryJa": [
+        "RailsTokyo#7 招待講演",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "AIを使って人の仕事を奪った話と",
+        "私の生存戦略"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 151,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 10.2
         }
       },
       "image": null
@@ -438,38 +515,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-aef1d765",
-      "title": "jgromes/RadioLib — Universal wireless communication library for embedded devices",
-      "url": "https://github.com/jgromes/RadioLib",
+      "id": "github-gems-24c8dccc",
+      "title": "Botspot/pi-apps — Raspberry Pi App Store for Open Source Projects",
+      "url": "https://github.com/Botspot/pi-apps",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-10T20:00:11Z",
+      "publishedAt": "2026-12-11T00:45:47Z",
       "summaryJa": [
-        "Universal wireless communication library for embedded devices",
+        "Raspberry Pi App Store for Open Source Projects",
         "出典: GitHub 小さなOSS",
         "詳細は元記事を参照してください。"
       ],
       "category": "oss",
       "keywords": [
-        "jgromes/RadioLib",
-        "Universal",
-        "wireless",
-        "communication",
-        "library"
+        "Botspot/pi",
+        "apps",
+        "Raspberry",
+        "Pi",
+        "App"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 2,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "ESP32等のマイコンで多彩な無線モジュールを統一規格で扱えるC++ライブラリです。外付けディスプレイやセンサー連動の実験機を作る際の通信実装を大幅に簡略化してくれます。"
+    "reason": "Raspberry Piでオープンソースアプリを簡単に導入できるGUIストアです。コマンド操作なしでツール環境を構築できるため、自作デバイスの基盤整備を加速させます。"
   },
   "unavailableSources": []
 }

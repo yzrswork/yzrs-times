@@ -148,6 +148,13 @@
       "edition": "morning",
       "theme": "標準の合意と個人の運用域",
       "path": "issues/2026-12-11-morning.json"
+    },
+    {
+      "issueNo": 308,
+      "date": "2026-12-11",
+      "edition": "midday",
+      "theme": "手元の着想を動かす変換の工夫",
+      "path": "issues/2026-12-11-midday.json"
     }
   ]
 }
