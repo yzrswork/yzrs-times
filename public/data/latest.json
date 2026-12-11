@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 308,
-  "edition": "midday",
-  "editionTitle": "Midday Edition",
-  "date": "2026-12-11",
-  "dateDisplay": "Friday, December 11, 2026",
-  "pressTimeJst": "2026-12-11 12:00",
-  "generatedAt": "2026-12-11T02:47:31.855Z",
+  "issueNo": 309,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-12",
+  "dateDisplay": "Saturday, December 12, 2026",
+  "pressTimeJst": "2026-12-12 05:00",
+  "generatedAt": "2026-12-11T20:17:41.832Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,21 +14,21 @@
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "手元の着想を動かす変換の工夫",
-    "note": "子供の落書きの立体化から画面制御、AIの指示書整理まで、身近なアイデアを道具へ変える技法が集まりました。"
+    "title": "高速な操作感と非決定性の見極め",
+    "note": "手元のツールがもたらす俊敏性と、AI開発における決定性の捉え方を軸に編成した朝刊。"
   },
   "editorial": {
-    "comment": "今週は、子供の落書きや手書きスケッチをClaude CodeとBlenderで立体化する試みを試してみてください。AIに3D CADの操作スクリプトを作らせることで、モデリングの手間をかけずに手元のアイデアやイラストを即座にキーホルダーなどの形に変換できます。刷り上がった立体物を手に取る楽しさを再発見できるはずです。 —— YZRS Times 編集長",
-    "passedOver": "GMOグローバルサインのサーバー不正アクセス事故やGitLabの脆弱性報告などセキュリティ関連のニュースが相次ぎましたが、手元の作製・修繕の時間を優先して紙面では見送りました。",
+    "comment": "今週は、RustとGPUIで書かれた高速ファイラー「Arke」を導入し、日常のファイル操作環境を見直してみてください。キーボード操作主体のレスポンス性能と2画面分割プレビューを試すことで、ローカルでの作業リズムがどれほど変わるか体感できるはずです。 —— YZRS Times 編集長",
+    "passedOver": "はてなブログの脆弱性報告などセキュリティ事故の報は多数ありましたが、手元の作業環境への直接的な影響を考慮し掲載を見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
     "summary": "霧雨",
     "icon": "rain",
-    "tempMax": 13,
-    "tempMin": 6,
-    "precipChancePct": 100
+    "tempMax": 14,
+    "tempMin": 7,
+    "precipChancePct": 6
   },
   "market": {
     "fearGreed": {
@@ -39,165 +39,181 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 46886,
-        "priceJpy": 7576446,
-        "change24hPct": -4.11,
+        "priceUsd": 46486,
+        "priceJpy": 7502168,
+        "change24hPct": -2.18,
         "sparkline7d": [
-          52518.14,
-          44245.42,
-          44568.97,
-          46596.42,
-          46282.16,
-          50139.61,
-          47324.47
+          48710.97,
+          43042.39,
+          47166.22,
+          47604.26,
+          48540.52,
+          47867.39,
+          46775.15
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1451.76,
-        "priceJpy": 234593,
-        "change24hPct": -1.83,
+        "priceUsd": 1436.55,
+        "priceJpy": 231841,
+        "change24hPct": -2.37,
         "sparkline7d": [
-          1600.98,
-          1395.69,
-          1406.77,
-          1455.3,
-          1409.11,
-          1503.53,
-          1462.96
+          1546.59,
+          1328.51,
+          1467.64,
+          1441.76,
+          1446.51,
+          1464.85,
+          1445.09
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.117074,
-        "priceJpy": 18.92,
-        "change24hPct": -4.16,
+        "priceUsd": 0.121223,
+        "priceJpy": 19.56,
+        "change24hPct": 2.17,
         "sparkline7d": [
-          0.116666,
-          0.10564,
-          0.114682,
-          0.122543,
-          0.121327,
-          0.123204,
-          0.117904
+          0.11014,
+          0.11753,
+          0.118956,
+          0.122435,
+          0.122334,
+          0.118915,
+          0.121771
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 182.44,
-        "priceJpy": 29480,
-        "change24hPct": -1.55,
+        "priceUsd": 187.3,
+        "priceJpy": 30228,
+        "change24hPct": 2.2,
         "sparkline7d": [
-          206.59,
-          169.58,
-          169.99,
-          184.27,
-          183.74,
-          187.57,
-          183.04
+          192.91,
+          157.8,
+          182.59,
+          188.22,
+          188.01,
+          183.13,
+          188.67
         ]
       }
     ]
   },
   "top": [
-    "zenn-3dprinter-13bd3cef",
-    "hackaday-6bd1a55f",
-    "zenn-claudecode-713ec40a"
+    "hatebu-it-626dc985",
+    "hatebu-it-d80ab9ef",
+    "nhk-top-8db48773"
   ],
   "sections": [
     {
-      "id": "make",
-      "title": "作る",
+      "id": "news",
+      "title": "時事",
       "articleIds": [
-        "zenn-denshi-01a6838e",
-        "hackaday-925bee61"
+        "nhk-top-1ae1c1c1",
+        "nhk-world-414a2340",
+        "yahoo-topics-7afeb2f6"
       ]
     },
     {
-      "id": "3d-printing",
-      "title": "3Dプリンタ",
+      "id": "tech",
+      "title": "世界のテック",
       "articleIds": [
-        "qiita-3dprinter-75e67f49"
+        "hn-front-dab402bb",
+        "hn-front-28a1797e"
       ]
     },
     {
-      "id": "repair",
-      "title": "直す",
+      "id": "trends",
+      "title": "トレンド",
       "articleIds": [
-        "hackaday-r2r-6cbbbea8",
-        "ifixit-news-fe210bcc"
-      ]
-    },
-    {
-      "id": "systems",
-      "title": "仕組みにする・残す",
-      "articleIds": [
-        "zenn-claudecode-39b8c4cd",
-        "hatebu-it-ee88adbf"
-      ]
-    },
-    {
-      "id": "tech-buzz",
-      "title": "技術の話題",
-      "articleIds": [
-        "hatebu-it-3e873c8a",
-        "hatebu-it-f41d4ef2"
+        "gtrends-jp-7e7d6c92",
+        "gtrends-jp-368f6ead"
       ]
     }
   ],
   "articles": [
     {
-      "id": "zenn-3dprinter-13bd3cef",
-      "title": "子どもの絵を3Dプリンターで印刷して楽しむ（Claude Code × Blender）",
-      "url": "https://zenn.dev/genda_jp/articles/20261205-claude-code-blender-keychain",
-      "source": "Zenn 3Dプリンター",
-      "sourceId": "zenn-3dprinter",
-      "publishedAt": "2026-12-10T22:00:06.000Z",
+      "id": "hatebu-it-626dc985",
+      "title": "「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】",
+      "url": "https://forest.watch.impress.co.jp/docs/review/2163895.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-11T09:12:23.000Z",
       "summaryJa": [
-        "この記事は、GENDA Advent Calendar 2026シリーズ1 Day11の記事です。",
-        "子どもが家のホワイトボードに「かき氷ちゃん」というキャラクターを描いたので、ちょっと前に買ったBambu Lab A1 miniで形にしてみることにしました。",
-        "3Dモデリングは完全素人なので、Claude CodeとBlender MCPに手伝ってもらいました。"
+        "「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
       ],
-      "category": "3dprint",
+      "category": "programming",
       "keywords": [
-        "Claude",
-        "Code",
-        "Blender"
+        "Rust",
+        "GPUI",
+        "Arke",
+        "エクスプローラー",
+        "2画面分割"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 79,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 5,
+          "hatebuCount": 112,
+          "ageHours": 11,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 10.1
         }
       },
       "image": null
     },
     {
-      "id": "hackaday-6bd1a55f",
-      "title": "The Cheap Yellow Display Becomes A Frequency Generator",
-      "url": "https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-11T00:00:05.000Z",
+      "id": "hatebu-it-d80ab9ef",
+      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-11T10:17:59.000Z",
       "summaryJa": [
-        "The Cheap Yellow Display, or CYD as it has become known, is a Chinese smart home",
-        "…read more",
+        "SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには",
+        ".",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "地獄への道は",
+        "AI駆動開発の",
+        "非決定論×非決定論"
+      ],
+      "heat": {
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 108,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 10.8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-8db48773",
+      "title": "高市首相「防衛費 来年度からの5年間で66.3兆円」",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90193",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-11T16:55:50.000Z",
+      "summaryJa": [
+        "高市総理大臣は安全保障関連の3文書の改定で、来年度からの5年間の防衛費を66兆3000億円程度とし、安全保障関連経費をあわせた総額を2031年度にGDPのおよそ",
+        "出典: NHKニュース 主要",
         "詳細は元記事を参照してください。"
       ],
-      "category": "make",
+      "category": "news",
       "keywords": [
-        "Cheap",
-        "Yellow",
-        "Display",
-        "Becomes",
-        "Frequency"
+        "高市首相",
+        "防衛費",
+        "来年度からの5年間で66.3兆円"
       ],
       "heat": {
         "temperature": 54,
@@ -212,88 +228,88 @@
       "image": null
     },
     {
-      "id": "zenn-claudecode-713ec40a",
-      "title": "CLAUDE.md 2026年12月版：何を書き、何を書かないか",
-      "url": "https://zenn.dev/miyan/articles/claude-md-write-guide-2026",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-10T14:11:47.000Z",
+      "id": "nhk-top-1ae1c1c1",
+      "title": "衆院本会議 今国会会期 23日まで11日間延長を議決",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90477",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-11T16:19:16.000Z",
       "summaryJa": [
-        "3ヶ月前に書いた CLAUDE.",
-        "md を最後に見直したのはいつだろうか。",
-        "Claude Code は今年に入って Auto Memory の強化、path-scoped rules、AGENTS."
-      ],
-      "category": "workflow",
-      "keywords": [
-        "CLAUDE.md",
-        "2026年12月版：何を書き",
-        "何を書かないか"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 13,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-denshi-01a6838e",
-      "title": "Arduino入門で最初に転ぶ3か所を、ブラウザの配線シミュレータで先につぶす",
-      "url": "https://zenn.dev/packet_explorer/articles/895eb8f97c9adf",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-10T16:24:08.000Z",
-      "summaryJa": [
-        "Arduino Unoを買って、最初のLチカでつまずく場所はだいたい3か所に集約されます。",
-        "スケッチ（コード）ではなく、配線と抵抗値の話です。",
-        "実機をはんだ付けする前にこの3つを確認しておくと、部品を無駄にせずに済みます。"
-      ],
-      "category": "make",
-      "keywords": [
-        "ブラウザの配線シミュレータで先につぶす"
-      ],
-      "heat": {
-        "temperature": 52,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 10,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-925bee61",
-      "title": "A Kids’ Console With a Friendly Interface",
-      "url": "https://hackaday.com/2026/12/10/a-kids-console-with-a-friendly-interface/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-10T21:00:13.000Z",
-      "summaryJa": [
-        "When making an electronic appliance for young children, attention often has to b",
-        "Over the years we’ve seen a variety of music players using physical tokens …read",
+        "国会の会期末を12日に控える中、衆議院本会議では、会期を今月23日まで11日間延長することが、自民・維新両党と国民民主党などの賛成多数で議決されました。",
+        "出典: NHKニュース 主要",
         "詳細は元記事を参照してください。"
       ],
-      "category": "make",
+      "category": "news",
       "keywords": [
-        "Kids",
-        "Console",
-        "Friendly",
-        "Interface"
+        "衆院本会議",
+        "今国会会期",
+        "23日まで11日間延長を議決"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-414a2340",
+      "title": "イラン　節電のため平日を休日に　オンライン授業も",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261212de90504",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-11T20:14:33.000Z",
+      "summaryJa": [
+        "アメリカとイスラエルによる攻撃で燃料不足が深刻化する中、イラン政府は12月12日を休日とするほか、一部の学校では授業を当面オンラインで行うとして、国民にエネルギ",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "イラン",
+        "節電のため平日を休日に",
+        "オンライン授業も"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-7afeb2f6",
+      "title": "新宿アルタ跡地 複合ビル建設へ",
+      "url": "https://news.yahoo.co.jp/pickup/6605895?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-11T13:22:45.000Z",
+      "summaryJa": [
+        "新宿アルタ跡地 複合ビル建設へ",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "新宿アルタ跡地",
+        "複合ビル建設へ"
       ],
       "heat": {
         "temperature": 53,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 6,
+          "ageHours": 7,
           "crossSources": 1,
           "velocity": 0
         }
@@ -301,213 +317,118 @@
       "image": null
     },
     {
-      "id": "qiita-3dprinter-75e67f49",
-      "title": "SolidCraftを試してみた",
-      "url": "https://qiita.com/himajisan/items/07a0656260d5660fcc09",
-      "source": "Qiita 3Dプリンター",
-      "sourceId": "qiita-3dprinter",
-      "publishedAt": "2026-12-09T21:59:15.000Z",
+      "id": "hn-front-dab402bb",
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-11T18:53:40.000Z",
       "summaryJa": [
-        "はじめに Fusion の無料版は、複雑な形を作ると動きが遅くなります。",
-        "そこで、無料のオープンソース3D CAD「SolidCraft」で、Mini-Z用の8Tギヤを作れるか試しました。",
-        "操作の大半は、Claudeにコマンドで実行させています。"
-      ],
-      "category": "general",
-      "keywords": [
-        "SolidCraftを試してみた"
-      ],
-      "heat": {
-        "temperature": 46,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 29,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-r2r-6cbbbea8",
-      "title": "Apple Finally Made AirPods Repairable… Sort Of",
-      "url": "https://hackaday.com/2026/09/30/apple-finally-made-airpods-repairable-sort-of/",
-      "source": "Hackaday Right to Repair",
-      "sourceId": "hackaday-r2r",
-      "publishedAt": "2026-09-30T18:30:48.000Z",
-      "summaryJa": [
-        "It’s been true for a while now that Apple’s AirPods have been effectively dispos",
-        "The moment that any …read more",
+        "Jank is being renamed to ClojureNative",
+        "出典: Hacker News",
         "詳細は元記事を参照してください。"
       ],
-      "category": "general",
+      "category": "tech",
       "keywords": [
-        "Apple",
-        "Finally",
-        "AirPods",
-        "Repairable",
-        "Sort"
+        "Jank",
+        "renamed",
+        "ClojureNative"
       ],
       "heat": {
-        "temperature": 40,
+        "temperature": 82,
         "signals": {
-          "hnPoints": 0,
+          "hnPoints": 101,
           "hatebuCount": 0,
-          "ageHours": 1712,
+          "ageHours": 1,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 72.1
         }
       },
       "image": null
     },
     {
-      "id": "ifixit-news-fe210bcc",
-      "title": "Introducing Workbench: Take Better Care of Your Stuff",
-      "url": "https://www.ifixit.com/News/120899/introducing-workbench-take-better-care-of-your-stuff",
-      "source": "iFixit News",
-      "sourceId": "ifixit-news",
-      "publishedAt": "2026-12-10T13:30:00.000Z",
+      "id": "hn-front-28a1797e",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-11T18:57:48.000Z",
       "summaryJa": [
-        "My friend Don’s Starbucks Barista used to greet him every morning with a whistle",
-        "One morning it gave a sad little hiss.",
-        "Then a click."
-      ],
-      "category": "general",
-      "keywords": [
-        "Introducing",
-        "Workbench",
-        "Take",
-        "Better",
-        "Care"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 13,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-claudecode-39b8c4cd",
-      "title": "Claude Code のサンドボックスを ON にしたら、GitHub に SSH でつながらなくなった",
-      "url": "https://zenn.dev/oha_note/articles/cd68e8a1fcdde5",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-10T18:02:07.000Z",
-      "summaryJa": [
-        "この記事は、Claude Code のサンドボックスと GitHub の認証について、公式ドキュメントと手元での確認をもとに整理したメモです。",
-        "2026年12月時点の内容で、Claude Code の版によって動きが変わります。",
-        "正確な仕様は、末尾の「参考」にある公式ドキュメントを見てください。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "Claude",
-        "Code",
-        "GitHub",
-        "SSH"
-      ],
-      "heat": {
-        "temperature": 52,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 9,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-ee88adbf",
-      "title": "「Cloudflare」の全APIを扱える「Cloudflare CLI」（cf）、v1.0が正式リリース／人間とAIエージェントの両方に向けて設計、2,900超のコマンドを備える",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2163464.html",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-10T21:47:53.000Z",
-      "summaryJa": [
-        "「Cloudflare」の全APIを扱える「Cloudflare CLI」（cf）、v1.0が正式リ",
-        "出典: はてなブックマーク テクノロジー",
+        "GPT-6.3 Astra",
+        "出典: Hacker News",
         "詳細は元記事を参照してください。"
       ],
-      "category": "programming",
+      "category": "tech",
       "keywords": [
-        "Cloudflare",
-        "CLI",
-        "cf",
-        "900超のコマンドを備える"
+        "GPT",
+        "Astra"
       ],
       "heat": {
-        "temperature": 88,
+        "temperature": 91,
         "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 56,
-          "ageHours": 5,
+          "hnPoints": 474,
+          "hatebuCount": 0,
+          "ageHours": 1,
           "crossSources": 1,
-          "velocity": 11.2
+          "velocity": 356
         }
       },
       "image": null
     },
     {
-      "id": "hatebu-it-3e873c8a",
-      "title": "かつてギークに愛されたDiscordはなぜ牙を剥くのか——大規模鯖の「巻き込み処分」とユーザーに逃げ場がない構造｜k_n",
-      "url": "https://note.com/k_____n/n/nc51bc36b6918",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-10T23:03:19.000Z",
+      "id": "gtrends-jp-7e7d6c92",
+      "title": "熊本 地震",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E7%86%8A%E6%9C%AC%20%E5%9C%B0%E9%9C%87",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-11T19:50:00.000Z",
       "summaryJa": [
-        "1.",
-        "導入：ある夜突然、自分のアカウントが「執行猶予2年」になった話先日、日付が変わって24:20頃、Discord公式から突然の通知が届き、アカウントに制限がかかっ",
-        "長年使ってきたが、警告の類を受けたのはこれが初めてだった。"
-      ],
-      "category": "programming",
-      "keywords": [
-        "大規模鯖の",
-        "巻き込み処分"
-      ],
-      "heat": {
-        "temperature": 85,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 29,
-          "ageHours": 4,
-          "crossSources": 1,
-          "velocity": 7.8
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-f41d4ef2",
-      "title": "AIを使って人の仕事を奪った話と、私の生存戦略",
-      "url": "https://speakerdeck.com/harunatsujita/railstokyo-7-keynote",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-10T11:58:33.000Z",
-      "summaryJa": [
-        "RailsTokyo#7 招待講演",
-        "出典: はてなブックマーク テクノロジー",
+        "熊本 地震",
+        "出典: Google トレンド",
         "詳細は元記事を参照してください。"
       ],
-      "category": "programming",
+      "category": "trends",
       "keywords": [
-        "AIを使って人の仕事を奪った話と",
-        "私の生存戦略"
+        "熊本",
+        "地震"
       ],
       "heat": {
-        "temperature": 84,
+        "temperature": 55,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 151,
-          "ageHours": 15,
+          "hatebuCount": 0,
+          "ageHours": 1,
           "crossSources": 1,
-          "velocity": 10.2
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-368f6ead",
+      "title": "poe2 正式リリース",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=poe2%20%E6%AD%A3%E5%BC%8F%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-11T17:30:00.000Z",
+      "summaryJa": [
+        "poe2 正式リリース",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "poe2",
+        "正式リリース"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
         }
       },
       "image": null
@@ -515,38 +436,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-24c8dccc",
-      "title": "Botspot/pi-apps — Raspberry Pi App Store for Open Source Projects",
-      "url": "https://github.com/Botspot/pi-apps",
+      "id": "github-gems-672bdcfd",
+      "title": "nota-daw/nota — Nota — a free DAW for macOS, Windows and Linux. No subscription, no account — just open it and make music.",
+      "url": "https://github.com/nota-daw/nota",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-11T00:45:47Z",
+      "publishedAt": "2026-12-11T08:52:42Z",
       "summaryJa": [
-        "Raspberry Pi App Store for Open Source Projects",
-        "出典: GitHub 小さなOSS",
+        "Nota — a free DAW for macOS, Windows and Linux.",
+        "No subscription, no account — just open it and make music.",
         "詳細は元記事を参照してください。"
       ],
       "category": "oss",
       "keywords": [
-        "Botspot/pi",
-        "apps",
-        "Raspberry",
-        "Pi",
-        "App"
+        "nota",
+        "daw/nota",
+        "DAW",
+        "macOS",
+        "Windows"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 51,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 2,
+          "ageHours": 11,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "Raspberry Piでオープンソースアプリを簡単に導入できるGUIストアです。コマンド操作なしでツール環境を構築できるため、自作デバイスの基盤整備を加速させます。"
+    "reason": "スタンドアロンで即座に動作するMac/Win/Linux対応の無料DAWであり、アカウント作成不要な手軽さが光ります。手元の音声編集や効果音作成の第一歩として、思い立った時にすぐ試せるツールとして魅力的です。"
   },
   "unavailableSources": []
 }

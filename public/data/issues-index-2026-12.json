@@ -155,6 +155,13 @@
       "edition": "midday",
       "theme": "手元の着想を動かす変換の工夫",
       "path": "issues/2026-12-11-midday.json"
+    },
+    {
+      "issueNo": 309,
+      "date": "2026-12-12",
+      "edition": "morning",
+      "theme": "高速な操作感と非決定性の見極め",
+      "path": "issues/2026-12-12-morning.json"
     }
   ]
 }

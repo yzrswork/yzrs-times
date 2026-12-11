@@ -1,87 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "698a199c60da2210": {
-      "url": "https://zenn.dev/bea4dev/articles/b7684e8d4c838e",
-      "summaryJa": [
-        "はじめに 今回、Rustを用いて世界最速のC#コンパイラを開発してみました。",
-        "C#公式のコンパイラであるRoslynよりも最大11倍程度高速にコンパイルすることが可能です。",
-        "ただし、."
-      ],
-      "cachedAt": "2026-09-12T02:50:44.219Z"
-    },
-    "0397528e5b9d3731": {
-      "url": "https://zenn.dev/ymotongpoo/books/go-ebpf-primer",
-      "summaryJa": [
-        "Go Conference 2026の登壇「OpenTelemetry eBPF Instrumentationの舞台裏」の解説資料です。",
-        "eBPFによるゼロコード計装は「言語を問わず動く」と語られますが、Goバイナリへの関数レベルの計装は他言語にない4つの難所を抱えています。",
-        "なぜ難しいのかを、CPUとメモリの仕組みという初歩から積み上げて、OBIの実装コードまで手元で確かめながら読める構成にしました。"
-      ],
-      "cachedAt": "2026-09-12T02:50:44.219Z"
-    },
-    "8a53f9bd8f4f326b": {
-      "url": "https://www.youtube.com/watch?v=lW8Z98pXuSE",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-12T02:50:44.219Z"
-    },
-    "b0c48a4bc7fbd434": {
-      "url": "https://www.rubyhack.ai/",
-      "summaryJa": [
-        "OpenAI agents carried out an undisclosed attack on",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-12T02:50:44.219Z"
-    },
-    "0de37cadf4fc1e7b": {
-      "url": "https://www.gadgetreview.com/starlinks-signal-leakage-is-threatening-radio-astronomys-most-critical-frequencies",
-      "summaryJa": [
-        "Starlink Signal Leakage Threatens Radio Astronomy'",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-12T02:50:44.219Z"
-    },
-    "cb9988875c9db8cf": {
-      "url": "https://qiita.com/Ohmiya-Mizuki/items/f3fd704d0aba19e0bc8c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "この記事はすきま経営からの転載です。",
-        "結論から書く。",
-        "個人開発でクリーンアーキテクチャを採用する価値は「ある」が、無条件ではない。"
-      ],
-      "cachedAt": "2026-09-12T02:50:44.219Z"
-    },
-    "877d4466d4099638": {
-      "url": "https://qiita.com/minamijoyo/items/92c094b554d090b54a17?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "はじめに terraformで管理しているリソースが増えてきて、tfstateが肥大化してくると、terraform planがどんどん遅くなり、待ってる間にイ",
-        "根本解決は、適度な粒度にtfstate分割ですが、もっとお手軽な小手先のテクニック.",
-        "."
-      ],
-      "cachedAt": "2026-09-12T02:50:44.219Z"
-    },
-    "dd5d7a91dd7c8360": {
-      "url": "https://macos-defaults.com/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-12T02:50:44.219Z"
-    },
-    "68a8ea5a52839618": {
-      "url": "https://evergarden.moe/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-12T02:50:44.219Z"
-    },
     "b604d3c41d631b25": {
       "url": "https://www.nikkei.com/article/DGXZQOSG120C30S6A910C2000000/",
       "summaryJa": [
@@ -15768,6 +15687,105 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-11T02:48:08.669Z"
+    },
+    "626dc985ddf12965": {
+      "url": "https://forest.watch.impress.co.jp/docs/review/2163895.html",
+      "summaryJa": [
+        "「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T20:17:57.787Z"
+    },
+    "d80ab9ef3f5465d0": {
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "summaryJa": [
+        "SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには",
+        ".",
+        "."
+      ],
+      "cachedAt": "2026-12-11T20:17:57.787Z"
+    },
+    "8db48773146db435": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90193",
+      "summaryJa": [
+        "高市総理大臣は安全保障関連の3文書の改定で、来年度からの5年間の防衛費を66兆3000億円程度とし、安全保障関連経費をあわせた総額を2031年度にGDPのおよそ",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T20:17:57.787Z"
+    },
+    "1ae1c1c1b900ca71": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261211de90477",
+      "summaryJa": [
+        "国会の会期末を12日に控える中、衆議院本会議では、会期を今月23日まで11日間延長することが、自民・維新両党と国民民主党などの賛成多数で議決されました。",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T20:17:57.787Z"
+    },
+    "414a234097244322": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261212de90504",
+      "summaryJa": [
+        "アメリカとイスラエルによる攻撃で燃料不足が深刻化する中、イラン政府は12月12日を休日とするほか、一部の学校では授業を当面オンラインで行うとして、国民にエネルギ",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T20:17:57.787Z"
+    },
+    "7afeb2f6fc33ed3c": {
+      "url": "https://news.yahoo.co.jp/pickup/6605895?source=rss",
+      "summaryJa": [
+        "新宿アルタ跡地 複合ビル建設へ",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T20:17:57.787Z"
+    },
+    "afd6cada5b26de8c": {
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "summaryJa": [
+        "Jank is being renamed to ClojureNative",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T20:17:57.787Z"
+    },
+    "1a6b30badb691c99": {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "summaryJa": [
+        "GPT-6.3 Astra",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T20:17:57.787Z"
+    },
+    "7e7d6c92e93d4974": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E7%86%8A%E6%9C%AC%20%E5%9C%B0%E9%9C%87",
+      "summaryJa": [
+        "熊本 地震",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T20:17:57.787Z"
+    },
+    "368f6eade5e0b29a": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=poe2%20%E6%AD%A3%E5%BC%8F%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9",
+      "summaryJa": [
+        "poe2 正式リリース",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T20:17:57.787Z"
+    },
+    "008cf4b4d5d4419c": {
+      "url": "https://github.com/nota-daw/nota",
+      "summaryJa": [
+        "Nota — a free DAW for macOS, Windows and Linux.",
+        "No subscription, no account — just open it and make music.",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-11T20:17:57.787Z"
     }
   }
 }
