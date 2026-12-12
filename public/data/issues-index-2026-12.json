@@ -162,6 +162,13 @@
       "edition": "morning",
       "theme": "高速な操作感と非決定性の見極め",
       "path": "issues/2026-12-12-morning.json"
+    },
+    {
+      "issueNo": 310,
+      "date": "2026-12-12",
+      "edition": "midday",
+      "theme": "表示手法の工夫と制御の具体化",
+      "path": "issues/2026-12-12-midday.json"
     }
   ]
 }
