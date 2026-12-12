@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 310,
-  "edition": "midday",
-  "editionTitle": "Midday Edition",
-  "date": "2026-12-12",
-  "dateDisplay": "Saturday, December 12, 2026",
-  "pressTimeJst": "2026-12-12 12:00",
-  "generatedAt": "2026-12-12T02:47:32.997Z",
+  "issueNo": 311,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-13",
+  "dateDisplay": "Sunday, December 13, 2026",
+  "pressTimeJst": "2026-12-13 05:00",
+  "generatedAt": "2026-12-12T20:17:43.382Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,21 +14,21 @@
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "表示手法の工夫と制御の具体化",
-    "note": "古い表示器の再動や多色プリントによる立体表現、エージェントの明確な役割分離など、手元の道具やソフトの制御を具体化する工夫が揃いました。"
+    "title": "レビューの工夫と卓上投影の実験",
+    "note": "自動化されたコードの査読設計と、アナログな盤面を拡張するデジタル表示の試行に着目した紙面構成。"
   },
   "editorial": {
-    "comment": "今週は、オープンストリートマップから4色3Dモデルを作る「TrekReel 2.0」を試し、思い出の散策ルートや地元の街並みを刷り出してみてください。A1 miniとAMS liteの組み合わせなら、スライスデータを用意するだけで手軽に手のひらサイズの立体カラー地図が作れて感動します。 —— YZRS Times 編集長",
-    "passedOver": "はてなブログの不正アクセスやHashiCorp関連の漏洩情報などセキュリティ上のニュースが複数ありましたが、手元の作製に直接繋がる話題を優先し見送りました。",
+    "comment": "今週は、Claude Codeが生成した大量のPRをどう人間が読むかをまとめた記事を試してみてください。PRを関心ごとに小さく分けたり概要動画を使ったりする工夫は、エージェントとの協調作業で発生する確認作業の摩擦を減らす実践的なヒントになります。 —— YZRS Times 編集長",
+    "passedOver": "セコムトラストシステムズの電子証明書失効やソースネクストの不正アクセス最終報などセキュリティ障害の報が複数ありましたが、紙面の制限上見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
-    "summary": "曇り",
-    "icon": "cloudy",
-    "tempMax": 15,
-    "tempMin": 8,
-    "precipChancePct": 12
+    "summary": "弱い雨",
+    "icon": "rain",
+    "tempMax": 10,
+    "tempMin": 6,
+    "precipChancePct": 74
   },
   "market": {
     "fearGreed": {
@@ -39,138 +39,243 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 47465,
-        "priceJpy": 7660166,
-        "change24hPct": 1.26,
+        "priceUsd": 47769,
+        "priceJpy": 7709124,
+        "change24hPct": 2.79,
         "sparkline7d": [
-          43303.29,
-          43920.21,
-          48092.39,
-          47627.82,
-          50709.56,
-          47300.98,
-          47157.41
+          43170.32,
+          46403.46,
+          47005.35,
+          48230.45,
+          47899.05,
+          45689.58,
+          47666.52
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1456.96,
-        "priceJpy": 235132,
-        "change24hPct": 0.4,
+        "priceUsd": 1463.55,
+        "priceJpy": 236195,
+        "change24hPct": 1.89,
         "sparkline7d": [
-          1363.04,
-          1387,
-          1503.27,
-          1446.9,
-          1508.79,
-          1462.86,
-          1451.61
+          1311.48,
+          1431.28,
+          1437.36,
+          1437.1,
+          1467.37,
+          1414.54,
+          1458.24
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.122077,
-        "priceJpy": 19.7,
-        "change24hPct": 4.28,
+        "priceUsd": 0.122797,
+        "priceJpy": 19.82,
+        "change24hPct": 1.43,
         "sparkline7d": [
-          0.101807,
-          0.112009,
-          0.122119,
-          0.123967,
-          0.124445,
-          0.117791,
-          0.122905
+          0.107749,
+          0.119728,
+          0.122884,
+          0.121204,
+          0.120153,
+          0.119009,
+          0.122552
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 186.57,
-        "priceJpy": 30109,
-        "change24hPct": 2.25,
+        "priceUsd": 186.96,
+        "priceJpy": 30172,
+        "change24hPct": -0.02,
         "sparkline7d": [
-          165.7,
-          162.48,
-          185.67,
-          186.42,
-          188.09,
-          182.38,
-          187.03
+          154.83,
+          180.36,
+          184.1,
+          186.47,
+          183.88,
+          180.33,
+          186.4
         ]
       }
     ]
   },
   "top": [
-    "qiita-3dprinter-35c3b5ea",
-    "hackaday-5d921f8e",
-    "zenn-muse-59c7484d"
+    "hatebu-it-f66cc70a",
+    "hn-front-3b572946",
+    "hatebu-it-a06b321f"
   ],
   "sections": [
     {
-      "id": "make",
-      "title": "作る",
+      "id": "news",
+      "title": "時事",
       "articleIds": [
-        "hackaday-d8cf4bb1",
-        "zenn-claudecode-3bf12192"
+        "nhk-top-47724d6a",
+        "nhk-top-24f5ebb3",
+        "nhk-top-7971fab3"
       ]
     },
     {
-      "id": "3d-printing",
-      "title": "3Dプリンタ",
+      "id": "tech",
+      "title": "世界のテック",
       "articleIds": [
-        "hackaday-3dp-tag-fa07a2d7"
+        "hn-front-05f99f57"
       ]
     },
     {
-      "id": "repair",
-      "title": "直す",
+      "id": "trends",
+      "title": "トレンド",
       "articleIds": [
-        "hackaday-r2r-4d2e2a29",
-        "ifixit-news-3fccb472"
-      ]
-    },
-    {
-      "id": "systems",
-      "title": "仕組みにする・残す",
-      "articleIds": [
-        "zenn-claudecode-053f31bd",
-        "zenn-claudecode-8cc4441d"
-      ]
-    },
-    {
-      "id": "tech-buzz",
-      "title": "技術の話題",
-      "articleIds": [
-        "hn-front-732cab07",
-        "hn-front-ce883436"
+        "gtrends-jp-948545dc",
+        "gtrends-jp-160c127f"
       ]
     }
   ],
   "articles": [
     {
-      "id": "qiita-3dprinter-35c3b5ea",
-      "title": "OSMと標高データから4色3Dプリント用.3mf都市・地形モデルをローカル生成するデスクトップツール「TrekReel 2.0」を作った",
-      "url": "https://qiita.com/hooosberg/items/b2df432f446865805f92",
-      "source": "Qiita 3Dプリンター",
-      "sourceId": "qiita-3dprinter",
-      "publishedAt": "2026-12-03T07:48:19.000Z",
+      "id": "hatebu-it-f66cc70a",
+      "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤",
+      "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-12T05:47:00.000Z",
       "summaryJa": [
-        "対象：3Dプリンター（Bambu Lab AMS / Prusa MMU 等）ユーザー、GIS・地図好き、GPXログを記録する登山・ランニング愛好家向け 富士山",
-        ".",
-        "."
+        "2026/12/12 Zennfes Autumn 2026 オフラインで発表した資料です。",
+        "https://classmethod.",
+        "connpass."
       ],
-      "category": "general",
+      "category": "programming",
       "keywords": [
-        "TrekReel"
+        "Claude"
       ],
       "heat": {
-        "temperature": 40,
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 147,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 10.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-3b572946",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-12T17:02:50.000Z",
+      "summaryJa": [
+        "TableTop-Beamer: Atmospheric projection mapping fo",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "TableTop",
+        "Beamer",
+        "Atmospheric",
+        "projection",
+        "mapping"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 141,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 43.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-a06b321f",
+      "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
+      "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-12T12:00:15.000Z",
+      "summaryJa": [
+        "実行結果 先頭の記号で扱いが分かれています。",
+        "○ が削除対象 ◎ がアプリ起動中などによるスキップ 動いているアプリのキャッシュを消すと壊れる可能性があるから避けてくれる親切設計 ⊙ が「容量が大きいので確",
+        "User essentials / App caches：アプリや."
+      ],
+      "category": "programming",
+      "keywords": [
+        "CleanMyMac",
+        "Mole"
+      ],
+      "heat": {
+        "temperature": 79,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 47,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 5.7
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-47724d6a",
+      "title": "高市首相 EU委員長と会談へ“EV優遇措置念頭に協議開始調整”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-12T20:02:27.000Z",
+      "summaryJa": [
+        "高市総理大臣は、アメリカで開催されるG20サミットにあわせて、EU＝ヨーロッパ連合のフォンデアライエン委員長と会談する見通しです。",
+        "EUが検討する域内生産のEV＝電気自動車への優遇措置を念頭に、双方によ…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "高市首相",
+        "EU委員長と会談へ",
+        "EV優遇措置念頭に協議開始調整"
+      ],
+      "heat": {
+        "temperature": 60,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 211,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-24f5ebb3",
+      "title": "「賃上げ促進税制」 要件厳格化したうえで継続へ",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-12T19:54:30.000Z",
+      "summaryJa": [
+        "今年度末で期限を迎える中小企業向けの「賃上げ促進税制」について、政府は賃上げ幅などの適用要件を厳しくしたうえで、措置を継続する方向で与党と調整に入りました。",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "賃上げ促進税制",
+        "要件厳格化したうえで継続へ"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
           "crossSources": 1,
           "velocity": 0
         }
@@ -178,207 +283,145 @@
       "image": null
     },
     {
-      "id": "hackaday-5d921f8e",
-      "title": "Mostly Reviving Ancient 22-Seg Bubble Displays",
-      "url": "https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-12T00:00:26.000Z",
+      "id": "nhk-top-7971fab3",
+      "title": "フィギュアGPファイナル 島田麻央が優勝 日本勢表彰台独占",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-12T13:55:00.000Z",
       "summaryJa": [
-        "We’re a little bit jealous of [Joshua Coleman].",
-        "He lives in Singapore and makes the occasional trip to an ancient electronics-pa",
+        "フィギュアスケートのグランプリファイナルは、女子シングルの後半、フリーが行われ、18歳の島田麻央選手が優勝し、18歳の中井亜美選手が2位、21歳の千葉百音選手が",
+        "出典: NHKニュース 主要",
         "詳細は元記事を参照してください。"
       ],
-      "category": "make",
+      "category": "news",
       "keywords": [
-        "Mostly",
-        "Reviving",
-        "Ancient",
-        "Seg",
-        "Bubble"
+        "フィギュアGPファイナル",
+        "島田麻央が優勝",
+        "日本勢表彰台独占"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-05f99f57",
+      "title": "Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks",
+      "url": "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-12T19:23:53.000Z",
+      "summaryJa": [
+        "Kodak Revives Microfilm Manufacturing in Fight Aga",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Kodak",
+        "Revives",
+        "Microfilm",
+        "Manufacturing",
+        "Fight"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 34,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 37.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-948545dc",
+      "title": "セリア エジプト",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%82%BB%E3%83%AA%E3%82%A2%20%E3%82%A8%E3%82%B8%E3%83%97%E3%83%88",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-12T19:30:00.000Z",
+      "summaryJa": [
+        "セリア エジプト",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "セリア",
+        "エジプト"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-160c127f",
+      "title": "ハフィーニャ",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%8F%E3%83%95%E3%82%A3%E3%83%BC%E3%83%8B%E3%83%A3",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-12T18:30:00.000Z",
+      "summaryJa": [
+        "ハフィーニャ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "ハフィーニャ"
       ],
       "heat": {
         "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 3,
+          "ageHours": 2,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
-    },
-    {
-      "id": "zenn-muse-59c7484d",
-      "title": "PotsとMuseをDiscordに住まわせてみた",
-      "url": "https://zenn.dev/minty1st/articles/41f60a2ec7b6a0",
-      "source": "Zenn Muse",
-      "sourceId": "zenn-muse",
-      "publishedAt": "2026-12-11T16:11:23.000Z",
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-f9f3b3d1",
+      "title": "raphaelameaume/fragment — [alpha] A modern toolkit for creative coding",
+      "url": "https://github.com/raphaelameaume/fragment",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-11T16:26:12Z",
       "summaryJa": [
-        "突然ですが、最近はPotsとMuseという2体のAIエージェントを、自分のDiscordサーバーに住まわせて暮らしています。",
-        "Pots（pi-durable-bot）とは： grok botのPiで動かすバージョン？",
-        "です！"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "workflow"
-      ],
-      "heat": {
-        "temperature": 52,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 11,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-d8cf4bb1",
-      "title": "Who Says a Raspberry Pi Can’t Run DOS!",
-      "url": "https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-11T09:00:11.000Z",
-      "summaryJa": [
-        "Ever since the first Raspberry Pi appeared in 2012, people have been using them ",
-        "Even the original Pi could emulate a 1990s PC very slowly, we remember …read mor",
+        "[alpha] A modern toolkit for creative coding",
+        "出典: GitHub 小さなOSS",
         "詳細は元記事を参照してください。"
       ],
-      "category": "make",
+      "category": "oss",
       "keywords": [
-        "Raspberry",
-        "Pi",
-        "Can’t",
-        "Run",
-        "DOS"
-      ],
-      "heat": {
-        "temperature": 49,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 18,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-claudecode-3bf12192",
-      "title": "「右に90度回って」で7度しか回らなかった ― ヒューマノイドG1を、時間ではなくセンサーを見て止める",
-      "url": "https://zenn.dev/digirise/articles/0acda2b58e8e17",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-11T15:07:45.000Z",
-      "summaryJa": [
-        "こんにちは。",
-        "株式会社デジライズ フィジカルAI事業部です。",
-        "ヒューマノイドロボット「Unitree G1」の改造記録の続きです。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "右に90度回って",
-        "時間ではなくセンサーを見て止める"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 12,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-3dp-tag-fa07a2d7",
-      "title": "3D Printable Lenticular Indicators",
-      "url": "https://hackaday.com/2026/09/09/3d-printable-lenticular-indicators/",
-      "source": "Hackaday 3D Printing",
-      "sourceId": "hackaday-3dp-tag",
-      "publishedAt": "2026-09-10T02:00:42.000Z",
-      "summaryJa": [
-        "You can 3D print all kinds of things, from Yoda heads to little models of Pikach",
-        "Eventually, though, most of us get to a point where we want to print …read more",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "general",
-      "keywords": [
-        "3D",
-        "Printable",
-        "Lenticular",
-        "Indicators"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 2233,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-r2r-4d2e2a29",
-      "title": "Pixel Watch 5 Demonstrates Good Repairability",
-      "url": "https://hackaday.com/2026/09/05/pixel-watch-5-demonstrates-good-repairability/",
-      "source": "Hackaday Right to Repair",
-      "sourceId": "hackaday-r2r",
-      "publishedAt": "2026-09-05T20:00:20.000Z",
-      "summaryJa": [
-        "Although we often find ourselves drowning in a seemingly unending sea of portabl",
-        "出典: Hackaday Right to Repair",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "general",
-      "keywords": [
-        "Pixel",
-        "Watch",
-        "Demonstrates",
-        "Repairability"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 2335,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "ifixit-news-3fccb472",
-      "title": "Philips Wants This Ultrasound Manual Off iFixit. We’re Keeping It Up.",
-      "url": "https://www.ifixit.com/News/121204/philips-wants-this-ultrasound-manual-off-ifixit-were-keeping-it-up",
-      "source": "iFixit News",
-      "sourceId": "ifixit-news",
-      "publishedAt": "2026-12-10T22:43:59.000Z",
-      "summaryJa": [
-        "How do you move the cursor on a machine that lets a cardiologist see inside an a",
-        "With a trackball.",
-        "And if the one on the Philips Volcano s5i starts…"
-      ],
-      "category": "general",
-      "keywords": [
-        "Philips",
-        "Wants",
-        "Ultrasound",
-        "Manual",
-        "iFixit"
+        "alpha",
+        "modern",
+        "toolkit",
+        "creative",
+        "coding"
       ],
       "heat": {
         "temperature": 46,
@@ -392,169 +435,7 @@
       },
       "image": null
     },
-    {
-      "id": "zenn-claudecode-053f31bd",
-      "title": "Claude CodeのStop hookが増えたので、バリデーションのように「NGの一覧」を返す入口1本にまとめた",
-      "url": "https://zenn.dev/ichikawa_y/articles/claude-code-stop-hook-validation",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-11T17:21:39.000Z",
-      "summaryJa": [
-        "この記事は 2026-12-11 時点の Claude Code（デスクトップアプリ、Windows 11、hook は Node.",
-        "js 20 で実行）で、筆者 1 人の環境で動かしている設定をもとにしています。",
-        "hook の入力と返し方は、同じ日に公式ドキュメントで確かめたものです。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "Claude",
-        "CodeのStop",
-        "hookが増えたので",
-        "バリデーションのように",
-        "NGの一覧"
-      ],
-      "heat": {
-        "temperature": 52,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 9,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-claudecode-8cc4441d",
-      "title": "Claude Code スキル・ルール・サブエージェント——「作らない」も含めた導入タイミング判断ガイド",
-      "url": "https://zenn.dev/miyan/articles/claude-code-skills-rules-agents-timing",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-11T14:28:58.000Z",
-      "summaryJa": [
-        "※ 2026年12月時点の公式ドキュメントに基づく。",
-        "仕様は変わりうるので、導入前に公式で再確認してほしい。",
-        "Claude Code を本格的に使い始めると「スキル・ルール・サブエージェント、どれをいつ作ればいいのか」で手が止まる瞬間が来る。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "Claude",
-        "Code",
-        "スキル",
-        "ルール",
-        "サブエージェント"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 12,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-732cab07",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-11T21:12:51.000Z",
-      "summaryJa": [
-        "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 a",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
-      "keywords": [
-        "GPT",
-        "Astra",
-        "point",
-        "behind",
-        "Claude"
-      ],
-      "heat": {
-        "temperature": 81,
-        "signals": {
-          "hnPoints": 257,
-          "hatebuCount": 0,
-          "ageHours": 6,
-          "crossSources": 1,
-          "velocity": 46.1
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-ce883436",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-11T12:28:05.000Z",
-      "summaryJa": [
-        "See also: US govt and frontier AI labs plotting to kill off open-weight AI model",
-        "<a href=\"https:&#x2F;&#x2F;news.",
-        "ycombinator."
-      ],
-      "category": "tech",
-      "keywords": [
-        "Dario",
-        "Amodei",
-        "wants",
-        "destroy",
-        "LLMs"
-      ],
-      "heat": {
-        "temperature": 82,
-        "signals": {
-          "hnPoints": 1838,
-          "hatebuCount": 0,
-          "ageHours": 14,
-          "crossSources": 1,
-          "velocity": 128.3
-        }
-      },
-      "image": null
-    }
-  ],
-  "hiddenGem": {
-    "article": {
-      "id": "github-gems-c4db0d0b",
-      "title": "raspberrypi/rpi-imager — The home of Raspberry Pi Imager, a user-friendly tool for creating bootable media for Raspberry Pi devices.",
-      "url": "https://github.com/raspberrypi/rpi-imager",
-      "source": "GitHub 小さなOSS",
-      "sourceId": "github-gems",
-      "publishedAt": "2026-12-11T14:45:39Z",
-      "summaryJa": [
-        "The home of Raspberry Pi Imager, a user-friendly tool for creating bootable medi",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "oss",
-      "keywords": [
-        "raspberrypi/rpi",
-        "imager",
-        "home",
-        "Raspberry",
-        "Pi"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 12,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    "reason": "Raspberry PiのSDカード作成を圧倒的に楽にしてくれる公式の書き込みツールです。OS選択と同時にWi-FiやSSH設定を自動適用できるため、電子工作の準備時間を大幅に短縮できます。"
+    "reason": "クリエイティブコーディングのために作られたモダンなツールキットです。シェーダーやグラフィック表現を即座に試行錯誤できる構造が、表示系の自作派に刺さります。"
   },
   "unavailableSources": []
 }

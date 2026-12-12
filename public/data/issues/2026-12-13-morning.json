@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 311,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-13",
+  "dateDisplay": "Sunday, December 13, 2026",
+  "pressTimeJst": "2026-12-13 05:00",
+  "generatedAt": "2026-12-12T20:17:43.382Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "レビューの工夫と卓上投影の実験",
+    "note": "自動化されたコードの査読設計と、アナログな盤面を拡張するデジタル表示の試行に着目した紙面構成。"
+  },
+  "editorial": {
+    "comment": "今週は、Claude Codeが生成した大量のPRをどう人間が読むかをまとめた記事を試してみてください。PRを関心ごとに小さく分けたり概要動画を使ったりする工夫は、エージェントとの協調作業で発生する確認作業の摩擦を減らす実践的なヒントになります。 —— YZRS Times 編集長",
+    "passedOver": "セコムトラストシステムズの電子証明書失効やソースネクストの不正アクセス最終報などセキュリティ障害の報が複数ありましたが、紙面の制限上見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "弱い雨",
+    "icon": "rain",
+    "tempMax": 10,
+    "tempMin": 6,
+    "precipChancePct": 74
+  },
+  "market": {
+    "fearGreed": {
+      "value": 7,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 47769,
+        "priceJpy": 7709124,
+        "change24hPct": 2.79,
+        "sparkline7d": [
+          43170.32,
+          46403.46,
+          47005.35,
+          48230.45,
+          47899.05,
+          45689.58,
+          47666.52
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1463.55,
+        "priceJpy": 236195,
+        "change24hPct": 1.89,
+        "sparkline7d": [
+          1311.48,
+          1431.28,
+          1437.36,
+          1437.1,
+          1467.37,
+          1414.54,
+          1458.24
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.122797,
+        "priceJpy": 19.82,
+        "change24hPct": 1.43,
+        "sparkline7d": [
+          0.107749,
+          0.119728,
+          0.122884,
+          0.121204,
+          0.120153,
+          0.119009,
+          0.122552
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 186.96,
+        "priceJpy": 30172,
+        "change24hPct": -0.02,
+        "sparkline7d": [
+          154.83,
+          180.36,
+          184.1,
+          186.47,
+          183.88,
+          180.33,
+          186.4
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-f66cc70a",
+    "hn-front-3b572946",
+    "hatebu-it-a06b321f"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-47724d6a",
+        "nhk-top-24f5ebb3",
+        "nhk-top-7971fab3"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hn-front-05f99f57"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-948545dc",
+        "gtrends-jp-160c127f"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-f66cc70a",
+      "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤",
+      "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-12T05:47:00.000Z",
+      "summaryJa": [
+        "2026/12/12 Zennfes Autumn 2026 オフラインで発表した資料です。",
+        "https://classmethod.",
+        "connpass."
+      ],
+      "category": "programming",
+      "keywords": [
+        "Claude"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 147,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 10.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-3b572946",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-12T17:02:50.000Z",
+      "summaryJa": [
+        "TableTop-Beamer: Atmospheric projection mapping fo",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "TableTop",
+        "Beamer",
+        "Atmospheric",
+        "projection",
+        "mapping"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 141,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 43.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-a06b321f",
+      "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
+      "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-12T12:00:15.000Z",
+      "summaryJa": [
+        "実行結果 先頭の記号で扱いが分かれています。",
+        "○ が削除対象 ◎ がアプリ起動中などによるスキップ 動いているアプリのキャッシュを消すと壊れる可能性があるから避けてくれる親切設計 ⊙ が「容量が大きいので確",
+        "User essentials / App caches：アプリや."
+      ],
+      "category": "programming",
+      "keywords": [
+        "CleanMyMac",
+        "Mole"
+      ],
+      "heat": {
+        "temperature": 79,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 47,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 5.7
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-47724d6a",
+      "title": "高市首相 EU委員長と会談へ“EV優遇措置念頭に協議開始調整”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-12T20:02:27.000Z",
+      "summaryJa": [
+        "高市総理大臣は、アメリカで開催されるG20サミットにあわせて、EU＝ヨーロッパ連合のフォンデアライエン委員長と会談する見通しです。",
+        "EUが検討する域内生産のEV＝電気自動車への優遇措置を念頭に、双方によ…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "高市首相",
+        "EU委員長と会談へ",
+        "EV優遇措置念頭に協議開始調整"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-24f5ebb3",
+      "title": "「賃上げ促進税制」 要件厳格化したうえで継続へ",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-12T19:54:30.000Z",
+      "summaryJa": [
+        "今年度末で期限を迎える中小企業向けの「賃上げ促進税制」について、政府は賃上げ幅などの適用要件を厳しくしたうえで、措置を継続する方向で与党と調整に入りました。",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "賃上げ促進税制",
+        "要件厳格化したうえで継続へ"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-7971fab3",
+      "title": "フィギュアGPファイナル 島田麻央が優勝 日本勢表彰台独占",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-12T13:55:00.000Z",
+      "summaryJa": [
+        "フィギュアスケートのグランプリファイナルは、女子シングルの後半、フリーが行われ、18歳の島田麻央選手が優勝し、18歳の中井亜美選手が2位、21歳の千葉百音選手が",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "フィギュアGPファイナル",
+        "島田麻央が優勝",
+        "日本勢表彰台独占"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-05f99f57",
+      "title": "Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks",
+      "url": "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-12T19:23:53.000Z",
+      "summaryJa": [
+        "Kodak Revives Microfilm Manufacturing in Fight Aga",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Kodak",
+        "Revives",
+        "Microfilm",
+        "Manufacturing",
+        "Fight"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 34,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 37.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-948545dc",
+      "title": "セリア エジプト",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%82%BB%E3%83%AA%E3%82%A2%20%E3%82%A8%E3%82%B8%E3%83%97%E3%83%88",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-12T19:30:00.000Z",
+      "summaryJa": [
+        "セリア エジプト",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "セリア",
+        "エジプト"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-160c127f",
+      "title": "ハフィーニャ",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%8F%E3%83%95%E3%82%A3%E3%83%BC%E3%83%8B%E3%83%A3",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-12T18:30:00.000Z",
+      "summaryJa": [
+        "ハフィーニャ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "ハフィーニャ"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-f9f3b3d1",
+      "title": "raphaelameaume/fragment — [alpha] A modern toolkit for creative coding",
+      "url": "https://github.com/raphaelameaume/fragment",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-11T16:26:12Z",
+      "summaryJa": [
+        "[alpha] A modern toolkit for creative coding",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "alpha",
+        "modern",
+        "toolkit",
+        "creative",
+        "coding"
+      ],
+      "heat": {
+        "temperature": 46,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 28,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "クリエイティブコーディングのために作られたモダンなツールキットです。シェーダーやグラフィック表現を即座に試行錯誤できる構造が、表示系の自作派に刺さります。"
+  },
+  "unavailableSources": []
+}

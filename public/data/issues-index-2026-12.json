@@ -169,6 +169,13 @@
       "edition": "midday",
       "theme": "表示手法の工夫と制御の具体化",
       "path": "issues/2026-12-12-midday.json"
+    },
+    {
+      "issueNo": 311,
+      "date": "2026-12-13",
+      "edition": "morning",
+      "theme": "レビューの工夫と卓上投影の実験",
+      "path": "issues/2026-12-13-morning.json"
     }
   ]
 }

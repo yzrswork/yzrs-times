@@ -1,87 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "aafc36eb77661332": {
-      "url": "https://blog.goose.love/posts/making-a-clippy-lint-faster-by-3133x/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-13T02:49:56.483Z"
-    },
-    "caea54af2d5ec00f": {
-      "url": "https://zenn.dev/nkzn/articles/cross-platform-development-costs-2026",
-      "summaryJa": [
-        "2026年9月、Shopify Engineeringから「Native is now the future of mobile at Shopify」という記",
-        "Shopifyは2020年にモバイルアプリ開発をReact Nativeへ寄せる方針を打ち出し、React Nativeコミュニティにも大きな投資を続けてきた会",
-        "そのShopifyがSwiftとKotlinを使ったネイティブ開発へ戻."
-      ],
-      "cachedAt": "2026-09-13T02:49:56.483Z"
-    },
-    "f1cae18e741b77c4": {
-      "url": "https://hachyderm.io/@simontatham/117201594980991062",
-      "summaryJa": [
-        "Linux Zoom client proactively reading everything w",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-13T02:49:56.483Z"
-    },
-    "6cba846d885b2dda": {
-      "url": "https://zenn.dev/levtech/articles/cartesian-product-doctrine-orm",
-      "summaryJa": [
-        "これはなに こんにちは、レバテック開発部のもりたです。",
-        "今回はJOINありのクエリを書くときにメモリオーバーなどの問題を引き起こすデカルト積問題について、実際にメモリ使用量を計測してどれくらい問題になりうるのか確かめ",
-        "構成 構成 デカルト積問題とは 計測 結果 最初に問題の解説、続いて計測、結果という流れです。"
-      ],
-      "cachedAt": "2026-09-13T02:49:56.483Z"
-    },
-    "b1f838b2affa5c90": {
-      "url": "https://qiita.com/laineus/items/cedf99a60d2e4125f406?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "Vueが好き？",
-        "モダンフロントエンドが好き？",
-        "ゲームを作ってみたい？"
-      ],
-      "cachedAt": "2026-09-13T02:49:56.483Z"
-    },
-    "bacdd12f2a0c91cd": {
-      "url": "https://zenn.dev/dress_code/articles/5dd5de5020d9ef",
-      "summaryJa": [
-        "はじめに こんにちは、Dress Code 株式会社でプロダクトエンジニアをやっている津田です。",
-        "AI が実装の大半を担ってからずいぶんと経ち、単体テストによってある程度の動作の保証をしてくれるようになった一方で、いつの間にか単体テストの実行時間が伸びていま",
-        "CI環境で50件計測し、p90 で 16分14秒 にもなっていました。"
-      ],
-      "cachedAt": "2026-09-13T02:49:56.483Z"
-    },
-    "abd2269bc29981ac": {
-      "url": "http://oldvcr.blogspot.com/2026/09/a-dick-smith-vz200-without-dick-smith.html",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-13T02:49:56.483Z"
-    },
-    "206a9374107c8161": {
-      "url": "https://iamreiyn.github.io/lua-pattern-tester/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-13T02:49:56.483Z"
-    },
-    "8351677788604901": {
-      "url": "https://github.com/cyberman54/ESP32-Paxcounter",
-      "summaryJa": [
-        "Wifi & BLE driven passenger flow metering with cheap ESP32 boards",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-13T02:49:56.483Z"
-    },
     "2af5bb3588a37d1b": {
       "url": "https://note.com/yuiseki/n/nabf4625e58bc",
       "summaryJa": [
@@ -15822,6 +15741,87 @@
         "ycombinator."
       ],
       "cachedAt": "2026-12-12T02:48:23.738Z"
+    },
+    "f66cc70aad40dfd3": {
+      "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+      "summaryJa": [
+        "2026/12/12 Zennfes Autumn 2026 オフラインで発表した資料です。",
+        "https://classmethod.",
+        "connpass."
+      ],
+      "cachedAt": "2026-12-12T20:18:03.005Z"
+    },
+    "072f3c385730ead7": {
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "summaryJa": [
+        "TableTop-Beamer: Atmospheric projection mapping fo",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-12T20:18:03.005Z"
+    },
+    "a06b321fe8b834e8": {
+      "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
+      "summaryJa": [
+        "実行結果 先頭の記号で扱いが分かれています。",
+        "○ が削除対象 ◎ がアプリ起動中などによるスキップ 動いているアプリのキャッシュを消すと壊れる可能性があるから避けてくれる親切設計 ⊙ が「容量が大きいので確",
+        "User essentials / App caches：アプリや."
+      ],
+      "cachedAt": "2026-12-12T20:18:03.005Z"
+    },
+    "47724d6a4859f287": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
+      "summaryJa": [
+        "高市総理大臣は、アメリカで開催されるG20サミットにあわせて、EU＝ヨーロッパ連合のフォンデアライエン委員長と会談する見通しです。",
+        "EUが検討する域内生産のEV＝電気自動車への優遇措置を念頭に、双方によ…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-12T20:18:03.005Z"
+    },
+    "24f5ebb322ef5933": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728",
+      "summaryJa": [
+        "今年度末で期限を迎える中小企業向けの「賃上げ促進税制」について、政府は賃上げ幅などの適用要件を厳しくしたうえで、措置を継続する方向で与党と調整に入りました。",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-12T20:18:03.005Z"
+    },
+    "7971fab37fed377d": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698",
+      "summaryJa": [
+        "フィギュアスケートのグランプリファイナルは、女子シングルの後半、フリーが行われ、18歳の島田麻央選手が優勝し、18歳の中井亜美選手が2位、21歳の千葉百音選手が",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-12T20:18:03.005Z"
+    },
+    "9d59d391c3158972": {
+      "url": "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks",
+      "summaryJa": [
+        "Kodak Revives Microfilm Manufacturing in Fight Aga",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-12T20:18:03.005Z"
+    },
+    "948545dc9fef97ab": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%82%BB%E3%83%AA%E3%82%A2%20%E3%82%A8%E3%82%B8%E3%83%97%E3%83%88",
+      "summaryJa": [
+        "セリア エジプト",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-12T20:18:03.005Z"
+    },
+    "160c127f44db6763": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%8F%E3%83%95%E3%82%A3%E3%83%BC%E3%83%8B%E3%83%A3",
+      "summaryJa": [
+        "ハフィーニャ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-12T20:18:03.005Z"
     }
   }
 }
