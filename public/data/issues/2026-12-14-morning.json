@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 313,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-14",
+  "dateDisplay": "Monday, December 14, 2026",
+  "pressTimeJst": "2026-12-14 05:00",
+  "generatedAt": "2026-12-13T20:17:44.144Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "古道具の対話と検証の仕組み化",
+    "note": "古い音声端末を使った実験から自動化テスト、エージェント運用の知見まで、手元で動かしたくなる工夫が集まりました。"
+  },
+  "editorial": {
+    "comment": "今週は、古いスマートスピーカーや使わなくなった端末を開発インターフェースに仕立て直す実験を試してみてください。声の入力をトリガーにローカルの生成スクリプトを動かすことで、手元の古道具が新しい道具に蘇ります。 —— YZRS Times 編集長",
+    "passedOver": "サーバー証明書のシリアル番号問題などの速報系インシデント記事は、手元の即時作業への影響が薄いため見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "雨",
+    "icon": "rain",
+    "tempMax": 9,
+    "tempMin": 7,
+    "precipChancePct": 100
+  },
+  "market": {
+    "fearGreed": {
+      "value": 7,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 47909,
+        "priceJpy": 7730855,
+        "change24hPct": 0.27,
+        "sparkline7d": [
+          46641.53,
+          47418.04,
+          47411.96,
+          48461.15,
+          46808.18,
+          48003.81,
+          47973.04
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1474.59,
+        "priceJpy": 237946,
+        "change24hPct": 0.74,
+        "sparkline7d": [
+          1449.34,
+          1443.47,
+          1421.47,
+          1481.36,
+          1460.22,
+          1471.23,
+          1477.13
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.123601,
+        "priceJpy": 19.94,
+        "change24hPct": 0.62,
+        "sparkline7d": [
+          0.118678,
+          0.123507,
+          0.121993,
+          0.122436,
+          0.121741,
+          0.123526,
+          0.123878
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 187.49,
+        "priceJpy": 30254,
+        "change24hPct": 0.34,
+        "sparkline7d": [
+          179.89,
+          185.58,
+          184.05,
+          186.71,
+          181.21,
+          185.08,
+          188.21
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hn-front-c4d6c2e8",
+    "hatebu-it-e8d00aef",
+    "hatebu-it-af13aab4"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-52ed6f92",
+        "yahoo-topics-e7723afc",
+        "yahoo-topics-3d55396d"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hn-front-4887ed89"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-44dcf28d",
+        "gtrends-jp-ab6d6e4b"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hn-front-c4d6c2e8",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-13T14:14:38.000Z",
+      "summaryJa": [
+        "I turned my hometown into a 144 km² open world by ",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "turned",
+        "hometown",
+        "km²",
+        "world",
+        "talking"
+      ],
+      "heat": {
+        "temperature": 81,
+        "signals": {
+          "hnPoints": 226,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 37.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-e8d00aef",
+      "title": "リグレッションテストほぼ自動化したやで (^_^)v",
+      "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-13T12:50:32.000Z",
+      "summaryJa": [
+        "カウシェでQAリードをしている亀井です。",
+        "前回の記事ではAI時代のQAキャリアについて書きました。",
+        "今回は「リグレッションテストほぼ自動化したやで (^_^)v」という話です。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "リグレッションテストほぼ自動化したやで"
+      ],
+      "heat": {
+        "temperature": 81,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 49,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 6.6
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-af13aab4",
+      "title": "Claudeの本当の使い方、24,000字で全部書いてみた｜リノビアパートナーズ｜建設業特化型ファンド",
+      "url": "https://note.com/renovia/n/nee1cfee53f07",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-12T12:56:41.000Z",
+      "summaryJa": [
+        "リノビアパートナーズは、建設業に特化した投資会社です。",
+        "社内でも、AIアシスタントの「Claude（クロード）」を日々の業務で活用しています。",
+        "この記事は、「AIは聞いたことがあるけれど、まだ使ったことがない」という方から、「Claudeをもっと使いこなして業務改善や生産性向上につなげたい」という方まで"
+      ],
+      "category": "programming",
+      "keywords": [
+        "Claudeの本当の使い方"
+      ],
+      "heat": {
+        "temperature": 78,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 350,
+          "ageHours": 31,
+          "crossSources": 1,
+          "velocity": 11.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-52ed6f92",
+      "title": "米マイアミでG20開幕へ AIやエネルギーなど議論",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261213de90971",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-13T19:09:38.000Z",
+      "summaryJa": [
+        "G20＝主要20か国の首脳会議が、アメリカ南部フロリダ州のマイアミで14日から開かれ、AIやエネルギーのほか、ウクライナ情勢などをめぐっても外交上の駆け引きが繰",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "米マイアミでG20開幕へ",
+        "AIやエネルギーなど議論"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-e7723afc",
+      "title": "利上げ公算大 住宅ローン負担は",
+      "url": "https://news.yahoo.co.jp/pickup/6606127?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-13T13:22:23.000Z",
+      "summaryJa": [
+        "利上げ公算大 住宅ローン負担は",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "利上げ公算大",
+        "住宅ローン負担は"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-3d55396d",
+      "title": "モーニングサージ 血圧上昇に注意",
+      "url": "https://news.yahoo.co.jp/pickup/6606121?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-13T12:26:13.000Z",
+      "summaryJa": [
+        "モーニングサージ 血圧上昇に注意",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "モーニングサージ",
+        "血圧上昇に注意"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-4887ed89",
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-13T14:28:14.000Z",
+      "summaryJa": [
+        "First steps on a new server",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "steps",
+        "server"
+      ],
+      "heat": {
+        "temperature": 86,
+        "signals": {
+          "hnPoints": 252,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 43.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-44dcf28d",
+      "title": "暖冬",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%9A%96%E5%86%AC",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-13T19:30:00.000Z",
+      "summaryJa": [
+        "暖冬",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "暖冬"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-ab6d6e4b",
+      "title": "競馬香港国際競走",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E7%AB%B6%E9%A6%AC%E9%A6%99%E6%B8%AF%E5%9B%BD%E9%9A%9B%E7%AB%B6%E8%B5%B0",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-13T19:40:00.000Z",
+      "summaryJa": [
+        "競馬香港国際競走",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "競馬香港国際競走"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-24dd3830",
+      "title": "cth9191/animate — Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (beat-mapped), real product screenshots, every format from one piece.",
+      "url": "https://github.com/cth9191/animate",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-10-05T20:31:48Z",
+      "summaryJa": [
+        "Procedural animation in any style for Claude Code: short single-file canvas vide",
+        "7 built-in styles or one matched from your references, your own music (beat-mapp",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "cth9191/animate",
+        "Procedural",
+        "animation",
+        "style",
+        "Claude"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1656,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "Claude Codeから単一ファイルで動くキャンバスアニメーションを生成するコードパッケージです。開発エージェントに成果物の動きを作らせて共有するアイデアとして参考になります。"
+  },
+  "unavailableSources": []
+}

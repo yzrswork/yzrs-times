@@ -183,6 +183,13 @@
       "edition": "midday",
       "theme": "手元の物理指とコンテキストの棚入れ",
       "path": "issues/2026-12-13-midday.json"
+    },
+    {
+      "issueNo": 313,
+      "date": "2026-12-14",
+      "edition": "morning",
+      "theme": "古道具の対話と検証の仕組み化",
+      "path": "issues/2026-12-14-morning.json"
     }
   ]
 }
