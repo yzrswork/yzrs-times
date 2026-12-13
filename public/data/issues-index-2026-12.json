@@ -176,6 +176,13 @@
       "edition": "morning",
       "theme": "レビューの工夫と卓上投影の実験",
       "path": "issues/2026-12-13-morning.json"
+    },
+    {
+      "issueNo": 312,
+      "date": "2026-12-13",
+      "edition": "midday",
+      "theme": "手元の物理指とコンテキストの棚入れ",
+      "path": "issues/2026-12-13-midday.json"
     }
   ]
 }

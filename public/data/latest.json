@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 311,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 312,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2026-12-13",
   "dateDisplay": "Sunday, December 13, 2026",
-  "pressTimeJst": "2026-12-13 05:00",
-  "generatedAt": "2026-12-12T20:17:43.382Z",
+  "pressTimeJst": "2026-12-13 12:00",
+  "generatedAt": "2026-12-13T02:47:39.113Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,19 +14,19 @@
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "レビューの工夫と卓上投影の実験",
-    "note": "自動化されたコードの査読設計と、アナログな盤面を拡張するデジタル表示の試行に着目した紙面構成。"
+    "title": "手元の物理指とコンテキストの棚入れ",
+    "note": "画面外の物理スイッチを押すサーボからエージェントのプロンプト整理まで、手元で動かす仕組みに焦点を当てました。"
   },
   "editorial": {
-    "comment": "今週は、Claude Codeが生成した大量のPRをどう人間が読むかをまとめた記事を試してみてください。PRを関心ごとに小さく分けたり概要動画を使ったりする工夫は、エージェントとの協調作業で発生する確認作業の摩擦を減らす実践的なヒントになります。 —— YZRS Times 編集長",
-    "passedOver": "セコムトラストシステムズの電子証明書失効やソースネクストの不正アクセス最終報などセキュリティ障害の報が複数ありましたが、紙面の制限上見送りました。",
+    "comment": "今週は、Claude CodeのSkill説明文を「本棚」にまとめて2段階で引き出す工夫を試してみてください。常駐するプロンプトを削ることで、会話が長くなってもエージェントの動きが重くなりにくくなります。 —— YZRS Times 編集長",
+    "passedOver": "セコムの電子証明書失効やMediaTekの脆弱性などニュース報道は多数ありましたが、手元の工作に直接つながらないため見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
-    "summary": "弱い雨",
+    "summary": "雨",
     "icon": "rain",
-    "tempMax": 10,
+    "tempMax": 11,
     "tempMin": 6,
     "precipChancePct": 74
   },
@@ -39,358 +39,164 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 47769,
-        "priceJpy": 7709124,
-        "change24hPct": 2.79,
+        "priceUsd": 47917,
+        "priceJpy": 7733135,
+        "change24hPct": 1.01,
         "sparkline7d": [
-          43170.32,
-          46403.46,
-          47005.35,
-          48230.45,
-          47899.05,
-          45689.58,
-          47666.52
+          43482.15,
+          47805.57,
+          47513.01,
+          49577.73,
+          47568.05,
+          46471.6,
+          47720.26
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1463.55,
-        "priceJpy": 236195,
-        "change24hPct": 1.89,
+        "priceUsd": 1468.83,
+        "priceJpy": 237047,
+        "change24hPct": 0.85,
         "sparkline7d": [
-          1311.48,
-          1431.28,
-          1437.36,
-          1437.1,
-          1467.37,
-          1414.54,
-          1458.24
+          1350.93,
+          1484.88,
+          1443.1,
+          1474.02,
+          1471.73,
+          1435.29,
+          1463.58
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.122797,
-        "priceJpy": 19.82,
-        "change24hPct": 1.43,
+        "priceUsd": 0.123629,
+        "priceJpy": 19.95,
+        "change24hPct": 1.27,
         "sparkline7d": [
-          0.107749,
-          0.119728,
-          0.122884,
-          0.121204,
-          0.120153,
-          0.119009,
-          0.122552
+          0.11458,
+          0.119767,
+          0.123112,
+          0.123714,
+          0.119197,
+          0.123074,
+          0.123375
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 186.96,
-        "priceJpy": 30172,
-        "change24hPct": -0.02,
+        "priceUsd": 186.71,
+        "priceJpy": 30132,
+        "change24hPct": 0.16,
         "sparkline7d": [
-          154.83,
-          180.36,
-          184.1,
-          186.47,
-          183.88,
-          180.33,
-          186.4
+          159.14,
+          184.54,
+          190.67,
+          189.39,
+          183.11,
+          189.24,
+          186.75
         ]
       }
     ]
   },
   "top": [
-    "hatebu-it-f66cc70a",
-    "hn-front-3b572946",
-    "hatebu-it-a06b321f"
+    "zenn-denshi-1a9f5467",
+    "zenn-claudecode-905bd3a6",
+    "zenn-3dprinter-9ef0fb2d"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-top-47724d6a",
-        "nhk-top-24f5ebb3",
-        "nhk-top-7971fab3"
+        "hackaday-3b714b11",
+        "zenn-denshi-5200a323"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
       "articleIds": [
-        "hn-front-05f99f57"
+        "hackaday-3dp-3a2cba71"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "repair",
+      "title": "直す",
       "articleIds": [
-        "gtrends-jp-948545dc",
-        "gtrends-jp-160c127f"
+        "hackaday-r2r-f04b7907",
+        "ifixit-news-1e1606e2"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-866fcc54",
+        "zenn-claudecode-d06c4cc1"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-463dc3ef",
+        "hn-front-5d30e70c"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hatebu-it-f66cc70a",
-      "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤",
-      "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-12T05:47:00.000Z",
+      "id": "zenn-denshi-1a9f5467",
+      "title": "AIがクリボーを踏んだ！USBカメラとサーボでAIに「指」をあげたら、改造なしでファミコンのボタンを押せた",
+      "url": "https://zenn.dev/jaic_pub/articles/ff121c39fa6a64",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-12T23:50:34.000Z",
       "summaryJa": [
-        "2026/12/12 Zennfes Autumn 2026 オフラインで発表した資料です。",
-        "https://classmethod.",
-        "connpass."
+        "この記事のまとめ 身の回りには、人が目で見て、指で押す前提の機器がたくさんある。",
+        "改造せずに、AIに「見て、押す」をさせたかった。",
+        "USBカメラを「目」、サーボモーターを「指」にして、ノートPC上のAIがミニファミコンのAボタンを押す仕組みを作った。"
       ],
-      "category": "programming",
+      "category": "make",
       "keywords": [
-        "Claude"
-      ],
-      "heat": {
-        "temperature": 84,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 147,
-          "ageHours": 15,
-          "crossSources": 1,
-          "velocity": 10.1
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-3b572946",
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-12T17:02:50.000Z",
-      "summaryJa": [
-        "TableTop-Beamer: Atmospheric projection mapping fo",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
-      "keywords": [
-        "TableTop",
-        "Beamer",
-        "Atmospheric",
-        "projection",
-        "mapping"
-      ],
-      "heat": {
-        "temperature": 82,
-        "signals": {
-          "hnPoints": 141,
-          "hatebuCount": 0,
-          "ageHours": 3,
-          "crossSources": 1,
-          "velocity": 43.4
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-a06b321f",
-      "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
-      "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-12T12:00:15.000Z",
-      "summaryJa": [
-        "実行結果 先頭の記号で扱いが分かれています。",
-        "○ が削除対象 ◎ がアプリ起動中などによるスキップ 動いているアプリのキャッシュを消すと壊れる可能性があるから避けてくれる親切設計 ⊙ が「容量が大きいので確",
-        "User essentials / App caches：アプリや."
-      ],
-      "category": "programming",
-      "keywords": [
-        "CleanMyMac",
-        "Mole"
-      ],
-      "heat": {
-        "temperature": 79,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 47,
-          "ageHours": 8,
-          "crossSources": 1,
-          "velocity": 5.7
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-47724d6a",
-      "title": "高市首相 EU委員長と会談へ“EV優遇措置念頭に協議開始調整”",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-12T20:02:27.000Z",
-      "summaryJa": [
-        "高市総理大臣は、アメリカで開催されるG20サミットにあわせて、EU＝ヨーロッパ連合のフォンデアライエン委員長と会談する見通しです。",
-        "EUが検討する域内生産のEV＝電気自動車への優遇措置を念頭に、双方によ…",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "高市首相",
-        "EU委員長と会談へ",
-        "EV優遇措置念頭に協議開始調整"
-      ],
-      "heat": {
-        "temperature": 60,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 2,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-24f5ebb3",
-      "title": "「賃上げ促進税制」 要件厳格化したうえで継続へ",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261213de90728",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-12T19:54:30.000Z",
-      "summaryJa": [
-        "今年度末で期限を迎える中小企業向けの「賃上げ促進税制」について、政府は賃上げ幅などの適用要件を厳しくしたうえで、措置を継続する方向で与党と調整に入りました。",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "賃上げ促進税制",
-        "要件厳格化したうえで継続へ"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-7971fab3",
-      "title": "フィギュアGPファイナル 島田麻央が優勝 日本勢表彰台独占",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261212de90698",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-12T13:55:00.000Z",
-      "summaryJa": [
-        "フィギュアスケートのグランプリファイナルは、女子シングルの後半、フリーが行われ、18歳の島田麻央選手が優勝し、18歳の中井亜美選手が2位、21歳の千葉百音選手が",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "フィギュアGPファイナル",
-        "島田麻央が優勝",
-        "日本勢表彰台独占"
-      ],
-      "heat": {
-        "temperature": 53,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 6,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-05f99f57",
-      "title": "Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks",
-      "url": "https://www.manufacturing.net/operations/video/22979924/kodak-revives-microfilm-to-combat-cyberattacks",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-12T19:23:53.000Z",
-      "summaryJa": [
-        "Kodak Revives Microfilm Manufacturing in Fight Aga",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
-      "keywords": [
-        "Kodak",
-        "Revives",
-        "Microfilm",
-        "Manufacturing",
-        "Fight"
-      ],
-      "heat": {
-        "temperature": 82,
-        "signals": {
-          "hnPoints": 34,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 37.9
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-948545dc",
-      "title": "セリア エジプト",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%82%BB%E3%83%AA%E3%82%A2%20%E3%82%A8%E3%82%B8%E3%83%97%E3%83%88",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-12T19:30:00.000Z",
-      "summaryJa": [
-        "セリア エジプト",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "セリア",
-        "エジプト"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-160c127f",
-      "title": "ハフィーニャ",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%8F%E3%83%95%E3%82%A3%E3%83%BC%E3%83%8B%E3%83%A3",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-12T18:30:00.000Z",
-      "summaryJa": [
-        "ハフィーニャ",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "ハフィーニャ"
+        "改造なしでファミコンのボタンを押せた"
       ],
       "heat": {
         "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-905bd3a6",
+      "title": "Skill 42本の説明文を半減。本棚から2段階で引く設計と検証",
+      "url": "https://zenn.dev/itoken_lab/articles/agent-skills-two-stage-shelf",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-13T01:17:20.000Z",
+      "summaryJa": [
+        "Agent Skills を増やし続けると、セッション開始時に読み込まれる説明文だけでコンテキストが重くなります。",
+        "私は手元の環境に 42 本の Skill を入れており、名前と説明文の合計が 12,263 字に達していました。",
+        "よく使う Skill を常駐に残し、たまに使う 19 本を 3 つの「本棚」へ移して 2 段階で引かせる仕組みを作り、サブエージェントによる模擬環境で検証してい"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Skill",
+        "42本の説明文を半減",
+        "本棚から2段階で引く設計と検証"
+      ],
+      "heat": {
+        "temperature": 55,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
@@ -400,42 +206,348 @@
         }
       },
       "image": null
-    }
-  ],
-  "hiddenGem": {
-    "article": {
-      "id": "github-gems-f9f3b3d1",
-      "title": "raphaelameaume/fragment — [alpha] A modern toolkit for creative coding",
-      "url": "https://github.com/raphaelameaume/fragment",
-      "source": "GitHub 小さなOSS",
-      "sourceId": "github-gems",
-      "publishedAt": "2026-12-11T16:26:12Z",
+    },
+    {
+      "id": "zenn-3dprinter-9ef0fb2d",
+      "title": "Blender (bpy) でボールジョイントの可動域を測る：BVH の衝突判定と二分探索",
+      "url": "https://zenn.dev/dortus/articles/a1a1462a2d59f8",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-12T09:16:37.000Z",
       "summaryJa": [
-        "[alpha] A modern toolkit for creative coding",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
+        "3D プリントで手足が動くフィギュアを作るとき、いちばん知りたいのは「この関節はどこまで曲がるのか」です。",
+        "曲げすぎると、首（ネック）が受け側の縁に当たって止まります。",
+        "プリントしてから気づくと、やり直しに時間がかかります。"
       ],
-      "category": "oss",
+      "category": "3dprint",
       "keywords": [
-        "alpha",
-        "modern",
-        "toolkit",
-        "creative",
-        "coding"
+        "Blender",
+        "bpy"
       ],
       "heat": {
-        "temperature": 46,
+        "temperature": 50,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 28,
+          "ageHours": 18,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "クリエイティブコーディングのために作られたモダンなツールキットです。シェーダーやグラフィック表現を即座に試行錯誤できる構造が、表示系の自作派に刺さります。"
+    {
+      "id": "hackaday-3b714b11",
+      "title": "Raspberry Pi Zero W Now Speaks ESPNow",
+      "url": "https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-12T15:00:13.000Z",
+      "summaryJa": [
+        "While we have enjoyed using Espressif’s ESPNow protocol among and between their ",
+        "What if we told you that it was just packets, …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Raspberry",
+        "Pi",
+        "Zero",
+        "Speaks",
+        "ESPNow"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-5200a323",
+      "title": "ESP32-P4XとESP32-P4のIOの違い ─ Pin 54が電源ピンに変わった",
+      "url": "https://zenn.dev/nnn112358/articles/esp32-p4x-io-differences",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-13T01:11:44.000Z",
+      "summaryJa": [
+        "ESP32-P4は2026年にチップリビジョンv3.",
+        "x（通称 ESP32-P4X）へ移行しました。",
+        "別チップのような名前ですが、中身はESP32-P4のリビジョン違いです。"
+      ],
+      "category": "make",
+      "keywords": [
+        "ESP32",
+        "P4XとESP32",
+        "P4のIOの違い",
+        "Pin",
+        "54が電源ピンに変わった"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3dp-3a2cba71",
+      "title": "Faradaic Printer Extrudes, Electroplates",
+      "url": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
+      "source": "Hackaday 3D Printer Hacks",
+      "sourceId": "hackaday-3dp",
+      "publishedAt": "2026-12-10T11:19:41.000Z",
+      "summaryJa": [
+        "[Johnson Che] is working on one of the wildest 3D printers that we’ve seen.",
+        "Faradaic is a custom tool-changing Voron build that runs a airbrush, an electrol",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Faradaic",
+        "Printer",
+        "Extrudes",
+        "Electroplates"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 63,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-r2r-f04b7907",
+      "title": "The Chinese Smart Glasses Proving that Smart Glasses can be Repairable",
+      "url": "https://hackaday.com/2026/08/09/the-chinese-smart-glasses-proving-that-smart-glasses-can-be-repairable/",
+      "source": "Hackaday Right to Repair",
+      "sourceId": "hackaday-r2r",
+      "publishedAt": "2026-08-09T17:00:48.000Z",
+      "summaryJa": [
+        "It’s often claimed that wearable devices cannot have user-replaceable batteries ",
+        "出典: Hackaday Right to Repair",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "Chinese",
+        "Smart",
+        "Glasses",
+        "Proving",
+        "Repairable"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3010,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "ifixit-news-1e1606e2",
+      "title": "Nintendo Fixed the Switch 2’s Battery. But Not Everywhere",
+      "url": "https://www.youtube.com/watch?v=s8zYIlBc3nw",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-11-30T15:12:50.000Z",
+      "summaryJa": [
+        "Nintendo Fixed the Switch 2’s Battery. But Not Eve",
+        "出典: iFixit News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "Nintendo",
+        "Fixed",
+        "Switch",
+        "2’s",
+        "Battery"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 300,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-866fcc54",
+      "title": "Claude Codeの会話履歴から必要なログだけを取り出すCLI「ccdig」を作ってみた",
+      "url": "https://zenn.dev/tsukuboshi/articles/ccdig-claude-code-session-log",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-13T01:23:01.000Z",
+      "summaryJa": [
+        "こんにちは、つくぼし(tsukuboshi0755)です！",
+        "Claude Codeを使い込むほど、過去のセッションで何を頼み、どう決着したかを後から読み返したくなる場面が増えていないでしょうか？",
+        "私の環境では、週報の下書きや作業の改善を任せているスキルが、それぞれ会話履歴のJSONLを読むスクリプトを持っていました。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "ccdig"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-d06c4cc1",
+      "title": "Rex のペインにブラウザを出す ─ terminal-browser の導入手順と、skill を Rex の中だけで効かせる方法",
+      "url": "https://zenn.dev/takna/articles/rex-terminal-browser-setup",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-13T02:13:14.000Z",
+      "summaryJa": [
+        "ターミナルで動いている AI エージェントに、こう頼みます。",
+        "ヒーローエリアを 3 案追加して、完成したら terminal-browser で開いて。",
+        "しばらくすると、会話の右にペインが開き、できあがったページが表示されます。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Rex",
+        "terminal",
+        "browser",
+        "skill"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-463dc3ef",
+      "title": "電気工事士に逃げたエンジニアの末路",
+      "url": "https://anond.hatelabo.jp/20261212230235",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-12T14:10:03.000Z",
+      "summaryJa": [
+        "Web系エンジニアを9年やってた。",
+        "35歳。",
+        "去年、チームが8人から3人になった時点で「次は自分だな」と思って、AIに取られない仕事を探した。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "電気工事士に逃げたエンジニアの末路"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 129,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 10.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-5d30e70c",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-12T22:48:46.000Z",
+      "summaryJa": [
+        "OpenAI's proof of the Extended Riemann Hypothesis ",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "OpenAI",
+        "proof",
+        "Extended",
+        "Riemann",
+        "Hypothesis"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 178,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 44.7
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "show-hn-9a48ce0c",
+      "title": "Show HN: I made an open-source laptop from scratch",
+      "url": "https://www.byran.ee/posts/creation/",
+      "source": "Show HN",
+      "sourceId": "show-hn",
+      "publishedAt": "2025-01-22T20:41:52.000Z",
+      "summaryJa": [
+        "Hello!",
+        "I&#x27;m Byran.",
+        "I spent the past ~6 months engineering a laptop from scratch."
+      ],
+      "category": "tech",
+      "keywords": [
+        "source",
+        "laptop",
+        "scratch"
+      ],
+      "heat": {
+        "temperature": 72,
+        "signals": {
+          "hnPoints": 3237,
+          "hatebuCount": 0,
+          "ageHours": 16542,
+          "crossSources": 1,
+          "velocity": 0.2
+        }
+      },
+      "image": null
+    },
+    "reason": "ゼロから自作したオープンソースノートPCの設計とパーツ選定をすべて公開している。市販品に頼らず基板と筐体まで自分の手で組み上げる情熱に満ちた貴重な記録だ。"
   },
   "unavailableSources": []
 }

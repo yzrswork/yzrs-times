@@ -1,0 +1,553 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 312,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-13",
+  "dateDisplay": "Sunday, December 13, 2026",
+  "pressTimeJst": "2026-12-13 12:00",
+  "generatedAt": "2026-12-13T02:47:39.113Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "手元の物理指とコンテキストの棚入れ",
+    "note": "画面外の物理スイッチを押すサーボからエージェントのプロンプト整理まで、手元で動かす仕組みに焦点を当てました。"
+  },
+  "editorial": {
+    "comment": "今週は、Claude CodeのSkill説明文を「本棚」にまとめて2段階で引き出す工夫を試してみてください。常駐するプロンプトを削ることで、会話が長くなってもエージェントの動きが重くなりにくくなります。 —— YZRS Times 編集長",
+    "passedOver": "セコムの電子証明書失効やMediaTekの脆弱性などニュース報道は多数ありましたが、手元の工作に直接つながらないため見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "雨",
+    "icon": "rain",
+    "tempMax": 11,
+    "tempMin": 6,
+    "precipChancePct": 74
+  },
+  "market": {
+    "fearGreed": {
+      "value": 7,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 47917,
+        "priceJpy": 7733135,
+        "change24hPct": 1.01,
+        "sparkline7d": [
+          43482.15,
+          47805.57,
+          47513.01,
+          49577.73,
+          47568.05,
+          46471.6,
+          47720.26
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1468.83,
+        "priceJpy": 237047,
+        "change24hPct": 0.85,
+        "sparkline7d": [
+          1350.93,
+          1484.88,
+          1443.1,
+          1474.02,
+          1471.73,
+          1435.29,
+          1463.58
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.123629,
+        "priceJpy": 19.95,
+        "change24hPct": 1.27,
+        "sparkline7d": [
+          0.11458,
+          0.119767,
+          0.123112,
+          0.123714,
+          0.119197,
+          0.123074,
+          0.123375
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 186.71,
+        "priceJpy": 30132,
+        "change24hPct": 0.16,
+        "sparkline7d": [
+          159.14,
+          184.54,
+          190.67,
+          189.39,
+          183.11,
+          189.24,
+          186.75
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-denshi-1a9f5467",
+    "zenn-claudecode-905bd3a6",
+    "zenn-3dprinter-9ef0fb2d"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "hackaday-3b714b11",
+        "zenn-denshi-5200a323"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "hackaday-3dp-3a2cba71"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": [
+        "hackaday-r2r-f04b7907",
+        "ifixit-news-1e1606e2"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-866fcc54",
+        "zenn-claudecode-d06c4cc1"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-463dc3ef",
+        "hn-front-5d30e70c"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-denshi-1a9f5467",
+      "title": "AIがクリボーを踏んだ！USBカメラとサーボでAIに「指」をあげたら、改造なしでファミコンのボタンを押せた",
+      "url": "https://zenn.dev/jaic_pub/articles/ff121c39fa6a64",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-12T23:50:34.000Z",
+      "summaryJa": [
+        "この記事のまとめ 身の回りには、人が目で見て、指で押す前提の機器がたくさんある。",
+        "改造せずに、AIに「見て、押す」をさせたかった。",
+        "USBカメラを「目」、サーボモーターを「指」にして、ノートPC上のAIがミニファミコンのAボタンを押す仕組みを作った。"
+      ],
+      "category": "make",
+      "keywords": [
+        "改造なしでファミコンのボタンを押せた"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-905bd3a6",
+      "title": "Skill 42本の説明文を半減。本棚から2段階で引く設計と検証",
+      "url": "https://zenn.dev/itoken_lab/articles/agent-skills-two-stage-shelf",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-13T01:17:20.000Z",
+      "summaryJa": [
+        "Agent Skills を増やし続けると、セッション開始時に読み込まれる説明文だけでコンテキストが重くなります。",
+        "私は手元の環境に 42 本の Skill を入れており、名前と説明文の合計が 12,263 字に達していました。",
+        "よく使う Skill を常駐に残し、たまに使う 19 本を 3 つの「本棚」へ移して 2 段階で引かせる仕組みを作り、サブエージェントによる模擬環境で検証してい"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Skill",
+        "42本の説明文を半減",
+        "本棚から2段階で引く設計と検証"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-9ef0fb2d",
+      "title": "Blender (bpy) でボールジョイントの可動域を測る：BVH の衝突判定と二分探索",
+      "url": "https://zenn.dev/dortus/articles/a1a1462a2d59f8",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-12T09:16:37.000Z",
+      "summaryJa": [
+        "3D プリントで手足が動くフィギュアを作るとき、いちばん知りたいのは「この関節はどこまで曲がるのか」です。",
+        "曲げすぎると、首（ネック）が受け側の縁に当たって止まります。",
+        "プリントしてから気づくと、やり直しに時間がかかります。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Blender",
+        "bpy"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 18,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3b714b11",
+      "title": "Raspberry Pi Zero W Now Speaks ESPNow",
+      "url": "https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-12T15:00:13.000Z",
+      "summaryJa": [
+        "While we have enjoyed using Espressif’s ESPNow protocol among and between their ",
+        "What if we told you that it was just packets, …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Raspberry",
+        "Pi",
+        "Zero",
+        "Speaks",
+        "ESPNow"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-5200a323",
+      "title": "ESP32-P4XとESP32-P4のIOの違い ─ Pin 54が電源ピンに変わった",
+      "url": "https://zenn.dev/nnn112358/articles/esp32-p4x-io-differences",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-13T01:11:44.000Z",
+      "summaryJa": [
+        "ESP32-P4は2026年にチップリビジョンv3.",
+        "x（通称 ESP32-P4X）へ移行しました。",
+        "別チップのような名前ですが、中身はESP32-P4のリビジョン違いです。"
+      ],
+      "category": "make",
+      "keywords": [
+        "ESP32",
+        "P4XとESP32",
+        "P4のIOの違い",
+        "Pin",
+        "54が電源ピンに変わった"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3dp-3a2cba71",
+      "title": "Faradaic Printer Extrudes, Electroplates",
+      "url": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
+      "source": "Hackaday 3D Printer Hacks",
+      "sourceId": "hackaday-3dp",
+      "publishedAt": "2026-12-10T11:19:41.000Z",
+      "summaryJa": [
+        "[Johnson Che] is working on one of the wildest 3D printers that we’ve seen.",
+        "Faradaic is a custom tool-changing Voron build that runs a airbrush, an electrol",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Faradaic",
+        "Printer",
+        "Extrudes",
+        "Electroplates"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 63,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-r2r-f04b7907",
+      "title": "The Chinese Smart Glasses Proving that Smart Glasses can be Repairable",
+      "url": "https://hackaday.com/2026/08/09/the-chinese-smart-glasses-proving-that-smart-glasses-can-be-repairable/",
+      "source": "Hackaday Right to Repair",
+      "sourceId": "hackaday-r2r",
+      "publishedAt": "2026-08-09T17:00:48.000Z",
+      "summaryJa": [
+        "It’s often claimed that wearable devices cannot have user-replaceable batteries ",
+        "出典: Hackaday Right to Repair",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "Chinese",
+        "Smart",
+        "Glasses",
+        "Proving",
+        "Repairable"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3010,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "ifixit-news-1e1606e2",
+      "title": "Nintendo Fixed the Switch 2’s Battery. But Not Everywhere",
+      "url": "https://www.youtube.com/watch?v=s8zYIlBc3nw",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-11-30T15:12:50.000Z",
+      "summaryJa": [
+        "Nintendo Fixed the Switch 2’s Battery. But Not Eve",
+        "出典: iFixit News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "Nintendo",
+        "Fixed",
+        "Switch",
+        "2’s",
+        "Battery"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 300,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-866fcc54",
+      "title": "Claude Codeの会話履歴から必要なログだけを取り出すCLI「ccdig」を作ってみた",
+      "url": "https://zenn.dev/tsukuboshi/articles/ccdig-claude-code-session-log",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-13T01:23:01.000Z",
+      "summaryJa": [
+        "こんにちは、つくぼし(tsukuboshi0755)です！",
+        "Claude Codeを使い込むほど、過去のセッションで何を頼み、どう決着したかを後から読み返したくなる場面が増えていないでしょうか？",
+        "私の環境では、週報の下書きや作業の改善を任せているスキルが、それぞれ会話履歴のJSONLを読むスクリプトを持っていました。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "ccdig"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-d06c4cc1",
+      "title": "Rex のペインにブラウザを出す ─ terminal-browser の導入手順と、skill を Rex の中だけで効かせる方法",
+      "url": "https://zenn.dev/takna/articles/rex-terminal-browser-setup",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-13T02:13:14.000Z",
+      "summaryJa": [
+        "ターミナルで動いている AI エージェントに、こう頼みます。",
+        "ヒーローエリアを 3 案追加して、完成したら terminal-browser で開いて。",
+        "しばらくすると、会話の右にペインが開き、できあがったページが表示されます。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Rex",
+        "terminal",
+        "browser",
+        "skill"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-463dc3ef",
+      "title": "電気工事士に逃げたエンジニアの末路",
+      "url": "https://anond.hatelabo.jp/20261212230235",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-12T14:10:03.000Z",
+      "summaryJa": [
+        "Web系エンジニアを9年やってた。",
+        "35歳。",
+        "去年、チームが8人から3人になった時点で「次は自分だな」と思って、AIに取られない仕事を探した。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "電気工事士に逃げたエンジニアの末路"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 129,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 10.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-5d30e70c",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-12T22:48:46.000Z",
+      "summaryJa": [
+        "OpenAI's proof of the Extended Riemann Hypothesis ",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "OpenAI",
+        "proof",
+        "Extended",
+        "Riemann",
+        "Hypothesis"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 178,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 44.7
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "show-hn-9a48ce0c",
+      "title": "Show HN: I made an open-source laptop from scratch",
+      "url": "https://www.byran.ee/posts/creation/",
+      "source": "Show HN",
+      "sourceId": "show-hn",
+      "publishedAt": "2025-01-22T20:41:52.000Z",
+      "summaryJa": [
+        "Hello!",
+        "I&#x27;m Byran.",
+        "I spent the past ~6 months engineering a laptop from scratch."
+      ],
+      "category": "tech",
+      "keywords": [
+        "source",
+        "laptop",
+        "scratch"
+      ],
+      "heat": {
+        "temperature": 72,
+        "signals": {
+          "hnPoints": 3237,
+          "hatebuCount": 0,
+          "ageHours": 16542,
+          "crossSources": 1,
+          "velocity": 0.2
+        }
+      },
+      "image": null
+    },
+    "reason": "ゼロから自作したオープンソースノートPCの設計とパーツ選定をすべて公開している。市販品に頼らず基板と筐体まで自分の手で組み上げる情熱に満ちた貴重な記録だ。"
+  },
+  "unavailableSources": []
+}
