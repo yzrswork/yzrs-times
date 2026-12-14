@@ -1,87 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "a4fad7b67d7c5272": {
-      "url": "https://levtech.jp/media/detail_926/",
-      "summaryJa": [
-        "ソフトウェアエンジニア 石井 宏治（いしい・こうじ） 1965年生まれ。",
-        "「Word」の日本語組版プログラムマネージャーや楽天Koboでの電子書籍リーダー開発を経て、Googleに参画。",
-        "Chromiumのレンダリングエンジンの開発を行う。"
-      ],
-      "cachedAt": "2026-09-15T02:50:45.362Z"
-    },
-    "9c359256f69a1f93": {
-      "url": "https://www.benjoffe.com/map",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-15T02:50:45.362Z"
-    },
-    "012da1502656961b": {
-      "url": "https://zenn.dev/uhyo/articles/react-fragment-refs-hack",
-      "summaryJa": [
-        "Fragment Refsは、React 19.",
-        "3で追加された新機能のひとつで、Fragmentコンポーネントがrefをサポートするようになるというものです。",
-        "ここで得られるrefはReactが用意したFragmentInstanceオブジェクトで、addEventListenerやfocusといったいくつかのメソッド"
-      ],
-      "cachedAt": "2026-09-15T02:50:45.362Z"
-    },
-    "b54bfac470e15413": {
-      "url": "https://andonlabs.com/blog/why-we-built-pion",
-      "summaryJa": [
-        "Pion, an agent designed to run any company autonom",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-15T02:50:45.362Z"
-    },
-    "da00f73ae99ee525": {
-      "url": "https://zenn.dev/aucccchi/articles/hoshiimono-bayes-gift-diagnosis",
-      "summaryJa": [
-        "プレゼントを選ぶとき、「30代女性におすすめ30選」のような記事を読んでも決まらない。",
-        "相手のことを知っているのは自分なのに、記事は相手を知らないからです。",
-        "それなら逆に、相手のことをこちらが答えて、候補を絞ってもらう形にすればいい。"
-      ],
-      "cachedAt": "2026-09-15T02:50:45.362Z"
-    },
-    "d3bf886b586f4f66": {
-      "url": "https://zenn.dev/k_motoki/articles/ef60bbbc0ad7ec",
-      "summaryJa": [
-        "前回、トークンをケチってレビューをローカルLLMにやらせた話 という記事を書いたところ、思いのほか読まれました。",
-        "そしてコメントで2人の方から設計の穴を指摘されました。",
-        "確認したところ、指摘は両方とも当たっていて、しかも自分が思っていたより悪い状態でした。"
-      ],
-      "cachedAt": "2026-09-15T02:50:45.362Z"
-    },
-    "07f5e7c70e5d9f25": {
-      "url": "https://qiita.com/take-yoda/items/e5d9ce6618523af1ffc5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "株式会社ブレインパッドプロダクト開発部でRtoaster GenAIの開発をしている依田です。",
-        "Claude CodeにDesign docやPRを書かせていて、「情報量は多いのに、何を決めたのかがなかなか頭に入ってこない」と感じたことはないでしょうか。",
-        "私は何度もあります。"
-      ],
-      "cachedAt": "2026-09-15T02:50:45.362Z"
-    },
-    "20031d23237d8e83": {
-      "url": "https://azhdarchid.com/gdscript-good-bad-ugly/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-15T02:50:45.362Z"
-    },
-    "ac1293c0d8ff5578": {
-      "url": "https://yuvalino.com/how-can-you-not-be-romantic-about-unix-domain-sockets",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-15T02:50:45.362Z"
-    },
     "0157005b9d1f296a": {
       "url": "https://withcapsule.app/",
       "summaryJa": [
@@ -15921,6 +15840,105 @@
         "The skill includes 275 distinct GLSL function names across 25 modules, a depende"
       ],
       "cachedAt": "2026-12-14T02:48:09.792Z"
+    },
+    "88e53af6d7652f52": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91502",
+      "summaryJa": [
+        "来年4月からの食料品の消費税減税をめぐり、小売店などの間では、値札の切り替え作業に伴う負担増加が懸念されています。",
+        "こうした中、オフィス家具大手は、商品名や価格をデジタルで表示できる「電子棚札」の販売を…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-14T20:18:27.756Z"
+    },
+    "4b06eeff922c669c": {
+      "url": "https://togetter.com/li/2783587",
+      "summaryJa": [
+        "「Instagram」「Muse」などで障害か 不具合の報告相次ぐ - ITmedia AI＋ 米Metaが提供する「Instagram」やAIサービス「Mus",
+        "4 users ITmedia AI＋ なゆえんじん @nayuengin Muse落ちてる人へ、今わかってること ・13時前後から全然つ.",
+        "."
+      ],
+      "cachedAt": "2026-12-14T20:18:27.756Z"
+    },
+    "45100609e84c74fa": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261215de91549",
+      "summaryJa": [
+        "AIの発達でインターネットを保護する暗号技術の弱点が相次いで報告される中、日本が発足から関わる国際的な標準化団体は、暗号資産の基盤となるブロックチェーン技術につ",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-14T20:18:27.756Z"
+    },
+    "a47fc40cb2818acf": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91517",
+      "summaryJa": [
+        "食料品の消費税減税関連法の成立を受けて、政府はレジの改修や影響が懸念される業界への支援など準備を加速させる方針です。",
+        "消費税で初めてとなる税率引き下げを円滑に実施し、物価高対策としての効果を十分に実現で…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-14T20:18:27.756Z"
+    },
+    "21c53f9f41a4fabb": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261215de91554",
+      "summaryJa": [
+        "G20サミットがアメリカで開幕しました。",
+        "高市総理大臣は、経済成長などをテーマにした最初の会合で、中東地域全体の早期の安定化が不可欠だと強調するとともに、ルールに基づく自由で公正な国際経済秩序の重要…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-14T20:18:27.756Z"
+    },
+    "691a0bc5e8f4fbd8": {
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "summaryJa": [
+        "Permission received from Arm to keep running this ",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-14T20:18:27.756Z"
+    },
+    "82d43802eb939253": {
+      "url": "https://www.watch.impress.co.jp/docs/news/2164497.html",
+      "summaryJa": [
+        "Googleドライブ、HTMLファイルのWeb公開に対応　Googleサイトで編集",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-14T20:18:27.756Z"
+    },
+    "f661886f60be30d7": {
+      "url": "https://www.bbc.com/japanese/articles/c61wrx904q3lo",
+      "summaryJa": [
+        "米人工知能（AI）大手アンソロピックのダリオ・アモデイ最高経営責任者（CEO）は、同社を含むテクノロジー企業は、AIモデルの内部で何が起こっているのかを分かって",
+        "BBCがアメリカで提携するCBSが13日に放送した番組「60ミニッツ」でアモデイ氏は、「こうしたAIモデルは大量のデータが投入され、自律的.",
+        "."
+      ],
+      "cachedAt": "2026-12-14T20:18:27.756Z"
+    },
+    "765a0d13f868b8de": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%96%B0%E5%B9%B9%E7%B7%9A%E4%BA%88%E7%B4%84",
+      "summaryJa": [
+        "新幹線予約",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-14T20:18:27.756Z"
+    },
+    "6db0012edc50cc5a": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA",
+      "summaryJa": [
+        "進撃の巨人",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-14T20:18:27.756Z"
+    },
+    "d21a0b2003753b4d": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=mtg",
+      "summaryJa": [
+        "mtg",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-14T20:18:27.756Z"
     }
   }
 }

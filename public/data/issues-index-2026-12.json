@@ -197,6 +197,13 @@
       "edition": "midday",
       "theme": "自作基盤と手元検証の仕組み化",
       "path": "issues/2026-12-14-midday.json"
+    },
+    {
+      "issueNo": 315,
+      "date": "2026-12-15",
+      "edition": "morning",
+      "theme": "表示デバイスの動的変更と運用の自動検知",
+      "path": "issues/2026-12-15-morning.json"
     }
   ]
 }
