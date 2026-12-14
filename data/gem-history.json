@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-1c66d8af",
-      "url": "https://github.com/Ka1-S/LYNX-SHARE",
-      "date": "2026-11-14"
-    },
-    {
-      "id": "github-gems-f89c7825",
-      "url": "https://github.com/homebridge/docker-homebridge",
-      "date": "2026-11-14"
-    },
-    {
       "id": "github-gems-d70d7341",
       "url": "https://github.com/daisyaudio/DaisySP",
       "date": "2026-11-15"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-24dd3830",
       "url": "https://github.com/cth9191/animate",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "github-gems-0ce0ec4e",
+      "url": "https://github.com/gokayfem/shader-skills",
       "date": "2026-12-14"
     }
   ]

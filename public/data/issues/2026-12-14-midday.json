@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 314,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-14",
+  "dateDisplay": "Monday, December 14, 2026",
+  "pressTimeJst": "2026-12-14 12:00",
+  "generatedAt": "2026-12-14T02:47:33.303Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "自作基盤と手元検証の仕組み化",
+    "note": "手元で動かすハードウェアの自作から、コードやAIによる検証の自動化まで、手を動かして試せる実践知が集まりました。"
+  },
+  "editorial": {
+    "comment": "今週は、3Dプリント前のSTLファイル検証スクリプトを自作してみてください。AI生成メッシュを取り込む前に穴開きやサイズ異常を標準ライブラリで調べる仕組みを作ることで、スライスエラーやフィラメントの無駄遣いを防げます。 —— YZRS Times 編集長",
+    "passedOver": "Wantedlyの不正アクセス全停止など他社のセキュリティ障害速報は本紙の制作方針に基づき見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "雨",
+    "icon": "rain",
+    "tempMax": 8,
+    "tempMin": 6,
+    "precipChancePct": 100
+  },
+  "market": {
+    "fearGreed": {
+      "value": 6,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 47782,
+        "priceJpy": 7711078,
+        "change24hPct": -0.27,
+        "sparkline7d": [
+          46577.26,
+          47524.38,
+          48145.72,
+          48148.85,
+          46713.88,
+          47802.3,
+          47677.59
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1482.69,
+        "priceJpy": 239279,
+        "change24hPct": 0.97,
+        "sparkline7d": [
+          1444.92,
+          1449.65,
+          1435.39,
+          1470.58,
+          1441.21,
+          1462.76,
+          1474.86
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.123532,
+        "priceJpy": 19.94,
+        "change24hPct": -0.11,
+        "sparkline7d": [
+          0.118665,
+          0.122728,
+          0.12123,
+          0.11889,
+          0.121419,
+          0.123148,
+          0.123162
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 187.36,
+        "priceJpy": 30237,
+        "change24hPct": 0.34,
+        "sparkline7d": [
+          180.2,
+          185.68,
+          186.55,
+          184.11,
+          185.2,
+          187.17,
+          186.74
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-denshi-36c02a37",
+    "qiita-3dprinter-2308ec3a",
+    "zenn-claudecode-caaa4222"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "zenn-denshi-906af537",
+        "hackaday-4c468959"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "qiita-3dprinter-608b8cf2",
+        "hackaday-3dp-tag-3ae57a3f"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": [
+        "hackaday-7c1d4ae3",
+        "hackaday-r2r-eb413e87"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-b1f7f38d",
+        "zenn-claudecode-7f4ab40f",
+        "zenn-claudecode-a651254b"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-a0adead8",
+        "hn-front-df4f5e5b"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-denshi-36c02a37",
+      "title": "CL500の走行ログを自動で取るヘッドレスOBD-2ロガーを自作した",
+      "url": "https://zenn.dev/shino04/articles/cl500-headless-obd-logger",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-14T01:59:23.000Z",
+      "summaryJa": [
+        "CL500の走行データを自動記録する、表示なしのOBD-2ロガーを基板から自作した。",
+        "乗るだけで記録し、帰宅後に自宅サーバーへ自動同期する。",
+        "公開情報で確定できなかったECU仕様は実車で測って確定させた。"
+      ],
+      "category": "make",
+      "keywords": [
+        "2ロガーを自作した"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "qiita-3dprinter-2308ec3a",
+      "title": "市販品15万円のThunderbolt 25GbEアダプターを、約4.5万円で自作した",
+      "url": "https://qiita.com/peacefull64/items/30e9e7dc2142f7b69d94",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-12-12T07:17:21.000Z",
+      "summaryJa": [
+        "はじめに 業務で 10/25G スイッチを検証することになり、ノートPCから SFP28/SFP+ でつなげる環境がほしくなりました。",
+        "ところが Thunderbolt 接続の 25GbE アダプターは、市販品(Sonnet Twin25G など)だと 1,000 ドル前.",
+        "."
+      ],
+      "category": "general",
+      "keywords": [
+        "市販品15万円のThunderbolt",
+        "約4.5万円で自作した"
+      ],
+      "heat": {
+        "temperature": 41,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 44,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-caaa4222",
+      "title": "AIに「バグ候補」を出させたら、本当にバグが出た話 ― Claude Code時代のテスト観点の拾い方",
+      "url": "https://zenn.dev/kantenworks/articles/dc7c87e881eb63",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-14T00:15:24.000Z",
+      "summaryJa": [
+        "結論から書くと、AIにテスト観点だけを出させるより、「仕様の矛盾・不足」と「バグが出そうな箇所」を、観点とは別枠で出させるほうが収穫が大きかったです。",
+        "架空の施設予約アプリで試したところ、出力は観点41件、指摘リスト8件、バグ候補9件、質問8件。",
+        "その9件の中に、仕込んでいなかったのにコード上たしかにそうなっている挙動が混ざっていました。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "AIに",
+        "バグ候補",
+        "本当にバグが出た話",
+        "Claude",
+        "Code時代のテスト観点の拾い方"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-906af537",
+      "title": "赤外線リモコンを強化して、外出先から操作できるようにした",
+      "url": "https://zenn.dev/mametarox/articles/70f10701015e35",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-13T22:00:05.000Z",
+      "summaryJa": [
+        "この記事は GENDA Advent Calendar 2026 シリーズ5 Day 14 の記事です。",
+        "こんにちは、GENDA の豆太郎です。",
+        "前回の記事で、スマホから家の照明とエアコンを操作できる赤外線リモコンを作りました。"
+      ],
+      "category": "make",
+      "keywords": [
+        "赤外線リモコンを強化して",
+        "外出先から操作できるようにした"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-4c468959",
+      "title": "OpenSCAD Generates a Printable Pet Palace",
+      "url": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-13T18:00:37.000Z",
+      "summaryJa": [
+        "We know OpenSCAD isn’t for everyone.",
+        "Expressing complex 3D designs with code is an acquired taste, to say the least.",
+        "But if it clicks for you, OpenSCAD is an incredibly …read more"
+      ],
+      "category": "make",
+      "keywords": [
+        "OpenSCAD",
+        "Generates",
+        "Printable",
+        "Pet",
+        "Palace"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "qiita-3dprinter-608b8cf2",
+      "title": "AIで生成した3Dメッシュをすぐスライスしないために、STLの「閉じているか」「大きさ」を標準ライブラリだけで確かめる",
+      "url": "https://qiita.com/imagetostl/items/257a3ab2a26cf6add1b8",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-11-12T06:27:50.000Z",
+      "summaryJa": [
+        "はじめに 画像1枚から3Dメッシュを作るツールが増えて、モデリングをしなくても STL まではすぐ手に入るようになりました。",
+        "ただ、ビューアで立体に見えることと、スライサーが正しく断面を切れることは別の話です。",
+        "私は、画像やテキストから3Dメッシュを作って STL / OB."
+      ],
+      "category": "general",
+      "keywords": [
+        "STLの",
+        "閉じているか",
+        "大きさ"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 764,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3dp-tag-3ae57a3f",
+      "title": "Embedded 3D Printing with Liquids on a Bricked Prusa FDM Printer",
+      "url": "https://hackaday.com/2026/10/09/embedded-3d-printing-with-liquids-on-a-bricked-prusa-fdm-printer/",
+      "source": "Hackaday 3D Printing",
+      "sourceId": "hackaday-3dp-tag",
+      "publishedAt": "2026-10-09T23:00:03.000Z",
+      "summaryJa": [
+        "Recently [Riley] got his paws on an old Prusa i3 FDM printer that had clearly se",
+        "For the project …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "Embedded",
+        "3D",
+        "Printing",
+        "Liquids",
+        "Bricked"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1564,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-7c1d4ae3",
+      "title": "Restoring a Philips PM 4422 Microcomputer Development System",
+      "url": "https://hackaday.com/2026/12/13/restoring-a-philips-pm-4422-microcomputer-development-system/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-13T21:00:00.000Z",
+      "summaryJa": [
+        "Recently [Rik] got another offer he could not refuse.",
+        "Fortunately the only violence that was involved in this transaction entailed lug",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Restoring",
+        "Philips",
+        "PM",
+        "Microcomputer",
+        "Development"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-r2r-eb413e87",
+      "title": "Raspberry Pi Locks Down RAM Upgrades",
+      "url": "https://hackaday.com/2026/09/22/raspberry-pi-locks-down-ram-upgrades/",
+      "source": "Hackaday Right to Repair",
+      "sourceId": "hackaday-r2r",
+      "publishedAt": "2026-09-22T11:00:32.000Z",
+      "summaryJa": [
+        "In a recent video [Jeff Geerling] addresses an issue discovered with the Raspber",
+        "出典: Hackaday Right to Repair",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "Raspberry",
+        "Pi",
+        "Locks",
+        "Down",
+        "RAM"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1984,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-b1f7f38d",
+      "title": "claude -p が許可を拒否されても終了コード0を返した話。5回試して分かった上限の効き方",
+      "url": "https://zenn.dev/oaoage/articles/claude-code-print-mode-headless-trial",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-14T00:27:14.000Z",
+      "summaryJa": [
+        "claude -p を許可を絞って5回動かしたところ、2回は拒否されたのに終了コードが 0 で、subtype は success のままでした。",
+        "逆に、ターン上限と費用上限に当たった2回は終了コード 1 で、result が null でした。",
+        "5回の合計は約 $0."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "claude",
+        "5回試して分かった上限の効き方"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-7f4ab40f",
+      "title": "RenovateでAndroid CLIの新しいバージョンに気付く仕組みを作り、リリースノートの代わりに影響度レポートを出す",
+      "url": "https://zenn.dev/syarihu/articles/6aa3389d15cd5c",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-14T00:00:09.000Z",
+      "summaryJa": [
+        "Android CLI は GitHub Releases で配布されていないが、Debianリポジトリがあるので、Renovate の deb datasou",
+        "PRにはリリースノートへのリンクと、マージ後にやる手順（android update と android skills update --all）を載せられる ",
+        "."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "RenovateでAndroid"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-a651254b",
+      "title": "AIとのやりとりを棚卸ししたら、自分でも気づかなかった困り事が明確になった",
+      "url": "https://zenn.dev/deepgroove_blog/articles/682dcf3589ec6b",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-14T00:00:07.000Z",
+      "summaryJa": [
+        "この記事は「Deep Groove Product & Tech アドベントカレンダー 2026」の 14 日目の記事です。",
+        "Deep Groove 製品開発支援部門の矢野です。",
+        "Claude Code に仕事を手伝ってもらうようになって、5 か月がたちました。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "AIとのやりとりを棚卸ししたら"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-a0adead8",
+      "title": "サイバー攻撃対策に『テトリス』が有効？実験ではAIがゲームに気を取られ目的を見失うケースも | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/14/5987.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-13T21:33:16.000Z",
+      "summaryJa": [
+        "サイバーセキュリティ企業のTracebitは、テトリスやブロック崩しなどの古典的なビデオゲームが、AIを使ったサイバー攻撃を遅らせる可能性があるとする実験結果を",
+        "この実験では、AIエージェントに脆弱なAWS環境のセキュリティ評価を2時間の制限時間内に行うよう指示しました。",
+        "目標とされたのはデータアクセ."
+      ],
+      "category": "programming",
+      "keywords": [
+        "サイバー攻撃対策に",
+        "テトリス",
+        "テクノエッジ",
+        "TechnoEdge"
+      ],
+      "heat": {
+        "temperature": 88,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 129,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 24.6
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-df4f5e5b",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-13T19:39:58.000Z",
+      "summaryJa": [
+        "Linux for M4 Macs with Vulkan 1.4; M5 Launch Immin",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Linux",
+        "M4",
+        "Macs",
+        "Vulkan",
+        "M5"
+      ],
+      "heat": {
+        "temperature": 87,
+        "signals": {
+          "hnPoints": 387,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 54.3
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-0ce0ec4e",
+      "title": "gokayfem/shader-skills — Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an editable scene, change the lighting or geometry, and bundle it into a single shader. The skill includes 275 distinct GLSL function names across 25 modules, a dependency bundler and a checker. ",
+      "url": "https://github.com/gokayfem/shader-skills",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-13T17:18:49Z",
+      "summaryJa": [
+        "Shader Skills helps coding agents write, debug and optimize procedural GLSL for ",
+        "Start with an editable scene, change the lighting or geometry, and bundle it int",
+        "The skill includes 275 distinct GLSL function names across 25 modules, a depende"
+      ],
+      "category": "oss",
+      "keywords": [
+        "gokayfem/shader",
+        "skills",
+        "Shader",
+        "helps",
+        "coding"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "AIエージェントにGLSLシェーダーの記述や最適化を行わせるためのモジュール化スキル集です。数理造形や画面表現の試行錯誤をエージェントに委ねる具体的なアプローチとして刺激を受けます。"
+  },
+  "unavailableSources": []
+}
