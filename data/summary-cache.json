@@ -1,87 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "0157005b9d1f296a": {
-      "url": "https://withcapsule.app/",
-      "summaryJa": [
-        "Hey HN,<p>I always had the problem that building HTML pages is really simple now",
-        "Over the last few months, I&#x27;ve been building an app called Capsule (it’s al",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-15T20:18:43.554Z"
-    },
-    "014097e25cd3b583": {
-      "url": "https://www.itmedia.co.jp/news/article/2609/15/2000001472/",
-      "summaryJa": [
-        "配車アプリ「GO」と「Waymo」それぞれから配車できる自動運転タクシーを、段階的に100台規模で運行する計画。",
-        "正式な運行開始時期は、安全性が認められ、必要な許認可の取得が完了した後に決める。",
-        "GOは地域のタクシー事業者との連携の要となり、Waymoの自動運転技術を日本のタクシー産業に組み込むための全体設計を担う."
-      ],
-      "cachedAt": "2026-09-15T20:18:43.554Z"
-    },
-    "b9aa31edf3aeac4d": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260915de50355",
-      "summaryJa": [
-        "15日昼過ぎ、青森県にある航空自衛隊三沢基地所属の大型無人偵察機「グローバルホーク」の通信が鳥取県沖の海上で途絶えました。",
-        "付近の海上では機体の残骸とみられるものがみつかっていて、航空自衛隊は墜落し…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-15T20:18:43.554Z"
-    },
-    "ee82cbf6b48d719a": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260915de50259",
-      "summaryJa": [
-        "政府は、食料品の消費税減税の制度設計を盛り込んだ大綱を閣議決定しました。",
-        "来年4月から2年間、税率を1％に引き下げるとした上で、所得に応じたきめ細かな給付を行う新たな制度を導入するなどとしています。",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-15T20:18:43.554Z"
-    },
-    "5428b4819e14d252": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260915de50446",
-      "summaryJa": [
-        "絶滅危惧種に指定されているウミガメの一種「ヒメウミガメ」が産卵の時期を迎え、保護区となっているメキシコ南部の海岸では群れが一斉に砂浜に上がり産卵する様子が確認さ",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-15T20:18:43.554Z"
-    },
-    "d429a0f11856827e": {
-      "url": "https://news.yahoo.co.jp/pickup/6595422?source=rss",
-      "summaryJa": [
-        "福岡県議1人20万円夕食会 県負担",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-15T20:18:43.554Z"
-    },
-    "1c2863f48d147b60": {
-      "url": "https://speakerdeck.com/22mi/how-to-design-self-improvement-for-ai-agents",
-      "summaryJa": [
-        "AIエージェントに改善を繰り返させても、プロンプトの加筆や出力の整形に留まり、最初の設計を見直せずに停滞することがあります。",
-        "本資料では、業務AIワークフローの構築・改善で経験した課題と関連研究をもとに、自己改善を支えるハーネスの設計を解説します。",
-        "深層学習の訓練ループとの対応を手がかりに、Traini…"
-      ],
-      "cachedAt": "2026-09-15T20:18:43.554Z"
-    },
-    "ad03f0318d16c95e": {
-      "url": "https://gigazine.net/news/20260915-sunk-cost/",
-      "summaryJa": [
-        "PCの購入費用やAIの利用量などを基に、ローカルでAIを動かした場合に何年で元が取れるかを試算できるサイト「Sunk Cost」が公開されています。",
-        "費用だけでなく、そのPCに収まるAIモデルや生成速度、クラウドモデルとの能力比較もまとめて確認できます。",
-        "Sunk Cost https://sunkcost."
-      ],
-      "cachedAt": "2026-09-15T20:18:43.554Z"
-    },
-    "a72a8c8d784d0f35": {
-      "url": "https://github.com/arnegiacomo/fugleramme",
-      "summaryJa": [
-        "E-ink bird frame for Raspberry Pi - real-time bird detection by audio, fully loc",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-15T20:18:43.554Z"
-    },
     "9d27773cb352a1a4": {
       "url": "https://levtech.jp/media/detail_930/",
       "summaryJa": [
@@ -15939,6 +15858,123 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-14T20:18:27.756Z"
+    },
+    "5acc27f93d7e5261": {
+      "url": "https://zenn.dev/thunder5178/articles/e8bfe1e8c74353",
+      "summaryJa": [
+        "家のテレビのリモコンは、ボタンを押すと何を送っているのでしょうか。",
+        "Raspberry Pi Pico 2 W と Grove の赤外線モジュールで、家のリモコン2本の信号を受信しました。",
+        "Grove は、ケーブルを挿すだけでつなげる電子工作用モジュールのシリーズです。"
+      ],
+      "cachedAt": "2026-12-15T02:48:03.452Z"
+    },
+    "f7b655efbe567865": {
+      "url": "https://qiita.com/himajisan/items/e05eb1947acafa99a5a2",
+      "summaryJa": [
+        "はじめに ミニッツ用の8T平ギヤで、歯の根元にボツが出ました。",
+        "Gコードの根元の段を直して印刷すると、ボツは出なくなりました。",
+        "一因は、根元が細く角ばった形をスライサーに渡していたことです。"
+      ],
+      "cachedAt": "2026-12-15T02:48:03.452Z"
+    },
+    "d0895b872b5bd5cc": {
+      "url": "https://zenn.dev/th_hayato/articles/0495fcbb2edd22",
+      "summaryJa": [
+        "長野旅行で撮った動画は383本、合わせて約94分。",
+        "ここから30秒の動画を作るとしたら、まずどのファイルを開きますか。",
+        "最初の実験では、こちらで6本に絞ってからClaude Codeに編集を頼みました。"
+      ],
+      "cachedAt": "2026-12-15T02:48:03.452Z"
+    },
+    "4a37f25c0907af02": {
+      "url": "https://hackaday.com/2026/12/14/an-rca-dr2010-numitron-clock/",
+      "summaryJa": [
+        "While Nixie tubes get most of the attention, the seven-segment Numitron is in ma",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-15T02:48:03.452Z"
+    },
+    "00f76be77f5972ca": {
+      "url": "https://hackaday.com/2026/12/14/your-atari-st-can-now-speak-meshcore/",
+      "summaryJa": [
+        "As far as LoRa mesh protocols go, MeshCore is quietly establishing itself as a s",
+        "All you need is a companion device, usually a small …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-15T02:48:03.452Z"
+    },
+    "6ffc7208107c70ac": {
+      "url": "https://zenn.dev/ux_xu/articles/89dc398320495b",
+      "summaryJa": [
+        "この記事は ユカイ工学テックブログ アドベントカレンダー2026 の 10日目の記事です。",
+        "この記事は、詳しい開発チュートリアルではありません。",
+        "私が「メイカー」として一歩を踏み出した道のりと、AIをいろいろな形で使ってみて学んだことを書いています。"
+      ],
+      "cachedAt": "2026-12-15T02:48:03.452Z"
+    },
+    "1b24836abccbc931": {
+      "url": "https://www.youtube.com/watch?v=XNUdgJ55X6I",
+      "summaryJa": [
+        "We Took Apart Snap’s AR Glasses. Here’s What Broke",
+        "出典: iFixit News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-15T02:48:03.452Z"
+    },
+    "6819e0e476dcb79c": {
+      "url": "https://hackaday.com/2026/12/03/looking-at-the-revised-switch-2-the-eu-forced-on-nintendo/",
+      "summaryJa": [
+        "With the new battery regulations for consumer devices now mere months away from ",
+        "Naturally …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-15T02:48:03.452Z"
+    },
+    "ff5e1555666ea2ae": {
+      "url": "https://zenn.dev/miu_kanai/articles/8dbf17aa05d5f7",
+      "summaryJa": [
+        "普段は SRE のマネージャーをしていますが、エンジニアになる前は家具職人をしていました。",
+        "「まずは副業・個人開発を1本出し切ってみよう」と思い立ち、木工の現場でよくある面倒を解決する無料 Web ツール 「itadori（板取り）」 を作って公開しま",
+        "この記事では、① 元・家具職人としてこだわったドメイン設計 と、② 複数AI（Antigravity / Codex / Claude Code）の分業＋ローカ"
+      ],
+      "cachedAt": "2026-12-15T02:48:03.452Z"
+    },
+    "e352bf0b415fe3ef": {
+      "url": "https://zenn.dev/kabu_vibe/articles/75a73f6d7903b3",
+      "summaryJa": [
+        "AIエージェントに開発と運用を任せ始めると、最初は気持ちいいほど仕事が片付く。",
+        "ところがプロジェクトが数ヶ月を過ぎたあたりから、別の壊れ方が始まる。",
+        "能力不足ではなく、「やることの増えすぎ」による自滅だ。"
+      ],
+      "cachedAt": "2026-12-15T02:48:03.452Z"
+    },
+    "2291c2b7e467bed8": {
+      "url": "https://tech.iimon.co.jp/entry/2026/12/15",
+      "summaryJa": [
+        "はじめに 「違和感」が消えたレビュー 存在しないのに「ありそう」なもの テストが実装をなぞってしまう ドキュメント同士が食い違っていた 最後に 参考 はじめに ",
+        "本記事はiimon Advent Calendar 2026の15日目の記事となります！",
+        "今所属しているチームでは、開発のほとんどをAI."
+      ],
+      "cachedAt": "2026-12-15T02:48:03.452Z"
+    },
+    "c9bfd12fe74f4c72": {
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+      "summaryJa": [
+        "米OpenAIは12月14日（現地時間）、音声やテキストによる指示でPCをリアルタイムに操作できる新機能「Skydive」を発表した。",
+        "AIがユーザーのPC画面を見ながらマウスやキーボードを操作し、アプリを横断した作業をこなす。",
+        "同日からmacOS版ChatGPTアプリで段階的に提供する。"
+      ],
+      "cachedAt": "2026-12-15T02:48:03.452Z"
+    },
+    "a72a8c8d784d0f35": {
+      "url": "https://github.com/arnegiacomo/fugleramme",
+      "summaryJa": [
+        "See also: <i>Avian Visitors</i> - <a href=\"https:&#x2F;&#x2F;news.",
+        "ycombinator.",
+        "com&#x2F;item?"
+      ],
+      "cachedAt": "2026-12-15T02:48:03.453Z"
     }
   }
 }

@@ -204,6 +204,13 @@
       "edition": "morning",
       "theme": "表示デバイスの動的変更と運用の自動検知",
       "path": "issues/2026-12-15-morning.json"
+    },
+    {
+      "issueNo": 316,
+      "date": "2026-12-15",
+      "edition": "midday",
+      "theme": "解析信号の再構築と手元試作の自動化",
+      "path": "issues/2026-12-15-midday.json"
     }
   ]
 }

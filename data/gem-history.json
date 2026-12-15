@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-d70d7341",
-      "url": "https://github.com/daisyaudio/DaisySP",
-      "date": "2026-11-15"
-    },
-    {
-      "id": "show-hn-87051218",
-      "url": "https://github.com/arnegiacomo/fugleramme",
-      "date": "2026-11-15"
-    },
-    {
       "id": "github-gems-d4a9ebeb",
       "url": "https://github.com/aitjcize/esp32-photoframe",
       "date": "2026-11-16"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-2afbb1c1",
       "url": "https://github.com/SolderedElectronics/Inkplate-Arduino-library",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "show-hn-87051218",
+      "url": "https://github.com/arnegiacomo/fugleramme",
       "date": "2026-12-15"
     }
   ]
