@@ -211,6 +211,13 @@
       "edition": "midday",
       "theme": "解析信号の再構築と手元試作の自動化",
       "path": "issues/2026-12-15-midday.json"
+    },
+    {
+      "issueNo": 317,
+      "date": "2026-12-16",
+      "edition": "morning",
+      "theme": "操作環境の刷新と自律制御の節目",
+      "path": "issues/2026-12-16-morning.json"
     }
   ]
 }

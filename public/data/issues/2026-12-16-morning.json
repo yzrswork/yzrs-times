@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 317,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-16",
+  "dateDisplay": "Wednesday, December 16, 2026",
+  "pressTimeJst": "2026-12-16 05:00",
+  "generatedAt": "2026-12-15T20:17:43.346Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "操作環境の刷新と自律制御の節目",
+    "note": "新ターミナルRexへの移行やOpenPilot 1.0の登場など、手元の環境や自律制御の道具が節目を迎える動きに注目しました。"
+  },
+  "editorial": {
+    "comment": "今週は、新しいターミナル「Rex」を導入して開発環境を刷新してみるのがおすすめです。リモート接続先でもローカルと同等のレスポンスで操作できる快適さを手元の作業で試すと、毎日のコマンド操作やログ確認の効率が格段に上がります。 —— YZRS Times 編集長",
+    "passedOver": "トレンドマイクロの顧客情報漏洩やiOSのゼロデイ脆弱性公表などの事故速報は、手元の作り手環境への直接影響が限定的なため見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "晴れ時々曇り",
+    "icon": "partly-cloudy",
+    "tempMax": 8,
+    "tempMin": 5,
+    "precipChancePct": 22
+  },
+  "market": {
+    "fearGreed": {
+      "value": 5,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 45349,
+        "priceJpy": 7337693,
+        "change24hPct": -2.57,
+        "sparkline7d": [
+          47640.72,
+          50425.16,
+          46621.6,
+          47467.28,
+          47673.91,
+          46637.86,
+          45297.1
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1405.73,
+        "priceJpy": 227453,
+        "change24hPct": -2.19,
+        "sparkline7d": [
+          1433.86,
+          1510,
+          1448.61,
+          1458.87,
+          1471.94,
+          1453.17,
+          1401.24
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.118861,
+        "priceJpy": 19.23,
+        "change24hPct": -1.26,
+        "sparkline7d": [
+          0.122188,
+          0.122951,
+          0.118417,
+          0.123642,
+          0.124753,
+          0.121445,
+          0.118561
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 181.88,
+        "priceJpy": 29429,
+        "change24hPct": -0.75,
+        "sparkline7d": [
+          185.61,
+          187.36,
+          182.16,
+          185.79,
+          185.2,
+          185.35,
+          180.42
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-2cb11c7a",
+    "hn-front-c0e4da36",
+    "yahoo-topics-e008a70a"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-68afde92",
+        "nhk-top-29478ebc",
+        "yahoo-topics-3a21ea90"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hn-front-0983dcdb",
+        "hn-front-86887746"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-6df49b49",
+        "gtrends-jp-bd924581",
+        "gtrends-jp-2601f133"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-2cb11c7a",
+      "title": "ターミナルを Rex に移管したら最高すぎた！ | ashunar0",
+      "url": "https://ashunar0.dev/posts/rex-terminal/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-15T14:03:45.000Z",
+      "summaryJa": [
+        "Rex.",
+        "The magical, modern terminal.",
+        "A terminal that makes every machine feel local, built by the makers of Ghostty."
+      ],
+      "category": "programming",
+      "keywords": [
+        "Rex",
+        "ashunar0"
+      ],
+      "heat": {
+        "temperature": 81,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 43,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 6.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-c0e4da36",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-15T19:14:36.000Z",
+      "summaryJa": [
+        "OpenPilot 1.0",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "OpenPilot"
+      ],
+      "heat": {
+        "temperature": 90,
+        "signals": {
+          "hnPoints": 134,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 127.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-e008a70a",
+      "title": "ローソン アバター接客を大幅増へ",
+      "url": "https://news.yahoo.co.jp/pickup/6606387?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-15T15:20:00.000Z",
+      "summaryJa": [
+        "ローソン アバター接客を大幅増へ",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "ローソン",
+        "アバター接客を大幅増へ"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-68afde92",
+      "title": "G20首脳宣言 日本提案踏まえ“重要鉱物など輸出規制回避”調整",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92176",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-15T19:34:11.000Z",
+      "summaryJa": [
+        "G20サミットでは、日本側の提案を踏まえ首脳宣言に各国に対して重要鉱物などの不要な輸出規制を回避するよう強く求めることなどが盛り込まれる方向で調整が進められてい",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "G20首脳宣言",
+        "日本提案踏まえ",
+        "重要鉱物など輸出規制回避",
+        "調整"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-29478ebc",
+      "title": "宗教法人の不正利用 見極める判断項目をガイドライン案で明示",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261215de92140",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-15T20:05:01.000Z",
+      "summaryJa": [
+        "活動実態のない宗教法人が脱税などに悪用されるケースが相次ぐ中、文化庁は、法人の不正利用を見極める判断項目などを盛り込んだ初めてのガイドライン案を策定しました。",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "宗教法人の不正利用",
+        "見極める判断項目をガイドライン案で明示"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-3a21ea90",
+      "title": "就航わずか3年 トキエア経営破綻",
+      "url": "https://news.yahoo.co.jp/pickup/6606384?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-15T14:57:19.000Z",
+      "summaryJa": [
+        "就航わずか3年 トキエア経営破綻",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "就航わずか3年",
+        "トキエア経営破綻"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-0983dcdb",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-15T18:02:09.000Z",
+      "summaryJa": [
+        "I&#x27;m probably not alone in sitting through lots of demos of vibecoded intern",
+        ".",
+        "."
+      ],
+      "category": "tech",
+      "keywords": [
+        "co",
+        "workers",
+        "vibecoded",
+        "tools"
+      ],
+      "heat": {
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 80,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 35.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-86887746",
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-15T11:35:41.000Z",
+      "summaryJa": [
+        "Principles of Loop Engineering",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Principles",
+        "Loop",
+        "Engineering"
+      ],
+      "heat": {
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 452,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 52
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-6df49b49",
+      "title": "関東 雪予報",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%96%A2%E6%9D%B1%20%E9%9B%AA%E4%BA%88%E5%A0%B1",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-15T16:40:00.000Z",
+      "summaryJa": [
+        "関東 雪予報",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "関東",
+        "雪予報"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-bd924581",
+      "title": "有馬記念",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%9C%89%E9%A6%AC%E8%A8%98%E5%BF%B5",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-15T20:00:00.000Z",
+      "summaryJa": [
+        "有馬記念",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "有馬記念"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-2601f133",
+      "title": "カロナール",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%82%AB%E3%83%AD%E3%83%8A%E3%83%BC%E3%83%AB",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-15T18:40:00.000Z",
+      "summaryJa": [
+        "カロナール",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "カロナール"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-9388d08f",
+      "title": "lissy93/portainer-templates — 🚢 800+ 1-click Portainer app templates",
+      "url": "https://github.com/lissy93/portainer-templates",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-15T20:08:36Z",
+      "summaryJa": [
+        "🚢 500+ 1-click Portainer app templates",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "lissy93/portainer",
+        "templates",
+        "click",
+        "Portainer",
+        "app"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "Portainerで即座に試せる800以上のDockerテンプレート集です。手元のサーバー環境で新しいWebサービスや便利ツールを1クリックで立ち上げて検証するのに最適なリソースです。"
+  },
+  "unavailableSources": []
+}

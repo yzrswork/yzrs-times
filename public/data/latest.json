@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 316,
-  "edition": "midday",
-  "editionTitle": "Midday Edition",
-  "date": "2026-12-15",
-  "dateDisplay": "Tuesday, December 15, 2026",
-  "pressTimeJst": "2026-12-15 12:00",
-  "generatedAt": "2026-12-15T02:47:30.812Z",
+  "issueNo": 317,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-16",
+  "dateDisplay": "Wednesday, December 16, 2026",
+  "pressTimeJst": "2026-12-16 05:00",
+  "generatedAt": "2026-12-15T20:17:43.346Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,21 +14,21 @@
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "解析信号の再構築と手元試作の自動化",
-    "note": "リモコン波形の解析から3Dギヤの微修正、エージェントによる素材切り出しまで、手元の道具とロジックを自分で繋ぎ直す工夫が集まりました。"
+    "title": "操作環境の刷新と自律制御の節目",
+    "note": "新ターミナルRexへの移行やOpenPilot 1.0の登場など、手元の環境や自律制御の道具が節目を迎える動きに注目しました。"
   },
   "editorial": {
-    "comment": "今週は、Raspberry Pi Pico 2 Wと赤外線モジュールで家のリモコン信号を解析する工作を試してみてください。単に受信した波形を再送信するだけでなく、バイト列を解読して自前でパルス列を組み立て直すことで、既存機器の制御ロジックを自分の手元に取り込めます。 —— YZRS Times 編集長",
-    "passedOver": "広告に伴い不要なVPNが自動導入された不審ソフトの検証記事やセキュリティ速報は、手元での具体的な試作のきっかけになりにくいため見送りました。",
+    "comment": "今週は、新しいターミナル「Rex」を導入して開発環境を刷新してみるのがおすすめです。リモート接続先でもローカルと同等のレスポンスで操作できる快適さを手元の作業で試すと、毎日のコマンド操作やログ確認の効率が格段に上がります。 —— YZRS Times 編集長",
+    "passedOver": "トレンドマイクロの顧客情報漏洩やiOSのゼロデイ脆弱性公表などの事故速報は、手元の作り手環境への直接影響が限定的なため見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
-    "summary": "霧雨",
-    "icon": "rain",
-    "tempMax": 9,
+    "summary": "晴れ時々曇り",
+    "icon": "partly-cloudy",
+    "tempMax": 8,
     "tempMin": 5,
-    "precipChancePct": 98
+    "precipChancePct": 22
   },
   "market": {
     "fearGreed": {
@@ -39,163 +39,176 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 45411,
-        "priceJpy": 7347069,
-        "change24hPct": -4.94,
+        "priceUsd": 45349,
+        "priceJpy": 7337693,
+        "change24hPct": -2.57,
         "sparkline7d": [
-          46865.46,
-          47536.7,
-          47761.04,
-          46557.42,
-          47959.86,
-          47932.72,
-          45689.05
+          47640.72,
+          50425.16,
+          46621.6,
+          47467.28,
+          47673.91,
+          46637.86,
+          45297.1
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1386.03,
-        "priceJpy": 224246,
-        "change24hPct": -6.51,
+        "priceUsd": 1405.73,
+        "priceJpy": 227453,
+        "change24hPct": -2.19,
         "sparkline7d": [
-          1429.11,
-          1419.35,
-          1460.52,
-          1443.44,
-          1465.82,
-          1477.98,
-          1389.41
+          1433.86,
+          1510,
+          1448.61,
+          1458.87,
+          1471.94,
+          1453.17,
+          1401.24
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.118188,
-        "priceJpy": 19.12,
-        "change24hPct": -4.36,
+        "priceUsd": 0.118861,
+        "priceJpy": 19.23,
+        "change24hPct": -1.26,
         "sparkline7d": [
-          0.121689,
-          0.122258,
-          0.120424,
-          0.118279,
-          0.123737,
-          0.123671,
-          0.118464
+          0.122188,
+          0.122951,
+          0.118417,
+          0.123642,
+          0.124753,
+          0.121445,
+          0.118561
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 181.29,
-        "priceJpy": 29330,
-        "change24hPct": -3.22,
+        "priceUsd": 181.88,
+        "priceJpy": 29429,
+        "change24hPct": -0.75,
         "sparkline7d": [
-          184.1,
-          185.59,
-          184.34,
-          181.83,
-          187.27,
-          187.58,
-          181.64
+          185.61,
+          187.36,
+          182.16,
+          185.79,
+          185.2,
+          185.35,
+          180.42
         ]
       }
     ]
   },
   "top": [
-    "zenn-denshi-5acc27f9",
-    "qiita-3dprinter-f7b655ef",
-    "zenn-claudecode-d0895b87"
+    "hatebu-it-2cb11c7a",
+    "hn-front-c0e4da36",
+    "yahoo-topics-e008a70a"
   ],
   "sections": [
     {
-      "id": "make",
-      "title": "作る",
+      "id": "news",
+      "title": "時事",
       "articleIds": [
-        "hackaday-4a37f25c",
-        "hackaday-00f76be7"
+        "nhk-top-68afde92",
+        "nhk-top-29478ebc",
+        "yahoo-topics-3a21ea90"
       ]
     },
     {
-      "id": "3d-printing",
-      "title": "3Dプリンタ",
+      "id": "tech",
+      "title": "世界のテック",
       "articleIds": [
-        "zenn-3dprinter-6ffc7208"
+        "hn-front-0983dcdb",
+        "hn-front-86887746"
       ]
     },
     {
-      "id": "repair",
-      "title": "直す",
+      "id": "trends",
+      "title": "トレンド",
       "articleIds": [
-        "ifixit-news-1b24836a",
-        "hackaday-r2r-6819e0e4"
-      ]
-    },
-    {
-      "id": "systems",
-      "title": "仕組みにする・残す",
-      "articleIds": [
-        "zenn-claudecode-ff5e1555",
-        "zenn-claudecode-e352bf0b"
-      ]
-    },
-    {
-      "id": "tech-buzz",
-      "title": "技術の話題",
-      "articleIds": [
-        "hatebu-it-2291c2b7",
-        "hatebu-it-c9bfd12f"
+        "gtrends-jp-6df49b49",
+        "gtrends-jp-bd924581",
+        "gtrends-jp-2601f133"
       ]
     }
   ],
   "articles": [
     {
-      "id": "zenn-denshi-5acc27f9",
-      "title": "Raspberry Pi Pico 2 W で家の赤外線リモコンを解析して、バイト列から作った信号でテレビをつけた",
-      "url": "https://zenn.dev/thunder5178/articles/e8bfe1e8c74353",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-14T13:41:00.000Z",
+      "id": "hatebu-it-2cb11c7a",
+      "title": "ターミナルを Rex に移管したら最高すぎた！ | ashunar0",
+      "url": "https://ashunar0.dev/posts/rex-terminal/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-15T14:03:45.000Z",
       "summaryJa": [
-        "家のテレビのリモコンは、ボタンを押すと何を送っているのでしょうか。",
-        "Raspberry Pi Pico 2 W と Grove の赤外線モジュールで、家のリモコン2本の信号を受信しました。",
-        "Grove は、ケーブルを挿すだけでつなげる電子工作用モジュールのシリーズです。"
+        "Rex.",
+        "The magical, modern terminal.",
+        "A terminal that makes every machine feel local, built by the makers of Ghostty."
       ],
-      "category": "make",
+      "category": "programming",
       "keywords": [
-        "Raspberry",
-        "Pi",
-        "Pico",
-        "バイト列から作った信号でテレビをつけた"
+        "Rex",
+        "ashunar0"
       ],
       "heat": {
-        "temperature": 51,
+        "temperature": 81,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 13,
+          "hatebuCount": 43,
+          "ageHours": 6,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 6.9
         }
       },
       "image": null
     },
     {
-      "id": "qiita-3dprinter-f7b655ef",
-      "title": "8Tギヤの根元のボツは、歯車作成ソフトの形が一因だった",
-      "url": "https://qiita.com/himajisan/items/e05eb1947acafa99a5a2",
-      "source": "Qiita 3Dプリンター",
-      "sourceId": "qiita-3dprinter",
-      "publishedAt": "2026-12-14T21:28:22.000Z",
+      "id": "hn-front-c0e4da36",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-15T19:14:36.000Z",
       "summaryJa": [
-        "はじめに ミニッツ用の8T平ギヤで、歯の根元にボツが出ました。",
-        "Gコードの根元の段を直して印刷すると、ボツは出なくなりました。",
-        "一因は、根元が細く角ばった形をスライサーに渡していたことです。"
+        "OpenPilot 1.0",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
       ],
-      "category": "general",
+      "category": "tech",
       "keywords": [
-        "8Tギヤの根元のボツは",
-        "歯車作成ソフトの形が一因だった"
+        "OpenPilot"
+      ],
+      "heat": {
+        "temperature": 90,
+        "signals": {
+          "hnPoints": 134,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 127.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-e008a70a",
+      "title": "ローソン アバター接客を大幅増へ",
+      "url": "https://news.yahoo.co.jp/pickup/6606387?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-15T15:20:00.000Z",
+      "summaryJa": [
+        "ローソン アバター接客を大幅増へ",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "ローソン",
+        "アバター接客を大幅増へ"
       ],
       "heat": {
         "temperature": 53,
@@ -210,28 +223,59 @@
       "image": null
     },
     {
-      "id": "zenn-claudecode-d0895b87",
-      "title": "旅行動画383本を30秒に。Claude Codeに素材選びから仮編集まで頼んでみた",
-      "url": "https://zenn.dev/th_hayato/articles/0495fcbb2edd22",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-14T14:18:37.000Z",
+      "id": "nhk-top-68afde92",
+      "title": "G20首脳宣言 日本提案踏まえ“重要鉱物など輸出規制回避”調整",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92176",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-15T19:34:11.000Z",
       "summaryJa": [
-        "長野旅行で撮った動画は383本、合わせて約94分。",
-        "ここから30秒の動画を作るとしたら、まずどのファイルを開きますか。",
-        "最初の実験では、こちらで6本に絞ってからClaude Codeに編集を頼みました。"
+        "G20サミットでは、日本側の提案を踏まえ首脳宣言に各国に対して重要鉱物などの不要な輸出規制を回避するよう強く求めることなどが盛り込まれる方向で調整が進められてい",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
       ],
-      "category": "workflow",
+      "category": "news",
       "keywords": [
-        "旅行動画383本を30秒に",
-        "Claude"
+        "G20首脳宣言",
+        "日本提案踏まえ",
+        "重要鉱物など輸出規制回避",
+        "調整"
       ],
       "heat": {
-        "temperature": 51,
+        "temperature": 60,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 12,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-29478ebc",
+      "title": "宗教法人の不正利用 見極める判断項目をガイドライン案で明示",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261215de92140",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-15T20:05:01.000Z",
+      "summaryJa": [
+        "活動実態のない宗教法人が脱税などに悪用されるケースが相次ぐ中、文化庁は、法人の不正利用を見極める判断項目などを盛り込んだ初めてのガイドライン案を策定しました。",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "宗教法人の不正利用",
+        "見極める判断項目をガイドライン案で明示"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
           "crossSources": 1,
           "velocity": 0
         }
@@ -239,61 +283,28 @@
       "image": null
     },
     {
-      "id": "hackaday-4a37f25c",
-      "title": "An RCA DR2010 Numitron Clock",
-      "url": "https://hackaday.com/2026/12/14/an-rca-dr2010-numitron-clock/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-14T18:15:43.000Z",
+      "id": "yahoo-topics-3a21ea90",
+      "title": "就航わずか3年 トキエア経営破綻",
+      "url": "https://news.yahoo.co.jp/pickup/6606384?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-15T14:57:19.000Z",
       "summaryJa": [
-        "While Nixie tubes get most of the attention, the seven-segment Numitron is in ma",
-        "出典: Hackaday",
+        "就航わずか3年 トキエア経営破綻",
+        "出典: Yahoo!ニュース トピックス",
         "詳細は元記事を参照してください。"
       ],
-      "category": "make",
+      "category": "news",
       "keywords": [
-        "RCA",
-        "DR2010",
-        "Numitron",
-        "Clock"
-      ],
-      "heat": {
-        "temperature": 52,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 9,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-00f76be7",
-      "title": "Your Atari ST Can Now Speak MeshCore",
-      "url": "https://hackaday.com/2026/12/14/your-atari-st-can-now-speak-meshcore/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-14T21:00:57.000Z",
-      "summaryJa": [
-        "As far as LoRa mesh protocols go, MeshCore is quietly establishing itself as a s",
-        "All you need is a companion device, usually a small …read more",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "make",
-      "keywords": [
-        "Atari",
-        "ST",
-        "Speak",
-        "MeshCore"
+        "就航わずか3年",
+        "トキエア経営破綻"
       ],
       "heat": {
         "temperature": 53,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 6,
+          "ageHours": 5,
           "crossSources": 1,
           "velocity": 0
         }
@@ -301,30 +312,89 @@
       "image": null
     },
     {
-      "id": "zenn-3dprinter-6ffc7208",
-      "title": "ソフトウェアエンジニアがAIと一緒に「メイカー」デビューしてみた 〜アイデアを形にする電子工作〜",
-      "url": "https://zenn.dev/ux_xu/articles/89dc398320495b",
-      "source": "Zenn 3Dプリンター",
-      "sourceId": "zenn-3dprinter",
-      "publishedAt": "2026-12-14T05:00:05.000Z",
+      "id": "hn-front-0983dcdb",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-15T18:02:09.000Z",
       "summaryJa": [
-        "この記事は ユカイ工学テックブログ アドベントカレンダー2026 の 10日目の記事です。",
-        "この記事は、詳しい開発チュートリアルではありません。",
-        "私が「メイカー」として一歩を踏み出した道のりと、AIをいろいろな形で使ってみて学んだことを書いています。"
+        "I&#x27;m probably not alone in sitting through lots of demos of vibecoded intern",
+        ".",
+        "."
       ],
-      "category": "3dprint",
+      "category": "tech",
       "keywords": [
-        "ソフトウェアエンジニアがAIと一緒に",
-        "メイカー",
-        "デビューしてみた",
-        "〜アイデアを形にする電子工作〜"
+        "co",
+        "workers",
+        "vibecoded",
+        "tools"
       ],
       "heat": {
-        "temperature": 48,
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 80,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 35.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-86887746",
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-15T11:35:41.000Z",
+      "summaryJa": [
+        "Principles of Loop Engineering",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Principles",
+        "Loop",
+        "Engineering"
+      ],
+      "heat": {
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 452,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 52
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-6df49b49",
+      "title": "関東 雪予報",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%96%A2%E6%9D%B1%20%E9%9B%AA%E4%BA%88%E5%A0%B1",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-15T16:40:00.000Z",
+      "summaryJa": [
+        "関東 雪予報",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "関東",
+        "雪予報"
+      ],
+      "heat": {
+        "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 22,
+          "ageHours": 4,
           "crossSources": 1,
           "velocity": 0
         }
@@ -332,24 +402,48 @@
       "image": null
     },
     {
-      "id": "ifixit-news-1b24836a",
-      "title": "We Took Apart Snap’s AR Glasses. Here’s What Broke.",
-      "url": "https://www.youtube.com/watch?v=XNUdgJ55X6I",
-      "source": "iFixit News",
-      "sourceId": "ifixit-news",
-      "publishedAt": "2026-12-15T01:10:59.000Z",
+      "id": "gtrends-jp-bd924581",
+      "title": "有馬記念",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%9C%89%E9%A6%AC%E8%A8%98%E5%BF%B5",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-15T20:00:00.000Z",
       "summaryJa": [
-        "We Took Apart Snap’s AR Glasses. Here’s What Broke",
-        "出典: iFixit News",
+        "有馬記念",
+        "出典: Google トレンド",
         "詳細は元記事を参照してください。"
       ],
-      "category": "general",
+      "category": "trends",
       "keywords": [
-        "Took",
-        "Apart",
-        "Snap’s",
-        "AR",
-        "Glasses"
+        "有馬記念"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-2601f133",
+      "title": "カロナール",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%82%AB%E3%83%AD%E3%83%8A%E3%83%BC%E3%83%AB",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-15T18:40:00.000Z",
+      "summaryJa": [
+        "カロナール",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "カロナール"
       ],
       "heat": {
         "temperature": 54,
@@ -362,190 +456,42 @@
         }
       },
       "image": null
-    },
-    {
-      "id": "hackaday-r2r-6819e0e4",
-      "title": "Looking at the Revised Switch 2 the EU Forced on Nintendo",
-      "url": "https://hackaday.com/2026/12/03/looking-at-the-revised-switch-2-the-eu-forced-on-nintendo/",
-      "source": "Hackaday Right to Repair",
-      "sourceId": "hackaday-r2r",
-      "publishedAt": "2026-12-03T09:00:59.000Z",
-      "summaryJa": [
-        "With the new battery regulations for consumer devices now mere months away from ",
-        "Naturally …read more",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "general",
-      "keywords": [
-        "Looking",
-        "Revised",
-        "Switch",
-        "EU",
-        "Forced"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 282,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-claudecode-ff5e1555",
-      "title": "元・家具職人×SREが複数AI体制で月額0円のDIY板取りツールを作った話",
-      "url": "https://zenn.dev/miu_kanai/articles/8dbf17aa05d5f7",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-14T15:08:58.000Z",
-      "summaryJa": [
-        "普段は SRE のマネージャーをしていますが、エンジニアになる前は家具職人をしていました。",
-        "「まずは副業・個人開発を1本出し切ってみよう」と思い立ち、木工の現場でよくある面倒を解決する無料 Web ツール 「itadori（板取り）」 を作って公開しま",
-        "この記事では、① 元・家具職人としてこだわったドメイン設計 と、② 複数AI（Antigravity / Codex / Claude Code）の分業＋ローカ"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "workflow"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 12,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-claudecode-e352bf0b",
-      "title": "AIエージェントの仕事を「5本限定凍結＋定量判定」で縛ったら、3.6時間で倒れていた進行役が29時間無交代になった記録",
-      "url": "https://zenn.dev/kabu_vibe/articles/75a73f6d7903b3",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-14T16:18:05.000Z",
-      "summaryJa": [
-        "AIエージェントに開発と運用を任せ始めると、最初は気持ちいいほど仕事が片付く。",
-        "ところがプロジェクトが数ヶ月を過ぎたあたりから、別の壊れ方が始まる。",
-        "能力不足ではなく、「やることの増えすぎ」による自滅だ。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "5本限定凍結＋定量判定"
-      ],
-      "heat": {
-        "temperature": 52,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 10,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-2291c2b7",
-      "title": "AI時代のコードレビューで大切にしたいこと - iimon TECH BLOG",
-      "url": "https://tech.iimon.co.jp/entry/2026/12/15",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-15T01:49:39.000Z",
-      "summaryJa": [
-        "はじめに 「違和感」が消えたレビュー 存在しないのに「ありそう」なもの テストが実装をなぞってしまう ドキュメント同士が食い違っていた 最後に 参考 はじめに ",
-        "本記事はiimon Advent Calendar 2026の15日目の記事となります！",
-        "今所属しているチームでは、開発のほとんどをAI."
-      ],
-      "category": "programming",
-      "keywords": [
-        "iimon"
-      ],
-      "heat": {
-        "temperature": 88,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 19,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 19.7
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-c9bfd12f",
-      "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表　従来のAI操作より最大26倍高速に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-14T21:56:55.000Z",
-      "summaryJa": [
-        "米OpenAIは12月14日（現地時間）、音声やテキストによる指示でPCをリアルタイムに操作できる新機能「Skydive」を発表した。",
-        "AIがユーザーのPC画面を見ながらマウスやキーボードを操作し、アプリを横断した作業をこなす。",
-        "同日からmacOS版ChatGPTアプリで段階的に提供する。"
-      ],
-      "category": "programming",
-      "keywords": [
-        "OpenAI",
-        "声でMacを自在に操作できる",
-        "Skydive",
-        "発表",
-        "従来のAI操作より最大26倍高速に"
-      ],
-      "heat": {
-        "temperature": 85,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 95,
-          "ageHours": 5,
-          "crossSources": 1,
-          "velocity": 19.6
-        }
-      },
-      "image": null
     }
   ],
   "hiddenGem": {
     "article": {
-      "id": "show-hn-87051218",
-      "title": "Show HN: An e-ink frame that hears birds and draws them as 1800s illustrations",
-      "url": "https://github.com/arnegiacomo/fugleramme",
-      "source": "Show HN",
-      "sourceId": "show-hn",
-      "publishedAt": "2026-09-15T12:31:10.000Z",
+      "id": "github-gems-9388d08f",
+      "title": "lissy93/portainer-templates — 🚢 800+ 1-click Portainer app templates",
+      "url": "https://github.com/lissy93/portainer-templates",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-15T20:08:36Z",
       "summaryJa": [
-        "See also: <i>Avian Visitors</i> - <a href=\"https:&#x2F;&#x2F;news.",
-        "ycombinator.",
-        "com&#x2F;item?"
+        "🚢 500+ 1-click Portainer app templates",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
       ],
-      "category": "tech",
+      "category": "oss",
       "keywords": [
-        "ink",
-        "frame",
-        "hears",
-        "birds",
-        "draws"
+        "lissy93/portainer",
+        "templates",
+        "click",
+        "Portainer",
+        "app"
       ],
       "heat": {
-        "temperature": 80,
+        "temperature": 55,
         "signals": {
-          "hnPoints": 2391,
+          "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 2174,
+          "ageHours": 1,
           "crossSources": 1,
-          "velocity": 1.1
+          "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "野鳥の鳴き声をマイクで拾い、19世紀風のイラストとしてE-ink画面にリアルタイム描画する卓上フレームの試作事例です。環境音をトリガーに静止画へ変換して表示器に残す構成は、手元のサブディスプレイ工作に大きな刺激を与えてくれます。"
+    "reason": "Portainerで即座に試せる800以上のDockerテンプレート集です。手元のサーバー環境で新しいWebサービスや便利ツールを1クリックで立ち上げて検証するのに最適なリソースです。"
   },
   "unavailableSources": []
 }
