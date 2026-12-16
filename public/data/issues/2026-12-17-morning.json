@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 319,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-17",
+  "dateDisplay": "Thursday, December 17, 2026",
+  "pressTimeJst": "2026-12-17 05:00",
+  "generatedAt": "2026-12-16T20:17:46.409Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "保守の現実と熱量の再利用",
+    "note": "AIツールによる即時構築の落とし穴と、計算排熱を日常へ戻す物理的アイデアが重なる紙面。"
+  },
+  "editorial": {
+    "comment": "今週は、Claude Codeなどで自動生成したスクリプトの保守手順やリファクタリング計画をあらかじめ書き出す試みがおすすめです。作って動かす楽しさの裏にあるコードの変更履歴を最小限に抑える構造作りを意識すると、開発の持続性が一気に高まります。 —— YZRS Times 編集長",
+    "passedOver": "米ミズーリ州のサイバー脅威による緊急事態宣言など、他国のセキュリティ障害ニュースは1本に絞り見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "雨",
+    "icon": "rain",
+    "tempMax": 7,
+    "tempMin": 5,
+    "precipChancePct": 100
+  },
+  "market": {
+    "fearGreed": {
+      "value": 6,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 43713,
+        "priceJpy": 7091691,
+        "change24hPct": -3.66,
+        "sparkline7d": [
+          49894.02,
+          46899.54,
+          47437.44,
+          48627.37,
+          46859.91,
+          45013.52,
+          43354.92
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1351.88,
+        "priceJpy": 219319,
+        "change24hPct": -3.89,
+        "sparkline7d": [
+          1492.66,
+          1448.65,
+          1456.89,
+          1492.44,
+          1454.98,
+          1388.74,
+          1340.8
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.113314,
+        "priceJpy": 18.38,
+        "change24hPct": -4.7,
+        "sparkline7d": [
+          0.121839,
+          0.117309,
+          0.122042,
+          0.125872,
+          0.122697,
+          0.119027,
+          0.112769
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 174.44,
+        "priceJpy": 28300,
+        "change24hPct": -4.09,
+        "sparkline7d": [
+          185.44,
+          181.87,
+          185.81,
+          188.26,
+          186.19,
+          180.87,
+          175.39
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-973bacf3",
+    "hatebu-it-af3777f2",
+    "nhk-top-f6df6817"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-3f004bf5",
+        "nhk-world-85a88e3a",
+        "nhk-top-8032789e"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hatebu-it-ff41fbc3",
+        "hn-front-e4703e61"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-5cec86bb",
+        "gtrends-jp-8147e4da",
+        "gtrends-jp-04255498"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-973bacf3",
+      "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-16T03:27:51.000Z",
+      "summaryJa": [
+        "プログラミング未経験の税理士が、米AnthropicのAIコーディングツール「Claude Code」を使い、通帳や領収書から仕訳データを作るシステムを約1カ月",
+        "稼働後に待っていたのは、7月だけで変更履歴が81本に上る“保守地獄”だった――。",
+        "システムを開発したのは、鈴木税務経営事務所（名古屋市）の鈴木昌道代表。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "待っていたのは月100時間の",
+        "保守地獄",
+        "一体何が起きた"
+      ],
+      "heat": {
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 272,
+          "ageHours": 17,
+          "crossSources": 1,
+          "velocity": 16.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-af3777f2",
+      "title": "自宅の給湯器が「AIデータセンター」に　GPUの排熱で湯を沸かす新モデルが登場",
+      "url": "https://japan.cnet.com/article/35256459/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-16T07:20:03.000Z",
+      "summaryJa": [
+        "シャワーの湯を沸かすのに、どのみち電気も水も使う。",
+        "ならば、その電気と水で人工知能（AI）も動かせないか。",
+        "Superheatがテクノロジー展示会「CES 2027」で投げかけるのは、そんな問いだ。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "自宅の給湯器が",
+        "AIデータセンター",
+        "GPUの排熱で湯を沸かす新モデルが登場"
+      ],
+      "heat": {
+        "temperature": 80,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 107,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 8.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-f6df6817",
+      "title": "日銀が金融政策決定会合 利上げを最終判断の見通し",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92721",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-16T19:09:07.000Z",
+      "summaryJa": [
+        "日銀は、きょうから金融政策決定会合を開きます。",
+        "前回の会合で基調的な物価上昇率が目標とする2％に達したと判断しましたが、金融環境は依然として緩和的で物価を押し上げる圧力がかかっているとして、政策金利…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "日銀が金融政策決定会合",
+        "利上げを最終判断の見通し"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-3f004bf5",
+      "title": "民泊トラブル対応で観光庁が夜間・休日のコールセンター開設",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92740",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-16T19:00:26.000Z",
+      "summaryJa": [
+        "騒音など民泊をめぐるトラブルが後を絶たないことから、観光庁は17日から東京 新宿区などで夜間や休日に近隣住民からの苦情を受け付けるコールセンターを開設し、情報の",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "民泊トラブル対応で観光庁が夜間",
+        "休日のコールセンター開設"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-85a88e3a",
+      "title": "英BBC受信料 全世帯支払いの新制度を導入へ",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92773",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-16T19:54:00.000Z",
+      "summaryJa": [
+        "イギリス政府は、公共放送BBCの受信料について2028年からすべての世帯に支払いを義務づける新たな制度を導入する一方、金額を現在より引き下げる方針を発表しました",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "英BBC受信料",
+        "全世帯支払いの新制度を導入へ"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-8032789e",
+      "title": "アシアナ航空が大韓航空と統合 38年の歴史に幕",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de92745",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-16T18:57:26.000Z",
+      "summaryJa": [
+        "韓国最大手の航空会社、大韓航空と国内2位のアシアナ航空が17日経営統合し、アシアナ航空は40年近くの歴史に幕を下ろしました。",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "アシアナ航空が大韓航空と統合",
+        "38年の歴史に幕"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-ff41fbc3",
+      "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
+      "url": "https://type.jp/et/feature/32323/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-16T05:23:29.000Z",
+      "summaryJa": [
+        "転職・求人情報サイトのtype エンジニアtype スキル コードを1行も書かず、レビューもAIに任せる。",
+        "Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 NEW!",
+        "2026."
+      ],
+      "category": "programming",
+      "keywords": [
+        "コードを1行も書かず",
+        "レビューもAIに任せる",
+        "Rubyの父",
+        "エンジニアtype",
+        "転職type"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 405,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 27.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-e4703e61",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-16T15:19:06.000Z",
+      "summaryJa": [
+        "Opensky – Open-source alternative to OpenAI Skydiv",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Opensky",
+        "source",
+        "alternative",
+        "OpenAI",
+        "Skydive"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 297,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 59.7
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-5cec86bb",
+      "title": "リヴァプール 対 ボーンマス",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%AA%E3%83%B4%E3%82%A1%E3%83%97%E3%83%BC%E3%83%AB%20%E5%AF%BE%20%E3%83%9C%E3%83%BC%E3%83%B3%E3%83%9E%E3%82%B9",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-16T19:30:00.000Z",
+      "summaryJa": [
+        "リヴァプール 対 ボーンマス",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "リヴァプール",
+        "ボーンマス"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-8147e4da",
+      "title": "clima",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=clima",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-16T19:10:00.000Z",
+      "summaryJa": [
+        "clima",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "clima"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-04255498",
+      "title": "大前 元紀",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%A4%A7%E5%89%8D%20%E5%85%83%E7%B4%80",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-16T17:10:00.000Z",
+      "summaryJa": [
+        "大前 元紀",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "大前",
+        "元紀"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-5cbb5740",
+      "title": "the-momentum/open-wearables — Self-hosted platform to unify wearable health data through one AI-ready API.",
+      "url": "https://github.com/the-momentum/open-wearables",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-16T19:02:27Z",
+      "summaryJa": [
+        "Self-hosted platform to unify wearable health data through one AI-ready API.",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "momentum/open",
+        "wearables",
+        "Self",
+        "hosted",
+        "platform"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "ウェアラブル端末の健康データをセルフホスト環境で一括集約するオープンソース基盤です。自分だけのヘルスケアダッシュボード構築を目指す作製好きには絶好の実験台となります。"
+  },
+  "unavailableSources": []
+}

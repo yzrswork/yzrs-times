@@ -225,6 +225,13 @@
       "edition": "midday",
       "theme": "機器状態の透過とコンテキストの調律",
       "path": "issues/2026-12-16-midday.json"
+    },
+    {
+      "issueNo": 319,
+      "date": "2026-12-17",
+      "edition": "morning",
+      "theme": "保守の現実と熱量の再利用",
+      "path": "issues/2026-12-17-morning.json"
     }
   ]
 }
