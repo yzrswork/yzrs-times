@@ -1,69 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "e8829cbcba0adb62": {
-      "url": "https://tech.smarthr.jp/entry/2026/09/16/110205",
-      "summaryJa": [
-        "こんにちは。",
-        "SmartHRの情シス領域でプロダクトエンジニアをしているaniです。",
-        "入社して3か月が経ちました。"
-      ],
-      "cachedAt": "2026-09-16T20:19:01.384Z"
-    },
-    "1b68cfd0469681cf": {
-      "url": "https://www.itmedia.co.jp/news/article/2609/16/2000001527/",
-      "summaryJa": [
-        "誰にも見せるつもりのない原稿をクラウドに置いただけで、メールも含めたアカウントごと失う──「うわこい」「あきそら」といった青年向け漫画を手掛ける漫画家の糸杉柾宏",
-        ".",
-        "."
-      ],
-      "cachedAt": "2026-09-16T20:19:01.384Z"
-    },
-    "1b0740bb46c5bf52": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260916de50687",
-      "summaryJa": [
-        "アメリカのFRB＝連邦準備制度理事会は、金融政策を決める会合を開き、16日、0.",
-        "25％の利上げを決定したと発表しました。",
-        "利上げは2023年7月以来3年2か月ぶりで、イラン情勢を背景にインフレが再加速…"
-      ],
-      "cachedAt": "2026-09-16T20:19:01.384Z"
-    },
-    "9d3ccec76ab46689": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260917de50695",
-      "summaryJa": [
-        "高市総理大臣は、政権が掲げる重要政策の推進に向けて17日、内閣改造を行います。",
-        "木原官房長官、片山財務大臣、茂木外務大臣、小泉防衛大臣を留任させる意向を固め、政権の骨格を維持する方針です。",
-        "また、日本…"
-      ],
-      "cachedAt": "2026-09-16T20:19:01.384Z"
-    },
-    "f368e21fd053cec9": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260916de50669",
-      "summaryJa": [
-        "スイスの国際組織がまとめた世界各国の男女間の平等に関する調査で、日本は145か国の中で117位となりました。",
-        "女性初の高市総理大臣の就任で「政治参加」の指数が改善したものの「経済」の分野では後退し、依然…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-16T20:19:01.384Z"
-    },
-    "469e78de9e019b5e": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260916de50674",
-      "summaryJa": [
-        "16日午後9時、日本のはるか南東の海上で台風25号が発生しました。",
-        "18日以降、小笠原諸島に近づいた後、本州の南の海上に進むおそれがあります。",
-        "連休の天気に影響を与える可能性があり、最新の情報を確認するよ…"
-      ],
-      "cachedAt": "2026-09-16T20:19:01.384Z"
-    },
-    "3c0198daa71dab97": {
-      "url": "https://corp.helpfeel.com/news/news-20260916-1",
-      "summaryJa": [
-        "株式会社Helpfeel（本社：京都府京都市、代表取締役 CEO：洛西一周、以下：当社）が提供する画像共有サービス「Gyazo」において、第三者による不正アクセ",
-        "現在、不正アクセスに利用された経路.",
-        "."
-      ],
-      "cachedAt": "2026-09-16T20:19:01.384Z"
-    },
     "f37093a162dcf42e": {
       "url": "https://zenn.dev/rescuenow/articles/5aa26aebd7ae78",
       "summaryJa": [
@@ -15975,6 +15912,123 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-15T20:18:18.602Z"
+    },
+    "7458c63be5739191": {
+      "url": "https://zenn.dev/ik11235/articles/bambu-a1mini-lan-mqtt-monitor",
+      "summaryJa": [
+        "最近、Bambu LabのA1 miniという3Dプリンタにハマっています。",
+        "なにか拡張できないかなと調べるうちに、このプリンタには外から状態を読める口があることを知りました。",
+        "それを触ってみたくなったのが、この記事のきっかけです。"
+      ],
+      "cachedAt": "2026-12-16T02:48:56.549Z"
+    },
+    "ca3e063762c3f7dd": {
+      "url": "https://hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy/",
+      "summaryJa": [
+        "The original Game Boy didn’t offer much in the way of racing games.",
+        "Super R.",
+        "C."
+      ],
+      "cachedAt": "2026-12-16T02:48:56.549Z"
+    },
+    "0103ca728980186e": {
+      "url": "https://zenn.dev/i_shinya/articles/orca-bots-context-2",
+      "summaryJa": [
+        "前回の記事ではOrca BotsのHome Chatが膨らみ続ける問題を調べ、コンテキスト量を監視するhookを自前で足しました。",
+        "その後も対策は続いています。",
+        "この記事はシリーズの2本目です。"
+      ],
+      "cachedAt": "2026-12-16T02:48:56.549Z"
+    },
+    "67abdc1c7f396701": {
+      "url": "https://zenn.dev/fumi3333/articles/phone-robot-matome",
+      "summaryJa": [
+        "廊下を進んで、壁の手前で止まる。",
+        "市販のトイラジコンにスマートフォンを頭脳として載せ、追加の部品代1,998円でそこまで来ました。",
+        "壁の手前で止まるテスト。"
+      ],
+      "cachedAt": "2026-12-16T02:48:56.549Z"
+    },
+    "d6015d64d60d42de": {
+      "url": "https://zenn.dev/kaminariume/articles/lock-sensor-kept-sending-after-server-rebuild",
+      "summaryJa": [
+        "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。",
+        "筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。",
+        "文章には直接手を入れず、修正はAIへの依頼で行っています。"
+      ],
+      "cachedAt": "2026-12-16T02:48:56.549Z"
+    },
+    "df4fb84dfa71608f": {
+      "url": "https://zenn.dev/machineworks_jp/articles/446b2a86224065",
+      "summaryJa": [
+        "工作機械の動画を見ていて、こんな疑問を持ったことはないでしょうか。",
+        "「主軸を速く回せば、それだけ速く削れるはず」 「でも送り速度も上げないと、工具がこすれるだけになるって聞いた」 どちらも正しいのですが、両者は別々のつまみではあ",
+        "切削加工では、回転数・送り・工具径・刃数が数式で結ばれていて、1つを変えると「切りくずの厚さ」が変わります。"
+      ],
+      "cachedAt": "2026-12-16T02:48:56.549Z"
+    },
+    "5f0df9f5133baa1e": {
+      "url": "https://www.ifixit.com/News/120317/homeview-teardown-a-surprising-step-backward",
+      "summaryJa": [
+        "Apple’s first iPad-stuck-to-a-HomePod smarthome hub landed on our teardown table",
+        "We’ve taken apart plenty of iPads and HomePods.",
+        "…"
+      ],
+      "cachedAt": "2026-12-16T02:48:56.549Z"
+    },
+    "4a07d48109f1cf2c": {
+      "url": "https://www.ifixit.com/News/121370/ifixit-asks-the-copyright-office-for-one-repair-exemption-to-rule-them-all",
+      "summaryJa": [
+        "What do 3D printed rocket parts, EV battery chassis, and custom golf club heads ",
+        "They’re made with robots run by a Yaskawa DX200 robot controller.",
+        "Thousands of…"
+      ],
+      "cachedAt": "2026-12-16T02:48:56.549Z"
+    },
+    "1bae3575b3e2adf3": {
+      "url": "https://zenn.dev/mikan_919/books/ai-dev-without-reading-code",
+      "summaryJa": [
+        "実装の大部分をAIエージェントに任せてコードをほぼ読まなくなった個人開発者が、半年間の開発と撤退で実際に踏んだ地雷と、コードを読まずに破綻を防ぐ外堀（失敗台帳・",
+        "出典: Zenn Claude Code",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-16T02:48:56.549Z"
+    },
+    "ee0d53d44fb75483": {
+      "url": "https://zenn.dev/genda_jp/articles/2e557bf3f59b9a",
+      "summaryJa": [
+        "ベテランの頭のなかにしかない仕事の勘どころを、次の人に引き継ぎたい。",
+        "そう考えて「どういうときに、どうしているんですか」と聞いても、うまく言葉になって返ってくることは少ないと思います。",
+        "長年の経験で身についた判断は本人にとって当たり前すぎて、改めて説明しようとすると何から話せばよいか分からなくなります。"
+      ],
+      "cachedAt": "2026-12-16T02:48:56.549Z"
+    },
+    "1331141b491dc772": {
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "summaryJa": [
+        "Rtings discovers TV firmware mentioning their name",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-16T02:48:56.549Z"
+    },
+    "e9dc207bf569c51d": {
+      "url": "https://www.cannorin.net/blog/2026-12-16-lean",
+      "summaryJa": [
+        "Mathematics is now a subfield of computer science.",
+        "— Pedro Domingos (@pmddomingos) November 21, 2026 大学時代に ε-δ 論法に挫折し，暗記でなんとか試験を乗り越",
+        "そんな自分でも，コーディング LLM に Lean で書いてもらえば大丈夫！"
+      ],
+      "cachedAt": "2026-12-16T02:48:56.549Z"
+    },
+    "7fa8d94f95b1519d": {
+      "url": "https://github.com/gamosoft/NoteDiscovery",
+      "summaryJa": [
+        "Your Self-Hosted Knowledge Base",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-16T02:48:56.549Z"
     }
   }
 }

@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-d4a9ebeb",
-      "url": "https://github.com/aitjcize/esp32-photoframe",
-      "date": "2026-11-16"
-    },
-    {
-      "id": "github-gems-b899f681",
-      "url": "https://github.com/alexgreensh/anidoodle",
-      "date": "2026-11-16"
-    },
-    {
       "id": "github-gems-9afe73ad",
       "url": "https://github.com/compozy/compozy",
       "date": "2026-11-17"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-9388d08f",
       "url": "https://github.com/lissy93/portainer-templates",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "github-gems-e5d5441d",
+      "url": "https://github.com/gamosoft/NoteDiscovery",
       "date": "2026-12-16"
     }
   ]

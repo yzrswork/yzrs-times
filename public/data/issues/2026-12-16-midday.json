@@ -1,0 +1,555 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 318,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-16",
+  "dateDisplay": "Wednesday, December 16, 2026",
+  "pressTimeJst": "2026-12-16 12:00",
+  "generatedAt": "2026-12-16T02:47:29.860Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "機器状態の透過とコンテキストの調律",
+    "note": "手元にある3Dプリンタやレトロ機器の内部情報を可視化し、AIエージェントの記憶やコンテキストを調律して作業効率を高める知見を集めました。"
+  },
+  "editorial": {
+    "comment": "今週は、A1 miniのMQTT通信を拾って印刷状況をスマホに通知する仕組みを試してみるのがおすすめです。標準のクラウドアプリ頼みから抜け出し、ローカルネットワーク内で印刷完了や温度変化を自分のツールに組み込む楽しさが味わえます。 —— YZRS Times 編集長",
+    "passedOver": "トレンドマイクロのお客さま情報漏洩やiOSゼロデイ脆弱性などセキュリティ系のニュースが集中しましたが、本号のテーマに絞るため見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "曇り",
+    "icon": "cloudy",
+    "tempMax": 9,
+    "tempMin": 5,
+    "precipChancePct": 19
+  },
+  "market": {
+    "fearGreed": {
+      "value": 6,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 44837,
+        "priceJpy": 7258461,
+        "change24hPct": -1.34,
+        "sparkline7d": [
+          47678.82,
+          48678.73,
+          46816.72,
+          47803.92,
+          47625.47,
+          46492.11,
+          44402.07
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1398.26,
+        "priceJpy": 226360,
+        "change24hPct": 0.83,
+        "sparkline7d": [
+          1433.57,
+          1478.41,
+          1452.99,
+          1467.02,
+          1468.27,
+          1431.26,
+          1387.27
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.117876,
+        "priceJpy": 19.08,
+        "change24hPct": -0.34,
+        "sparkline7d": [
+          0.122021,
+          0.1228,
+          0.119754,
+          0.124015,
+          0.122823,
+          0.119827,
+          0.117129
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 181.66,
+        "priceJpy": 29408,
+        "change24hPct": 0.14,
+        "sparkline7d": [
+          186.82,
+          186.17,
+          180.51,
+          184.65,
+          187.58,
+          182.87,
+          179.18
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-3dprinter-7458c63b",
+    "hackaday-ca3e0637",
+    "zenn-claudecode-0103ca72"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "zenn-denshi-67abdc1c",
+        "zenn-denshi-d6015d64"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "zenn-3dprinter-df4fb84d"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": [
+        "ifixit-news-5f0df9f5",
+        "ifixit-news-4a07d481"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-1bae3575",
+        "zenn-claudecode-ee0d53d4"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hn-front-a04439b0",
+        "hatebu-it-e9dc207b"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-3dprinter-7458c63b",
+      "title": "Bambu Lab A1 miniをLANだけで見張る：MQTTの状態遷移を実測し、スマホに通知してMackerelでグラフにする",
+      "url": "https://zenn.dev/ik11235/articles/bambu-a1mini-lan-mqtt-monitor",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-15T03:00:07.000Z",
+      "summaryJa": [
+        "最近、Bambu LabのA1 miniという3Dプリンタにハマっています。",
+        "なにか拡張できないかなと調べるうちに、このプリンタには外から状態を読める口があることを知りました。",
+        "それを触ってみたくなったのが、この記事のきっかけです。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Bambu",
+        "Lab",
+        "A1"
+      ],
+      "heat": {
+        "temperature": 48,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 24,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-ca3e0637",
+      "title": "Engine Tuning and Digital Dash on the Game Boy",
+      "url": "https://hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-15T16:30:00.000Z",
+      "summaryJa": [
+        "The original Game Boy didn’t offer much in the way of racing games.",
+        "Super R.",
+        "C."
+      ],
+      "category": "make",
+      "keywords": [
+        "Engine",
+        "Tuning",
+        "Digital",
+        "Dash",
+        "Game"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-0103ca72",
+      "title": "Orca Botsのコンテキスト肥大化への自前対策 #2 毎回読み込むユーザー設定を減らす",
+      "url": "https://zenn.dev/i_shinya/articles/orca-bots-context-2",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-15T16:39:39.000Z",
+      "summaryJa": [
+        "前回の記事ではOrca BotsのHome Chatが膨らみ続ける問題を調べ、コンテキスト量を監視するhookを自前で足しました。",
+        "その後も対策は続いています。",
+        "この記事はシリーズの2本目です。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Orca",
+        "Botsのコンテキスト肥大化への自前対策",
+        "毎回読み込むユーザー設定を減らす"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-67abdc1c",
+      "title": "部品代1,998円。トイラジコンにスマホを載せて、壁の手前で止まる自律走行車を作った",
+      "url": "https://zenn.dev/fumi3333/articles/phone-robot-matome",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-15T11:16:16.000Z",
+      "summaryJa": [
+        "廊下を進んで、壁の手前で止まる。",
+        "市販のトイラジコンにスマートフォンを頭脳として載せ、追加の部品代1,998円でそこまで来ました。",
+        "壁の手前で止まるテスト。"
+      ],
+      "category": "make",
+      "keywords": [
+        "部品代1",
+        "998円",
+        "トイラジコンにスマホを載せて",
+        "壁の手前で止まる自律走行車を作った"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 16,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-d6015d64",
+      "title": "玄関の鍵を無線の磁気センサーで見る。サーバーを作り直したら、受信機だけが送り続けていた",
+      "url": "https://zenn.dev/kaminariume/articles/lock-sensor-kept-sending-after-server-rebuild",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-15T10:34:53.000Z",
+      "summaryJa": [
+        "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。",
+        "筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。",
+        "文章には直接手を入れず、修正はAIへの依頼で行っています。"
+      ],
+      "category": "make",
+      "keywords": [
+        "玄関の鍵を無線の磁気センサーで見る",
+        "サーバーを作り直したら",
+        "受信機だけが送り続けていた"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 16,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-df4fb84d",
+      "title": "回転数を上げれば速く削れる、は半分ウソ。切削速度・送り・切りくず厚さの関係を数式でほどく",
+      "url": "https://zenn.dev/machineworks_jp/articles/446b2a86224065",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-15T10:55:46.000Z",
+      "summaryJa": [
+        "工作機械の動画を見ていて、こんな疑問を持ったことはないでしょうか。",
+        "「主軸を速く回せば、それだけ速く削れるはず」 「でも送り速度も上げないと、工具がこすれるだけになるって聞いた」 どちらも正しいのですが、両者は別々のつまみではあ",
+        "切削加工では、回転数・送り・工具径・刃数が数式で結ばれていて、1つを変えると「切りくずの厚さ」が変わります。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "回転数を上げれば速く削れる",
+        "切削速度",
+        "送り",
+        "切りくず厚さの関係を数式でほどく"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 16,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "ifixit-news-5f0df9f5",
+      "title": "HomeView Teardown: A Surprising Step Backward",
+      "url": "https://www.ifixit.com/News/120317/homeview-teardown-a-surprising-step-backward",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-11-17T20:37:32.000Z",
+      "summaryJa": [
+        "Apple’s first iPad-stuck-to-a-HomePod smarthome hub landed on our teardown table",
+        "We’ve taken apart plenty of iPads and HomePods.",
+        "…"
+      ],
+      "category": "general",
+      "keywords": [
+        "HomeView",
+        "Teardown",
+        "Surprising",
+        "Step",
+        "Backward"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 678,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "ifixit-news-4a07d481",
+      "title": "iFixit Asks the Copyright Office for One Repair Exemption to Rule Them All",
+      "url": "https://www.ifixit.com/News/121370/ifixit-asks-the-copyright-office-for-one-repair-exemption-to-rule-them-all",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-12-15T00:52:22.000Z",
+      "summaryJa": [
+        "What do 3D printed rocket parts, EV battery chassis, and custom golf club heads ",
+        "They’re made with robots run by a Yaskawa DX200 robot controller.",
+        "Thousands of…"
+      ],
+      "category": "general",
+      "keywords": [
+        "iFixit",
+        "Asks",
+        "Copyright",
+        "Office",
+        "Exemption"
+      ],
+      "heat": {
+        "temperature": 47,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 26,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-1bae3575",
+      "title": "コードを読まないままAIと開発して踏んだ地雷と、破綻させない外堀の作り方",
+      "url": "https://zenn.dev/mikan_919/books/ai-dev-without-reading-code",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-15T14:02:10.000Z",
+      "summaryJa": [
+        "実装の大部分をAIエージェントに任せてコードをほぼ読まなくなった個人開発者が、半年間の開発と撤退で実際に踏んだ地雷と、コードを読まずに破綻を防ぐ外堀（失敗台帳・",
+        "出典: Zenn Claude Code",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "破綻させない外堀の作り方"
+      ],
+      "heat": {
+        "temperature": 56,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 13,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-ee0d53d4",
+      "title": "聞いても言葉にならない暗黙知の引き継ぎ方：AIの叩き台への「違う」を作法にしてAgent Skillに残す三つのコツ",
+      "url": "https://zenn.dev/genda_jp/articles/2e557bf3f59b9a",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-15T15:01:05.000Z",
+      "summaryJa": [
+        "ベテランの頭のなかにしかない仕事の勘どころを、次の人に引き継ぎたい。",
+        "そう考えて「どういうときに、どうしているんですか」と聞いても、うまく言葉になって返ってくることは少ないと思います。",
+        "長年の経験で身についた判断は本人にとって当たり前すぎて、改めて説明しようとすると何から話せばよいか分からなくなります。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "違う",
+        "Skillに残す三つのコツ"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-a04439b0",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-16T00:26:59.000Z",
+      "summaryJa": [
+        "Rtings discovers TV firmware mentioning their name",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Rtings",
+        "discovers",
+        "TV",
+        "firmware",
+        "mentioning"
+      ],
+      "heat": {
+        "temperature": 86,
+        "signals": {
+          "hnPoints": 190,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 81.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-e9dc207b",
+      "title": "今すぐ Lean を使うのをやめてください - cannorin.net",
+      "url": "https://www.cannorin.net/blog/2026-12-16-lean",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-15T15:39:32.000Z",
+      "summaryJa": [
+        "Mathematics is now a subfield of computer science.",
+        "— Pedro Domingos (@pmddomingos) November 21, 2026 大学時代に ε-δ 論法に挫折し，暗記でなんとか試験を乗り越",
+        "そんな自分でも，コーディング LLM に Lean で書いてもらえば大丈夫！"
+      ],
+      "category": "programming",
+      "keywords": [
+        "今すぐ",
+        "Lean",
+        "cannorin.net"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 211,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 19
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-e5d5441d",
+      "title": "gamosoft/NoteDiscovery — Your Self-Hosted Knowledge Base",
+      "url": "https://github.com/gamosoft/NoteDiscovery",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-16T02:19:56Z",
+      "summaryJa": [
+        "Your Self-Hosted Knowledge Base",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "Self",
+        "Hosted",
+        "Knowledge",
+        "Base"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "自分だけのナレッジベースをセルフホストして運用したい人に最適なツールです。シンプルで無駄のない構築手法は、日々の作業メモや知見をローカルに蓄積する環境作りに重宝します。"
+  },
+  "unavailableSources": []
+}

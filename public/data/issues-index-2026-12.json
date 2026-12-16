@@ -218,6 +218,13 @@
       "edition": "morning",
       "theme": "操作環境の刷新と自律制御の節目",
       "path": "issues/2026-12-16-morning.json"
+    },
+    {
+      "issueNo": 318,
+      "date": "2026-12-16",
+      "edition": "midday",
+      "theme": "機器状態の透過とコンテキストの調律",
+      "path": "issues/2026-12-16-midday.json"
     }
   ]
 }

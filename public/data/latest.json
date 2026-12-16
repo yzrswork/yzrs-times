@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 317,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 318,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2026-12-16",
   "dateDisplay": "Wednesday, December 16, 2026",
-  "pressTimeJst": "2026-12-16 05:00",
-  "generatedAt": "2026-12-15T20:17:43.346Z",
+  "pressTimeJst": "2026-12-16 12:00",
+  "generatedAt": "2026-12-16T02:47:29.860Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,208 +14,165 @@
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "操作環境の刷新と自律制御の節目",
-    "note": "新ターミナルRexへの移行やOpenPilot 1.0の登場など、手元の環境や自律制御の道具が節目を迎える動きに注目しました。"
+    "title": "機器状態の透過とコンテキストの調律",
+    "note": "手元にある3Dプリンタやレトロ機器の内部情報を可視化し、AIエージェントの記憶やコンテキストを調律して作業効率を高める知見を集めました。"
   },
   "editorial": {
-    "comment": "今週は、新しいターミナル「Rex」を導入して開発環境を刷新してみるのがおすすめです。リモート接続先でもローカルと同等のレスポンスで操作できる快適さを手元の作業で試すと、毎日のコマンド操作やログ確認の効率が格段に上がります。 —— YZRS Times 編集長",
-    "passedOver": "トレンドマイクロの顧客情報漏洩やiOSのゼロデイ脆弱性公表などの事故速報は、手元の作り手環境への直接影響が限定的なため見送りました。",
+    "comment": "今週は、A1 miniのMQTT通信を拾って印刷状況をスマホに通知する仕組みを試してみるのがおすすめです。標準のクラウドアプリ頼みから抜け出し、ローカルネットワーク内で印刷完了や温度変化を自分のツールに組み込む楽しさが味わえます。 —— YZRS Times 編集長",
+    "passedOver": "トレンドマイクロのお客さま情報漏洩やiOSゼロデイ脆弱性などセキュリティ系のニュースが集中しましたが、本号のテーマに絞るため見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
-    "summary": "晴れ時々曇り",
-    "icon": "partly-cloudy",
-    "tempMax": 8,
+    "summary": "曇り",
+    "icon": "cloudy",
+    "tempMax": 9,
     "tempMin": 5,
-    "precipChancePct": 22
+    "precipChancePct": 19
   },
   "market": {
     "fearGreed": {
-      "value": 5,
+      "value": 6,
       "label": "Extreme Fear"
     },
     "coins": [
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 45349,
-        "priceJpy": 7337693,
-        "change24hPct": -2.57,
+        "priceUsd": 44837,
+        "priceJpy": 7258461,
+        "change24hPct": -1.34,
         "sparkline7d": [
-          47640.72,
-          50425.16,
-          46621.6,
-          47467.28,
-          47673.91,
-          46637.86,
-          45297.1
+          47678.82,
+          48678.73,
+          46816.72,
+          47803.92,
+          47625.47,
+          46492.11,
+          44402.07
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1405.73,
-        "priceJpy": 227453,
-        "change24hPct": -2.19,
+        "priceUsd": 1398.26,
+        "priceJpy": 226360,
+        "change24hPct": 0.83,
         "sparkline7d": [
-          1433.86,
-          1510,
-          1448.61,
-          1458.87,
-          1471.94,
-          1453.17,
-          1401.24
+          1433.57,
+          1478.41,
+          1452.99,
+          1467.02,
+          1468.27,
+          1431.26,
+          1387.27
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.118861,
-        "priceJpy": 19.23,
-        "change24hPct": -1.26,
+        "priceUsd": 0.117876,
+        "priceJpy": 19.08,
+        "change24hPct": -0.34,
         "sparkline7d": [
-          0.122188,
-          0.122951,
-          0.118417,
-          0.123642,
-          0.124753,
-          0.121445,
-          0.118561
+          0.122021,
+          0.1228,
+          0.119754,
+          0.124015,
+          0.122823,
+          0.119827,
+          0.117129
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 181.88,
-        "priceJpy": 29429,
-        "change24hPct": -0.75,
+        "priceUsd": 181.66,
+        "priceJpy": 29408,
+        "change24hPct": 0.14,
         "sparkline7d": [
-          185.61,
-          187.36,
-          182.16,
-          185.79,
-          185.2,
-          185.35,
-          180.42
+          186.82,
+          186.17,
+          180.51,
+          184.65,
+          187.58,
+          182.87,
+          179.18
         ]
       }
     ]
   },
   "top": [
-    "hatebu-it-2cb11c7a",
-    "hn-front-c0e4da36",
-    "yahoo-topics-e008a70a"
+    "zenn-3dprinter-7458c63b",
+    "hackaday-ca3e0637",
+    "zenn-claudecode-0103ca72"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-top-68afde92",
-        "nhk-top-29478ebc",
-        "yahoo-topics-3a21ea90"
+        "zenn-denshi-67abdc1c",
+        "zenn-denshi-d6015d64"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
       "articleIds": [
-        "hn-front-0983dcdb",
-        "hn-front-86887746"
+        "zenn-3dprinter-df4fb84d"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "repair",
+      "title": "直す",
       "articleIds": [
-        "gtrends-jp-6df49b49",
-        "gtrends-jp-bd924581",
-        "gtrends-jp-2601f133"
+        "ifixit-news-5f0df9f5",
+        "ifixit-news-4a07d481"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-1bae3575",
+        "zenn-claudecode-ee0d53d4"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hn-front-a04439b0",
+        "hatebu-it-e9dc207b"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hatebu-it-2cb11c7a",
-      "title": "ターミナルを Rex に移管したら最高すぎた！ | ashunar0",
-      "url": "https://ashunar0.dev/posts/rex-terminal/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-15T14:03:45.000Z",
+      "id": "zenn-3dprinter-7458c63b",
+      "title": "Bambu Lab A1 miniをLANだけで見張る：MQTTの状態遷移を実測し、スマホに通知してMackerelでグラフにする",
+      "url": "https://zenn.dev/ik11235/articles/bambu-a1mini-lan-mqtt-monitor",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-15T03:00:07.000Z",
       "summaryJa": [
-        "Rex.",
-        "The magical, modern terminal.",
-        "A terminal that makes every machine feel local, built by the makers of Ghostty."
+        "最近、Bambu LabのA1 miniという3Dプリンタにハマっています。",
+        "なにか拡張できないかなと調べるうちに、このプリンタには外から状態を読める口があることを知りました。",
+        "それを触ってみたくなったのが、この記事のきっかけです。"
       ],
-      "category": "programming",
+      "category": "3dprint",
       "keywords": [
-        "Rex",
-        "ashunar0"
+        "Bambu",
+        "Lab",
+        "A1"
       ],
       "heat": {
-        "temperature": 81,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 43,
-          "ageHours": 6,
-          "crossSources": 1,
-          "velocity": 6.9
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-c0e4da36",
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-15T19:14:36.000Z",
-      "summaryJa": [
-        "OpenPilot 1.0",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
-      "keywords": [
-        "OpenPilot"
-      ],
-      "heat": {
-        "temperature": 90,
-        "signals": {
-          "hnPoints": 134,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 127.4
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "yahoo-topics-e008a70a",
-      "title": "ローソン アバター接客を大幅増へ",
-      "url": "https://news.yahoo.co.jp/pickup/6606387?source=rss",
-      "source": "Yahoo!ニュース トピックス",
-      "sourceId": "yahoo-topics",
-      "publishedAt": "2026-12-15T15:20:00.000Z",
-      "summaryJa": [
-        "ローソン アバター接客を大幅増へ",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "ローソン",
-        "アバター接客を大幅増へ"
-      ],
-      "heat": {
-        "temperature": 53,
+        "temperature": 48,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 5,
+          "ageHours": 24,
           "crossSources": 1,
           "velocity": 0
         }
@@ -223,30 +180,245 @@
       "image": null
     },
     {
-      "id": "nhk-top-68afde92",
-      "title": "G20首脳宣言 日本提案踏まえ“重要鉱物など輸出規制回避”調整",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92176",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-15T19:34:11.000Z",
+      "id": "hackaday-ca3e0637",
+      "title": "Engine Tuning and Digital Dash on the Game Boy",
+      "url": "https://hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-15T16:30:00.000Z",
       "summaryJa": [
-        "G20サミットでは、日本側の提案を踏まえ首脳宣言に各国に対して重要鉱物などの不要な輸出規制を回避するよう強く求めることなどが盛り込まれる方向で調整が進められてい",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
+        "The original Game Boy didn’t offer much in the way of racing games.",
+        "Super R.",
+        "C."
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "G20首脳宣言",
-        "日本提案踏まえ",
-        "重要鉱物など輸出規制回避",
-        "調整"
+        "Engine",
+        "Tuning",
+        "Digital",
+        "Dash",
+        "Game"
       ],
       "heat": {
-        "temperature": 60,
+        "temperature": 52,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-0103ca72",
+      "title": "Orca Botsのコンテキスト肥大化への自前対策 #2 毎回読み込むユーザー設定を減らす",
+      "url": "https://zenn.dev/i_shinya/articles/orca-bots-context-2",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-15T16:39:39.000Z",
+      "summaryJa": [
+        "前回の記事ではOrca BotsのHome Chatが膨らみ続ける問題を調べ、コンテキスト量を監視するhookを自前で足しました。",
+        "その後も対策は続いています。",
+        "この記事はシリーズの2本目です。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Orca",
+        "Botsのコンテキスト肥大化への自前対策",
+        "毎回読み込むユーザー設定を減らす"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-67abdc1c",
+      "title": "部品代1,998円。トイラジコンにスマホを載せて、壁の手前で止まる自律走行車を作った",
+      "url": "https://zenn.dev/fumi3333/articles/phone-robot-matome",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-15T11:16:16.000Z",
+      "summaryJa": [
+        "廊下を進んで、壁の手前で止まる。",
+        "市販のトイラジコンにスマートフォンを頭脳として載せ、追加の部品代1,998円でそこまで来ました。",
+        "壁の手前で止まるテスト。"
+      ],
+      "category": "make",
+      "keywords": [
+        "部品代1",
+        "998円",
+        "トイラジコンにスマホを載せて",
+        "壁の手前で止まる自律走行車を作った"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 16,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-d6015d64",
+      "title": "玄関の鍵を無線の磁気センサーで見る。サーバーを作り直したら、受信機だけが送り続けていた",
+      "url": "https://zenn.dev/kaminariume/articles/lock-sensor-kept-sending-after-server-rebuild",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-15T10:34:53.000Z",
+      "summaryJa": [
+        "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。",
+        "筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。",
+        "文章には直接手を入れず、修正はAIへの依頼で行っています。"
+      ],
+      "category": "make",
+      "keywords": [
+        "玄関の鍵を無線の磁気センサーで見る",
+        "サーバーを作り直したら",
+        "受信機だけが送り続けていた"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 16,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-df4fb84d",
+      "title": "回転数を上げれば速く削れる、は半分ウソ。切削速度・送り・切りくず厚さの関係を数式でほどく",
+      "url": "https://zenn.dev/machineworks_jp/articles/446b2a86224065",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-15T10:55:46.000Z",
+      "summaryJa": [
+        "工作機械の動画を見ていて、こんな疑問を持ったことはないでしょうか。",
+        "「主軸を速く回せば、それだけ速く削れるはず」 「でも送り速度も上げないと、工具がこすれるだけになるって聞いた」 どちらも正しいのですが、両者は別々のつまみではあ",
+        "切削加工では、回転数・送り・工具径・刃数が数式で結ばれていて、1つを変えると「切りくずの厚さ」が変わります。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "回転数を上げれば速く削れる",
+        "切削速度",
+        "送り",
+        "切りくず厚さの関係を数式でほどく"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 16,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "ifixit-news-5f0df9f5",
+      "title": "HomeView Teardown: A Surprising Step Backward",
+      "url": "https://www.ifixit.com/News/120317/homeview-teardown-a-surprising-step-backward",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-11-17T20:37:32.000Z",
+      "summaryJa": [
+        "Apple’s first iPad-stuck-to-a-HomePod smarthome hub landed on our teardown table",
+        "We’ve taken apart plenty of iPads and HomePods.",
+        "…"
+      ],
+      "category": "general",
+      "keywords": [
+        "HomeView",
+        "Teardown",
+        "Surprising",
+        "Step",
+        "Backward"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 678,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "ifixit-news-4a07d481",
+      "title": "iFixit Asks the Copyright Office for One Repair Exemption to Rule Them All",
+      "url": "https://www.ifixit.com/News/121370/ifixit-asks-the-copyright-office-for-one-repair-exemption-to-rule-them-all",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-12-15T00:52:22.000Z",
+      "summaryJa": [
+        "What do 3D printed rocket parts, EV battery chassis, and custom golf club heads ",
+        "They’re made with robots run by a Yaskawa DX200 robot controller.",
+        "Thousands of…"
+      ],
+      "category": "general",
+      "keywords": [
+        "iFixit",
+        "Asks",
+        "Copyright",
+        "Office",
+        "Exemption"
+      ],
+      "heat": {
+        "temperature": 47,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 26,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-1bae3575",
+      "title": "コードを読まないままAIと開発して踏んだ地雷と、破綻させない外堀の作り方",
+      "url": "https://zenn.dev/mikan_919/books/ai-dev-without-reading-code",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-15T14:02:10.000Z",
+      "summaryJa": [
+        "実装の大部分をAIエージェントに任せてコードをほぼ読まなくなった個人開発者が、半年間の開発と撤退で実際に踏んだ地雷と、コードを読まずに破綻を防ぐ外堀（失敗台帳・",
+        "出典: Zenn Claude Code",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "破綻させない外堀の作り方"
+      ],
+      "heat": {
+        "temperature": 56,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 13,
           "crossSources": 2,
           "velocity": 0
         }
@@ -254,28 +426,28 @@
       "image": null
     },
     {
-      "id": "nhk-top-29478ebc",
-      "title": "宗教法人の不正利用 見極める判断項目をガイドライン案で明示",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261215de92140",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-15T20:05:01.000Z",
+      "id": "zenn-claudecode-ee0d53d4",
+      "title": "聞いても言葉にならない暗黙知の引き継ぎ方：AIの叩き台への「違う」を作法にしてAgent Skillに残す三つのコツ",
+      "url": "https://zenn.dev/genda_jp/articles/2e557bf3f59b9a",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-15T15:01:05.000Z",
       "summaryJa": [
-        "活動実態のない宗教法人が脱税などに悪用されるケースが相次ぐ中、文化庁は、法人の不正利用を見極める判断項目などを盛り込んだ初めてのガイドライン案を策定しました。",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
+        "ベテランの頭のなかにしかない仕事の勘どころを、次の人に引き継ぎたい。",
+        "そう考えて「どういうときに、どうしているんですか」と聞いても、うまく言葉になって返ってくることは少ないと思います。",
+        "長年の経験で身についた判断は本人にとって当たり前すぎて、改めて説明しようとすると何から話せばよいか分からなくなります。"
       ],
-      "category": "news",
+      "category": "workflow",
       "keywords": [
-        "宗教法人の不正利用",
-        "見極める判断項目をガイドライン案で明示"
+        "違う",
+        "Skillに残す三つのコツ"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 51,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 12,
           "crossSources": 1,
           "velocity": 0
         }
@@ -283,176 +455,63 @@
       "image": null
     },
     {
-      "id": "yahoo-topics-3a21ea90",
-      "title": "就航わずか3年 トキエア経営破綻",
-      "url": "https://news.yahoo.co.jp/pickup/6606384?source=rss",
-      "source": "Yahoo!ニュース トピックス",
-      "sourceId": "yahoo-topics",
-      "publishedAt": "2026-12-15T14:57:19.000Z",
-      "summaryJa": [
-        "就航わずか3年 トキエア経営破綻",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "就航わずか3年",
-        "トキエア経営破綻"
-      ],
-      "heat": {
-        "temperature": 53,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 5,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-0983dcdb",
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "url": "https://news.ycombinator.com/item?id=50908326",
+      "id": "hn-front-a04439b0",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
       "source": "Hacker News",
       "sourceId": "hn-front",
-      "publishedAt": "2026-12-15T18:02:09.000Z",
+      "publishedAt": "2026-12-16T00:26:59.000Z",
       "summaryJa": [
-        "I&#x27;m probably not alone in sitting through lots of demos of vibecoded intern",
-        ".",
-        "."
-      ],
-      "category": "tech",
-      "keywords": [
-        "co",
-        "workers",
-        "vibecoded",
-        "tools"
-      ],
-      "heat": {
-        "temperature": 83,
-        "signals": {
-          "hnPoints": 80,
-          "hatebuCount": 0,
-          "ageHours": 2,
-          "crossSources": 1,
-          "velocity": 35.4
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-86887746",
-      "title": "Principles of Loop Engineering",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-15T11:35:41.000Z",
-      "summaryJa": [
-        "Principles of Loop Engineering",
+        "Rtings discovers TV firmware mentioning their name",
         "出典: Hacker News",
         "詳細は元記事を参照してください。"
       ],
       "category": "tech",
       "keywords": [
-        "Principles",
-        "Loop",
-        "Engineering"
+        "Rtings",
+        "discovers",
+        "TV",
+        "firmware",
+        "mentioning"
       ],
       "heat": {
-        "temperature": 83,
+        "temperature": 86,
         "signals": {
-          "hnPoints": 452,
-          "hatebuCount": 0,
-          "ageHours": 9,
-          "crossSources": 1,
-          "velocity": 52
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-6df49b49",
-      "title": "関東 雪予報",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%96%A2%E6%9D%B1%20%E9%9B%AA%E4%BA%88%E5%A0%B1",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-15T16:40:00.000Z",
-      "summaryJa": [
-        "関東 雪予報",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "関東",
-        "雪予報"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 4,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-bd924581",
-      "title": "有馬記念",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%9C%89%E9%A6%AC%E8%A8%98%E5%BF%B5",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-15T20:00:00.000Z",
-      "summaryJa": [
-        "有馬記念",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "有馬記念"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-2601f133",
-      "title": "カロナール",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%82%AB%E3%83%AD%E3%83%8A%E3%83%BC%E3%83%AB",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-15T18:40:00.000Z",
-      "summaryJa": [
-        "カロナール",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "カロナール"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
+          "hnPoints": 190,
           "hatebuCount": 0,
           "ageHours": 2,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 81.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-e9dc207b",
+      "title": "今すぐ Lean を使うのをやめてください - cannorin.net",
+      "url": "https://www.cannorin.net/blog/2026-12-16-lean",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-15T15:39:32.000Z",
+      "summaryJa": [
+        "Mathematics is now a subfield of computer science.",
+        "— Pedro Domingos (@pmddomingos) November 21, 2026 大学時代に ε-δ 論法に挫折し，暗記でなんとか試験を乗り越",
+        "そんな自分でも，コーディング LLM に Lean で書いてもらえば大丈夫！"
+      ],
+      "category": "programming",
+      "keywords": [
+        "今すぐ",
+        "Lean",
+        "cannorin.net"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 211,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 19
         }
       },
       "image": null
@@ -460,24 +519,23 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-9388d08f",
-      "title": "lissy93/portainer-templates — 🚢 800+ 1-click Portainer app templates",
-      "url": "https://github.com/lissy93/portainer-templates",
+      "id": "github-gems-e5d5441d",
+      "title": "gamosoft/NoteDiscovery — Your Self-Hosted Knowledge Base",
+      "url": "https://github.com/gamosoft/NoteDiscovery",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-15T20:08:36Z",
+      "publishedAt": "2026-12-16T02:19:56Z",
       "summaryJa": [
-        "🚢 500+ 1-click Portainer app templates",
+        "Your Self-Hosted Knowledge Base",
         "出典: GitHub 小さなOSS",
         "詳細は元記事を参照してください。"
       ],
       "category": "oss",
       "keywords": [
-        "lissy93/portainer",
-        "templates",
-        "click",
-        "Portainer",
-        "app"
+        "Self",
+        "Hosted",
+        "Knowledge",
+        "Base"
       ],
       "heat": {
         "temperature": 55,
@@ -491,7 +549,7 @@
       },
       "image": null
     },
-    "reason": "Portainerで即座に試せる800以上のDockerテンプレート集です。手元のサーバー環境で新しいWebサービスや便利ツールを1クリックで立ち上げて検証するのに最適なリソースです。"
+    "reason": "自分だけのナレッジベースをセルフホストして運用したい人に最適なツールです。シンプルで無駄のない構築手法は、日々の作業メモや知見をローカルに蓄積する環境作りに重宝します。"
   },
   "unavailableSources": []
 }
