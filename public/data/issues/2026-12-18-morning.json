@@ -1,0 +1,495 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 321,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-18",
+  "dateDisplay": "Friday, December 18, 2026",
+  "pressTimeJst": "2026-12-18 05:00",
+  "generatedAt": "2026-12-17T20:17:39.571Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "開発環境の刷新とAI運用の指針",
+    "note": "マルチデバイスで動くツールや軽量基盤の採用、AI活用のルール整備が進み、手元の作業環境をより軽快に整えるきっかけが揃った一日です。"
+  },
+  "editorial": {
+    "comment": "今週はマルチデバイス対応の『Rexターミナル』を試すのがおすすめです。PCとタブレットで作業環境をシームレスにつなぎ、手元のコマンド操作をより快適に整理するきっかけになります。 —— YZRS Times 編集長",
+    "passedOver": "海外のスポーツ試合結果や個別の芸能トレンド検索は、ものづくりの手が動き出す話題から離れるため見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "曇り",
+    "icon": "cloudy",
+    "tempMax": 16,
+    "tempMin": 6,
+    "precipChancePct": 0
+  },
+  "market": {
+    "fearGreed": {
+      "value": 8,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 45894,
+        "priceJpy": 7411470,
+        "change24hPct": 4.93,
+        "sparkline7d": [
+          47454.58,
+          46947.14,
+          47944.64,
+          47317.01,
+          45292.54,
+          43398.64,
+          46158.07
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1491.23,
+        "priceJpy": 240823,
+        "change24hPct": 10.17,
+        "sparkline7d": [
+          1470.97,
+          1449.09,
+          1470.46,
+          1485.32,
+          1385.75,
+          1337.7,
+          1486.01
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.121233,
+        "priceJpy": 19.58,
+        "change24hPct": 6.91,
+        "sparkline7d": [
+          0.118999,
+          0.123622,
+          0.123621,
+          0.123342,
+          0.118607,
+          0.113647,
+          0.120467
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 184.41,
+        "priceJpy": 29781,
+        "change24hPct": 5.39,
+        "sparkline7d": [
+          183.97,
+          188.68,
+          186.47,
+          186.92,
+          179.59,
+          178.54,
+          184.89
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-920191e0",
+    "hn-front-81f2fd5f",
+    "hatebu-it-563ed11b"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-b6a1a9aa",
+        "nhk-world-10227358",
+        "nhk-top-637db0e5"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hn-front-74dd921d",
+        "hn-front-ad583adc",
+        "hatebu-it-3be8bd57"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-50b498ab",
+        "gtrends-jp-7648e391"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-920191e0",
+      "title": "Rex というターミナルが最高だった",
+      "url": "https://tellme.tokyo/post/2026/12/16/rex/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-17T12:44:13.000Z",
+      "summaryJa": [
+        "Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。",
+        "ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。",
+        "それが変わったのは、12月3日に iPhone と iPad のアプリが 1."
+      ],
+      "category": "programming",
+      "keywords": [
+        "Rex"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 86,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 11.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-81f2fd5f",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-17T15:01:06.000Z",
+      "summaryJa": [
+        "Goodbye Electron: Native desktop and web on Rune",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Goodbye",
+        "Electron",
+        "Native",
+        "desktop",
+        "web"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 639,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 121.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-563ed11b",
+      "title": "AI駆動開発実践ガイドブック",
+      "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-17T06:08:15.000Z",
+      "summaryJa": [
+        "DS-930 デジタル社会推進実践ガイドブック AI 駆動開発実践ガイドブック ― AI を活用した政府情報システム開発の実践的な指針 ― 2026 年（令和 ",
+        "0 初版公開 CONTENTS 1.",
+        "考え方とルール."
+      ],
+      "category": "programming",
+      "keywords": [
+        "AI駆動開発実践ガイドブック"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 168,
+          "ageHours": 14,
+          "crossSources": 1,
+          "velocity": 11.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-b6a1a9aa",
+      "title": "規制改革意見書案 “AI活用と弁理士業務の線引き検討を”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93381",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-17T14:45:08.000Z",
+      "summaryJa": [
+        "AIの活用が広がる中、政府の規制改革推進会議は、特許の手続きをめぐって、AIによる書類作成を認める範囲と弁理士による業務の法的な線引きなどを検討し、2027年度",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "規制改革意見書案"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-10227358",
+      "title": "中国 米中貿易摩擦「休戦」延長の方針示す",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93377",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-17T14:53:13.000Z",
+      "summaryJa": [
+        "中国商務省の報道官は、1月10日に期限を迎えるアメリカとの貿易摩擦の「休戦」について延長する方針を示しました。",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "中国",
+        "米中貿易摩擦",
+        "休戦",
+        "延長の方針示す"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-637db0e5",
+      "title": "米商務長官が公聴会に エヌビディア先端半導体う回輸出疑惑で",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93386",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-17T19:33:00.000Z",
+      "summaryJa": [
+        "アメリカの半導体大手エヌビディアの先端半導体が中国にう回輸出されていた疑いなどをめぐって、ラトニック商務長官は17日、連邦議会上院の公聴会に出席し、ジェンスン・",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "米商務長官が公聴会に",
+        "エヌビディア先端半導体う回輸出疑惑で"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-74dd921d",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-17T18:33:57.000Z",
+      "summaryJa": [
+        "Mistral 5 Nano and Flash",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Mistral",
+        "Nano",
+        "Flash"
+      ],
+      "heat": {
+        "temperature": 91,
+        "signals": {
+          "hnPoints": 313,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 181.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-ad583adc",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-17T17:05:34.000Z",
+      "summaryJa": [
+        "Claude Conjectures",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Claude",
+        "Conjectures"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 286,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 89.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-3be8bd57",
+      "title": "Gmailで外部のメールアドレスを差出人とする機能の終了が撤回",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2165702.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-17T08:07:05.000Z",
+      "summaryJa": [
+        "Gmailで外部のメールアドレスを差出人とする機能の終了が撤回",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "programming"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 124,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 10.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-50b498ab",
+      "title": "epic games",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=epic%20games",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-17T16:40:00.000Z",
+      "summaryJa": [
+        "epic games",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "epic",
+        "games"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-7648e391",
+      "title": "nhk紅白歌合戦",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=nhk%E7%B4%85%E7%99%BD%E6%AD%8C%E5%90%88%E6%88%A6",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-17T18:50:00.000Z",
+      "summaryJa": [
+        "nhk紅白歌合戦",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "nhk紅白歌合戦"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-83eaae09",
+      "title": "dune3d/dune3d — 3D CAD application",
+      "url": "https://github.com/dune3d/dune3d",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-16T23:32:39Z",
+      "summaryJa": [
+        "3D CAD application",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "dune3d/dune3d",
+        "3D",
+        "CAD",
+        "application"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 21,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "3Dプリントのモデリングにおいて、軽量なオープンソースCADの動向を知ることは作図の選択肢を広げてくれます。重厚な既存ツールに頼らず、手元で素早く立体を立ち上げたい制作現場へ送ります。"
+  },
+  "unavailableSources": []
+}

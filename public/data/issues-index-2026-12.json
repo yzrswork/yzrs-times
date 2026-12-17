@@ -239,6 +239,13 @@
       "edition": "midday",
       "theme": "小さな機構とエージェントの分担",
       "path": "issues/2026-12-17-midday.json"
+    },
+    {
+      "issueNo": 321,
+      "date": "2026-12-18",
+      "edition": "morning",
+      "theme": "開発環境の刷新とAI運用の指針",
+      "path": "issues/2026-12-18-morning.json"
     }
   ]
 }

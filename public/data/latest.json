@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 320,
-  "edition": "midday",
-  "editionTitle": "Midday Edition",
-  "date": "2026-12-17",
-  "dateDisplay": "Thursday, December 17, 2026",
-  "pressTimeJst": "2026-12-17 12:00",
-  "generatedAt": "2026-12-17T02:47:33.907Z",
+  "issueNo": 321,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-18",
+  "dateDisplay": "Friday, December 18, 2026",
+  "pressTimeJst": "2026-12-18 05:00",
+  "generatedAt": "2026-12-17T20:17:39.571Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,21 +14,21 @@
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "小さな機構とエージェントの分担",
-    "note": "肩で跳ねるポップアップ機構からAI連携の役割分担まで、手元で動かす仕組み作りに注目した紙面。"
+    "title": "開発環境の刷新とAI運用の指針",
+    "note": "マルチデバイスで動くツールや軽量基盤の採用、AI活用のルール整備が進み、手元の作業環境をより軽快に整えるきっかけが揃った一日です。"
   },
   "editorial": {
-    "comment": "今週は『肩からびっくりマークを出す』記事に倣い、小さなサーボと3Dプリント部品を組み合わせた物理シグナル表示器の試作がおすすめです。画面上の通知を物理的な動きに置き換えるだけで、作業の合間にクスッと笑える面白い道具が作れます。 —— YZRS Times 編集長",
-    "passedOver": "他社の情報漏えい速報や言語の脆弱性通知、国情に依存する法案の議論は見送りました。",
+    "comment": "今週はマルチデバイス対応の『Rexターミナル』を試すのがおすすめです。PCとタブレットで作業環境をシームレスにつなぎ、手元のコマンド操作をより快適に整理するきっかけになります。 —— YZRS Times 編集長",
+    "passedOver": "海外のスポーツ試合結果や個別の芸能トレンド検索は、ものづくりの手が動き出す話題から離れるため見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
-    "summary": "弱い雨",
-    "icon": "rain",
-    "tempMax": 7,
-    "tempMin": 5,
-    "precipChancePct": 100
+    "summary": "曇り",
+    "icon": "cloudy",
+    "tempMax": 16,
+    "tempMin": 6,
+    "precipChancePct": 0
   },
   "market": {
     "fearGreed": {
@@ -39,139 +39,273 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 44834,
-        "priceJpy": 7269167,
-        "change24hPct": -0.07,
+        "priceUsd": 45894,
+        "priceJpy": 7411470,
+        "change24hPct": 4.93,
         "sparkline7d": [
-          48955.04,
-          46588.04,
-          47624.15,
-          47856.46,
-          46808.37,
-          45387.01,
-          44308.13
+          47454.58,
+          46947.14,
+          47944.64,
+          47317.01,
+          45292.54,
+          43398.64,
+          46158.07
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1391.36,
-        "priceJpy": 225588,
-        "change24hPct": -0.58,
+        "priceUsd": 1491.23,
+        "priceJpy": 240823,
+        "change24hPct": 10.17,
         "sparkline7d": [
-          1475.32,
-          1444.01,
-          1462.34,
-          1479.82,
-          1447.02,
-          1402.89,
-          1368.5
+          1470.97,
+          1449.09,
+          1470.46,
+          1485.32,
+          1385.75,
+          1337.7,
+          1486.01
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.114163,
-        "priceJpy": 18.51,
-        "change24hPct": -3.23,
+        "priceUsd": 0.121233,
+        "priceJpy": 19.58,
+        "change24hPct": 6.91,
         "sparkline7d": [
-          0.121467,
-          0.122641,
-          0.122934,
-          0.125334,
-          0.120921,
-          0.119277,
-          0.11311
+          0.118999,
+          0.123622,
+          0.123621,
+          0.123342,
+          0.118607,
+          0.113647,
+          0.120467
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 180.24,
-        "priceJpy": 29224,
-        "change24hPct": -0.9,
+        "priceUsd": 184.41,
+        "priceJpy": 29781,
+        "change24hPct": 5.39,
         "sparkline7d": [
-          185.18,
-          181.57,
-          184.8,
-          185.31,
-          183.79,
-          181.98,
-          176.74
+          183.97,
+          188.68,
+          186.47,
+          186.92,
+          179.59,
+          178.54,
+          184.89
         ]
       }
     ]
   },
   "top": [
-    "zenn-3dprinter-3973edac",
-    "zenn-claudecode-4cecb912",
-    "zenn-denshi-d9f9671a"
+    "hatebu-it-920191e0",
+    "hn-front-81f2fd5f",
+    "hatebu-it-563ed11b"
   ],
   "sections": [
     {
-      "id": "make",
-      "title": "作る",
+      "id": "news",
+      "title": "時事",
       "articleIds": [
-        "zenn-denshi-6e4a271b",
-        "hackaday-38096fe2"
+        "nhk-top-b6a1a9aa",
+        "nhk-world-10227358",
+        "nhk-top-637db0e5"
       ]
     },
     {
-      "id": "3d-printing",
-      "title": "3Dプリンタ",
+      "id": "tech",
+      "title": "世界のテック",
       "articleIds": [
-        "hackaday-b02d7a69"
+        "hn-front-74dd921d",
+        "hn-front-ad583adc",
+        "hatebu-it-3be8bd57"
       ]
     },
     {
-      "id": "repair",
-      "title": "直す",
+      "id": "trends",
+      "title": "トレンド",
       "articleIds": [
-        "ifixit-news-1a768d2b",
-        "ifixit-news-94269e21"
-      ]
-    },
-    {
-      "id": "systems",
-      "title": "仕組みにする・残す",
-      "articleIds": [
-        "zenn-claudecode-bf698cbb",
-        "zenn-obsidian-c7454e68"
-      ]
-    },
-    {
-      "id": "tech-buzz",
-      "title": "技術の話題",
-      "articleIds": [
-        "hatebu-it-946ad096",
-        "hn-front-e7f37380"
+        "gtrends-jp-50b498ab",
+        "gtrends-jp-7648e391"
       ]
     }
   ],
   "articles": [
     {
-      "id": "zenn-3dprinter-3973edac",
-      "title": "肩からびっくりマークを出すために、1週間を費やした話",
-      "url": "https://zenn.dev/syakariki_rikis/articles/533df06e245b13",
-      "source": "Zenn 3Dプリンター",
-      "sourceId": "zenn-3dprinter",
-      "publishedAt": "2026-12-16T12:03:28.000Z",
+      "id": "hatebu-it-920191e0",
+      "title": "Rex というターミナルが最高だった",
+      "url": "https://tellme.tokyo/post/2026/12/16/rex/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-17T12:44:13.000Z",
       "summaryJa": [
-        "40cmの「！",
-        "」を、肩から立てる。",
-        "大学のハッカソンで作ったウェアラブルデバイス「P!"
+        "Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。",
+        "ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。",
+        "それが変わったのは、12月3日に iPhone と iPad のアプリが 1."
       ],
-      "category": "3dprint",
+      "category": "programming",
       "keywords": [
-        "肩からびっくりマークを出すために",
-        "1週間を費やした話"
+        "Rex"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 86,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 11.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-81f2fd5f",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-17T15:01:06.000Z",
+      "summaryJa": [
+        "Goodbye Electron: Native desktop and web on Rune",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Goodbye",
+        "Electron",
+        "Native",
+        "desktop",
+        "web"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 639,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 121.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-563ed11b",
+      "title": "AI駆動開発実践ガイドブック",
+      "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-17T06:08:15.000Z",
+      "summaryJa": [
+        "DS-930 デジタル社会推進実践ガイドブック AI 駆動開発実践ガイドブック ― AI を活用した政府情報システム開発の実践的な指針 ― 2026 年（令和 ",
+        "0 初版公開 CONTENTS 1.",
+        "考え方とルール."
+      ],
+      "category": "programming",
+      "keywords": [
+        "AI駆動開発実践ガイドブック"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 168,
+          "ageHours": 14,
+          "crossSources": 1,
+          "velocity": 11.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-b6a1a9aa",
+      "title": "規制改革意見書案 “AI活用と弁理士業務の線引き検討を”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93381",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-17T14:45:08.000Z",
+      "summaryJa": [
+        "AIの活用が広がる中、政府の規制改革推進会議は、特許の手続きをめぐって、AIによる書類作成を認める範囲と弁理士による業務の法的な線引きなどを検討し、2027年度",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "規制改革意見書案"
+      ],
+      "heat": {
+        "temperature": 53,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 15,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-10227358",
+      "title": "中国 米中貿易摩擦「休戦」延長の方針示す",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93377",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-17T14:53:13.000Z",
+      "summaryJa": [
+        "中国商務省の報道官は、1月10日に期限を迎えるアメリカとの貿易摩擦の「休戦」について延長する方針を示しました。",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "中国",
+        "米中貿易摩擦",
+        "休戦",
+        "延長の方針示す"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-637db0e5",
+      "title": "米商務長官が公聴会に エヌビディア先端半導体う回輸出疑惑で",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93386",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-17T19:33:00.000Z",
+      "summaryJa": [
+        "アメリカの半導体大手エヌビディアの先端半導体が中国にう回輸出されていた疑いなどをめぐって、ラトニック商務長官は17日、連邦議会上院の公聴会に出席し、ジェンスン・",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "米商務長官が公聴会に",
+        "エヌビディア先端半導体う回輸出疑惑で"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
           "crossSources": 2,
           "velocity": 0
         }
@@ -179,241 +313,108 @@
       "image": null
     },
     {
-      "id": "zenn-claudecode-4cecb912",
-      "title": "司令塔が止まって、自分が司令塔になっていた——MuseのウォルフからミニPCのClaude Codeへ振り分ける体制を試している",
-      "url": "https://zenn.dev/imudak/articles/muse-wolf-dispatcher",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-16T17:31:20.000Z",
+      "id": "hn-front-74dd921d",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-17T18:33:57.000Z",
       "summaryJa": [
-        "OpenClawが使えなくなってから、ミニPCのClaude Codeに「これお願い」と直接話しかける日々でした。",
-        "気づいたら、司令塔に任せていたはずの「どのAIに何を頼むか」を自分でやっていました。",
-        "司令塔が止まると、そのぶんの仕事は人間に戻ってきます。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "司令塔が止まって",
-        "自分が司令塔になっていた",
-        "Codeへ振り分ける体制を試している"
-      ],
-      "heat": {
-        "temperature": 57,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 9,
-          "crossSources": 2,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-denshi-d9f9671a",
-      "title": "AIグラス作成の道のり — 音声で指示して、人間は配線だけ。一晩でラズパイ実機まで動かした記録",
-      "url": "https://zenn.dev/shint_tokyo/articles/f8df20d0b3cca2",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-16T16:44:29.000Z",
-      "summaryJa": [
-        "夜、音声通話で AI エージェントに指示を出しながら、手元のラズパイに AI グラスの原型を作った。",
-        "人間がやったのは部品の配線だけで、コードを書いて実機に入れ、動くところまで確認したのは AI の側だった。",
-        "一晩の道のりを、実物のログと一緒に残す。"
-      ],
-      "category": "make",
-      "keywords": [
-        "AIグラス作成の道のり",
-        "音声で指示して",
-        "人間は配線だけ",
-        "一晩でラズパイ実機まで動かした記録"
-      ],
-      "heat": {
-        "temperature": 52,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 10,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-denshi-6e4a271b",
-      "title": "家庭用見守り端末「MimamoriSense」を個人開発してみた 〜電池をつないだのに時計がリセットされる〜",
-      "url": "https://zenn.dev/k_abe/articles/mimamori-sense-rtc-backup",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-16T13:20:49.000Z",
-      "summaryJa": [
-        "11時24分41秒。",
-        "見守り端末の時計を確認して、電源を切りました。",
-        "1分待って電源を入れ直すと、日付は初期値に戻り、時計から現在時刻を読み出せなくなっていました。"
-      ],
-      "category": "make",
-      "keywords": [
-        "家庭用見守り端末",
-        "MimamoriSense"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 13,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-38096fe2",
-      "title": "Cyberdeck Hides Inside Polly Pocket",
-      "url": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-16T18:00:00.000Z",
-      "summaryJa": [
-        "The Polly Pocket line of toys has been a staple for young children since the 198",
-        "In many …read more",
+        "Mistral 5 Nano and Flash",
+        "出典: Hacker News",
         "詳細は元記事を参照してください。"
       ],
-      "category": "make",
+      "category": "tech",
       "keywords": [
-        "Cyberdeck",
-        "Hides",
-        "Inside",
-        "Polly",
-        "Pocket"
+        "Mistral",
+        "Nano",
+        "Flash"
       ],
       "heat": {
-        "temperature": 52,
+        "temperature": 91,
         "signals": {
-          "hnPoints": 0,
+          "hnPoints": 313,
           "hatebuCount": 0,
-          "ageHours": 9,
+          "ageHours": 2,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 181.1
         }
       },
       "image": null
     },
     {
-      "id": "hackaday-b02d7a69",
-      "title": "Making a 3D Printed Rocket Engine that does Not Melt",
-      "url": "https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-16T16:30:34.000Z",
+      "id": "hn-front-ad583adc",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-17T17:05:34.000Z",
       "summaryJa": [
-        "The hardest part of creating a rocket engine isn’t to make the fuel combust, but",
-        "…read more",
+        "Claude Conjectures",
+        "出典: Hacker News",
         "詳細は元記事を参照してください。"
       ],
-      "category": "make",
+      "category": "tech",
       "keywords": [
-        "3D",
-        "Printed",
-        "Rocket",
-        "Engine",
-        "Melt"
-      ],
-      "heat": {
-        "temperature": 52,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 10,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "ifixit-news-1a768d2b",
-      "title": "Pimax Dream Air vs. Bigscreen Beyond: Inside the Headsets",
-      "url": "https://www.youtube.com/watch?v=p6FGqIQe8BI",
-      "source": "iFixit News",
-      "sourceId": "ifixit-news",
-      "publishedAt": "2026-12-10T21:44:56.000Z",
-      "summaryJa": [
-        "Pimax Dream Air vs. Bigscreen Beyond: Inside the H",
-        "出典: iFixit News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "general",
-      "keywords": [
-        "Pimax",
-        "Dream",
-        "Air",
-        "Bigscreen",
-        "Beyond"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 149,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "ifixit-news-94269e21",
-      "title": "It’s Time We Demand the Right to Repair our Cars",
-      "url": "https://www.ifixit.com/News/120368/its-time-we-demand-the-right-to-repair-our-cars",
-      "source": "iFixit News",
-      "sourceId": "ifixit-news",
-      "publishedAt": "2026-11-19T17:04:39.000Z",
-      "summaryJa": [
-        "A few years ago, the check-engine light came on in my Toyota Highlander Hybrid.",
-        "I plugged in a $30 code reader, looked up the fault (a misfire in cylinder two),",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "general",
-      "keywords": [
-        "It’s",
-        "Time",
-        "Demand",
-        "Right",
-        "Cars"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 658,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-claudecode-bf698cbb",
-      "title": "AIエージェントに「やり方」を教えないほうが強い？ Freehand の論文を図解で読んで、Claude Code で試した",
-      "url": "https://zenn.dev/whshido/articles/freehand-agent-harness-explained",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-16T22:30:05.000Z",
-      "summaryJa": [
-        "2026年12月1日に、Microsoft などのチームが「Freehand: The Bitter Lesson Comes to Agent Harness",
-        "中身をひとことで言うと、こうです。",
-        "AI エージェントに細かい手順や道具をたくさん持たせるより、コマンドを打つ窓と、短いメモだけを渡したほうが、成績が高く、費用も安かった Claude Code "
-      ],
-      "category": "workflow",
-      "keywords": [
-        "AIエージェントに",
-        "Freehand",
         "Claude",
-        "Code"
+        "Conjectures"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 286,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 89.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-3be8bd57",
+      "title": "Gmailで外部のメールアドレスを差出人とする機能の終了が撤回",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2165702.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-17T08:07:05.000Z",
+      "summaryJa": [
+        "Gmailで外部のメールアドレスを差出人とする機能の終了が撤回",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "programming"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 124,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 10.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-50b498ab",
+      "title": "epic games",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=epic%20games",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-17T16:40:00.000Z",
+      "summaryJa": [
+        "epic games",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "epic",
+        "games"
       ],
       "heat": {
         "temperature": 54,
@@ -428,90 +429,29 @@
       "image": null
     },
     {
-      "id": "zenn-obsidian-c7454e68",
-      "title": "iPhoneでObsidianをオフライン利用するなら？ Obsidian Sync・Working Copy・GitVaultを比べる",
-      "url": "https://zenn.dev/orchard_studio/articles/3769df67a600b0",
-      "source": "Zenn Obsidian",
-      "sourceId": "zenn-obsidian",
-      "publishedAt": "2026-12-16T23:47:59.000Z",
+      "id": "gtrends-jp-7648e391",
+      "title": "nhk紅白歌合戦",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=nhk%E7%B4%85%E7%99%BD%E6%AD%8C%E5%90%88%E6%88%A6",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-17T18:50:00.000Z",
       "summaryJa": [
-        "地下鉄に乗る前に、待ち合わせ場所が南口から北口に変わったとします。",
-        "iPhoneで「集合案内」が開けても、そこに書いてあるのが昨日の南口なら困ります。",
-        "リンク先の地図が圏外で真っ白になるのも困ります。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "Obsidian",
-        "Sync",
-        "Copy",
-        "GitVaultを比べる"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 3,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-946ad096",
-      "title": "Mac が熱い原因を調べていたら OSS のバグにたどり着いた話 - Speee DEVELOPER BLOG",
-      "url": "https://tech.speee.jp/entry/mac-heat-lima-bug",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-17T02:37:43.000Z",
-      "summaryJa": [
-        "※この記事は、2026 Speee Advent Calendar17日目の記事です。",
-        "昨日の記事はこちら はじめに こんにちは、Speee の連結子会社 Re:Fact でエンジニアをしている竹田有真です。",
-        "新卒で入社して2年目です。"
-      ],
-      "category": "programming",
-      "keywords": [
-        "Mac",
-        "Speee",
-        "DEVELOPER"
-      ],
-      "heat": {
-        "temperature": 90,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 17,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 34
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-e7f37380",
-      "title": "Own Your Phone",
-      "url": "https://www.ownyourphone.org/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-16T19:58:25.000Z",
-      "summaryJa": [
-        "Own Your Phone",
-        "出典: Hacker News",
+        "nhk紅白歌合戦",
+        "出典: Google トレンド",
         "詳細は元記事を参照してください。"
       ],
-      "category": "tech",
+      "category": "trends",
       "keywords": [
-        "Phone"
+        "nhk紅白歌合戦"
       ],
       "heat": {
-        "temperature": 83,
+        "temperature": 55,
         "signals": {
-          "hnPoints": 734,
+          "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 7,
+          "ageHours": 1,
           "crossSources": 1,
-          "velocity": 107.6
+          "velocity": 0
         }
       },
       "image": null
@@ -519,38 +459,37 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-df3eeb3e",
-      "title": "manyfold3d/manyfold — A self-hosted digital asset manager for 3d print files.",
-      "url": "https://github.com/manyfold3d/manyfold",
+      "id": "github-gems-83eaae09",
+      "title": "dune3d/dune3d — 3D CAD application",
+      "url": "https://github.com/dune3d/dune3d",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-17T00:24:40Z",
+      "publishedAt": "2026-12-16T23:32:39Z",
       "summaryJa": [
-        "A self-hosted digital asset manager for 3d print files.",
+        "3D CAD application",
         "出典: GitHub 小さなOSS",
         "詳細は元記事を参照してください。"
       ],
       "category": "oss",
       "keywords": [
-        "manyfold3d/manyfold",
-        "self",
-        "hosted",
-        "digital",
-        "asset"
+        "dune3d/dune3d",
+        "3D",
+        "CAD",
+        "application"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 49,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 2,
+          "ageHours": 21,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "3Dプリント用のSTLや3MFファイルをタグ付けしてローカルで一元管理できるセルフホストツールです。溜まりがちなモデルデータの整理や作業環境の整備にぴったりです。"
+    "reason": "3Dプリントのモデリングにおいて、軽量なオープンソースCADの動向を知ることは作図の選択肢を広げてくれます。重厚な既存ツールに頼らず、手元で素早く立体を立ち上げたい制作現場へ送ります。"
   },
   "unavailableSources": []
 }
