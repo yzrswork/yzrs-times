@@ -232,6 +232,13 @@
       "edition": "morning",
       "theme": "保守の現実と熱量の再利用",
       "path": "issues/2026-12-17-morning.json"
+    },
+    {
+      "issueNo": 320,
+      "date": "2026-12-17",
+      "edition": "midday",
+      "theme": "小さな機構とエージェントの分担",
+      "path": "issues/2026-12-17-midday.json"
     }
   ]
 }

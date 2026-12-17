@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-9afe73ad",
-      "url": "https://github.com/compozy/compozy",
-      "date": "2026-11-17"
-    },
-    {
-      "id": "github-gems-a3aab6b6",
-      "url": "https://github.com/xevrion/hatchzip",
-      "date": "2026-11-17"
-    },
-    {
       "id": "github-gems-7e804833",
       "url": "https://github.com/NeptuneHub/AudioMuse-AI",
       "date": "2026-11-18"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-5cbb5740",
       "url": "https://github.com/the-momentum/open-wearables",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "github-gems-df3eeb3e",
+      "url": "https://github.com/manyfold3d/manyfold",
       "date": "2026-12-17"
     }
   ]
