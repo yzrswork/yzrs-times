@@ -246,6 +246,13 @@
       "edition": "morning",
       "theme": "開発環境の刷新とAI運用の指針",
       "path": "issues/2026-12-18-morning.json"
+    },
+    {
+      "issueNo": 322,
+      "date": "2026-12-18",
+      "edition": "midday",
+      "theme": "静かな空間と、自律する道具たち",
+      "path": "issues/2026-12-18-midday.json"
     }
   ]
 }

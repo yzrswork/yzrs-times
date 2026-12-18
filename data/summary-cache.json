@@ -1,105 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "b6e0a0e09ba10966": {
-      "url": "https://donjon.ledger.com/blog/rp2350-secure-debug-laser-fault-injection/",
-      "summaryJa": [
-        "Photon-Emission-Guided Laser Fault Injection Enabl",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-18T20:18:42.721Z"
-    },
-    "00671ef8649f2bf5": {
-      "url": "https://zenn.dev/mizchi/articles/jev-is-gpu-for-llms",
-      "summaryJa": [
-        "Jev を一晩叩いたので、その感想を書きます。",
-        "タイトルは超大雑把な要約です。",
-        "実験結果 まず実験ログを置いておきます。"
-      ],
-      "cachedAt": "2026-09-18T20:18:42.721Z"
-    },
-    "eb5e0e2da34b5b55": {
-      "url": "https://blog.cloudflare.com/saving-100-tb-of-ram-with-math/",
-      "summaryJa": [
-        "Saving another 100TB of RAM with math (and Rust)",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-18T20:18:42.722Z"
-    },
-    "5da74723dcbeb604": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260919de51169",
-      "summaryJa": [
-        "18日のニューヨーク外国為替市場では、短時間に円買いが進む場面があり、関係者によりますと日銀は銀行のディーラーに取り引き水準などを尋ねる「レートチェック」を実施",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-18T20:18:42.722Z"
-    },
-    "38dccfa25e71f16e": {
-      "url": "https://news.yahoo.co.jp/pickup/6595748?source=rss",
-      "summaryJa": [
-        "日販 Anthropicに書籍大量販売か",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-18T20:18:42.722Z"
-    },
-    "ef3aa2908033e0ff": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260918de51071",
-      "summaryJa": [
-        "航空自衛隊の大型無人偵察機「グローバルホーク」が鳥取県沖で墜落した事故について、自衛隊制服組トップの内倉浩昭統合幕僚長は、「国民の皆様にご心配をおかけしているこ",
-        "まずは、事実関係…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-18T20:18:42.722Z"
-    },
-    "6760d6f0c9451165": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260918de51158",
-      "summaryJa": [
-        "大型の台風25号は、小笠原諸島の南西の海上を進んでいて、小笠原諸島では引き続き暴風や高波、土砂災害に警戒が必要です。",
-        "台風は強い勢力で20日以降、伊豆諸島や関東などに近づく可能性があります。",
-        "東海から東北…"
-      ],
-      "cachedAt": "2026-09-18T20:18:42.722Z"
-    },
-    "c9a125d04430ed26": {
-      "url": "https://grapheneos.social/@GrapheneOS/117282080803799576",
-      "summaryJa": [
-        "Android 17 is the first since 3.x to add new APIs ",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-18T20:18:42.722Z"
-    },
-    "39a062b8344e53cf": {
-      "url": "https://hawksley.dev/blog/i-dont-like-passkeys",
-      "summaryJa": [
-        "I don't like passkeys",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-18T20:18:42.722Z"
-    },
-    "07dce623d6001e15": {
-      "url": "https://www.itmedia.co.jp/news/article/2609/18/2000001484/",
-      "summaryJa": [
-        "「効率化とは、仕事を減らすことではなく、同じ時間に詰め込める仕事を増やすことだった」──8月に話題になった「はてな匿名ダイアリー」の記事で、匿名の投稿者は「AI",
-        "実際にAIオールインを掲げるDeNAの南場智子会長も、講演で「楽になった分、.",
-        "."
-      ],
-      "cachedAt": "2026-09-18T20:18:42.722Z"
-    },
-    "36f301d597af6bc8": {
-      "url": "https://note.com/tsujimeshi/n/nf81f3a9daa1f",
-      "summaryJa": [
-        "note実質1回目は、ごはんの炊き方について、です。",
-        "といっても、ご飯の美味しい炊き方については多くの方が解説されているので、ここでは味ではなく、主にに少量炊くときの利便性の話をします。",
-        "＜結論から見たい方は下の「水加減は全体の重量で！"
-      ],
-      "cachedAt": "2026-09-18T20:18:42.722Z"
-    },
     "d0058153750d08bb": {
       "url": "https://qiita.com/keishin_nishiura/items/4e65bc9f74966920d625?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "summaryJa": [
@@ -16065,6 +15966,105 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-17T20:18:39.687Z"
+    },
+    "34e4a490441c7d9d": {
+      "url": "https://zenn.dev/toridelaw/articles/muse-3d-room-claudecode",
+      "summaryJa": [
+        "2026年12月17日の深夜、Xで「Museに自分の部屋（スペース）を持たせている」投稿を見た。",
+        "3Dの部屋の中でキャラクターが自律的に歩き回り、ほしいものリストのアイテムを追加すると実際に部屋に配置される、というものだった。",
+        "投稿自体に作り方は書かれていなかった。"
+      ],
+      "cachedAt": "2026-12-18T02:53:58.280Z"
+    },
+    "000b0bdeeb9f3d93": {
+      "url": "https://zenn.dev/koudai0711/articles/5d5152d3af552a",
+      "summaryJa": [
+        "Claude Code のプロンプトキャッシュは1時間で切れる。",
+        "切れたあとに再開すると、文脈全体をキャッシュに書き直す費用がかかる 90万トークンの会話なら、再開1回で $7.",
+        "20（Opus 5."
+      ],
+      "cachedAt": "2026-12-18T02:53:58.281Z"
+    },
+    "8e3ab7e5983ffb8f": {
+      "url": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
+      "summaryJa": [
+        "These days, our computers have mice and keyboards as interface devices, but they",
+        "[Bas op ten Berg] decided to build just such a device for his computer, using …r",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-18T02:53:58.281Z"
+    },
+    "cc9339f784f10b5a": {
+      "url": "https://zenn.dev/maepu/articles/b566bf9aa9ba24",
+      "summaryJa": [
+        "前編では、照度とPPFDの違いや、植物が光を「エネルギー」と「情報」の両方として使っていることを紹介しました。",
+        "後編では、実際に作った光チェッカーを紹介します。",
+        "光の色のバランスを、植物の目線でざっくり確かめられる道具です。"
+      ],
+      "cachedAt": "2026-12-18T02:53:58.281Z"
+    },
+    "b166c6b4d12f28af": {
+      "url": "https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/",
+      "summaryJa": [
+        "Have you ever wanted to detect the presence of WiFi networks in the area in an o",
+        "Then you might like this project from [Evan Howard], [Jordan Chopski], …read mor",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-18T02:53:58.281Z"
+    },
+    "9c927eec4c28e9a8": {
+      "url": "https://hackaday.com/2026/09/26/self-repairing-conductive-material-from-liquid-metal/",
+      "summaryJa": [
+        "PCB circuits are cool, but you know what is cooler?",
+        "Terminator circuits that’s what!",
+        "And what if the same material that makes Terminator circuits could also be used "
+      ],
+      "cachedAt": "2026-12-18T02:53:58.281Z"
+    },
+    "e770461e56e791d1": {
+      "url": "https://www.youtube.com/watch?v=MDp3X5CyMkM",
+      "summaryJa": [
+        "What Changed Inside the 2026 iPad mini",
+        "出典: iFixit News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-18T02:53:58.281Z"
+    },
+    "f3a7d2bc598c7c01": {
+      "url": "https://www.ifixit.com/News/120448/the-ifixit-teams-declassified-holiday-survival-guide",
+      "summaryJa": [
+        "Yes, the holiday season is all about spending time and sharing food with those y",
+        "出典: iFixit News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-18T02:53:58.281Z"
+    },
+    "c62e91525b59a411": {
+      "url": "https://zenn.dev/ytuaro/articles/dcf0aa0155603a",
+      "summaryJa": [
+        "一人暮らしは、二度寝してもいい(よくない)。",
+        "夜更かししてもいい(よくない)。",
+        "でも、「ただいま」を言っても誰も返してくれない."
+      ],
+      "cachedAt": "2026-12-18T02:53:58.281Z"
+    },
+    "a5dd39d91b4a272f": {
+      "url": "https://www.techno-edge.net/article/2026/12/17/6049.html",
+      "summaryJa": [
+        "デジタル庁は12月17日、AIを活用して政府情報システムを開発するための指針「AI駆動開発実践ガイドブック」（DS-930）を公表しました。",
+        "作業の多くをAIコーディングエージェントに担わせ、人間が成果を確認・判断する開発を「AI駆動開発」と定義し、行政機関の職員と受託事業者向けに考え方と具体的な手順",
+        "."
+      ],
+      "cachedAt": "2026-12-18T02:53:58.281Z"
+    },
+    "5190971d0a1f1137": {
+      "url": "https://github.com/braindefender/KLP-Lame-Keycaps",
+      "summaryJa": [
+        "Sculpted and curved keycaps for Kailh Choc and MX switches",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-18T02:53:58.281Z"
     }
   }
 }

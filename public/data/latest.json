@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "issueNo": 321,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 322,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2026-12-18",
   "dateDisplay": "Friday, December 18, 2026",
-  "pressTimeJst": "2026-12-18 05:00",
-  "generatedAt": "2026-12-17T20:17:39.571Z",
+  "pressTimeJst": "2026-12-18 12:00",
+  "generatedAt": "2026-12-18T02:47:53.834Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
-    "model": "gemini-3.5-flash",
+    "model": "gemini-3.1-flash-lite",
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "開発環境の刷新とAI運用の指針",
-    "note": "マルチデバイスで動くツールや軽量基盤の採用、AI活用のルール整備が進み、手元の作業環境をより軽快に整えるきっかけが揃った一日です。"
+    "title": "静かな空間と、自律する道具たち",
+    "note": "AIエージェントによる自動化と、手元で動かす物理試作が重なる一日。"
   },
   "editorial": {
-    "comment": "今週はマルチデバイス対応の『Rexターミナル』を試すのがおすすめです。PCとタブレットで作業環境をシームレスにつなぎ、手元のコマンド操作をより快適に整理するきっかけになります。 —— YZRS Times 編集長",
-    "passedOver": "海外のスポーツ試合結果や個別の芸能トレンド検索は、ものづくりの手が動き出す話題から離れるため見送りました。",
+    "comment": "Museに自分の部屋を作らせる記事を試すのがおすすめです。Web上の仮想空間を自律的に歩き回るキャラクターを配置すれば、普段の作業場にも新しい愛着が湧くきっかけになります。 —— YZRS Times 編集長",
+    "passedOver": "コナミの個人情報流出などのセキュリティ関連ニュースは、速報が重なったため見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
@@ -39,382 +39,223 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 45894,
-        "priceJpy": 7411470,
-        "change24hPct": 4.93,
+        "priceUsd": 44349,
+        "priceJpy": 7143947,
+        "change24hPct": -0.97,
         "sparkline7d": [
-          47454.58,
-          46947.14,
-          47944.64,
-          47317.01,
-          45292.54,
-          43398.64,
-          46158.07
+          47228,
+          47453.7,
+          48198.09,
+          46853.57,
+          44978.6,
+          43786.14,
+          45200.3
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1491.23,
-        "priceJpy": 240823,
-        "change24hPct": 10.17,
+        "priceUsd": 1416.76,
+        "priceJpy": 228217,
+        "change24hPct": 1.89,
         "sparkline7d": [
-          1470.97,
-          1449.09,
-          1470.46,
-          1485.32,
-          1385.75,
-          1337.7,
-          1486.01
+          1456.95,
+          1457.8,
+          1486.37,
+          1452.05,
+          1384.58,
+          1353.12,
+          1450.65
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.121233,
-        "priceJpy": 19.58,
-        "change24hPct": 6.91,
+        "priceUsd": 0.117856,
+        "priceJpy": 18.98,
+        "change24hPct": 3.31,
         "sparkline7d": [
-          0.118999,
-          0.123622,
-          0.123621,
-          0.123342,
-          0.118607,
-          0.113647,
-          0.120467
+          0.117527,
+          0.124251,
+          0.125206,
+          0.121753,
+          0.117956,
+          0.113119,
+          0.120907
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 184.41,
-        "priceJpy": 29781,
-        "change24hPct": 5.39,
+        "priceUsd": 177.97,
+        "priceJpy": 28668,
+        "change24hPct": -1.12,
         "sparkline7d": [
-          183.97,
-          188.68,
-          186.47,
-          186.92,
-          179.59,
-          178.54,
-          184.89
+          183.29,
+          186.17,
+          187.48,
+          185.95,
+          179.06,
+          175.63,
+          181.24
         ]
       }
     ]
   },
   "top": [
-    "hatebu-it-920191e0",
-    "hn-front-81f2fd5f",
-    "hatebu-it-563ed11b"
+    "zenn-muse-34e4a490",
+    "zenn-claudecode-000b0bde",
+    "hackaday-8e3ab7e5"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-top-b6a1a9aa",
-        "nhk-world-10227358",
-        "nhk-top-637db0e5"
+        "zenn-denshi-cc9339f7",
+        "hackaday-b166c6b4"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
       "articleIds": [
-        "hn-front-74dd921d",
-        "hn-front-ad583adc",
-        "hatebu-it-3be8bd57"
+        "hackaday-3dp-tag-9c927eec"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "repair",
+      "title": "直す",
       "articleIds": [
-        "gtrends-jp-50b498ab",
-        "gtrends-jp-7648e391"
+        "ifixit-news-e770461e",
+        "ifixit-news-f3a7d2bc"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-muse-c62e9152"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-a5dd39d9"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hatebu-it-920191e0",
-      "title": "Rex というターミナルが最高だった",
-      "url": "https://tellme.tokyo/post/2026/12/16/rex/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-17T12:44:13.000Z",
+      "id": "zenn-muse-34e4a490",
+      "title": "Museに3Dの部屋を作らせて、Claude CodeにBlenderでキャラを作らせたら、訂正とはまりだらけだった話",
+      "url": "https://zenn.dev/toridelaw/articles/muse-3d-room-claudecode",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-18T02:17:18.000Z",
       "summaryJa": [
-        "Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。",
-        "ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。",
-        "それが変わったのは、12月3日に iPhone と iPad のアプリが 1."
+        "2026年12月17日の深夜、Xで「Museに自分の部屋（スペース）を持たせている」投稿を見た。",
+        "3Dの部屋の中でキャラクターが自律的に歩き回り、ほしいものリストのアイテムを追加すると実際に部屋に配置される、というものだった。",
+        "投稿自体に作り方は書かれていなかった。"
       ],
-      "category": "programming",
+      "category": "workflow",
       "keywords": [
-        "Rex"
+        "Museに3Dの部屋を作らせて",
+        "Claude",
+        "訂正とはまりだらけだった話"
       ],
       "heat": {
-        "temperature": 85,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 86,
-          "ageHours": 8,
-          "crossSources": 1,
-          "velocity": 11.4
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-81f2fd5f",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-17T15:01:06.000Z",
-      "summaryJa": [
-        "Goodbye Electron: Native desktop and web on Rune",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
-      "keywords": [
-        "Goodbye",
-        "Electron",
-        "Native",
-        "desktop",
-        "web"
-      ],
-      "heat": {
-        "temperature": 85,
-        "signals": {
-          "hnPoints": 639,
-          "hatebuCount": 0,
-          "ageHours": 5,
-          "crossSources": 1,
-          "velocity": 121.1
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-563ed11b",
-      "title": "AI駆動開発実践ガイドブック",
-      "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-17T06:08:15.000Z",
-      "summaryJa": [
-        "DS-930 デジタル社会推進実践ガイドブック AI 駆動開発実践ガイドブック ― AI を活用した政府情報システム開発の実践的な指針 ― 2026 年（令和 ",
-        "0 初版公開 CONTENTS 1.",
-        "考え方とルール."
-      ],
-      "category": "programming",
-      "keywords": [
-        "AI駆動開発実践ガイドブック"
-      ],
-      "heat": {
-        "temperature": 84,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 168,
-          "ageHours": 14,
-          "crossSources": 1,
-          "velocity": 11.9
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-b6a1a9aa",
-      "title": "規制改革意見書案 “AI活用と弁理士業務の線引き検討を”",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93381",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-17T14:45:08.000Z",
-      "summaryJa": [
-        "AIの活用が広がる中、政府の規制改革推進会議は、特許の手続きをめぐって、AIによる書類作成を認める範囲と弁理士による業務の法的な線引きなどを検討し、2027年度",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "規制改革意見書案"
-      ],
-      "heat": {
-        "temperature": 53,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 6,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-world-10227358",
-      "title": "中国 米中貿易摩擦「休戦」延長の方針示す",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93377",
-      "source": "NHKニュース 国際",
-      "sourceId": "nhk-world",
-      "publishedAt": "2026-12-17T14:53:13.000Z",
-      "summaryJa": [
-        "中国商務省の報道官は、1月10日に期限を迎えるアメリカとの貿易摩擦の「休戦」について延長する方針を示しました。",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "中国",
-        "米中貿易摩擦",
-        "休戦",
-        "延長の方針示す"
-      ],
-      "heat": {
-        "temperature": 53,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 5,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-637db0e5",
-      "title": "米商務長官が公聴会に エヌビディア先端半導体う回輸出疑惑で",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261217de93386",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-17T19:33:00.000Z",
-      "summaryJa": [
-        "アメリカの半導体大手エヌビディアの先端半導体が中国にう回輸出されていた疑いなどをめぐって、ラトニック商務長官は17日、連邦議会上院の公聴会に出席し、ジェンスン・",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "米商務長官が公聴会に",
-        "エヌビディア先端半導体う回輸出疑惑で"
-      ],
-      "heat": {
-        "temperature": 60,
+        "temperature": 55,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
           "ageHours": 1,
-          "crossSources": 2,
+          "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "hn-front-74dd921d",
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-17T18:33:57.000Z",
+      "id": "zenn-claudecode-000b0bde",
+      "title": "Claude Code を1時間放置すると最大 $7.20 飛ぶ。55分で自動圧縮して9割削った",
+      "url": "https://zenn.dev/koudai0711/articles/5d5152d3af552a",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-17T22:00:13.000Z",
       "summaryJa": [
-        "Mistral 5 Nano and Flash",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
+        "Claude Code のプロンプトキャッシュは1時間で切れる。",
+        "切れたあとに再開すると、文脈全体をキャッシュに書き直す費用がかかる 90万トークンの会話なら、再開1回で $7.",
+        "20（Opus 5."
       ],
-      "category": "tech",
-      "keywords": [
-        "Mistral",
-        "Nano",
-        "Flash"
-      ],
-      "heat": {
-        "temperature": 91,
-        "signals": {
-          "hnPoints": 313,
-          "hatebuCount": 0,
-          "ageHours": 2,
-          "crossSources": 1,
-          "velocity": 181.1
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-ad583adc",
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-17T17:05:34.000Z",
-      "summaryJa": [
-        "Claude Conjectures",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
+      "category": "workflow",
       "keywords": [
         "Claude",
-        "Conjectures"
+        "Code",
+        "飛ぶ",
+        "55分で自動圧縮して9割削った"
       ],
       "heat": {
-        "temperature": 82,
-        "signals": {
-          "hnPoints": 286,
-          "hatebuCount": 0,
-          "ageHours": 3,
-          "crossSources": 1,
-          "velocity": 89.3
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-3be8bd57",
-      "title": "Gmailで外部のメールアドレスを差出人とする機能の終了が撤回",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2165702.html",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-17T08:07:05.000Z",
-      "summaryJa": [
-        "Gmailで外部のメールアドレスを差出人とする機能の終了が撤回",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "programming",
-      "keywords": [
-        "programming"
-      ],
-      "heat": {
-        "temperature": 82,
+        "temperature": 54,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 124,
-          "ageHours": 12,
+          "hatebuCount": 0,
+          "ageHours": 5,
           "crossSources": 1,
-          "velocity": 10.2
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "gtrends-jp-50b498ab",
-      "title": "epic games",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=epic%20games",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-17T16:40:00.000Z",
+      "id": "hackaday-8e3ab7e5",
+      "title": "Useful USB Knob Built In Old Industrial Housing",
+      "url": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-17T18:00:53.000Z",
       "summaryJa": [
-        "epic games",
-        "出典: Google トレンド",
+        "These days, our computers have mice and keyboards as interface devices, but they",
+        "[Bas op ten Berg] decided to build just such a device for his computer, using …r",
         "詳細は元記事を参照してください。"
       ],
-      "category": "trends",
+      "category": "make",
       "keywords": [
-        "epic",
-        "games"
+        "Useful",
+        "USB",
+        "Knob",
+        "Old",
+        "Industrial"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-cc9339f7",
+      "title": "植物向け光チェッカーの製作（後編）",
+      "url": "https://zenn.dev/maepu/articles/b566bf9aa9ba24",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-17T23:00:06.000Z",
+      "summaryJa": [
+        "前編では、照度とPPFDの違いや、植物が光を「エネルギー」と「情報」の両方として使っていることを紹介しました。",
+        "後編では、実際に作った光チェッカーを紹介します。",
+        "光の色のバランスを、植物の目線でざっくり確かめられる道具です。"
+      ],
+      "category": "make",
+      "keywords": [
+        "植物向け光チェッカーの製作",
+        "後編"
       ],
       "heat": {
         "temperature": 54,
@@ -429,53 +270,24 @@
       "image": null
     },
     {
-      "id": "gtrends-jp-7648e391",
-      "title": "nhk紅白歌合戦",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=nhk%E7%B4%85%E7%99%BD%E6%AD%8C%E5%90%88%E6%88%A6",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-17T18:50:00.000Z",
+      "id": "hackaday-b166c6b4",
+      "title": "WiFi Detector Uses Vintage Analog Dial",
+      "url": "https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-17T06:00:22.000Z",
       "summaryJa": [
-        "nhk紅白歌合戦",
-        "出典: Google トレンド",
+        "Have you ever wanted to detect the presence of WiFi networks in the area in an o",
+        "Then you might like this project from [Evan Howard], [Jordan Chopski], …read mor",
         "詳細は元記事を参照してください。"
       ],
-      "category": "trends",
+      "category": "make",
       "keywords": [
-        "nhk紅白歌合戦"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    }
-  ],
-  "hiddenGem": {
-    "article": {
-      "id": "github-gems-83eaae09",
-      "title": "dune3d/dune3d — 3D CAD application",
-      "url": "https://github.com/dune3d/dune3d",
-      "source": "GitHub 小さなOSS",
-      "sourceId": "github-gems",
-      "publishedAt": "2026-12-16T23:32:39Z",
-      "summaryJa": [
-        "3D CAD application",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "oss",
-      "keywords": [
-        "dune3d/dune3d",
-        "3D",
-        "CAD",
-        "application"
+        "WiFi",
+        "Detector",
+        "Uses",
+        "Vintage",
+        "Analog"
       ],
       "heat": {
         "temperature": 49,
@@ -489,7 +301,198 @@
       },
       "image": null
     },
-    "reason": "3Dプリントのモデリングにおいて、軽量なオープンソースCADの動向を知ることは作図の選択肢を広げてくれます。重厚な既存ツールに頼らず、手元で素早く立体を立ち上げたい制作現場へ送ります。"
+    {
+      "id": "hackaday-3dp-tag-9c927eec",
+      "title": "Self-Repairing Conductive Material from Liquid Metal",
+      "url": "https://hackaday.com/2026/09/26/self-repairing-conductive-material-from-liquid-metal/",
+      "source": "Hackaday 3D Printing",
+      "sourceId": "hackaday-3dp-tag",
+      "publishedAt": "2026-09-26T20:00:00.000Z",
+      "summaryJa": [
+        "PCB circuits are cool, but you know what is cooler?",
+        "Terminator circuits that’s what!",
+        "And what if the same material that makes Terminator circuits could also be used "
+      ],
+      "category": "general",
+      "keywords": [
+        "Self",
+        "Repairing",
+        "Conductive",
+        "Material",
+        "Liquid"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1975,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "ifixit-news-e770461e",
+      "title": "What Changed Inside the 2026 iPad mini",
+      "url": "https://www.youtube.com/watch?v=MDp3X5CyMkM",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-12-18T01:40:13.000Z",
+      "summaryJa": [
+        "What Changed Inside the 2026 iPad mini",
+        "出典: iFixit News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "Changed",
+        "Inside",
+        "iPad",
+        "mini"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "ifixit-news-f3a7d2bc",
+      "title": "The iFixit Team’s Declassified Holiday Survival Guide",
+      "url": "https://www.ifixit.com/News/120448/the-ifixit-teams-declassified-holiday-survival-guide",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-11-25T13:06:48.000Z",
+      "summaryJa": [
+        "Yes, the holiday season is all about spending time and sharing food with those y",
+        "出典: iFixit News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "iFixit",
+        "Team’s",
+        "Declassified",
+        "Holiday",
+        "Survival"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 542,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-muse-c62e9152",
+      "title": "二度寝するとAIに怒られる部屋を作った（クラウドカメラ × AIエージェント）",
+      "url": "https://zenn.dev/ytuaro/articles/dcf0aa0155603a",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-18T00:53:02.000Z",
+      "summaryJa": [
+        "一人暮らしは、二度寝してもいい(よくない)。",
+        "夜更かししてもいい(よくない)。",
+        "でも、「ただいま」を言っても誰も返してくれない."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "二度寝するとAIに怒られる部屋を作った",
+        "クラウドカメラ",
+        "AIエージェント"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-a5dd39d9",
+      "title": "デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない　Claude Codeの権限設定例まで収録 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/17/6049.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-17T08:19:20.000Z",
+      "summaryJa": [
+        "デジタル庁は12月17日、AIを活用して政府情報システムを開発するための指針「AI駆動開発実践ガイドブック」（DS-930）を公表しました。",
+        "作業の多くをAIコーディングエージェントに担わせ、人間が成果を確認・判断する開発を「AI駆動開発」と定義し、行政機関の職員と受託事業者向けに考え方と具体的な手順",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "デジタル庁",
+        "AI駆動開発実践ガイドブック",
+        "確定したテストはAIに触らせない",
+        "Claude",
+        "Codeの権限設定例まで収録"
+      ],
+      "heat": {
+        "temperature": 78,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 232,
+          "ageHours": 18,
+          "crossSources": 1,
+          "velocity": 12.6
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-12e89b5c",
+      "title": "braindefender/KLP-Lame-Keycaps — Sculpted and curved keycaps for Kailh Choc and MX switches",
+      "url": "https://github.com/braindefender/KLP-Lame-Keycaps",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-14T05:50:51Z",
+      "summaryJa": [
+        "Sculpted and curved keycaps for Kailh Choc and MX switches",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "braindefender/KLP",
+        "Lame",
+        "Keycaps",
+        "Sculpted",
+        "curved"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 93,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "キーボードのキーキャップを自作する楽しさを教えてくれる小さなOSSです。A1 miniならPLAの積層方向を工夫して試作するのにちょうど良いサイズ感でしょう。"
   },
   "unavailableSources": []
 }
