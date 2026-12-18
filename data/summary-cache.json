@@ -1,96 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "d0058153750d08bb": {
-      "url": "https://qiita.com/keishin_nishiura/items/4e65bc9f74966920d625?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "1.",
-        "はじめに ソーイ株式会社の西浦です。",
-        "普段は受託のWebアプリケーション開発に携わっており、Figmaを日常的に使っています。"
-      ],
-      "cachedAt": "2026-09-19T02:50:39.436Z"
-    },
-    "1f5ad715aee0f783": {
-      "url": "https://openjev.com/",
-      "summaryJa": [
-        "OpenJev",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-19T02:50:39.436Z"
-    },
-    "b713bf2029c69622": {
-      "url": "https://try.cloudflare.com/",
-      "summaryJa": [
-        "Cloudflare Quick Tunnels",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-19T02:50:39.436Z"
-    },
-    "3d68ad8e1324eb33": {
-      "url": "https://code.claude.com/docs/en/changelog",
-      "summaryJa": [
-        "Claude Code now reads AGENTS.md if there is no Cla",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-19T02:50:39.436Z"
-    },
-    "a14d16e699170788": {
-      "url": "https://qiita.com/shinkai_/items/61994be44d61c76716d3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "はじめに 最近のAIモデルの発表というと、だいたい「またLLM（大規模言語モデル）の新バージョンか」という受け止め方をされることが多いんじゃないでしょうか。",
-        "パラメータ数が増えました、ベンチマークが伸びました、推論速度が上がりました。",
-        "中身のアーキテクチャは基本的にトラン."
-      ],
-      "cachedAt": "2026-09-19T02:50:39.436Z"
-    },
-    "937f2a2e211d34aa": {
-      "url": "https://zenn.dev/jtcc/articles/7e74fef42580a1",
-      "summaryJa": [
-        "こんにちは。",
-        "日本トレカセンターのプロダクト部で EM をやっている中川です。",
-        "日本トレカセンターでは約 200 名の全社員が使う AI の入り口を 1 つにまとめました。"
-      ],
-      "cachedAt": "2026-09-19T02:50:39.436Z"
-    },
-    "dca9be4591fd4c05": {
-      "url": "https://zenn.dev/henteko/articles/1d159d10413312",
-      "summaryJa": [
-        "結論 Cloudflare Workers上でJevのAPIを直接使うのが最速 Cloudflare AI Gateway経由で使う場合AI Gateway経由",
-        "https://developers.",
-        "cloudflare."
-      ],
-      "cachedAt": "2026-09-19T02:50:39.436Z"
-    },
-    "71ba43e81abcf2b4": {
-      "url": "https://vale.sh",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-19T02:50:39.436Z"
-    },
-    "142c9eb6a8ec6eb4": {
-      "url": "https://lwn.net/Articles/1092993/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-19T02:50:39.436Z"
-    },
-    "a1e9662bd041ed6f": {
-      "url": "https://github.com/anderspitman/awesome-tunneling",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-19T02:50:39.436Z"
-    },
     "37d04c94a311c1c4": {
       "url": "https://speakerdeck.com/k1nakayama/sono-lambda-8-bun-de-kanrisha-kengen-made-ubawaremasu",
       "summaryJa": [
@@ -16065,6 +15975,78 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-18T02:53:58.281Z"
+    },
+    "d36050709b469c33": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94083",
+      "summaryJa": [
+        "18日午後10時前、北海道東方沖を震源とするマグニチュード7.",
+        "4の地震があり、北海道で震度5強の揺れを観測しました。",
+        "気象庁は千島海溝・日本海溝沿いでは巨大地震の発生の可能性がふだんより高まっているとし…"
+      ],
+      "cachedAt": "2026-12-18T20:24:45.495Z"
+    },
+    "10c663cfd012f515": {
+      "url": "https://ascii.jp/elem/000/004/462/4462158/",
+      "summaryJa": [
+        "パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。",
+        "セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。",
+        "問題が見つかったのは、Webサイトのログイン画面や決済画面などで、保存している情報を自動入力す."
+      ],
+      "cachedAt": "2026-12-18T20:24:45.495Z"
+    },
+    "7f2ec23c453ab531": {
+      "url": "https://xerial.org/slides/2026-12-17-ddia2-in-30min/",
+      "summaryJa": [
+        "クラウドネイティブ ローカルディスクだけではなく、オブジェクトストアの上にデータシステムを組み立てる考え方を全体に織り込む 全面的に書き直し 一貫性と合意の章（",
+        "原書は約60ページ増えた 追加された話題 同期エンジンとローカルファースト、ワークフローエンジンと耐久性のある実行、形式.",
+        "."
+      ],
+      "cachedAt": "2026-12-18T20:24:45.495Z"
+    },
+    "d4486ee72eb59be6": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94027",
+      "summaryJa": [
+        "18日午後10時前、北海道東方沖で発生した地震で、気象庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表しました。",
+        "防災対応が求められる自治体は、北海道と東北、関東の7つの道県のあわ…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-18T20:24:45.495Z"
+    },
+    "2e24a8b77c537ae7": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94031",
+      "summaryJa": [
+        "北海道電力によりますと北海道泊村にある泊原子力発電所は長期間運転を停止していますが、これまでのところ、異常は確認されていないということです。",
+        "また、周辺の放射線量を測定するモニタリングポストの値にも…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-18T20:24:45.495Z"
+    },
+    "b57169a2267d5422": {
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
+      "summaryJa": [
+        "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによ",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-18T20:24:45.495Z"
+    },
+    "b389f39793be6844": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%91%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E6%A0%AA%E4%BE%A1",
+      "summaryJa": [
+        "パランティア株価",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-18T20:24:45.495Z"
+    },
+    "2c5a4782ed6f31a1": {
+      "url": "https://github.com/Frix-x/klippain",
+      "summaryJa": [
+        "Generic Klipper configuration for 3D printers",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-18T20:24:45.495Z"
     }
   }
 }

@@ -253,6 +253,13 @@
       "edition": "midday",
       "theme": "静かな空間と、自律する道具たち",
       "path": "issues/2026-12-18-midday.json"
+    },
+    {
+      "issueNo": 323,
+      "date": "2026-12-19",
+      "edition": "morning",
+      "theme": "揺らぎに備え、手元を固める朝",
+      "path": "issues/2026-12-19-morning.json"
     }
   ]
 }

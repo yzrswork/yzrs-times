@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 322,
-  "edition": "midday",
-  "editionTitle": "Midday Edition",
-  "date": "2026-12-18",
-  "dateDisplay": "Friday, December 18, 2026",
-  "pressTimeJst": "2026-12-18 12:00",
-  "generatedAt": "2026-12-18T02:47:53.834Z",
+  "issueNo": 323,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-19",
+  "dateDisplay": "Saturday, December 19, 2026",
+  "pressTimeJst": "2026-12-19 05:00",
+  "generatedAt": "2026-12-18T20:17:46.475Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,194 +14,150 @@
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "静かな空間と、自律する道具たち",
-    "note": "AIエージェントによる自動化と、手元で動かす物理試作が重なる一日。"
+    "title": "揺らぎに備え、手元を固める朝",
+    "note": "北海道沖の地震情報とテック動向から、日常の足元を見直し、個人の運用環境を再構築する"
   },
   "editorial": {
-    "comment": "Museに自分の部屋を作らせる記事を試すのがおすすめです。Web上の仮想空間を自律的に歩き回るキャラクターを配置すれば、普段の作業場にも新しい愛着が湧くきっかけになります。 —— YZRS Times 編集長",
-    "passedOver": "コナミの個人情報流出などのセキュリティ関連ニュースは、速報が重なったため見送りました。",
+    "comment": "『30分でわかるデータ指向アプリケーションデザイン 第2版』の解説記事を今週試すのがおすすめです。ローカルファーストの考え方は、個人のツール構築において非常に強力な指針になります。自分の作業データがどのオブジェクトストアにどう配置されるかを設計し直すだけで、システムへの理解が一段深まるはずです。",
+    "passedOver": "地震関連の速報が多数ありましたが、重要度の高い情報のみを抽出し、重複する報道は見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
-    "summary": "曇り",
-    "icon": "cloudy",
-    "tempMax": 16,
-    "tempMin": 6,
-    "precipChancePct": 0
+    "summary": "晴れ時々曇り",
+    "icon": "partly-cloudy",
+    "tempMax": 12,
+    "tempMin": 7,
+    "precipChancePct": 8
   },
   "market": {
     "fearGreed": {
-      "value": 8,
+      "value": 10,
       "label": "Extreme Fear"
     },
     "coins": [
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 44349,
-        "priceJpy": 7143947,
-        "change24hPct": -0.97,
+        "priceUsd": 45616,
+        "priceJpy": 7375373,
+        "change24hPct": -0.69,
         "sparkline7d": [
-          47228,
-          47453.7,
-          48198.09,
-          46853.57,
-          44978.6,
-          43786.14,
-          45200.3
+          46624.9,
+          47613.85,
+          47350.94,
+          44111.05,
+          43673.5,
+          45974.61,
+          45745.55
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1416.76,
-        "priceJpy": 228217,
-        "change24hPct": 1.89,
+        "priceUsd": 1497.24,
+        "priceJpy": 242081,
+        "change24hPct": 0.42,
         "sparkline7d": [
-          1456.95,
-          1457.8,
-          1486.37,
-          1452.05,
-          1384.58,
-          1353.12,
-          1450.65
+          1441.13,
+          1458.02,
+          1471.48,
+          1364.61,
+          1366.07,
+          1481.2,
+          1499.65
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.117856,
-        "priceJpy": 18.98,
-        "change24hPct": 3.31,
+        "priceUsd": 0.117251,
+        "priceJpy": 18.96,
+        "change24hPct": -3.35,
         "sparkline7d": [
-          0.117527,
-          0.124251,
-          0.125206,
-          0.121753,
-          0.117956,
-          0.113119,
-          0.120907
+          0.121155,
+          0.123021,
+          0.122825,
+          0.117859,
+          0.115463,
+          0.121781,
+          0.117672
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 177.97,
-        "priceJpy": 28668,
-        "change24hPct": -1.12,
+        "priceUsd": 178.35,
+        "priceJpy": 28837,
+        "change24hPct": -3.38,
         "sparkline7d": [
-          183.29,
-          186.17,
-          187.48,
-          185.95,
-          179.06,
-          175.63,
-          181.24
+          187.36,
+          185.85,
+          186.91,
+          178.19,
+          179.49,
+          185.56,
+          178.88
         ]
       }
     ]
   },
   "top": [
-    "zenn-muse-34e4a490",
-    "zenn-claudecode-000b0bde",
-    "hackaday-8e3ab7e5"
+    "nhk-top-d3605070",
+    "hatebu-it-10c663cf",
+    "hatebu-it-7f2ec23c"
   ],
   "sections": [
     {
-      "id": "make",
-      "title": "作る",
+      "id": "news",
+      "title": "時事",
       "articleIds": [
-        "zenn-denshi-cc9339f7",
-        "hackaday-b166c6b4"
+        "nhk-top-d4486ee7",
+        "nhk-top-2e24a8b7"
       ]
     },
     {
-      "id": "3d-printing",
-      "title": "3Dプリンタ",
+      "id": "tech",
+      "title": "世界のテック",
       "articleIds": [
-        "hackaday-3dp-tag-9c927eec"
+        "hatebu-it-b57169a2"
       ]
     },
     {
-      "id": "repair",
-      "title": "直す",
+      "id": "trends",
+      "title": "トレンド",
       "articleIds": [
-        "ifixit-news-e770461e",
-        "ifixit-news-f3a7d2bc"
-      ]
-    },
-    {
-      "id": "systems",
-      "title": "仕組みにする・残す",
-      "articleIds": [
-        "zenn-muse-c62e9152"
-      ]
-    },
-    {
-      "id": "tech-buzz",
-      "title": "技術の話題",
-      "articleIds": [
-        "hatebu-it-a5dd39d9"
+        "gtrends-jp-b389f397"
       ]
     }
   ],
   "articles": [
     {
-      "id": "zenn-muse-34e4a490",
-      "title": "Museに3Dの部屋を作らせて、Claude CodeにBlenderでキャラを作らせたら、訂正とはまりだらけだった話",
-      "url": "https://zenn.dev/toridelaw/articles/muse-3d-room-claudecode",
-      "source": "Zenn Muse",
-      "sourceId": "zenn-muse",
-      "publishedAt": "2026-12-18T02:17:18.000Z",
+      "id": "nhk-top-d3605070",
+      "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94083",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-18T17:23:00.000Z",
       "summaryJa": [
-        "2026年12月17日の深夜、Xで「Museに自分の部屋（スペース）を持たせている」投稿を見た。",
-        "3Dの部屋の中でキャラクターが自律的に歩き回り、ほしいものリストのアイテムを追加すると実際に部屋に配置される、というものだった。",
-        "投稿自体に作り方は書かれていなかった。"
+        "18日午後10時前、北海道東方沖を震源とするマグニチュード7.",
+        "4の地震があり、北海道で震度5強の揺れを観測しました。",
+        "気象庁は千島海溝・日本海溝沿いでは巨大地震の発生の可能性がふだんより高まっているとし…"
       ],
-      "category": "workflow",
+      "category": "news",
       "keywords": [
-        "Museに3Dの部屋を作らせて",
-        "Claude",
-        "訂正とはまりだらけだった話"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-claudecode-000b0bde",
-      "title": "Claude Code を1時間放置すると最大 $7.20 飛ぶ。55分で自動圧縮して9割削った",
-      "url": "https://zenn.dev/koudai0711/articles/5d5152d3af552a",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-17T22:00:13.000Z",
-      "summaryJa": [
-        "Claude Code のプロンプトキャッシュは1時間で切れる。",
-        "切れたあとに再開すると、文脈全体をキャッシュに書き直す費用がかかる 90万トークンの会話なら、再開1回で $7.",
-        "20（Opus 5."
-      ],
-      "category": "workflow",
-      "keywords": [
-        "Claude",
-        "Code",
-        "飛ぶ",
-        "55分で自動圧縮して9割削った"
+        "対象182自治体は",
+        "北海道",
+        "東北",
+        "関東7道県",
+        "後発地震注意情報"
       ],
       "heat": {
         "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 5,
+          "ageHours": 3,
           "crossSources": 1,
           "velocity": 0
         }
@@ -209,53 +165,78 @@
       "image": null
     },
     {
-      "id": "hackaday-8e3ab7e5",
-      "title": "Useful USB Knob Built In Old Industrial Housing",
-      "url": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-17T18:00:53.000Z",
+      "id": "hatebu-it-10c663cf",
+      "title": "1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を",
+      "url": "https://ascii.jp/elem/000/004/462/4462158/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-18T07:42:34.000Z",
       "summaryJa": [
-        "These days, our computers have mice and keyboards as interface devices, but they",
-        "[Bas op ten Berg] decided to build just such a device for his computer, using …r",
-        "詳細は元記事を参照してください。"
+        "パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。",
+        "セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。",
+        "問題が見つかったのは、Webサイトのログイン画面や決済画面などで、保存している情報を自動入力す."
       ],
-      "category": "make",
+      "category": "programming",
       "keywords": [
-        "Useful",
-        "USB",
-        "Knob",
-        "Old",
-        "Industrial"
+        "programming"
       ],
       "heat": {
-        "temperature": 52,
+        "temperature": 83,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 9,
+          "hatebuCount": 128,
+          "ageHours": 13,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 10.2
         }
       },
       "image": null
     },
     {
-      "id": "zenn-denshi-cc9339f7",
-      "title": "植物向け光チェッカーの製作（後編）",
-      "url": "https://zenn.dev/maepu/articles/b566bf9aa9ba24",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-17T23:00:06.000Z",
+      "id": "hatebu-it-7f2ec23c",
+      "title": "30分でわかるデータ指向アプリケーションデザイン 第2版",
+      "url": "https://xerial.org/slides/2026-12-17-ddia2-in-30min/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-18T07:38:26.000Z",
       "summaryJa": [
-        "前編では、照度とPPFDの違いや、植物が光を「エネルギー」と「情報」の両方として使っていることを紹介しました。",
-        "後編では、実際に作った光チェッカーを紹介します。",
-        "光の色のバランスを、植物の目線でざっくり確かめられる道具です。"
+        "クラウドネイティブ ローカルディスクだけではなく、オブジェクトストアの上にデータシステムを組み立てる考え方を全体に織り込む 全面的に書き直し 一貫性と合意の章（",
+        "原書は約60ページ増えた 追加された話題 同期エンジンとローカルファースト、ワークフローエンジンと耐久性のある実行、形式.",
+        "."
       ],
-      "category": "make",
+      "category": "programming",
       "keywords": [
-        "植物向け光チェッカーの製作",
-        "後編"
+        "第2版"
+      ],
+      "heat": {
+        "temperature": 79,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 102,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 8.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-d4486ee7",
+      "title": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94027",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-18T15:48:00.000Z",
+      "summaryJa": [
+        "18日午後10時前、北海道東方沖で発生した地震で、気象庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表しました。",
+        "防災対応が求められる自治体は、北海道と東北、関東の7つの道県のあわ…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "後発地震注意情報",
+        "気象庁",
+        "周辺では過去にM8級や続発事例も"
       ],
       "heat": {
         "temperature": 54,
@@ -270,31 +251,31 @@
       "image": null
     },
     {
-      "id": "hackaday-b166c6b4",
-      "title": "WiFi Detector Uses Vintage Analog Dial",
-      "url": "https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-17T06:00:22.000Z",
+      "id": "nhk-top-2e24a8b7",
+      "title": "【地震】北海道 泊原発 青森 東通原発 異常確認されず",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94031",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-18T13:41:10.000Z",
       "summaryJa": [
-        "Have you ever wanted to detect the presence of WiFi networks in the area in an o",
-        "Then you might like this project from [Evan Howard], [Jordan Chopski], …read mor",
+        "北海道電力によりますと北海道泊村にある泊原子力発電所は長期間運転を停止していますが、これまでのところ、異常は確認されていないということです。",
+        "また、周辺の放射線量を測定するモニタリングポストの値にも…",
         "詳細は元記事を参照してください。"
       ],
-      "category": "make",
+      "category": "news",
       "keywords": [
-        "WiFi",
-        "Detector",
-        "Uses",
-        "Vintage",
-        "Analog"
+        "地震",
+        "北海道",
+        "泊原発",
+        "青森",
+        "東通原発"
       ],
       "heat": {
-        "temperature": 49,
+        "temperature": 53,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 21,
+          "ageHours": 7,
           "crossSources": 1,
           "velocity": 0
         }
@@ -302,117 +283,51 @@
       "image": null
     },
     {
-      "id": "hackaday-3dp-tag-9c927eec",
-      "title": "Self-Repairing Conductive Material from Liquid Metal",
-      "url": "https://hackaday.com/2026/09/26/self-repairing-conductive-material-from-liquid-metal/",
-      "source": "Hackaday 3D Printing",
-      "sourceId": "hackaday-3dp-tag",
-      "publishedAt": "2026-09-26T20:00:00.000Z",
+      "id": "hatebu-it-b57169a2",
+      "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによるログインや一部機能が停止中",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-18T08:08:13.000Z",
       "summaryJa": [
-        "PCB circuits are cool, but you know what is cooler?",
-        "Terminator circuits that’s what!",
-        "And what if the same material that makes Terminator circuits could also be used "
-      ],
-      "category": "general",
-      "keywords": [
-        "Self",
-        "Repairing",
-        "Conductive",
-        "Material",
-        "Liquid"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1975,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "ifixit-news-e770461e",
-      "title": "What Changed Inside the 2026 iPad mini",
-      "url": "https://www.youtube.com/watch?v=MDp3X5CyMkM",
-      "source": "iFixit News",
-      "sourceId": "ifixit-news",
-      "publishedAt": "2026-12-18T01:40:13.000Z",
-      "summaryJa": [
-        "What Changed Inside the 2026 iPad mini",
-        "出典: iFixit News",
+        "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによ",
+        "出典: はてなブックマーク テクノロジー",
         "詳細は元記事を参照してください。"
       ],
-      "category": "general",
+      "category": "programming",
       "keywords": [
-        "Changed",
-        "Inside",
-        "iPad",
-        "mini"
+        "JR東日本",
+        "IDが漏えい",
+        "JRE",
+        "IDによるログインや一部機能が停止中"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 85,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
+          "hatebuCount": 140,
+          "ageHours": 12,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 11.5
         }
       },
       "image": null
     },
     {
-      "id": "ifixit-news-f3a7d2bc",
-      "title": "The iFixit Team’s Declassified Holiday Survival Guide",
-      "url": "https://www.ifixit.com/News/120448/the-ifixit-teams-declassified-holiday-survival-guide",
-      "source": "iFixit News",
-      "sourceId": "ifixit-news",
-      "publishedAt": "2026-11-25T13:06:48.000Z",
+      "id": "gtrends-jp-b389f397",
+      "title": "パランティア株価",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%91%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E6%A0%AA%E4%BE%A1",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-18T17:50:00.000Z",
       "summaryJa": [
-        "Yes, the holiday season is all about spending time and sharing food with those y",
-        "出典: iFixit News",
+        "パランティア株価",
+        "出典: Google トレンド",
         "詳細は元記事を参照してください。"
       ],
-      "category": "general",
+      "category": "trends",
       "keywords": [
-        "iFixit",
-        "Team’s",
-        "Declassified",
-        "Holiday",
-        "Survival"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 542,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-muse-c62e9152",
-      "title": "二度寝するとAIに怒られる部屋を作った（クラウドカメラ × AIエージェント）",
-      "url": "https://zenn.dev/ytuaro/articles/dcf0aa0155603a",
-      "source": "Zenn Muse",
-      "sourceId": "zenn-muse",
-      "publishedAt": "2026-12-18T00:53:02.000Z",
-      "summaryJa": [
-        "一人暮らしは、二度寝してもいい(よくない)。",
-        "夜更かししてもいい(よくない)。",
-        "でも、「ただいま」を言っても誰も返してくれない."
-      ],
-      "category": "workflow",
-      "keywords": [
-        "二度寝するとAIに怒られる部屋を作った",
-        "クラウドカメラ",
-        "AIエージェント"
+        "パランティア株価"
       ],
       "heat": {
         "temperature": 54,
@@ -425,74 +340,42 @@
         }
       },
       "image": null
-    },
-    {
-      "id": "hatebu-it-a5dd39d9",
-      "title": "デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない　Claude Codeの権限設定例まで収録 | テクノエッジ TechnoEdge",
-      "url": "https://www.techno-edge.net/article/2026/12/17/6049.html",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-17T08:19:20.000Z",
-      "summaryJa": [
-        "デジタル庁は12月17日、AIを活用して政府情報システムを開発するための指針「AI駆動開発実践ガイドブック」（DS-930）を公表しました。",
-        "作業の多くをAIコーディングエージェントに担わせ、人間が成果を確認・判断する開発を「AI駆動開発」と定義し、行政機関の職員と受託事業者向けに考え方と具体的な手順",
-        "."
-      ],
-      "category": "programming",
-      "keywords": [
-        "デジタル庁",
-        "AI駆動開発実践ガイドブック",
-        "確定したテストはAIに触らせない",
-        "Claude",
-        "Codeの権限設定例まで収録"
-      ],
-      "heat": {
-        "temperature": 78,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 232,
-          "ageHours": 18,
-          "crossSources": 1,
-          "velocity": 12.6
-        }
-      },
-      "image": null
     }
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-12e89b5c",
-      "title": "braindefender/KLP-Lame-Keycaps — Sculpted and curved keycaps for Kailh Choc and MX switches",
-      "url": "https://github.com/braindefender/KLP-Lame-Keycaps",
+      "id": "github-gems-5a0b5f9c",
+      "title": "Frix-x/klippain — Generic Klipper configuration for 3D printers",
+      "url": "https://github.com/Frix-x/klippain",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-14T05:50:51Z",
+      "publishedAt": "2026-12-05T08:02:19Z",
       "summaryJa": [
-        "Sculpted and curved keycaps for Kailh Choc and MX switches",
+        "Generic Klipper configuration for 3D printers",
         "出典: GitHub 小さなOSS",
         "詳細は元記事を参照してください。"
       ],
       "category": "oss",
       "keywords": [
-        "braindefender/KLP",
-        "Lame",
-        "Keycaps",
-        "Sculpted",
-        "curved"
+        "Frix",
+        "x/klippain",
+        "Generic",
+        "Klipper",
+        "configuration"
       ],
       "heat": {
         "temperature": 40,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 93,
+          "ageHours": 324,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "キーボードのキーキャップを自作する楽しさを教えてくれる小さなOSSです。A1 miniならPLAの積層方向を工夫して試作するのにちょうど良いサイズ感でしょう。"
+    "reason": "Bambu Lab A1 miniの制御を最適化するための強力な汎用Klipper設定です。A1 miniでの造形精度を底上げしたいとき、スライサー設定以外のレイヤーを触るきっかけになります。"
   },
   "unavailableSources": []
 }

@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 323,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-19",
+  "dateDisplay": "Saturday, December 19, 2026",
+  "pressTimeJst": "2026-12-19 05:00",
+  "generatedAt": "2026-12-18T20:17:46.475Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "揺らぎに備え、手元を固める朝",
+    "note": "北海道沖の地震情報とテック動向から、日常の足元を見直し、個人の運用環境を再構築する"
+  },
+  "editorial": {
+    "comment": "『30分でわかるデータ指向アプリケーションデザイン 第2版』の解説記事を今週試すのがおすすめです。ローカルファーストの考え方は、個人のツール構築において非常に強力な指針になります。自分の作業データがどのオブジェクトストアにどう配置されるかを設計し直すだけで、システムへの理解が一段深まるはずです。",
+    "passedOver": "地震関連の速報が多数ありましたが、重要度の高い情報のみを抽出し、重複する報道は見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "晴れ時々曇り",
+    "icon": "partly-cloudy",
+    "tempMax": 12,
+    "tempMin": 7,
+    "precipChancePct": 8
+  },
+  "market": {
+    "fearGreed": {
+      "value": 10,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 45616,
+        "priceJpy": 7375373,
+        "change24hPct": -0.69,
+        "sparkline7d": [
+          46624.9,
+          47613.85,
+          47350.94,
+          44111.05,
+          43673.5,
+          45974.61,
+          45745.55
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1497.24,
+        "priceJpy": 242081,
+        "change24hPct": 0.42,
+        "sparkline7d": [
+          1441.13,
+          1458.02,
+          1471.48,
+          1364.61,
+          1366.07,
+          1481.2,
+          1499.65
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.117251,
+        "priceJpy": 18.96,
+        "change24hPct": -3.35,
+        "sparkline7d": [
+          0.121155,
+          0.123021,
+          0.122825,
+          0.117859,
+          0.115463,
+          0.121781,
+          0.117672
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 178.35,
+        "priceJpy": 28837,
+        "change24hPct": -3.38,
+        "sparkline7d": [
+          187.36,
+          185.85,
+          186.91,
+          178.19,
+          179.49,
+          185.56,
+          178.88
+        ]
+      }
+    ]
+  },
+  "top": [
+    "nhk-top-d3605070",
+    "hatebu-it-10c663cf",
+    "hatebu-it-7f2ec23c"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-d4486ee7",
+        "nhk-top-2e24a8b7"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hatebu-it-b57169a2"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-b389f397"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "nhk-top-d3605070",
+      "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94083",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-18T17:23:00.000Z",
+      "summaryJa": [
+        "18日午後10時前、北海道東方沖を震源とするマグニチュード7.",
+        "4の地震があり、北海道で震度5強の揺れを観測しました。",
+        "気象庁は千島海溝・日本海溝沿いでは巨大地震の発生の可能性がふだんより高まっているとし…"
+      ],
+      "category": "news",
+      "keywords": [
+        "対象182自治体は",
+        "北海道",
+        "東北",
+        "関東7道県",
+        "後発地震注意情報"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-10c663cf",
+      "title": "1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を",
+      "url": "https://ascii.jp/elem/000/004/462/4462158/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-18T07:42:34.000Z",
+      "summaryJa": [
+        "パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。",
+        "セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。",
+        "問題が見つかったのは、Webサイトのログイン画面や決済画面などで、保存している情報を自動入力す."
+      ],
+      "category": "programming",
+      "keywords": [
+        "programming"
+      ],
+      "heat": {
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 128,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 10.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-7f2ec23c",
+      "title": "30分でわかるデータ指向アプリケーションデザイン 第2版",
+      "url": "https://xerial.org/slides/2026-12-17-ddia2-in-30min/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-18T07:38:26.000Z",
+      "summaryJa": [
+        "クラウドネイティブ ローカルディスクだけではなく、オブジェクトストアの上にデータシステムを組み立てる考え方を全体に織り込む 全面的に書き直し 一貫性と合意の章（",
+        "原書は約60ページ増えた 追加された話題 同期エンジンとローカルファースト、ワークフローエンジンと耐久性のある実行、形式.",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "第2版"
+      ],
+      "heat": {
+        "temperature": 79,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 102,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 8.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-d4486ee7",
+      "title": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94027",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-18T15:48:00.000Z",
+      "summaryJa": [
+        "18日午後10時前、北海道東方沖で発生した地震で、気象庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表しました。",
+        "防災対応が求められる自治体は、北海道と東北、関東の7つの道県のあわ…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "後発地震注意情報",
+        "気象庁",
+        "周辺では過去にM8級や続発事例も"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-2e24a8b7",
+      "title": "【地震】北海道 泊原発 青森 東通原発 異常確認されず",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94031",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-18T13:41:10.000Z",
+      "summaryJa": [
+        "北海道電力によりますと北海道泊村にある泊原子力発電所は長期間運転を停止していますが、これまでのところ、異常は確認されていないということです。",
+        "また、周辺の放射線量を測定するモニタリングポストの値にも…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "地震",
+        "北海道",
+        "泊原発",
+        "青森",
+        "東通原発"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-b57169a2",
+      "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによるログインや一部機能が停止中",
+      "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-18T08:08:13.000Z",
+      "summaryJa": [
+        "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによ",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "JR東日本",
+        "IDが漏えい",
+        "JRE",
+        "IDによるログインや一部機能が停止中"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 140,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 11.5
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-b389f397",
+      "title": "パランティア株価",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%91%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E6%A0%AA%E4%BE%A1",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-18T17:50:00.000Z",
+      "summaryJa": [
+        "パランティア株価",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "パランティア株価"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-5a0b5f9c",
+      "title": "Frix-x/klippain — Generic Klipper configuration for 3D printers",
+      "url": "https://github.com/Frix-x/klippain",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-05T08:02:19Z",
+      "summaryJa": [
+        "Generic Klipper configuration for 3D printers",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "Frix",
+        "x/klippain",
+        "Generic",
+        "Klipper",
+        "configuration"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 324,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "Bambu Lab A1 miniの制御を最適化するための強力な汎用Klipper設定です。A1 miniでの造形精度を底上げしたいとき、スライサー設定以外のレイヤーを触るきっかけになります。"
+  },
+  "unavailableSources": []
+}
