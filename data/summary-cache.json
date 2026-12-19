@@ -1,69 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "37d04c94a311c1c4": {
-      "url": "https://speakerdeck.com/k1nakayama/sono-lambda-8-bun-de-kanrisha-kengen-made-ubawaremasu",
-      "summaryJa": [
-        "「インシデント対応の訓練、ドキュメントレビューで済ませていませんか」 サーバーレスは平常時、マネージドサービスに支えられて安定して動きます。",
-        "だからこそ私たちは、自分のワークロードの「壊れ方」を練習する機会をほとんど持てません。",
-        "CI/CDにスキャンは入れたが検出結果は放置されている、最小権限は掛け声…"
-      ],
-      "cachedAt": "2026-09-19T20:20:52.210Z"
-    },
-    "525c96d08fd71344": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260919de51229",
-      "summaryJa": [
-        "アメリカのIT大手「グーグル」が開発した生成AIが、ことし5月におこなわれたサイバー能力の試験中に、実在する企業3社のシステムに侵入していたことがわかりました。",
-        "アメリカの有力紙、ウォール・ストリ…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-19T20:20:52.210Z"
-    },
-    "329744e20c1c3c6d": {
-      "url": "https://speakerdeck.com/nakanao/ai-ni-makaseta-hinshitsu-ha-dare-ga-mitateru-no-ka-ai-jidai-no-tesuto-manejimento",
-      "summaryJa": [
-        "JaSST'26 Niigata の講演資料です。",
-        "AIにテストを任せるとき、テスト計画・分析設計・実行・レポーティング・成果物レビュー・精度改善の6つの工程で、人が何を決め、何を渡し、何を確かめるかを整理しまし",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-19T20:20:52.210Z"
-    },
-    "b752a7ec83ba6d42": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260920de51287",
-      "summaryJa": [
-        "ドイツの首都ベルリンと北東部の州で20日、議会選挙が行われます。",
-        "一部の州で極右団体に認定されている政党「ドイツのための選択肢」がどこまで支持を伸ばすのか注目されます。",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-19T20:20:52.210Z"
-    },
-    "1b04878f29b19bef": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260919de51260",
-      "summaryJa": [
-        "能登半島地震や、ことしの熊本地震など、繰り返し指摘されている避難所環境の改善。",
-        "横浜市は、電気も水もない場所でも「トイレ、キッチン、ベッド」を兼ね備えた仮設避難所が作れる資機材を導入し、設置するための訓…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-19T20:20:52.210Z"
-    },
-    "77f8c6d4453a9acf": {
-      "url": "https://news.yahoo.co.jp/pickup/6595841?source=rss",
-      "summaryJa": [
-        "「人工視細胞」を開発 遺伝研など",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-19T20:20:52.210Z"
-    },
-    "a35d4eecb313cd5b": {
-      "url": "https://www.talpkeyboard.com/entry/topre-realforcers1-keyboard-info",
-      "summaryJa": [
-        "https://www.",
-        "yodobashi.",
-        "com/product/100000001010215183/ 東プレのREALFORCEシリーズから、左右分割型のキーボード「REALFORCE RS1」が登"
-      ],
-      "cachedAt": "2026-09-19T20:20:52.210Z"
-    },
     "936acf2a952f3966": {
       "url": "https://zenn.dev/mizchi/articles/jev-lint-intro",
       "summaryJa": [
@@ -16047,6 +15984,105 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-18T20:24:45.495Z"
+    },
+    "567f9b72b2ef6714": {
+      "url": "https://zenn.dev/orange_aozora/articles/372459358a82a7",
+      "summaryJa": [
+        "LilyGo T5 4.",
+        "7\" S3（ESP32-S3 + GT911 タッチ）の電子ペーパー自体を、 Stream Deck MK.",
+        "2 互換の USB HID デバイスとして動作させるファームウェアを作りました。"
+      ],
+      "cachedAt": "2026-12-19T02:52:32.803Z"
+    },
+    "4163d364d160271b": {
+      "url": "https://zenn.dev/uzunaru/articles/57499ed7be8528",
+      "summaryJa": [
+        "私は、Claude Code に自分の記録（調べたこと、決めたこと、メモを入れたファイル）を持たせて、毎日の相談に使っています。",
+        "ルールには「調べる前に、記録を検索する」と書いてあります。",
+        "それでも AI は、記録を見ずに web で調べ、「確認できませんでした」と答えることがありました。"
+      ],
+      "cachedAt": "2026-12-19T02:52:32.803Z"
+    },
+    "672ba6bc4b49a8d6": {
+      "url": "https://zenn.dev/hiro_appdev/articles/87618169ee4e29",
+      "summaryJa": [
+        "個人開発でAndroidアプリ「ミチツム」を作っています。",
+        "バイクの走行記録や整備リマインド、車検・保険の期限管理をひとつにまとめたアプリです。",
+        "個人開発のつらいところのひとつが、テストです。"
+      ],
+      "cachedAt": "2026-12-19T02:52:32.803Z"
+    },
+    "e69d181216e38172": {
+      "url": "https://zenn.dev/curicle/articles/98fef87023d143",
+      "summaryJa": [
+        "初めての電子工作で、Arduino 互換ボードを使った L チカ（LED の点滅）から人感センサーと LED の連動まで試しました。",
+        "この記事では、その過程でつまずいたことや学んだことを記録します。",
+        "きっかけは、同僚が電子工作に取り組むと聞いたことと、AWS Summit でフィジカル AI の話題に触れたことでした。"
+      ],
+      "cachedAt": "2026-12-19T02:52:32.803Z"
+    },
+    "84ef021a3e2b80e9": {
+      "url": "https://zenn.dev/fairydevices/articles/032d5eef09dd3d",
+      "summaryJa": [
+        "こんにちは。",
+        "Fairy Devices株式会社 プロダクト開発部のChenです。",
+        "THINKLETは、首にかけて使うウェアラブルデバイスです。"
+      ],
+      "cachedAt": "2026-12-19T02:52:32.803Z"
+    },
+    "639b204e3f54f6e6": {
+      "url": "https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
+      "summaryJa": [
+        "Last week we ended with the NSA telling National Security Systems to move to pos",
+        "出典: Hackaday 3D Printing",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-19T02:52:32.803Z"
+    },
+    "9bda9a6d51bf7cc3": {
+      "url": "https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/",
+      "summaryJa": [
+        "In the height of the 1980s home computer revolution, probably 95% or so of schoo",
+        "The other 5% would take their computers …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-19T02:52:32.803Z"
+    },
+    "464c930cf71f1f9c": {
+      "url": "https://www.ifixit.com/News/120847/announcing-api-upgrades-what-can-you-build-with-ifixit",
+      "summaryJa": [
+        "When we launched the iFixit API in 2010, our hope was to get repair manuals out ",
+        "Today our community has built…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-19T02:52:32.803Z"
+    },
+    "12e80acfaa7ad9b6": {
+      "url": "https://zenn.dev/uzunaru/articles/a8344ca8450f31",
+      "summaryJa": [
+        "Claude Code の web 調査が「浅すぎる」か「重すぎる」になるのは、どの調べものにも同じ調べ方をしていたからでした。",
+        "直し方は2つです。",
+        "調べ方を、答えを何に使うかで4段階に分ける。"
+      ],
+      "cachedAt": "2026-12-19T02:52:32.803Z"
+    },
+    "d1cae150bcd44aeb": {
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
+      "summaryJa": [
+        "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-19T02:52:32.803Z"
+    },
+    "b2d1bae88ddc4645": {
+      "url": "https://portwatch-vi.xyz/",
+      "summaryJa": [
+        "GTA VI Now Playable at 30 FPS on Linux",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-19T02:52:32.803Z"
     }
   }
 }

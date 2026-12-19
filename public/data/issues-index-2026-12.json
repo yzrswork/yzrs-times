@@ -260,6 +260,13 @@
       "edition": "morning",
       "theme": "揺らぎに備え、手元を固める朝",
       "path": "issues/2026-12-19-morning.json"
+    },
+    {
+      "issueNo": 324,
+      "date": "2026-12-19",
+      "edition": "midday",
+      "theme": "手元の拡張と、AIとの合意形成",
+      "path": "issues/2026-12-19-midday.json"
     }
   ]
 }

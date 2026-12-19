@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-bb01f35a",
-      "url": "https://github.com/HermannBjorgvin/Clawdmeter",
-      "date": "2026-11-19"
-    },
-    {
-      "id": "show-hn-de6f8fe5",
-      "url": "https://news.ycombinator.com/item?id=48968606",
-      "date": "2026-11-19"
-    },
-    {
       "id": "show-hn-aaad82ae",
       "url": "https://brew.sh/2026/06/11/homebrew-6.0.0/",
       "date": "2026-11-20"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-5a0b5f9c",
       "url": "https://github.com/Frix-x/klippain",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "show-hn-de6f8fe5",
+      "url": "https://news.ycombinator.com/item?id=48968606",
       "date": "2026-12-19"
     }
   ]

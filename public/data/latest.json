@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 323,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 324,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2026-12-19",
   "dateDisplay": "Saturday, December 19, 2026",
-  "pressTimeJst": "2026-12-19 05:00",
-  "generatedAt": "2026-12-18T20:17:46.475Z",
+  "pressTimeJst": "2026-12-19 12:00",
+  "generatedAt": "2026-12-19T02:47:53.484Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,143 +14,159 @@
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "揺らぎに備え、手元を固める朝",
-    "note": "北海道沖の地震情報とテック動向から、日常の足元を見直し、個人の運用環境を再構築する"
+    "title": "手元の拡張と、AIとの合意形成",
+    "note": "物理的な道具の作り替えと、エージェントを通じた運用の自動化を並列で考える一日。"
   },
   "editorial": {
-    "comment": "『30分でわかるデータ指向アプリケーションデザイン 第2版』の解説記事を今週試すのがおすすめです。ローカルファーストの考え方は、個人のツール構築において非常に強力な指針になります。自分の作業データがどのオブジェクトストアにどう配置されるかを設計し直すだけで、システムへの理解が一段深まるはずです。",
-    "passedOver": "地震関連の速報が多数ありましたが、重要度の高い情報のみを抽出し、重複する報道は見送りました。",
+    "comment": "『80g台のMobile Stream Deckを作った』の記事を今週試すのがおすすめです。ESP32-S3と電子ペーパーを組み合わせる手法は、既存のハードウェアをHIDとして認識させる応用が広く、手元の小物作りと非常に相性が良いです。",
+    "passedOver": "セキュリティ関連の速報が複数ありましたが、作り手の手元との関連が薄いものは見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
     "summary": "晴れ時々曇り",
     "icon": "partly-cloudy",
-    "tempMax": 12,
+    "tempMax": 13,
     "tempMin": 7,
-    "precipChancePct": 8
+    "precipChancePct": 0
   },
   "market": {
     "fearGreed": {
-      "value": 10,
+      "value": 12,
       "label": "Extreme Fear"
     },
     "coins": [
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 45616,
-        "priceJpy": 7375373,
-        "change24hPct": -0.69,
+        "priceUsd": 46895,
+        "priceJpy": 7585523,
+        "change24hPct": 5.76,
         "sparkline7d": [
-          46624.9,
-          47613.85,
-          47350.94,
-          44111.05,
-          43673.5,
-          45974.61,
-          45745.55
+          47446.21,
+          48424.54,
+          46818.17,
+          45787.62,
+          42804.94,
+          46067.94,
+          46217.17
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1497.24,
-        "priceJpy": 242081,
-        "change24hPct": 0.42,
+        "priceUsd": 1565.99,
+        "priceJpy": 253307,
+        "change24hPct": 10.61,
         "sparkline7d": [
-          1441.13,
-          1458.02,
-          1471.48,
-          1364.61,
-          1366.07,
-          1481.2,
-          1499.65
+          1456.5,
+          1487.56,
+          1460.37,
+          1397.52,
+          1310.26,
+          1489.16,
+          1542.13
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.117251,
-        "priceJpy": 18.96,
-        "change24hPct": -3.35,
+        "priceUsd": 0.121,
+        "priceJpy": 19.57,
+        "change24hPct": 2.58,
         "sparkline7d": [
-          0.121155,
-          0.123021,
-          0.122825,
-          0.117859,
-          0.115463,
-          0.121781,
-          0.117672
+          0.122628,
+          0.124516,
+          0.123114,
+          0.119472,
+          0.112769,
+          0.12136,
+          0.119218
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 178.35,
-        "priceJpy": 28837,
-        "change24hPct": -3.38,
+        "priceUsd": 184.85,
+        "priceJpy": 29900,
+        "change24hPct": 3.81,
         "sparkline7d": [
-          187.36,
-          185.85,
-          186.91,
-          178.19,
-          179.49,
-          185.56,
-          178.88
+          186.25,
+          188.29,
+          186.69,
+          182.56,
+          177.58,
+          185.52,
+          181.08
         ]
       }
     ]
   },
   "top": [
-    "nhk-top-d3605070",
-    "hatebu-it-10c663cf",
-    "hatebu-it-7f2ec23c"
+    "zenn-denshi-567f9b72",
+    "zenn-claudecode-4163d364",
+    "zenn-muse-672ba6bc"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-top-d4486ee7",
-        "nhk-top-2e24a8b7"
+        "zenn-denshi-e69d1812",
+        "zenn-denshi-84ef021a"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
       "articleIds": [
-        "hatebu-it-b57169a2"
+        "hackaday-3dp-tag-639b204e"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "repair",
+      "title": "直す",
       "articleIds": [
-        "gtrends-jp-b389f397"
+        "hackaday-9bda9a6d",
+        "ifixit-news-464c930c"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-12e80acf"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-d1cae150",
+        "hn-front-6d0a244f"
       ]
     }
   ],
   "articles": [
     {
-      "id": "nhk-top-d3605070",
-      "title": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94083",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-18T17:23:00.000Z",
+      "id": "zenn-denshi-567f9b72",
+      "title": "80g台のMobile Stream Deckを作った — LilyGo T5電子ペーパー × TinyUSB HID",
+      "url": "https://zenn.dev/orange_aozora/articles/372459358a82a7",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-19T00:15:42.000Z",
       "summaryJa": [
-        "18日午後10時前、北海道東方沖を震源とするマグニチュード7.",
-        "4の地震があり、北海道で震度5強の揺れを観測しました。",
-        "気象庁は千島海溝・日本海溝沿いでは巨大地震の発生の可能性がふだんより高まっているとし…"
+        "LilyGo T5 4.",
+        "7\" S3（ESP32-S3 + GT911 タッチ）の電子ペーパー自体を、 Stream Deck MK.",
+        "2 互換の USB HID デバイスとして動作させるファームウェアを作りました。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "対象182自治体は",
-        "北海道",
-        "東北",
-        "関東7道県",
-        "後発地震注意情報"
+        "80g台のMobile",
+        "Stream",
+        "Deckを作った",
+        "LilyGo",
+        "T5電子ペーパー"
       ],
       "heat": {
         "temperature": 54,
@@ -165,117 +181,31 @@
       "image": null
     },
     {
-      "id": "hatebu-it-10c663cf",
-      "title": "1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を",
-      "url": "https://ascii.jp/elem/000/004/462/4462158/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-18T07:42:34.000Z",
+      "id": "zenn-claudecode-4163d364",
+      "title": "Claude Code が記録を見ずに web 検索するので、検索したかを確かめるフックを作った",
+      "url": "https://zenn.dev/uzunaru/articles/57499ed7be8528",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-18T21:32:16.000Z",
       "summaryJa": [
-        "パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。",
-        "セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。",
-        "問題が見つかったのは、Webサイトのログイン画面や決済画面などで、保存している情報を自動入力す."
+        "私は、Claude Code に自分の記録（調べたこと、決めたこと、メモを入れたファイル）を持たせて、毎日の相談に使っています。",
+        "ルールには「調べる前に、記録を検索する」と書いてあります。",
+        "それでも AI は、記録を見ずに web で調べ、「確認できませんでした」と答えることがありました。"
       ],
-      "category": "programming",
+      "category": "workflow",
       "keywords": [
-        "programming"
-      ],
-      "heat": {
-        "temperature": 83,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 128,
-          "ageHours": 13,
-          "crossSources": 1,
-          "velocity": 10.2
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-7f2ec23c",
-      "title": "30分でわかるデータ指向アプリケーションデザイン 第2版",
-      "url": "https://xerial.org/slides/2026-12-17-ddia2-in-30min/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-18T07:38:26.000Z",
-      "summaryJa": [
-        "クラウドネイティブ ローカルディスクだけではなく、オブジェクトストアの上にデータシステムを組み立てる考え方を全体に織り込む 全面的に書き直し 一貫性と合意の章（",
-        "原書は約60ページ増えた 追加された話題 同期エンジンとローカルファースト、ワークフローエンジンと耐久性のある実行、形式.",
-        "."
-      ],
-      "category": "programming",
-      "keywords": [
-        "第2版"
-      ],
-      "heat": {
-        "temperature": 79,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 102,
-          "ageHours": 13,
-          "crossSources": 1,
-          "velocity": 8.1
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-d4486ee7",
-      "title": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94027",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-18T15:48:00.000Z",
-      "summaryJa": [
-        "18日午後10時前、北海道東方沖で発生した地震で、気象庁は19日午前0時15分、「北海道・三陸沖後発地震注意情報」を発表しました。",
-        "防災対応が求められる自治体は、北海道と東北、関東の7つの道県のあわ…",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "後発地震注意情報",
-        "気象庁",
-        "周辺では過去にM8級や続発事例も"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 4,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-2e24a8b7",
-      "title": "【地震】北海道 泊原発 青森 東通原発 異常確認されず",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94031",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-18T13:41:10.000Z",
-      "summaryJa": [
-        "北海道電力によりますと北海道泊村にある泊原子力発電所は長期間運転を停止していますが、これまでのところ、異常は確認されていないということです。",
-        "また、周辺の放射線量を測定するモニタリングポストの値にも…",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "地震",
-        "北海道",
-        "泊原発",
-        "青森",
-        "東通原発"
+        "Claude",
+        "Code",
+        "web",
+        "検索するので",
+        "検索したかを確かめるフックを作った"
       ],
       "heat": {
         "temperature": 53,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 7,
+          "ageHours": 5,
           "crossSources": 1,
           "velocity": 0
         }
@@ -283,60 +213,279 @@
       "image": null
     },
     {
-      "id": "hatebu-it-b57169a2",
-      "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによるログインや一部機能が停止中",
-      "url": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
+      "id": "zenn-muse-672ba6bc",
+      "title": "MuseにノリでE2Eテストを依頼したら、UXレビューまでやってくれた話",
+      "url": "https://zenn.dev/hiro_appdev/articles/87618169ee4e29",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-18T17:29:38.000Z",
+      "summaryJa": [
+        "個人開発でAndroidアプリ「ミチツム」を作っています。",
+        "バイクの走行記録や整備リマインド、車検・保険の期限管理をひとつにまとめたアプリです。",
+        "個人開発のつらいところのひとつが、テストです。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "MuseにノリでE2Eテストを依頼したら",
+        "UXレビューまでやってくれた話"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-e69d1812",
+      "title": "初めての電子工作：人感センサーで LED を光らせるまでに迷ったこと",
+      "url": "https://zenn.dev/curicle/articles/98fef87023d143",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-18T11:26:13.000Z",
+      "summaryJa": [
+        "初めての電子工作で、Arduino 互換ボードを使った L チカ（LED の点滅）から人感センサーと LED の連動まで試しました。",
+        "この記事では、その過程でつまずいたことや学んだことを記録します。",
+        "きっかけは、同僚が電子工作に取り組むと聞いたことと、AWS Summit でフィジカル AI の話題に触れたことでした。"
+      ],
+      "category": "make",
+      "keywords": [
+        "初めての電子工作：人感センサーで",
+        "LED"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-84ef021a",
+      "title": "THINKLETに小型プロジェクターを載せてみた",
+      "url": "https://zenn.dev/fairydevices/articles/032d5eef09dd3d",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-18T07:15:49.000Z",
+      "summaryJa": [
+        "こんにちは。",
+        "Fairy Devices株式会社 プロダクト開発部のChenです。",
+        "THINKLETは、首にかけて使うウェアラブルデバイスです。"
+      ],
+      "category": "make",
+      "keywords": [
+        "make"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 20,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3dp-tag-639b204e",
+      "title": "This Week In Security: Shaky Curves, NemesIIS, HashiCorp Keys, Malicious Slicers",
+      "url": "https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
+      "source": "Hackaday 3D Printing",
+      "sourceId": "hackaday-3dp-tag",
+      "publishedAt": "2026-12-11T15:00:06.000Z",
+      "summaryJa": [
+        "Last week we ended with the NSA telling National Security Systems to move to pos",
+        "出典: Hackaday 3D Printing",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "Week",
+        "Security",
+        "Shaky",
+        "Curves",
+        "NemesIIS"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 180,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-9bda9a6d",
+      "title": "Which Is Faster, Z80 Or 6502? Answering The Ultimate 1980s Playground Question",
+      "url": "https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-18T21:00:43.000Z",
+      "summaryJa": [
+        "In the height of the 1980s home computer revolution, probably 95% or so of schoo",
+        "The other 5% would take their computers …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Faster",
+        "Z80",
+        "Answering",
+        "Ultimate",
+        "1980s"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "ifixit-news-464c930c",
+      "title": "Announcement: iFixit API Upgrades and Commercial Licensing",
+      "url": "https://www.ifixit.com/News/120847/announcing-api-upgrades-what-can-you-build-with-ifixit",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-12-07T14:21:46.000Z",
+      "summaryJa": [
+        "When we launched the iFixit API in 2010, our hope was to get repair manuals out ",
+        "Today our community has built…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "Announcement",
+        "iFixit",
+        "API",
+        "Upgrades",
+        "Commercial"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 276,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-12e80acf",
+      "title": "Claude Code の web 調査は、調べ方を4段階に決めて、フックで毎回思い出させると安定した",
+      "url": "https://zenn.dev/uzunaru/articles/a8344ca8450f31",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-18T21:49:29.000Z",
+      "summaryJa": [
+        "Claude Code の web 調査が「浅すぎる」か「重すぎる」になるのは、どの調べものにも同じ調べ方をしていたからでした。",
+        "直し方は2つです。",
+        "調べ方を、答えを何に使うかで4段階に分ける。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "web",
+        "調査は",
+        "調べ方を4段階に決めて"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-d1cae150",
+      "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
       "source": "はてなブックマーク テクノロジー",
       "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-18T08:08:13.000Z",
+      "publishedAt": "2026-12-18T23:15:29.000Z",
       "summaryJa": [
-        "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによ",
+        "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金",
         "出典: はてなブックマーク テクノロジー",
         "詳細は元記事を参照してください。"
       ],
       "category": "programming",
       "keywords": [
-        "JR東日本",
-        "IDが漏えい",
-        "JRE",
-        "IDによるログインや一部機能が停止中"
+        "Hydrogen",
+        "Googleが後継",
+        "Gemini",
+        "Helium",
+        "～料金据え置きで速く"
       ],
       "heat": {
-        "temperature": 85,
+        "temperature": 90,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 140,
-          "ageHours": 12,
+          "hatebuCount": 52,
+          "ageHours": 4,
           "crossSources": 1,
-          "velocity": 11.5
+          "velocity": 14.7
         }
       },
       "image": null
     },
     {
-      "id": "gtrends-jp-b389f397",
-      "title": "パランティア株価",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%91%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E6%A0%AA%E4%BE%A1",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-18T17:50:00.000Z",
+      "id": "hn-front-6d0a244f",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-18T21:47:17.000Z",
       "summaryJa": [
-        "パランティア株価",
-        "出典: Google トレンド",
+        "GTA VI Now Playable at 30 FPS on Linux",
+        "出典: Hacker News",
         "詳細は元記事を参照してください。"
       ],
-      "category": "trends",
+      "category": "tech",
       "keywords": [
-        "パランティア株価"
+        "GTA",
+        "VI",
+        "Playable",
+        "FPS",
+        "Linux"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 82,
         "signals": {
-          "hnPoints": 0,
+          "hnPoints": 252,
           "hatebuCount": 0,
-          "ageHours": 2,
+          "ageHours": 5,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 50.3
         }
       },
       "image": null
@@ -344,38 +493,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-5a0b5f9c",
-      "title": "Frix-x/klippain — Generic Klipper configuration for 3D printers",
-      "url": "https://github.com/Frix-x/klippain",
-      "source": "GitHub 小さなOSS",
-      "sourceId": "github-gems",
-      "publishedAt": "2026-12-05T08:02:19Z",
+      "id": "show-hn-de6f8fe5",
+      "title": "Show HN: I replaced a $120k bowling center system with $1,600 in ESP32s",
+      "url": "https://news.ycombinator.com/item?id=48968606",
+      "source": "Show HN",
+      "sourceId": "show-hn",
+      "publishedAt": "2026-07-19T14:41:16.000Z",
       "summaryJa": [
-        "Generic Klipper configuration for 3D printers",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
+        "I might be the only SRE on Earth with his own bowling center.",
+        "It&#x27;s a more in-depth gig than you&#x27;d think.",
+        "<p>My family and I bought an abandoned 8-lane bowling center in the rural mid-we"
       ],
-      "category": "oss",
+      "category": "tech",
       "keywords": [
-        "Frix",
-        "x/klippain",
-        "Generic",
-        "Klipper",
-        "configuration"
+        "replaced",
+        "$120k",
+        "bowling",
+        "center",
+        "system"
       ],
       "heat": {
-        "temperature": 40,
+        "temperature": 77,
         "signals": {
-          "hnPoints": 0,
+          "hnPoints": 2935,
           "hatebuCount": 0,
-          "ageHours": 324,
+          "ageHours": 3660,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 0.8
         }
       },
       "image": null
     },
-    "reason": "Bambu Lab A1 miniの制御を最適化するための強力な汎用Klipper設定です。A1 miniでの造形精度を底上げしたいとき、スライサー設定以外のレイヤーを触るきっかけになります。"
+    "reason": "ボウリング場の巨大システムをESP32で置き換えたという、個人によるインフラ再構築の物語です。プロの現場技術が、個人の趣味の範囲でどう変貌するかを見せてくれます。"
   },
   "unavailableSources": []
 }

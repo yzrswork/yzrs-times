@@ -1,0 +1,530 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 324,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-19",
+  "dateDisplay": "Saturday, December 19, 2026",
+  "pressTimeJst": "2026-12-19 12:00",
+  "generatedAt": "2026-12-19T02:47:53.484Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "手元の拡張と、AIとの合意形成",
+    "note": "物理的な道具の作り替えと、エージェントを通じた運用の自動化を並列で考える一日。"
+  },
+  "editorial": {
+    "comment": "『80g台のMobile Stream Deckを作った』の記事を今週試すのがおすすめです。ESP32-S3と電子ペーパーを組み合わせる手法は、既存のハードウェアをHIDとして認識させる応用が広く、手元の小物作りと非常に相性が良いです。",
+    "passedOver": "セキュリティ関連の速報が複数ありましたが、作り手の手元との関連が薄いものは見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "晴れ時々曇り",
+    "icon": "partly-cloudy",
+    "tempMax": 13,
+    "tempMin": 7,
+    "precipChancePct": 0
+  },
+  "market": {
+    "fearGreed": {
+      "value": 12,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 46895,
+        "priceJpy": 7585523,
+        "change24hPct": 5.76,
+        "sparkline7d": [
+          47446.21,
+          48424.54,
+          46818.17,
+          45787.62,
+          42804.94,
+          46067.94,
+          46217.17
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1565.99,
+        "priceJpy": 253307,
+        "change24hPct": 10.61,
+        "sparkline7d": [
+          1456.5,
+          1487.56,
+          1460.37,
+          1397.52,
+          1310.26,
+          1489.16,
+          1542.13
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.121,
+        "priceJpy": 19.57,
+        "change24hPct": 2.58,
+        "sparkline7d": [
+          0.122628,
+          0.124516,
+          0.123114,
+          0.119472,
+          0.112769,
+          0.12136,
+          0.119218
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 184.85,
+        "priceJpy": 29900,
+        "change24hPct": 3.81,
+        "sparkline7d": [
+          186.25,
+          188.29,
+          186.69,
+          182.56,
+          177.58,
+          185.52,
+          181.08
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-denshi-567f9b72",
+    "zenn-claudecode-4163d364",
+    "zenn-muse-672ba6bc"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "zenn-denshi-e69d1812",
+        "zenn-denshi-84ef021a"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "hackaday-3dp-tag-639b204e"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": [
+        "hackaday-9bda9a6d",
+        "ifixit-news-464c930c"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-12e80acf"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-d1cae150",
+        "hn-front-6d0a244f"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-denshi-567f9b72",
+      "title": "80g台のMobile Stream Deckを作った — LilyGo T5電子ペーパー × TinyUSB HID",
+      "url": "https://zenn.dev/orange_aozora/articles/372459358a82a7",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-19T00:15:42.000Z",
+      "summaryJa": [
+        "LilyGo T5 4.",
+        "7\" S3（ESP32-S3 + GT911 タッチ）の電子ペーパー自体を、 Stream Deck MK.",
+        "2 互換の USB HID デバイスとして動作させるファームウェアを作りました。"
+      ],
+      "category": "make",
+      "keywords": [
+        "80g台のMobile",
+        "Stream",
+        "Deckを作った",
+        "LilyGo",
+        "T5電子ペーパー"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-4163d364",
+      "title": "Claude Code が記録を見ずに web 検索するので、検索したかを確かめるフックを作った",
+      "url": "https://zenn.dev/uzunaru/articles/57499ed7be8528",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-18T21:32:16.000Z",
+      "summaryJa": [
+        "私は、Claude Code に自分の記録（調べたこと、決めたこと、メモを入れたファイル）を持たせて、毎日の相談に使っています。",
+        "ルールには「調べる前に、記録を検索する」と書いてあります。",
+        "それでも AI は、記録を見ずに web で調べ、「確認できませんでした」と答えることがありました。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "web",
+        "検索するので",
+        "検索したかを確かめるフックを作った"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-muse-672ba6bc",
+      "title": "MuseにノリでE2Eテストを依頼したら、UXレビューまでやってくれた話",
+      "url": "https://zenn.dev/hiro_appdev/articles/87618169ee4e29",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-18T17:29:38.000Z",
+      "summaryJa": [
+        "個人開発でAndroidアプリ「ミチツム」を作っています。",
+        "バイクの走行記録や整備リマインド、車検・保険の期限管理をひとつにまとめたアプリです。",
+        "個人開発のつらいところのひとつが、テストです。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "MuseにノリでE2Eテストを依頼したら",
+        "UXレビューまでやってくれた話"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-e69d1812",
+      "title": "初めての電子工作：人感センサーで LED を光らせるまでに迷ったこと",
+      "url": "https://zenn.dev/curicle/articles/98fef87023d143",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-18T11:26:13.000Z",
+      "summaryJa": [
+        "初めての電子工作で、Arduino 互換ボードを使った L チカ（LED の点滅）から人感センサーと LED の連動まで試しました。",
+        "この記事では、その過程でつまずいたことや学んだことを記録します。",
+        "きっかけは、同僚が電子工作に取り組むと聞いたことと、AWS Summit でフィジカル AI の話題に触れたことでした。"
+      ],
+      "category": "make",
+      "keywords": [
+        "初めての電子工作：人感センサーで",
+        "LED"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-84ef021a",
+      "title": "THINKLETに小型プロジェクターを載せてみた",
+      "url": "https://zenn.dev/fairydevices/articles/032d5eef09dd3d",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-18T07:15:49.000Z",
+      "summaryJa": [
+        "こんにちは。",
+        "Fairy Devices株式会社 プロダクト開発部のChenです。",
+        "THINKLETは、首にかけて使うウェアラブルデバイスです。"
+      ],
+      "category": "make",
+      "keywords": [
+        "make"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 20,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3dp-tag-639b204e",
+      "title": "This Week In Security: Shaky Curves, NemesIIS, HashiCorp Keys, Malicious Slicers",
+      "url": "https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
+      "source": "Hackaday 3D Printing",
+      "sourceId": "hackaday-3dp-tag",
+      "publishedAt": "2026-12-11T15:00:06.000Z",
+      "summaryJa": [
+        "Last week we ended with the NSA telling National Security Systems to move to pos",
+        "出典: Hackaday 3D Printing",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "Week",
+        "Security",
+        "Shaky",
+        "Curves",
+        "NemesIIS"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 180,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-9bda9a6d",
+      "title": "Which Is Faster, Z80 Or 6502? Answering The Ultimate 1980s Playground Question",
+      "url": "https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-18T21:00:43.000Z",
+      "summaryJa": [
+        "In the height of the 1980s home computer revolution, probably 95% or so of schoo",
+        "The other 5% would take their computers …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Faster",
+        "Z80",
+        "Answering",
+        "Ultimate",
+        "1980s"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "ifixit-news-464c930c",
+      "title": "Announcement: iFixit API Upgrades and Commercial Licensing",
+      "url": "https://www.ifixit.com/News/120847/announcing-api-upgrades-what-can-you-build-with-ifixit",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-12-07T14:21:46.000Z",
+      "summaryJa": [
+        "When we launched the iFixit API in 2010, our hope was to get repair manuals out ",
+        "Today our community has built…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "Announcement",
+        "iFixit",
+        "API",
+        "Upgrades",
+        "Commercial"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 276,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-12e80acf",
+      "title": "Claude Code の web 調査は、調べ方を4段階に決めて、フックで毎回思い出させると安定した",
+      "url": "https://zenn.dev/uzunaru/articles/a8344ca8450f31",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-18T21:49:29.000Z",
+      "summaryJa": [
+        "Claude Code の web 調査が「浅すぎる」か「重すぎる」になるのは、どの調べものにも同じ調べ方をしていたからでした。",
+        "直し方は2つです。",
+        "調べ方を、答えを何に使うかで4段階に分ける。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "web",
+        "調査は",
+        "調べ方を4段階に決めて"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-d1cae150",
+      "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-18T23:15:29.000Z",
+      "summaryJa": [
+        "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "Hydrogen",
+        "Googleが後継",
+        "Gemini",
+        "Helium",
+        "～料金据え置きで速く"
+      ],
+      "heat": {
+        "temperature": 90,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 52,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 14.7
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-6d0a244f",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-18T21:47:17.000Z",
+      "summaryJa": [
+        "GTA VI Now Playable at 30 FPS on Linux",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "GTA",
+        "VI",
+        "Playable",
+        "FPS",
+        "Linux"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 252,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 50.3
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "show-hn-de6f8fe5",
+      "title": "Show HN: I replaced a $120k bowling center system with $1,600 in ESP32s",
+      "url": "https://news.ycombinator.com/item?id=48968606",
+      "source": "Show HN",
+      "sourceId": "show-hn",
+      "publishedAt": "2026-07-19T14:41:16.000Z",
+      "summaryJa": [
+        "I might be the only SRE on Earth with his own bowling center.",
+        "It&#x27;s a more in-depth gig than you&#x27;d think.",
+        "<p>My family and I bought an abandoned 8-lane bowling center in the rural mid-we"
+      ],
+      "category": "tech",
+      "keywords": [
+        "replaced",
+        "$120k",
+        "bowling",
+        "center",
+        "system"
+      ],
+      "heat": {
+        "temperature": 77,
+        "signals": {
+          "hnPoints": 2935,
+          "hatebuCount": 0,
+          "ageHours": 3660,
+          "crossSources": 1,
+          "velocity": 0.8
+        }
+      },
+      "image": null
+    },
+    "reason": "ボウリング場の巨大システムをESP32で置き換えたという、個人によるインフラ再構築の物語です。プロの現場技術が、個人の趣味の範囲でどう変貌するかを見せてくれます。"
+  },
+  "unavailableSources": []
+}
