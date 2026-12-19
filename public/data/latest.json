@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "issueNo": 324,
-  "edition": "midday",
-  "editionTitle": "Midday Edition",
-  "date": "2026-12-19",
-  "dateDisplay": "Saturday, December 19, 2026",
-  "pressTimeJst": "2026-12-19 12:00",
-  "generatedAt": "2026-12-19T02:47:53.484Z",
+  "issueNo": 325,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-20",
+  "dateDisplay": "Sunday, December 20, 2026",
+  "pressTimeJst": "2026-12-20 05:00",
+  "generatedAt": "2026-12-19T20:17:48.194Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3.5-flash",
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "手元の拡張と、AIとの合意形成",
-    "note": "物理的な道具の作り替えと、エージェントを通じた運用の自動化を並列で考える一日。"
+    "title": "手元の小画面と、組み込みへの試行",
+    "note": "身近なディスプレイの転用からWeb軽量モデルまで、手元で動かす仕組みの可能性を探る朝。"
   },
   "editorial": {
-    "comment": "『80g台のMobile Stream Deckを作った』の記事を今週試すのがおすすめです。ESP32-S3と電子ペーパーを組み合わせる手法は、既存のハードウェアをHIDとして認識させる応用が広く、手元の小物作りと非常に相性が良いです。",
-    "passedOver": "セキュリティ関連の速報が複数ありましたが、作り手の手元との関連が薄いものは見送りました。",
+    "comment": "『3COINSのスマホ用サブモニターをMac miniのアクティビティモニタにしてみた』を今週試すのがおすすめです。安価なサブ液晶をスマホのミラーリング用途から解放し、Web全画面表示でデスク脇の監視モニターに変身させる発想は、手元の作業環境や自作表示器の構築にすぐ応用できます。",
+    "passedOver": "サッカー等の試合結果トレンドや同種の積雪情報重複記事、AI学習拒否ライセンスに関する論争記事は一面掲載を見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
-    "summary": "晴れ時々曇り",
-    "icon": "partly-cloudy",
-    "tempMax": 13,
-    "tempMin": 7,
-    "precipChancePct": 0
+    "summary": "雨",
+    "icon": "rain",
+    "tempMax": 7,
+    "tempMin": 1,
+    "precipChancePct": 100
   },
   "market": {
     "fearGreed": {
@@ -39,291 +39,185 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 46895,
-        "priceJpy": 7585523,
-        "change24hPct": 5.76,
+        "priceUsd": 46856,
+        "priceJpy": 7579167,
+        "change24hPct": 2.7,
         "sparkline7d": [
-          47446.21,
-          48424.54,
-          46818.17,
-          45787.62,
-          42804.94,
-          46067.94,
-          46217.17
+          47766.9,
+          47577.08,
+          45157.33,
+          44520.57,
+          45419.18,
+          44756.76,
+          46839.83
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1565.99,
-        "priceJpy": 253307,
-        "change24hPct": 10.61,
+        "priceUsd": 1541.79,
+        "priceJpy": 249392,
+        "change24hPct": 2.94,
         "sparkline7d": [
-          1456.5,
-          1487.56,
-          1460.37,
-          1397.52,
-          1310.26,
-          1489.16,
-          1542.13
+          1463.49,
+          1469.09,
+          1379.9,
+          1393.87,
+          1422.58,
+          1462.21,
+          1543.85
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.121,
-        "priceJpy": 19.57,
-        "change24hPct": 2.58,
+        "priceUsd": 0.118392,
+        "priceJpy": 19.15,
+        "change24hPct": 0.89,
         "sparkline7d": [
-          0.122628,
-          0.124516,
-          0.123114,
-          0.119472,
-          0.112769,
-          0.12136,
-          0.119218
+          0.122859,
+          0.123326,
+          0.118203,
+          0.116322,
+          0.118693,
+          0.116135,
+          0.118832
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 184.85,
-        "priceJpy": 29900,
-        "change24hPct": 3.81,
+        "priceUsd": 180.95,
+        "priceJpy": 29270,
+        "change24hPct": 1.48,
         "sparkline7d": [
-          186.25,
-          188.29,
-          186.69,
-          182.56,
-          177.58,
-          185.52,
-          181.08
+          187.12,
+          186.47,
+          181.02,
+          181.87,
+          184.43,
+          173.92,
+          181.39
         ]
       }
     ]
   },
   "top": [
-    "zenn-denshi-567f9b72",
-    "zenn-claudecode-4163d364",
-    "zenn-muse-672ba6bc"
+    "hatebu-it-b7046d6e",
+    "hatebu-it-b7f2e5a2",
+    "nhk-top-bd7af22a"
   ],
   "sections": [
     {
-      "id": "make",
-      "title": "作る",
+      "id": "news",
+      "title": "時事",
       "articleIds": [
-        "zenn-denshi-e69d1812",
-        "zenn-denshi-84ef021a"
+        "yahoo-topics-958de699",
+        "nhk-top-62ca4893"
       ]
     },
     {
-      "id": "3d-printing",
-      "title": "3Dプリンタ",
+      "id": "tech",
+      "title": "世界のテック",
       "articleIds": [
-        "hackaday-3dp-tag-639b204e"
+        "hatebu-it-83ff4272",
+        "hn-front-d801f38a"
       ]
     },
     {
-      "id": "repair",
-      "title": "直す",
+      "id": "trends",
+      "title": "トレンド",
       "articleIds": [
-        "hackaday-9bda9a6d",
-        "ifixit-news-464c930c"
-      ]
-    },
-    {
-      "id": "systems",
-      "title": "仕組みにする・残す",
-      "articleIds": [
-        "zenn-claudecode-12e80acf"
-      ]
-    },
-    {
-      "id": "tech-buzz",
-      "title": "技術の話題",
-      "articleIds": [
-        "hatebu-it-d1cae150",
-        "hn-front-6d0a244f"
+        "gtrends-jp-b5b03b0f",
+        "gtrends-jp-29a700b0"
       ]
     }
   ],
   "articles": [
     {
-      "id": "zenn-denshi-567f9b72",
-      "title": "80g台のMobile Stream Deckを作った — LilyGo T5電子ペーパー × TinyUSB HID",
-      "url": "https://zenn.dev/orange_aozora/articles/372459358a82a7",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-19T00:15:42.000Z",
+      "id": "hatebu-it-b7046d6e",
+      "title": "【Hack】3COINSの「スマホ用サブモニター」を、Mac miniのアクティビティモニタにしてみた | Touch Lab - タッチ ラボ",
+      "url": "https://touchlab.jp/2026/12/3coins-sub-monitor-mac-mini-activity-monitor/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-19T03:15:22.000Z",
       "summaryJa": [
-        "LilyGo T5 4.",
-        "7\" S3（ESP32-S3 + GT911 タッチ）の電子ペーパー自体を、 Stream Deck MK.",
-        "2 互換の USB HID デバイスとして動作させるファームウェアを作りました。"
+        "3COINS(スリコ)の「スマホ用サブモニター」(税込3,850円)を、「Mac mini」のアクティビティモニタとして使ってみました。",
+        "自撮り以外の使い道 12月11日のレビューでは、このモニターはiPhoneの画面をそのまま映すミラーリングしかできず、外カメラでの自撮りぐらいしか用途がない、と",
+        "Touch Lab - タッ."
       ],
-      "category": "make",
+      "category": "programming",
       "keywords": [
-        "80g台のMobile",
-        "Stream",
-        "Deckを作った",
-        "LilyGo",
-        "T5電子ペーパー"
+        "Hack",
+        "3COINSの",
+        "スマホ用サブモニター",
+        "Mac",
+        "miniのアクティビティモニタにしてみた"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 80,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 3,
+          "hatebuCount": 115,
+          "ageHours": 17,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 6.7
         }
       },
       "image": null
     },
     {
-      "id": "zenn-claudecode-4163d364",
-      "title": "Claude Code が記録を見ずに web 検索するので、検索したかを確かめるフックを作った",
-      "url": "https://zenn.dev/uzunaru/articles/57499ed7be8528",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-18T21:32:16.000Z",
+      "id": "hatebu-it-b7f2e5a2",
+      "title": "Webアプリにすぐ組み込める小さな音声合成モデルを作りました！",
+      "url": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-19T10:41:33.000Z",
       "summaryJa": [
-        "私は、Claude Code に自分の記録（調べたこと、決めたこと、メモを入れたファイル）を持たせて、毎日の相談に使っています。",
-        "ルールには「調べる前に、記録を検索する」と書いてあります。",
-        "それでも AI は、記録を見ずに web で調べ、「確認できませんでした」と答えることがありました。"
+        "こんにちは！",
+        "株式会社Simulacraの逆瀬川ちゃん (@gyakuse) です！",
+        "この記事はSimulacraで公開していくchibiシリーズの1本目です。"
       ],
-      "category": "workflow",
+      "category": "programming",
       "keywords": [
-        "Claude",
-        "Code",
-        "web",
-        "検索するので",
-        "検索したかを確かめるフックを作った"
+        "programming"
       ],
       "heat": {
-        "temperature": 53,
+        "temperature": 84,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 5,
+          "hatebuCount": 101,
+          "ageHours": 10,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 10.5
         }
       },
       "image": null
     },
     {
-      "id": "zenn-muse-672ba6bc",
-      "title": "MuseにノリでE2Eテストを依頼したら、UXレビューまでやってくれた話",
-      "url": "https://zenn.dev/hiro_appdev/articles/87618169ee4e29",
-      "source": "Zenn Muse",
-      "sourceId": "zenn-muse",
-      "publishedAt": "2026-12-18T17:29:38.000Z",
+      "id": "nhk-top-bd7af22a",
+      "title": "東日本で大雪 東京23区など関東南部も積雪か 交通影響に注意",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94382",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-19T19:54:00.000Z",
       "summaryJa": [
-        "個人開発でAndroidアプリ「ミチツム」を作っています。",
-        "バイクの走行記録や整備リマインド、車検・保険の期限管理をひとつにまとめたアプリです。",
-        "個人開発のつらいところのひとつが、テストです。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "MuseにノリでE2Eテストを依頼したら",
-        "UXレビューまでやってくれた話"
-      ],
-      "heat": {
-        "temperature": 52,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 9,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-denshi-e69d1812",
-      "title": "初めての電子工作：人感センサーで LED を光らせるまでに迷ったこと",
-      "url": "https://zenn.dev/curicle/articles/98fef87023d143",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-18T11:26:13.000Z",
-      "summaryJa": [
-        "初めての電子工作で、Arduino 互換ボードを使った L チカ（LED の点滅）から人感センサーと LED の連動まで試しました。",
-        "この記事では、その過程でつまずいたことや学んだことを記録します。",
-        "きっかけは、同僚が電子工作に取り組むと聞いたことと、AWS Summit でフィジカル AI の話題に触れたことでした。"
-      ],
-      "category": "make",
-      "keywords": [
-        "初めての電子工作：人感センサーで",
-        "LED"
-      ],
-      "heat": {
-        "temperature": 50,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 15,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-denshi-84ef021a",
-      "title": "THINKLETに小型プロジェクターを載せてみた",
-      "url": "https://zenn.dev/fairydevices/articles/032d5eef09dd3d",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-18T07:15:49.000Z",
-      "summaryJa": [
-        "こんにちは。",
-        "Fairy Devices株式会社 プロダクト開発部のChenです。",
-        "THINKLETは、首にかけて使うウェアラブルデバイスです。"
-      ],
-      "category": "make",
-      "keywords": [
-        "make"
-      ],
-      "heat": {
-        "temperature": 49,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 20,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-3dp-tag-639b204e",
-      "title": "This Week In Security: Shaky Curves, NemesIIS, HashiCorp Keys, Malicious Slicers",
-      "url": "https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
-      "source": "Hackaday 3D Printing",
-      "sourceId": "hackaday-3dp-tag",
-      "publishedAt": "2026-12-11T15:00:06.000Z",
-      "summaryJa": [
-        "Last week we ended with the NSA telling National Security Systems to move to pos",
-        "出典: Hackaday 3D Printing",
+        "本州の南を進む低気圧の影響で、20日から21日にかけて関東甲信や静岡県の山沿いを中心に大雪となり、東京23区を含む関東南部の平地でも雪が積もるおそれがあります。",
+        "気象庁は交通への影響に十分注意するよう呼…",
         "詳細は元記事を参照してください。"
       ],
-      "category": "general",
+      "category": "news",
       "keywords": [
-        "Week",
-        "Security",
-        "Shaky",
-        "Curves",
-        "NemesIIS"
+        "東日本で大雪",
+        "東京23区など関東南部も積雪か",
+        "交通影響に注意"
       ],
       "heat": {
-        "temperature": 40,
+        "temperature": 55,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 180,
+          "ageHours": 1,
           "crossSources": 1,
           "velocity": 0
         }
@@ -331,24 +225,21 @@
       "image": null
     },
     {
-      "id": "hackaday-9bda9a6d",
-      "title": "Which Is Faster, Z80 Or 6502? Answering The Ultimate 1980s Playground Question",
-      "url": "https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-18T21:00:43.000Z",
+      "id": "yahoo-topics-958de699",
+      "title": "地震続発の恐れ 調査委「注意を」",
+      "url": "https://news.yahoo.co.jp/pickup/6606873?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-19T13:53:56.000Z",
       "summaryJa": [
-        "In the height of the 1980s home computer revolution, probably 95% or so of schoo",
-        "The other 5% would take their computers …read more",
+        "地震続発の恐れ 調査委「注意を」",
+        "出典: Yahoo!ニュース トピックス",
         "詳細は元記事を参照してください。"
       ],
-      "category": "make",
+      "category": "news",
       "keywords": [
-        "Faster",
-        "Z80",
-        "Answering",
-        "Ultimate",
-        "1980s"
+        "地震続発の恐れ",
+        "調査委"
       ],
       "heat": {
         "temperature": 53,
@@ -363,31 +254,28 @@
       "image": null
     },
     {
-      "id": "ifixit-news-464c930c",
-      "title": "Announcement: iFixit API Upgrades and Commercial Licensing",
-      "url": "https://www.ifixit.com/News/120847/announcing-api-upgrades-what-can-you-build-with-ifixit",
-      "source": "iFixit News",
-      "sourceId": "ifixit-news",
-      "publishedAt": "2026-12-07T14:21:46.000Z",
+      "id": "nhk-top-62ca4893",
+      "title": "川崎フロンターレひと筋17年 小林悠選手が現役最後の公式戦",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94409",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-19T16:39:59.000Z",
       "summaryJa": [
-        "When we launched the iFixit API in 2010, our hope was to get repair manuals out ",
-        "Today our community has built…",
+        "サッカーJ1で17年間のプロ生活を川崎フロンターレ一筋で過ごした小林悠選手が19日、ホームの柏レイソル戦に途中出場し、現役最後の公式戦を終えました。",
+        "得点こそならなかったものの、ストライカーらしく、…",
         "詳細は元記事を参照してください。"
       ],
-      "category": "general",
+      "category": "news",
       "keywords": [
-        "Announcement",
-        "iFixit",
-        "API",
-        "Upgrades",
-        "Commercial"
+        "川崎フロンターレひと筋17年",
+        "小林悠選手が現役最後の公式戦"
       ],
       "heat": {
-        "temperature": 40,
+        "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 276,
+          "ageHours": 4,
           "crossSources": 1,
           "velocity": 0
         }
@@ -395,97 +283,120 @@
       "image": null
     },
     {
-      "id": "zenn-claudecode-12e80acf",
-      "title": "Claude Code の web 調査は、調べ方を4段階に決めて、フックで毎回思い出させると安定した",
-      "url": "https://zenn.dev/uzunaru/articles/a8344ca8450f31",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-18T21:49:29.000Z",
-      "summaryJa": [
-        "Claude Code の web 調査が「浅すぎる」か「重すぎる」になるのは、どの調べものにも同じ調べ方をしていたからでした。",
-        "直し方は2つです。",
-        "調べ方を、答えを何に使うかで4段階に分ける。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "Claude",
-        "Code",
-        "web",
-        "調査は",
-        "調べ方を4段階に決めて"
-      ],
-      "heat": {
-        "temperature": 53,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 5,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-d1cae150",
-      "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
-      "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
+      "id": "hatebu-it-83ff4272",
+      "title": "「史上最大のコンピューター基盤の刷新」が始まった　Anthropicが新言語を公開 - AI新聞",
+      "url": "https://exawizards.com/column/ai-trend/news-12-19-2026/",
       "source": "はてなブックマーク テクノロジー",
       "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-18T23:15:29.000Z",
+      "publishedAt": "2026-12-19T08:10:44.000Z",
       "summaryJa": [
-        "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
+        "米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。",
+        "AIがプログラムの大半を書く時代を想定したものだ。",
+        "米ベンチャーキャピタルのAndreessen Horowitz（a16z）でインフラ分野の投資を統括するMartin Casado氏は、これを受けて「あらゆるも"
       ],
       "category": "programming",
       "keywords": [
-        "Hydrogen",
-        "Googleが後継",
-        "Gemini",
-        "Helium",
-        "～料金据え置きで速く"
+        "史上最大のコンピューター基盤の刷新",
+        "Anthropicが新言語を公開",
+        "AI新聞"
       ],
       "heat": {
-        "temperature": 90,
+        "temperature": 85,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 52,
-          "ageHours": 4,
+          "hatebuCount": 186,
+          "ageHours": 12,
           "crossSources": 1,
-          "velocity": 14.7
+          "velocity": 15.3
         }
       },
       "image": null
     },
     {
-      "id": "hn-front-6d0a244f",
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "url": "https://portwatch-vi.xyz/",
+      "id": "hn-front-d801f38a",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
       "source": "Hacker News",
       "sourceId": "hn-front",
-      "publishedAt": "2026-12-18T21:47:17.000Z",
+      "publishedAt": "2026-12-19T16:14:51.000Z",
       "summaryJa": [
-        "GTA VI Now Playable at 30 FPS on Linux",
+        "MIT + NO CLAUDE License (MITNC-1.0)",
         "出典: Hacker News",
         "詳細は元記事を参照してください。"
       ],
       "category": "tech",
       "keywords": [
-        "GTA",
-        "VI",
-        "Playable",
-        "FPS",
-        "Linux"
+        "MIT",
+        "CLAUDE",
+        "License",
+        "MITNC"
       ],
       "heat": {
-        "temperature": 82,
+        "temperature": 88,
         "signals": {
-          "hnPoints": 252,
+          "hnPoints": 1133,
           "hatebuCount": 0,
-          "ageHours": 5,
+          "ageHours": 4,
           "crossSources": 1,
-          "velocity": 50.3
+          "velocity": 279.8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-b5b03b0f",
+      "title": "barcelona vs real sociedad",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=barcelona%20vs%20real%20sociedad",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-19T19:50:00.000Z",
+      "summaryJa": [
+        "barcelona vs real sociedad",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "barcelona",
+        "real",
+        "sociedad"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-29a700b0",
+      "title": "藤田ニコル",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E8%97%A4%E7%94%B0%E3%83%8B%E3%82%B3%E3%83%AB",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-19T17:10:00.000Z",
+      "summaryJa": [
+        "藤田ニコル",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "藤田ニコル"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
         }
       },
       "image": null
@@ -493,38 +404,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "show-hn-de6f8fe5",
-      "title": "Show HN: I replaced a $120k bowling center system with $1,600 in ESP32s",
-      "url": "https://news.ycombinator.com/item?id=48968606",
-      "source": "Show HN",
-      "sourceId": "show-hn",
-      "publishedAt": "2026-07-19T14:41:16.000Z",
+      "id": "github-gems-bb01f35a",
+      "title": "HermannBjorgvin/Clawdmeter — ESP32 display that shows you your Claude Code usage",
+      "url": "https://github.com/HermannBjorgvin/Clawdmeter",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-18T18:48:31Z",
       "summaryJa": [
-        "I might be the only SRE on Earth with his own bowling center.",
-        "It&#x27;s a more in-depth gig than you&#x27;d think.",
-        "<p>My family and I bought an abandoned 8-lane bowling center in the rural mid-we"
+        "ESP32 display that shows you your Claude Code usage",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
       ],
-      "category": "tech",
+      "category": "oss",
       "keywords": [
-        "replaced",
-        "$120k",
-        "bowling",
-        "center",
-        "system"
+        "ESP32",
+        "display",
+        "shows",
+        "Claude",
+        "Code"
       ],
       "heat": {
-        "temperature": 77,
+        "temperature": 47,
         "signals": {
-          "hnPoints": 2935,
+          "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 3660,
+          "ageHours": 25,
           "crossSources": 1,
-          "velocity": 0.8
+          "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "ボウリング場の巨大システムをESP32で置き換えたという、個人によるインフラ再構築の物語です。プロの現場技術が、個人の趣味の範囲でどう変貌するかを見せてくれます。"
+    "reason": "ESP32を用いてClaude Codeの使用量をリアルタイム表示する自作ガジェットのプロジェクトです。卓上に小さなディスプレイを置き、API使用量や作業状態を可視化する試みはRE:DRIVEシリーズや手元工作の良きヒントになります。"
   },
   "unavailableSources": []
 }

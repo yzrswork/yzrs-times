@@ -267,6 +267,13 @@
       "edition": "midday",
       "theme": "手元の拡張と、AIとの合意形成",
       "path": "issues/2026-12-19-midday.json"
+    },
+    {
+      "issueNo": 325,
+      "date": "2026-12-20",
+      "edition": "morning",
+      "theme": "手元の小画面と、組み込みへの試行",
+      "path": "issues/2026-12-20-morning.json"
     }
   ]
 }
