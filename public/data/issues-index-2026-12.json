@@ -281,6 +281,13 @@
       "edition": "midday",
       "theme": "手元の物理基板と、拡張する思考の結び目",
       "path": "issues/2026-12-20-midday.json"
+    },
+    {
+      "issueNo": 327,
+      "date": "2026-12-21",
+      "edition": "morning",
+      "theme": "対話の型と、思考を移す構造",
+      "path": "issues/2026-12-21-morning.json"
     }
   ]
 }
