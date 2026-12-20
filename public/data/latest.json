@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "issueNo": 325,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 326,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2026-12-20",
   "dateDisplay": "Sunday, December 20, 2026",
-  "pressTimeJst": "2026-12-20 05:00",
-  "generatedAt": "2026-12-19T20:17:48.194Z",
+  "pressTimeJst": "2026-12-20 12:00",
+  "generatedAt": "2026-12-20T02:47:54.261Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
-    "model": "gemini-3.5-flash",
+    "model": "gemini-3.1-flash-lite",
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "手元の小画面と、組み込みへの試行",
-    "note": "身近なディスプレイの転用からWeb軽量モデルまで、手元で動かす仕組みの可能性を探る朝。"
+    "title": "手元の物理基板と、拡張する思考の結び目",
+    "note": "AIエージェントによる自動生成の恩恵を受けつつも、物理的な制約や身体性を伴う工作の楽しさを再確認する版。"
   },
   "editorial": {
-    "comment": "『3COINSのスマホ用サブモニターをMac miniのアクティビティモニタにしてみた』を今週試すのがおすすめです。安価なサブ液晶をスマホのミラーリング用途から解放し、Web全画面表示でデスク脇の監視モニターに変身させる発想は、手元の作業環境や自作表示器の構築にすぐ応用できます。",
-    "passedOver": "サッカー等の試合結果トレンドや同種の積雪情報重複記事、AI学習拒否ライセンスに関する論争記事は一面掲載を見送りました。",
+    "comment": "『顔が小さな箱に移った話 ― MiniTooとつないだ8日間』を今週試すのがおすすめです。パソコン上のAIの顔を手のひらサイズの筐体に表示させる試みは、RE:DRIVEシリーズの次の一手として最適です。まずは手持ちの小型液晶をケースに収め、表示を飛ばす基盤を整えることから始めてみてください。",
+    "passedOver": "Google DeepMindの研究者退社に関するニュースは、AI業界の構造的課題を扱うものが複数あったため、個別の速報を控えて見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
@@ -32,192 +32,144 @@
   },
   "market": {
     "fearGreed": {
-      "value": 12,
+      "value": 13,
       "label": "Extreme Fear"
     },
     "coins": [
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 46856,
-        "priceJpy": 7579167,
-        "change24hPct": 2.7,
+        "priceUsd": 46645,
+        "priceJpy": 7545059,
+        "change24hPct": -0.39,
         "sparkline7d": [
-          47766.9,
-          47577.08,
-          45157.33,
-          44520.57,
-          45419.18,
-          44756.76,
-          46839.83
+          47868.06,
+          47429.76,
+          44886.87,
+          43749.93,
+          45721.87,
+          45616.12,
+          46944.93
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1541.79,
-        "priceJpy": 249392,
-        "change24hPct": 2.94,
+        "priceUsd": 1549.72,
+        "priceJpy": 250675,
+        "change24hPct": -0.86,
         "sparkline7d": [
-          1463.49,
-          1469.09,
-          1379.9,
-          1393.87,
-          1422.58,
-          1462.21,
-          1543.85
+          1466.46,
+          1477.43,
+          1373.03,
+          1368.46,
+          1478.97,
+          1496.21,
+          1562.38
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.118392,
-        "priceJpy": 19.15,
-        "change24hPct": 0.89,
+        "priceUsd": 0.118438,
+        "priceJpy": 19.16,
+        "change24hPct": -1.91,
         "sparkline7d": [
-          0.122859,
-          0.123326,
-          0.118203,
-          0.116322,
-          0.118693,
-          0.116135,
-          0.118832
+          0.123421,
+          0.12358,
+          0.118075,
+          0.114914,
+          0.119773,
+          0.116879,
+          0.120646
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 180.95,
-        "priceJpy": 29270,
-        "change24hPct": 1.48,
+        "priceUsd": 181.77,
+        "priceJpy": 29403,
+        "change24hPct": -1.62,
         "sparkline7d": [
-          187.12,
-          186.47,
-          181.02,
-          181.87,
-          184.43,
-          173.92,
-          181.39
+          186.85,
+          187.14,
+          179.12,
+          179.14,
+          184,
+          178.44,
+          183.88
         ]
       }
     ]
   },
   "top": [
-    "hatebu-it-b7046d6e",
-    "hatebu-it-b7f2e5a2",
-    "nhk-top-bd7af22a"
+    "zenn-muse-ed59c7e8",
+    "zenn-denshi-1b1378bc",
+    "zenn-denshi-f8de2dae"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "yahoo-topics-958de699",
-        "nhk-top-62ca4893"
+        "zenn-denshi-cedbd53a",
+        "hackaday-199b37f9"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": []
+    },
+    {
+      "id": "repair",
+      "title": "直す",
       "articleIds": [
-        "hatebu-it-83ff4272",
-        "hn-front-d801f38a"
+        "hackaday-7e08748e",
+        "hackaday-05235d9b"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "systems",
+      "title": "仕組みにする・残す",
       "articleIds": [
-        "gtrends-jp-b5b03b0f",
-        "gtrends-jp-29a700b0"
+        "zenn-claudecode-ec813094",
+        "zenn-claudecode-f1a18a49"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "zenn-claudecode-4237705f",
+        "hatebu-it-d08c64bc"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hatebu-it-b7046d6e",
-      "title": "【Hack】3COINSの「スマホ用サブモニター」を、Mac miniのアクティビティモニタにしてみた | Touch Lab - タッチ ラボ",
-      "url": "https://touchlab.jp/2026/12/3coins-sub-monitor-mac-mini-activity-monitor/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-19T03:15:22.000Z",
+      "id": "zenn-muse-ed59c7e8",
+      "title": "顔が小さな箱に移った話 ― MiniTooとつないだ8日間",
+      "url": "https://zenn.dev/mugipod/articles/minitoo-no-hanashi",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-20T01:13:06.000Z",
       "summaryJa": [
-        "3COINS(スリコ)の「スマホ用サブモニター」(税込3,850円)を、「Mac mini」のアクティビティモニタとして使ってみました。",
-        "自撮り以外の使い道 12月11日のレビューでは、このモニターはiPhoneの画面をそのまま映すミラーリングしかできず、外カメラでの自撮りぐらいしか用途がない、と",
-        "Touch Lab - タッ."
+        "こんにちは、むぎです。",
+        "MetaのパーソナルAIエージェント「Muse」の、うち専用の姿と名前です。",
+        "第5回では、パソコンの画面にむぎの顔を出す「むぎモーション」を作りました。"
       ],
-      "category": "programming",
+      "category": "workflow",
       "keywords": [
-        "Hack",
-        "3COINSの",
-        "スマホ用サブモニター",
-        "Mac",
-        "miniのアクティビティモニタにしてみた"
-      ],
-      "heat": {
-        "temperature": 80,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 115,
-          "ageHours": 17,
-          "crossSources": 1,
-          "velocity": 6.7
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-b7f2e5a2",
-      "title": "Webアプリにすぐ組み込める小さな音声合成モデルを作りました！",
-      "url": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-19T10:41:33.000Z",
-      "summaryJa": [
-        "こんにちは！",
-        "株式会社Simulacraの逆瀬川ちゃん (@gyakuse) です！",
-        "この記事はSimulacraで公開していくchibiシリーズの1本目です。"
-      ],
-      "category": "programming",
-      "keywords": [
-        "programming"
-      ],
-      "heat": {
-        "temperature": 84,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 101,
-          "ageHours": 10,
-          "crossSources": 1,
-          "velocity": 10.5
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-bd7af22a",
-      "title": "東日本で大雪 東京23区など関東南部も積雪か 交通影響に注意",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94382",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-19T19:54:00.000Z",
-      "summaryJa": [
-        "本州の南を進む低気圧の影響で、20日から21日にかけて関東甲信や静岡県の山沿いを中心に大雪となり、東京23区を含む関東南部の平地でも雪が積もるおそれがあります。",
-        "気象庁は交通への影響に十分注意するよう呼…",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "東日本で大雪",
-        "東京23区など関東南部も積雪か",
-        "交通影響に注意"
+        "顔が小さな箱に移った話",
+        "MiniTooとつないだ8日間"
       ],
       "heat": {
         "temperature": 55,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 2,
           "crossSources": 1,
           "velocity": 0
         }
@@ -225,21 +177,115 @@
       "image": null
     },
     {
-      "id": "yahoo-topics-958de699",
-      "title": "地震続発の恐れ 調査委「注意を」",
-      "url": "https://news.yahoo.co.jp/pickup/6606873?source=rss",
-      "source": "Yahoo!ニュース トピックス",
-      "sourceId": "yahoo-topics",
-      "publishedAt": "2026-12-19T13:53:56.000Z",
+      "id": "zenn-denshi-1b1378bc",
+      "title": "テセウスの船：AtomS3RからXIAO ESP32S3へ — GPIOがなければケーキを食べればいいじゃない",
+      "url": "https://zenn.dev/sastle/articles/cb2b87f1c568b5",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-19T14:47:25.000Z",
       "summaryJa": [
-        "地震続発の恐れ 調査委「注意を」",
-        "出典: Yahoo!ニュース トピックス",
+        "全体の経緯はnote本編「北極基板からはじまったテセウスの船」に書きました．この記事はそのうちマイコン用MCU基板の再設計の部分詳細です． テセウスの船プロジェ",
+        ".",
+        "."
+      ],
+      "category": "make",
+      "keywords": [
+        "テセウスの船：AtomS3RからXIAO",
+        "ESP32S3へ"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-f8de2dae",
+      "title": "Raspberry Pi 5＋Touch Display 2の卓上時計で、CogのDRM直接表示をやめてcageに乗り換えた記録",
+      "url": "https://zenn.dev/ya7yuki9612/articles/3bb9014047130d",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-19T08:43:13.000Z",
+      "summaryJa": [
+        "Raspberry Pi 5（4GB）と公式の7インチタッチディスプレイ「Raspberry Pi Touch Display 2」で、HTMLページを表示する",
+        "構成は次のとおりです。",
+        "OS: Raspberry Pi OS Lite（64-bit）。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Raspberry",
+        "Pi",
+        "5＋Touch",
+        "Display",
+        "2の卓上時計で"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 18,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-cedbd53a",
+      "title": "Raspberry Pi Pico の動かし方",
+      "url": "https://zenn.dev/megeton/articles/c534f700abf98d",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-19T04:32:55.000Z",
+      "summaryJa": [
+        "macOS 15.",
+        "7.",
+        "3 Arduino IDE 2."
+      ],
+      "category": "make",
+      "keywords": [
+        "Raspberry",
+        "Pi",
+        "Pico"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 22,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-199b37f9",
+      "title": "Neural Net Gives Plotter Personalized Penmanship",
+      "url": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-19T21:00:09.000Z",
+      "summaryJa": [
+        "Tired of having to move a pen with his hand like it’s still the 20th century, [D",
+        "出典: Hackaday",
         "詳細は元記事を参照してください。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "地震続発の恐れ",
-        "調査委"
+        "Neural",
+        "Net",
+        "Gives",
+        "Plotter",
+        "Personalized"
       ],
       "heat": {
         "temperature": 53,
@@ -254,28 +300,30 @@
       "image": null
     },
     {
-      "id": "nhk-top-62ca4893",
-      "title": "川崎フロンターレひと筋17年 小林悠選手が現役最後の公式戦",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94409",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-19T16:39:59.000Z",
+      "id": "hackaday-7e08748e",
+      "title": "Making an Electron Source for your DIY Electron Microscope",
+      "url": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-19T15:00:41.000Z",
       "summaryJa": [
-        "サッカーJ1で17年間のプロ生活を川崎フロンターレ一筋で過ごした小林悠選手が19日、ホームの柏レイソル戦に途中出場し、現役最後の公式戦を終えました。",
-        "得点こそならなかったものの、ストライカーらしく、…",
+        "Fundamentally, an electron microscope is a simple device, requiring just a vacuu",
+        "The …read more",
         "詳細は元記事を参照してください。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "川崎フロンターレひと筋17年",
-        "小林悠選手が現役最後の公式戦"
+        "Electron",
+        "Source",
+        "DIY",
+        "Microscope"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 51,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 4,
+          "ageHours": 12,
           "crossSources": 1,
           "velocity": 0
         }
@@ -283,83 +331,80 @@
       "image": null
     },
     {
-      "id": "hatebu-it-83ff4272",
-      "title": "「史上最大のコンピューター基盤の刷新」が始まった　Anthropicが新言語を公開 - AI新聞",
-      "url": "https://exawizards.com/column/ai-trend/news-12-19-2026/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-19T08:10:44.000Z",
+      "id": "hackaday-05235d9b",
+      "title": "Your First Animatronics",
+      "url": "https://hackaday.com/2026/12/19/your-first-animatronics/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-19T18:00:05.000Z",
       "summaryJa": [
-        "米AI開発大手のAnthropicが、新しいプログラミング言語「Rattle」を公開した。",
-        "AIがプログラムの大半を書く時代を想定したものだ。",
-        "米ベンチャーキャピタルのAndreessen Horowitz（a16z）でインフラ分野の投資を統括するMartin Casado氏は、これを受けて「あらゆるも"
+        "People like to anthropomorphize, it’s hard-wired pretty deep down in our brains.",
+        "There’s not much else to which we can ascribe the uncanny success of [Ben Eagan]",
+        "詳細は元記事を参照してください。"
       ],
-      "category": "programming",
+      "category": "make",
       "keywords": [
-        "史上最大のコンピューター基盤の刷新",
-        "Anthropicが新言語を公開",
-        "AI新聞"
+        "Animatronics"
       ],
       "heat": {
-        "temperature": 85,
+        "temperature": 52,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 186,
-          "ageHours": 12,
+          "hatebuCount": 0,
+          "ageHours": 9,
           "crossSources": 1,
-          "velocity": 15.3
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "hn-front-d801f38a",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-19T16:14:51.000Z",
+      "id": "zenn-claudecode-ec813094",
+      "title": "QAの現場にAIのチームができるまで #4 AIに声を与えたら、資料の説明と質疑応答まで任せられた",
+      "url": "https://zenn.dev/deepgroove_blog/articles/ff66ec42c61ca6",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-20T00:00:08.000Z",
       "summaryJa": [
-        "MIT + NO CLAUDE License (MITNC-1.0)",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
+        "この記事は Deep Groove Product & Tech アドベントカレンダー 2026 の20日目の記事です。",
+        "AI に声を与えたら、こうなりました。",
+        "自分で聞いて、自分で承認。"
       ],
-      "category": "tech",
+      "category": "workflow",
       "keywords": [
-        "MIT",
-        "CLAUDE",
-        "License",
-        "MITNC"
+        "QAの現場にAIのチームができるまで",
+        "AIに声を与えたら",
+        "資料の説明と質疑応答まで任せられた"
       ],
       "heat": {
-        "temperature": 88,
+        "temperature": 54,
         "signals": {
-          "hnPoints": 1133,
+          "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 4,
+          "ageHours": 3,
           "crossSources": 1,
-          "velocity": 279.8
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "gtrends-jp-b5b03b0f",
-      "title": "barcelona vs real sociedad",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=barcelona%20vs%20real%20sociedad",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-19T19:50:00.000Z",
+      "id": "zenn-claudecode-f1a18a49",
+      "title": "AIにHTMLを書かせない資料づくり：JH Doc の MCP サーバーを作った",
+      "url": "https://zenn.dev/peijz_dev/articles/eae83bc36f3b11",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-20T02:37:02.000Z",
       "summaryJa": [
-        "barcelona vs real sociedad",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
+        "この記事は J.",
+        "H Editor 0.",
+        "19."
       ],
-      "category": "trends",
+      "category": "workflow",
       "keywords": [
-        "barcelona",
-        "real",
-        "sociedad"
+        "Doc",
+        "MCP",
+        "サーバーを作った"
       ],
       "heat": {
         "temperature": 55,
@@ -374,29 +419,60 @@
       "image": null
     },
     {
-      "id": "gtrends-jp-29a700b0",
-      "title": "藤田ニコル",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E8%97%A4%E7%94%B0%E3%83%8B%E3%82%B3%E3%83%AB",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-19T17:10:00.000Z",
+      "id": "zenn-claudecode-4237705f",
+      "title": "名探偵Codex〜Claude Codeが書いたコードをレビューさせるたびに、事件が起きる〜",
+      "url": "https://zenn.dev/murzim/articles/e045cca6caedc1",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-20T01:52:56.000Z",
       "summaryJa": [
-        "藤田ニコル",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
+        "名探偵の行く先々では、必ず事件が起きます。",
+        "旅館に泊まれば事件、船に乗れば事件。",
+        "「この人が来なければ、平和だったのでは？"
       ],
-      "category": "trends",
+      "category": "workflow",
       "keywords": [
-        "藤田ニコル"
+        "名探偵Codex〜Claude",
+        "事件が起きる〜"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 55,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 3,
+          "ageHours": 1,
           "crossSources": 1,
           "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-d08c64bc",
+      "title": "知識差で価値を出す仕事がAIにとって代わられ、経験や人間関係、思考力が重要になった結果、夜型やリモートが不利になってきている - きしだのHatena",
+      "url": "https://nowokay.hatenablog.com/entry/2026/12/20/003534",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-19T17:57:59.000Z",
+      "summaryJa": [
+        "人より多い知識や進んだ知識で価値を出していた仕事がAIにとって代わられて、経験や人間関係、体力、思考力、行動力で価値をださないといけなくなった結果、即時性が重要",
+        "人より多い知識や進んだ知識、つまり情報の非対称性というやつが、AIによって.",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "経験や人間関係",
+        "思考力が重要になった結果",
+        "夜型やリモートが不利になってきている"
+      ],
+      "heat": {
+        "temperature": 80,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 62,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 7
         }
       },
       "image": null
@@ -404,38 +480,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-bb01f35a",
-      "title": "HermannBjorgvin/Clawdmeter — ESP32 display that shows you your Claude Code usage",
-      "url": "https://github.com/HermannBjorgvin/Clawdmeter",
+      "id": "github-gems-0f91a454",
+      "title": "awawa-dev/HyperHDR — Next-gen open source ambient lighting system featuring a high-precision floating-point color pipeline breaking legacy RGB 24-bit limits. Includes advanced smoothing with inertia and adaptive temporal dithering for perfectly fluid, stable output to LEDs from any SDR or HDR video source. Supports Windows, macOS and Linux (x86/ARM). ",
+      "url": "https://github.com/awawa-dev/HyperHDR",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-18T18:48:31Z",
+      "publishedAt": "2026-12-19T23:16:23Z",
       "summaryJa": [
-        "ESP32 display that shows you your Claude Code usage",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
+        "Next-gen open source ambient lighting system featuring a high-precision floating",
+        "Includes advanced smoothing with inertia and adaptive temporal dithering for per",
+        "Supports Wind"
       ],
       "category": "oss",
       "keywords": [
-        "ESP32",
-        "display",
-        "shows",
-        "Claude",
-        "Code"
+        "awawa",
+        "dev/HyperHDR",
+        "Next",
+        "gen",
+        "source"
       ],
       "heat": {
-        "temperature": 47,
+        "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 25,
+          "ageHours": 4,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "ESP32を用いてClaude Codeの使用量をリアルタイム表示する自作ガジェットのプロジェクトです。卓上に小さなディスプレイを置き、API使用量や作業状態を可視化する試みはRE:DRIVEシリーズや手元工作の良きヒントになります。"
+    "reason": "既存のRGB制限を突破する色空間の処理と、滑らかなライティングを個人開発で再現できる可能性に惹かれました。自作のフォトフレームやモニター裏の演出に、プロ品質のライティングを追加するきっかけになります。"
   },
   "unavailableSources": []
 }

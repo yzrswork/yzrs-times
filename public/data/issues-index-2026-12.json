@@ -274,6 +274,13 @@
       "edition": "morning",
       "theme": "手元の小画面と、組み込みへの試行",
       "path": "issues/2026-12-20-morning.json"
+    },
+    {
+      "issueNo": 326,
+      "date": "2026-12-20",
+      "edition": "midday",
+      "theme": "手元の物理基板と、拡張する思考の結び目",
+      "path": "issues/2026-12-20-midday.json"
     }
   ]
 }

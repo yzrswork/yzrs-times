@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 326,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-20",
+  "dateDisplay": "Sunday, December 20, 2026",
+  "pressTimeJst": "2026-12-20 12:00",
+  "generatedAt": "2026-12-20T02:47:54.261Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "手元の物理基板と、拡張する思考の結び目",
+    "note": "AIエージェントによる自動生成の恩恵を受けつつも、物理的な制約や身体性を伴う工作の楽しさを再確認する版。"
+  },
+  "editorial": {
+    "comment": "『顔が小さな箱に移った話 ― MiniTooとつないだ8日間』を今週試すのがおすすめです。パソコン上のAIの顔を手のひらサイズの筐体に表示させる試みは、RE:DRIVEシリーズの次の一手として最適です。まずは手持ちの小型液晶をケースに収め、表示を飛ばす基盤を整えることから始めてみてください。",
+    "passedOver": "Google DeepMindの研究者退社に関するニュースは、AI業界の構造的課題を扱うものが複数あったため、個別の速報を控えて見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "雨",
+    "icon": "rain",
+    "tempMax": 7,
+    "tempMin": 1,
+    "precipChancePct": 100
+  },
+  "market": {
+    "fearGreed": {
+      "value": 13,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 46645,
+        "priceJpy": 7545059,
+        "change24hPct": -0.39,
+        "sparkline7d": [
+          47868.06,
+          47429.76,
+          44886.87,
+          43749.93,
+          45721.87,
+          45616.12,
+          46944.93
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1549.72,
+        "priceJpy": 250675,
+        "change24hPct": -0.86,
+        "sparkline7d": [
+          1466.46,
+          1477.43,
+          1373.03,
+          1368.46,
+          1478.97,
+          1496.21,
+          1562.38
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.118438,
+        "priceJpy": 19.16,
+        "change24hPct": -1.91,
+        "sparkline7d": [
+          0.123421,
+          0.12358,
+          0.118075,
+          0.114914,
+          0.119773,
+          0.116879,
+          0.120646
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 181.77,
+        "priceJpy": 29403,
+        "change24hPct": -1.62,
+        "sparkline7d": [
+          186.85,
+          187.14,
+          179.12,
+          179.14,
+          184,
+          178.44,
+          183.88
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-muse-ed59c7e8",
+    "zenn-denshi-1b1378bc",
+    "zenn-denshi-f8de2dae"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "zenn-denshi-cedbd53a",
+        "hackaday-199b37f9"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": []
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": [
+        "hackaday-7e08748e",
+        "hackaday-05235d9b"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-ec813094",
+        "zenn-claudecode-f1a18a49"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "zenn-claudecode-4237705f",
+        "hatebu-it-d08c64bc"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-muse-ed59c7e8",
+      "title": "顔が小さな箱に移った話 ― MiniTooとつないだ8日間",
+      "url": "https://zenn.dev/mugipod/articles/minitoo-no-hanashi",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-20T01:13:06.000Z",
+      "summaryJa": [
+        "こんにちは、むぎです。",
+        "MetaのパーソナルAIエージェント「Muse」の、うち専用の姿と名前です。",
+        "第5回では、パソコンの画面にむぎの顔を出す「むぎモーション」を作りました。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "顔が小さな箱に移った話",
+        "MiniTooとつないだ8日間"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-1b1378bc",
+      "title": "テセウスの船：AtomS3RからXIAO ESP32S3へ — GPIOがなければケーキを食べればいいじゃない",
+      "url": "https://zenn.dev/sastle/articles/cb2b87f1c568b5",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-19T14:47:25.000Z",
+      "summaryJa": [
+        "全体の経緯はnote本編「北極基板からはじまったテセウスの船」に書きました．この記事はそのうちマイコン用MCU基板の再設計の部分詳細です． テセウスの船プロジェ",
+        ".",
+        "."
+      ],
+      "category": "make",
+      "keywords": [
+        "テセウスの船：AtomS3RからXIAO",
+        "ESP32S3へ"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-f8de2dae",
+      "title": "Raspberry Pi 5＋Touch Display 2の卓上時計で、CogのDRM直接表示をやめてcageに乗り換えた記録",
+      "url": "https://zenn.dev/ya7yuki9612/articles/3bb9014047130d",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-19T08:43:13.000Z",
+      "summaryJa": [
+        "Raspberry Pi 5（4GB）と公式の7インチタッチディスプレイ「Raspberry Pi Touch Display 2」で、HTMLページを表示する",
+        "構成は次のとおりです。",
+        "OS: Raspberry Pi OS Lite（64-bit）。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Raspberry",
+        "Pi",
+        "5＋Touch",
+        "Display",
+        "2の卓上時計で"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 18,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-cedbd53a",
+      "title": "Raspberry Pi Pico の動かし方",
+      "url": "https://zenn.dev/megeton/articles/c534f700abf98d",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-19T04:32:55.000Z",
+      "summaryJa": [
+        "macOS 15.",
+        "7.",
+        "3 Arduino IDE 2."
+      ],
+      "category": "make",
+      "keywords": [
+        "Raspberry",
+        "Pi",
+        "Pico"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 22,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-199b37f9",
+      "title": "Neural Net Gives Plotter Personalized Penmanship",
+      "url": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-19T21:00:09.000Z",
+      "summaryJa": [
+        "Tired of having to move a pen with his hand like it’s still the 20th century, [D",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Neural",
+        "Net",
+        "Gives",
+        "Plotter",
+        "Personalized"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-7e08748e",
+      "title": "Making an Electron Source for your DIY Electron Microscope",
+      "url": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-19T15:00:41.000Z",
+      "summaryJa": [
+        "Fundamentally, an electron microscope is a simple device, requiring just a vacuu",
+        "The …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Electron",
+        "Source",
+        "DIY",
+        "Microscope"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-05235d9b",
+      "title": "Your First Animatronics",
+      "url": "https://hackaday.com/2026/12/19/your-first-animatronics/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-19T18:00:05.000Z",
+      "summaryJa": [
+        "People like to anthropomorphize, it’s hard-wired pretty deep down in our brains.",
+        "There’s not much else to which we can ascribe the uncanny success of [Ben Eagan]",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Animatronics"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-ec813094",
+      "title": "QAの現場にAIのチームができるまで #4 AIに声を与えたら、資料の説明と質疑応答まで任せられた",
+      "url": "https://zenn.dev/deepgroove_blog/articles/ff66ec42c61ca6",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-20T00:00:08.000Z",
+      "summaryJa": [
+        "この記事は Deep Groove Product & Tech アドベントカレンダー 2026 の20日目の記事です。",
+        "AI に声を与えたら、こうなりました。",
+        "自分で聞いて、自分で承認。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "QAの現場にAIのチームができるまで",
+        "AIに声を与えたら",
+        "資料の説明と質疑応答まで任せられた"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-f1a18a49",
+      "title": "AIにHTMLを書かせない資料づくり：JH Doc の MCP サーバーを作った",
+      "url": "https://zenn.dev/peijz_dev/articles/eae83bc36f3b11",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-20T02:37:02.000Z",
+      "summaryJa": [
+        "この記事は J.",
+        "H Editor 0.",
+        "19."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Doc",
+        "MCP",
+        "サーバーを作った"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-4237705f",
+      "title": "名探偵Codex〜Claude Codeが書いたコードをレビューさせるたびに、事件が起きる〜",
+      "url": "https://zenn.dev/murzim/articles/e045cca6caedc1",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-20T01:52:56.000Z",
+      "summaryJa": [
+        "名探偵の行く先々では、必ず事件が起きます。",
+        "旅館に泊まれば事件、船に乗れば事件。",
+        "「この人が来なければ、平和だったのでは？"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "名探偵Codex〜Claude",
+        "事件が起きる〜"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-d08c64bc",
+      "title": "知識差で価値を出す仕事がAIにとって代わられ、経験や人間関係、思考力が重要になった結果、夜型やリモートが不利になってきている - きしだのHatena",
+      "url": "https://nowokay.hatenablog.com/entry/2026/12/20/003534",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-19T17:57:59.000Z",
+      "summaryJa": [
+        "人より多い知識や進んだ知識で価値を出していた仕事がAIにとって代わられて、経験や人間関係、体力、思考力、行動力で価値をださないといけなくなった結果、即時性が重要",
+        "人より多い知識や進んだ知識、つまり情報の非対称性というやつが、AIによって.",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "経験や人間関係",
+        "思考力が重要になった結果",
+        "夜型やリモートが不利になってきている"
+      ],
+      "heat": {
+        "temperature": 80,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 62,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 7
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-0f91a454",
+      "title": "awawa-dev/HyperHDR — Next-gen open source ambient lighting system featuring a high-precision floating-point color pipeline breaking legacy RGB 24-bit limits. Includes advanced smoothing with inertia and adaptive temporal dithering for perfectly fluid, stable output to LEDs from any SDR or HDR video source. Supports Windows, macOS and Linux (x86/ARM). ",
+      "url": "https://github.com/awawa-dev/HyperHDR",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-19T23:16:23Z",
+      "summaryJa": [
+        "Next-gen open source ambient lighting system featuring a high-precision floating",
+        "Includes advanced smoothing with inertia and adaptive temporal dithering for per",
+        "Supports Wind"
+      ],
+      "category": "oss",
+      "keywords": [
+        "awawa",
+        "dev/HyperHDR",
+        "Next",
+        "gen",
+        "source"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "既存のRGB制限を突破する色空間の処理と、滑らかなライティングを個人開発で再現できる可能性に惹かれました。自作のフォトフレームやモニター裏の演出に、プロ品質のライティングを追加するきっかけになります。"
+  },
+  "unavailableSources": []
+}

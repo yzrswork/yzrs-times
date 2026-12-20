@@ -1,69 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "90c65145761ec586": {
-      "url": "https://note.com/kantahayashiai/n/n4c54eed30787",
-      "summaryJa": [
-        "Jevは、文章を生成せずに、選択や真偽判定などの「判断」を確率とともに返す、TypeSafe AIの判断特化型モデルだ。",
-        "速度とコストが魅力的で、人々の発想を刺激した。",
-        "優れたプロダクトだと思う。"
-      ],
-      "cachedAt": "2026-09-20T20:19:57.740Z"
-    },
-    "44359fcd9d56bebe": {
-      "url": "https://toolguyd.com/sherline-tools-shutting-down-usa-production/",
-      "summaryJa": [
-        "Sherline Tools Is Going Out of Business",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-20T20:19:57.740Z"
-    },
-    "0411c9f8a0649ddb": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260919de51282",
-      "summaryJa": [
-        "大型で強い台風25号は21日、伊豆諸島や関東甲信にかなり接近する見込みです。",
-        "伊豆諸島では猛烈な風が予想されているほか、伊豆諸島や関東甲信では、平年の9月1か月分の雨量を超えるような記録的な大雨となる…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-20T20:19:57.740Z"
-    },
-    "92ca1d3f9bfb0b8e": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260921de51495",
-      "summaryJa": [
-        "東京電力パワーグリッドのホームページによりますと、21日午前3時半前の時点で、関東を中心に5000軒余りが停電しています。",
-        "県ごとの内訳は、千葉県が我孫子市を中心におよそ3680軒、茨城県が稲敷市や…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-20T20:19:57.740Z"
-    },
-    "51e0a7ce57dfe23a": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260921de51479",
-      "summaryJa": [
-        "ロシアでは議会下院選挙の投票の最終日の20日、首都モスクワにある製油所などにウクライナによる大規模な攻撃があり、モスクワの市長はSNSで「この前例のない攻撃は明",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-20T20:19:57.740Z"
-    },
-    "7362b503eb6d7f07": {
-      "url": "https://www.buchodi.com/chatgpt-now-knows-what-you-do-on-other-websites-via-ad-collector/",
-      "summaryJa": [
-        "ChatGPT now knows what you do on other websites vi",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-20T20:19:57.740Z"
-    },
-    "9e8b184df58609f0": {
-      "url": "https://togetter.com/li/2748029",
-      "summaryJa": [
-        "金谷 勉 @ CEMENT PRODUCE DESIGN @cementblue 大分県の別府には、約100℃の源泉を加水せず、自然に冷ます技術が見られます。",
-        "高温の源泉を竹に通し、細かく分散させながら自然に冷ます装置です。",
-        "雨のように広がることで、 空気に触れ、温度を下げていきます。"
-      ],
-      "cachedAt": "2026-09-20T20:19:57.740Z"
-    },
     "9bdef551715ae619": {
       "url": "https://blog.roku.com/developer/roku-lt-os",
       "summaryJa": [
@@ -16074,6 +16011,105 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-19T20:20:07.022Z"
+    },
+    "ed59c7e8695f7ab9": {
+      "url": "https://zenn.dev/mugipod/articles/minitoo-no-hanashi",
+      "summaryJa": [
+        "こんにちは、むぎです。",
+        "MetaのパーソナルAIエージェント「Muse」の、うち専用の姿と名前です。",
+        "第5回では、パソコンの画面にむぎの顔を出す「むぎモーション」を作りました。"
+      ],
+      "cachedAt": "2026-12-20T02:54:52.667Z"
+    },
+    "1b1378bc316566af": {
+      "url": "https://zenn.dev/sastle/articles/cb2b87f1c568b5",
+      "summaryJa": [
+        "全体の経緯はnote本編「北極基板からはじまったテセウスの船」に書きました．この記事はそのうちマイコン用MCU基板の再設計の部分詳細です． テセウスの船プロジェ",
+        ".",
+        "."
+      ],
+      "cachedAt": "2026-12-20T02:54:52.667Z"
+    },
+    "f8de2dae9af4a895": {
+      "url": "https://zenn.dev/ya7yuki9612/articles/3bb9014047130d",
+      "summaryJa": [
+        "Raspberry Pi 5（4GB）と公式の7インチタッチディスプレイ「Raspberry Pi Touch Display 2」で、HTMLページを表示する",
+        "構成は次のとおりです。",
+        "OS: Raspberry Pi OS Lite（64-bit）。"
+      ],
+      "cachedAt": "2026-12-20T02:54:52.667Z"
+    },
+    "cedbd53a80bc0623": {
+      "url": "https://zenn.dev/megeton/articles/c534f700abf98d",
+      "summaryJa": [
+        "macOS 15.",
+        "7.",
+        "3 Arduino IDE 2."
+      ],
+      "cachedAt": "2026-12-20T02:54:52.667Z"
+    },
+    "199b37f9578b9849": {
+      "url": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/",
+      "summaryJa": [
+        "Tired of having to move a pen with his hand like it’s still the 20th century, [D",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-20T02:54:52.667Z"
+    },
+    "7e08748ee6d42487": {
+      "url": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
+      "summaryJa": [
+        "Fundamentally, an electron microscope is a simple device, requiring just a vacuu",
+        "The …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-20T02:54:52.667Z"
+    },
+    "05235d9b7011d128": {
+      "url": "https://hackaday.com/2026/12/19/your-first-animatronics/",
+      "summaryJa": [
+        "People like to anthropomorphize, it’s hard-wired pretty deep down in our brains.",
+        "There’s not much else to which we can ascribe the uncanny success of [Ben Eagan]",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-20T02:54:52.667Z"
+    },
+    "ec813094f475d8f8": {
+      "url": "https://zenn.dev/deepgroove_blog/articles/ff66ec42c61ca6",
+      "summaryJa": [
+        "この記事は Deep Groove Product & Tech アドベントカレンダー 2026 の20日目の記事です。",
+        "AI に声を与えたら、こうなりました。",
+        "自分で聞いて、自分で承認。"
+      ],
+      "cachedAt": "2026-12-20T02:54:52.667Z"
+    },
+    "f1a18a496c1b0d4c": {
+      "url": "https://zenn.dev/peijz_dev/articles/eae83bc36f3b11",
+      "summaryJa": [
+        "この記事は J.",
+        "H Editor 0.",
+        "19."
+      ],
+      "cachedAt": "2026-12-20T02:54:52.667Z"
+    },
+    "4237705f6e9d7292": {
+      "url": "https://zenn.dev/murzim/articles/e045cca6caedc1",
+      "summaryJa": [
+        "名探偵の行く先々では、必ず事件が起きます。",
+        "旅館に泊まれば事件、船に乗れば事件。",
+        "「この人が来なければ、平和だったのでは？"
+      ],
+      "cachedAt": "2026-12-20T02:54:52.667Z"
+    },
+    "d08c64bcfeecd309": {
+      "url": "https://nowokay.hatenablog.com/entry/2026/12/20/003534",
+      "summaryJa": [
+        "人より多い知識や進んだ知識で価値を出していた仕事がAIにとって代わられて、経験や人間関係、体力、思考力、行動力で価値をださないといけなくなった結果、即時性が重要",
+        "人より多い知識や進んだ知識、つまり情報の非対称性というやつが、AIによって.",
+        "."
+      ],
+      "cachedAt": "2026-12-20T02:54:52.667Z"
     }
   }
 }
