@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 328,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-21",
+  "dateDisplay": "Monday, December 21, 2026",
+  "pressTimeJst": "2026-12-21 12:00",
+  "generatedAt": "2026-12-21T02:47:33.215Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "積層の透明度と、文脈の剪定",
+    "note": "スライス工程の細部とエージェント指示書の整理に共通する、手元で精度を詰める実践の記録。"
+  },
+  "editorial": {
+    "comment": "『安い透明PETGを透明に印刷するコツ｜充填は1本おき』を今週試してみるのがおすすめです。温度や吐出量ではなく、G-codeの後処理で充填線の印刷順を1本おきに変えるアイデアは極めて実践的です。手持ちの透明フィラメントで小さなテストピースを刷り、光の透け方の変化を確かめてみてください。 —— YZRS Times 編集長",
+    "passedOver": "AnthropicをめぐるGitHub上の開発者反発やWebサイトでのアクセス遮断騒動、およびMetaのMuseにおける広告データ連携機能など、時事ニュース・ポリシー関連の話題は見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "強い霧雨",
+    "icon": "rain",
+    "tempMax": 3,
+    "tempMin": 1,
+    "precipChancePct": 100
+  },
+  "market": {
+    "fearGreed": {
+      "value": 14,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 45824,
+        "priceJpy": 7411731,
+        "change24hPct": -1.72,
+        "sparkline7d": [
+          47179.95,
+          44411.22,
+          43771.36,
+          45513.55,
+          45453.45,
+          46956.06,
+          45968.78
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1505.28,
+        "priceJpy": 243469,
+        "change24hPct": -2.81,
+        "sparkline7d": [
+          1459.83,
+          1373.74,
+          1367.17,
+          1445.96,
+          1499.97,
+          1548.01,
+          1522.83
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.114589,
+        "priceJpy": 18.53,
+        "change24hPct": -3.2,
+        "sparkline7d": [
+          0.122266,
+          0.118009,
+          0.115434,
+          0.11906,
+          0.116808,
+          0.118569,
+          0.114589
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 181.47,
+        "priceJpy": 29351,
+        "change24hPct": -0.15,
+        "sparkline7d": [
+          185.21,
+          178.42,
+          179.34,
+          184.03,
+          177.49,
+          182.29,
+          181.55
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-3dprinter-56599762",
+    "hackaday-e554c852",
+    "zenn-claudecode-7cb631fa"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "zenn-denshi-b738d4eb",
+        "hackaday-583afe94"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "hackaday-3dp-e64497fb"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": [
+        "hackaday-f0037487",
+        "hackaday-r2r-3789f328"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-69472541",
+        "zenn-obsidian-19ec6225"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hackaday-3b4877ad",
+        "hatebu-it-7766c194"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-3dprinter-56599762",
+      "title": "安い透明PETGを透明に印刷するコツ｜充填は1本おき",
+      "url": "https://zenn.dev/pockypen/articles/clear-petg-interleave-infill",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-20T16:30:46.000Z",
+      "summaryJa": [
+        "1本おきに刷った 15 mm 角の板（5 回目）。",
+        "下の木目が透けて見えるのでございます ぼくめは、3Dプリンターで透明PETGを透明に印刷したくて、設定を試し続けたのでございます。",
+        "使ったのは Amazon のセールで 1kg 1,563 円だった eSUN ベーシック PETG（クリア）。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "3dprint"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-e554c852",
+      "title": "Color e-ink Pokémon: Gotta Dither ‘Em All!",
+      "url": "https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-20T15:00:26.000Z",
+      "summaryJa": [
+        "Collecting all 20,000 cards in the Pokémon trading card game is a daunting and e",
+        "[Zeroshot] has a solution: an electronic Pokémon card using an e-ink display.",
+        "The trick …read more"
+      ],
+      "category": "make",
+      "keywords": [
+        "Color",
+        "ink",
+        "Pokémon",
+        "Gotta",
+        "Dither"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-7cb631fa",
+      "title": "長くなったAGENTS.mdと、止まらない定期タスクを監査する",
+      "url": "https://zenn.dev/rin_agent_audit/articles/agent-operations-audit",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-20T15:12:59.000Z",
+      "summaryJa": [
+        "以下は架空の事例です。",
+        "実在企業や顧客の情報は使っていません。",
+        "導入実績や成果の保証を示す文書ではありません。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "長くなったAGENTS.mdと",
+        "止まらない定期タスクを監査する"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-b738d4eb",
+      "title": "ESP32-C3 と BME280 で 1,500円の温度計を作った ― captive portal と送信出力の罠",
+      "url": "https://zenn.dev/handesen/articles/tempmeter-esp32-1500yen",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-20T08:40:50.000Z",
+      "summaryJa": [
+        "家に温度計が無かったので、買わずに作った。",
+        "ESP32-C3 と BME280 と 7セグ、部品代はおよそ 1,500円。",
+        "電源を入れると自分で WiFi の親機になり、スマホから設定できる（captive portal）。"
+      ],
+      "category": "make",
+      "keywords": [
+        "ESP32",
+        "C3",
+        "BME280",
+        "500円の温度計を作った",
+        "captive"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 18,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-583afe94",
+      "title": "A DVD Player for the Sega Genesis",
+      "url": "https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-20T12:00:53.000Z",
+      "summaryJa": [
+        "Back in the 90s, video game console manufacturers had to plan a bit for the futu",
+        "Hardware and software improved so rapidly back then that a console could be wild",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "DVD",
+        "Player",
+        "Sega",
+        "Genesis"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3dp-e64497fb",
+      "title": "Local Prusa Connect Cuts Out the Cloud",
+      "url": "https://hackaday.com/2026/11/18/local-prusa-connect-cuts-out-the-cloud/",
+      "source": "Hackaday 3D Printer Hacks",
+      "sourceId": "hackaday-3dp",
+      "publishedAt": "2026-11-18T12:00:03.000Z",
+      "summaryJa": [
+        "One of the ways 3D printing has changed over the last few years has come in the ",
+        "In some cases they …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Local",
+        "Prusa",
+        "Connect",
+        "Cuts",
+        "Cloud"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 783,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-f0037487",
+      "title": "Reviving the N-Gage Online Experience",
+      "url": "https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-20T06:00:33.000Z",
+      "summaryJa": [
+        "For around two decades, Sega was a key competitor in the video game console wars",
+        "They competed by attempting to place technological capability at the forefront o",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Reviving",
+        "Gage",
+        "Online",
+        "Experience"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 21,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-r2r-3789f328",
+      "title": "Why Engineers are Forced to Create Junk Designs",
+      "url": "https://hackaday.com/2026/11/11/why-engineers-are-forced-to-create-junk-designs/",
+      "source": "Hackaday Right to Repair",
+      "sourceId": "hackaday-r2r",
+      "publishedAt": "2026-11-11T12:00:45.000Z",
+      "summaryJa": [
+        "It’s become a bit of a platitude to state that products were manufactured better",
+        "出典: Hackaday Repair Hacks",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "Engineers",
+        "Forced",
+        "Create",
+        "Junk",
+        "Designs"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 951,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-69472541",
+      "title": "/goal入門：完了条件は「会話で証明できる形」で書く",
+      "url": "https://zenn.dev/miyan/articles/claude-code-goal-completion-loop",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-20T15:09:55.000Z",
+      "summaryJa": [
+        "Claude Code に大きな仕事を頼むと、「途中までやって『完了しました』と止まる」「様子を見て『続けて』と打ち続ける」という場面に当たります。",
+        "/goal は、この「終わりの判定」を仕組み化するコマンドです。",
+        "完了条件を1つ渡すと、Claude は条件を満たすまで自分でターンを重ね、各ターンの終わりに、作業しているモデルとは別の小型モデル（以下、評価モデル）が「条件を"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "/goal入門：完了条件は",
+        "会話で証明できる形"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-obsidian-19ec6225",
+      "title": "Gemini の会話をまとめて Markdown にする：Google Takeout の JSON を会話ごとに組み直す",
+      "url": "https://zenn.dev/ashimanski/articles/13ec209da6f7be",
+      "source": "Zenn Obsidian",
+      "sourceId": "zenn-obsidian",
+      "publishedAt": "2026-12-20T16:40:16.000Z",
+      "summaryJa": [
+        "Gemini の会話をまとめて取り出す方法は、Google データ エクスポート（Takeout）しかありません。",
+        "ただ、届く JSON はプロンプト1回ごとの記録で、会話という単位がありません。",
+        "この記事では、Takeout で何を選べば会話が入るのか、JSON の中身がどうなっているか、それを会話ごとの Markdown に組み直す Node スクリプ"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Gemini",
+        "Markdown",
+        "Takeout",
+        "JSON"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3b4877ad",
+      "title": "A Web Browser From Scratch, In 6000 Lines Of C",
+      "url": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-20T18:00:11.000Z",
+      "summaryJa": [
+        "It’s a sad indictment of 2026 that when we see a seemingly impressive piece of w",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Web",
+        "Browser",
+        "Scratch",
+        "Lines"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-7766c194",
+      "title": "AI ですぐ作れる時代こそ、「どうすれば楽に作れるか」から考える - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/think-requirements-before-ai-builds",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-21T02:40:41.000Z",
+      "summaryJa": [
+        "※この記事は、2026 Speee Advent Calendar 21日目の記事です。",
+        "昨日の記事はこちら はじめに こんにちは、DX 事業本部でエンジニアをしている 22 新卒の高島です。",
+        "去年のアドベントカレンダーでは、R&D を地に足をつけて進めるやり方について書きました。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "AI",
+        "Speee",
+        "DEVELOPER"
+      ],
+      "heat": {
+        "temperature": 88,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 11,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 22
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-fbb33e73",
+      "title": "earlephilhower/arduino-pico — Raspberry Pi Pico Arduino core, for all RP2040 and RP2350 boards",
+      "url": "https://github.com/earlephilhower/arduino-pico",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-20T21:10:53Z",
+      "summaryJa": [
+        "Raspberry Pi Pico Arduino core, for all RP2040 and RP2350 boards",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "pico",
+        "Raspberry",
+        "Pi",
+        "Arduino",
+        "core"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "RP2040や最新のRP2350で自作デバイスを組む際、実績豊富なこのサードパーティコアが強力な味方になります。定番マイコンの潜在能力を引き出し、電子工作の選択肢を大きく広げてくれるツールです。"
+  },
+  "unavailableSources": []
+}

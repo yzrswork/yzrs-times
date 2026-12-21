@@ -1,60 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "a5385abc9a11231f": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260922de51778",
-      "summaryJa": [
-        "台風25号に伴う大雨の影響で21日、神奈川県や千葉県では土砂崩れが相次ぎ、50代と60代の2人が死亡したほか、4人の行方が分からなくなっています。",
-        "警察と消防は22日も捜索を続けることにしています。",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-21T20:20:03.906Z"
-    },
-    "a87360e29b891b8c": {
-      "url": "https://www.science.org/content/article/nasa-s-mars-sample-return-mission-dead",
-      "summaryJa": [
-        "The NASA/ESA Mars Sample Return mission has been c",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-21T20:20:03.906Z"
-    },
-    "5e41ffe814763fbc": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260921de51726",
-      "summaryJa": [
-        "4年前にウクライナ侵攻が始まって以降、初めてとなるロシアの議会下院選挙の暫定結果が発表され、プーチン政権を支える与党が現有議席を上回って圧勝し、8割近い議席を獲",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-21T20:20:03.906Z"
-    },
-    "cfafd8a662889fcb": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260921de51739",
-      "summaryJa": [
-        "先週、森衆議院議長がウクライナを訪れた際、ウクライナ側が北朝鮮からロシアに供与されたとみられる弾道ミサイルの部品を見せていたことを明らかにし、北朝鮮が実戦に兵器",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-21T20:20:03.906Z"
-    },
-    "e1ac78e591c2ee4e": {
-      "url": "https://qiita.com/ktdatascience/items/666a82fcdf3dc4af00d7",
-      "summaryJa": [
-        "はじめに 海外で現地のSIMに差し替えた初日、銀行アプリにログインしようとして「SMSで確認コードを送信しました」の画面で止まりました。",
-        "日本の番号のSIMは机の上。",
-        "コードは日本の番号に飛んでいく。"
-      ],
-      "cachedAt": "2026-09-21T20:20:03.906Z"
-    },
-    "1d9e76d0c96d4d23": {
-      "url": "https://www.forbes.com/sites/jonmarkman/2026/09/21/amazon-blocks-metas-new-muse-ai-agent-from-shopping-on-amazoncom/",
-      "summaryJa": [
-        "Amazon blocks Meta’s new Muse AI agent from shoppi",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-21T20:20:03.906Z"
-    },
     "59615966083ba832": {
       "url": "https://qiita.com/heftykoo/items/9ff0d2d1a3ea30c2393e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "summaryJa": [
@@ -16110,6 +16056,96 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-20T20:18:29.888Z"
+    },
+    "565997620fb04656": {
+      "url": "https://zenn.dev/pockypen/articles/clear-petg-interleave-infill",
+      "summaryJa": [
+        "1本おきに刷った 15 mm 角の板（5 回目）。",
+        "下の木目が透けて見えるのでございます ぼくめは、3Dプリンターで透明PETGを透明に印刷したくて、設定を試し続けたのでございます。",
+        "使ったのは Amazon のセールで 1kg 1,563 円だった eSUN ベーシック PETG（クリア）。"
+      ],
+      "cachedAt": "2026-12-21T02:48:11.429Z"
+    },
+    "e554c85216019916": {
+      "url": "https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/",
+      "summaryJa": [
+        "Collecting all 20,000 cards in the Pokémon trading card game is a daunting and e",
+        "[Zeroshot] has a solution: an electronic Pokémon card using an e-ink display.",
+        "The trick …read more"
+      ],
+      "cachedAt": "2026-12-21T02:48:11.429Z"
+    },
+    "7cb631fa6ba63141": {
+      "url": "https://zenn.dev/rin_agent_audit/articles/agent-operations-audit",
+      "summaryJa": [
+        "以下は架空の事例です。",
+        "実在企業や顧客の情報は使っていません。",
+        "導入実績や成果の保証を示す文書ではありません。"
+      ],
+      "cachedAt": "2026-12-21T02:48:11.429Z"
+    },
+    "b738d4ebe74277cb": {
+      "url": "https://zenn.dev/handesen/articles/tempmeter-esp32-1500yen",
+      "summaryJa": [
+        "家に温度計が無かったので、買わずに作った。",
+        "ESP32-C3 と BME280 と 7セグ、部品代はおよそ 1,500円。",
+        "電源を入れると自分で WiFi の親機になり、スマホから設定できる（captive portal）。"
+      ],
+      "cachedAt": "2026-12-21T02:48:11.429Z"
+    },
+    "583afe94c26fe56c": {
+      "url": "https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/",
+      "summaryJa": [
+        "Back in the 90s, video game console manufacturers had to plan a bit for the futu",
+        "Hardware and software improved so rapidly back then that a console could be wild",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-21T02:48:11.429Z"
+    },
+    "f003748719d7877d": {
+      "url": "https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/",
+      "summaryJa": [
+        "For around two decades, Sega was a key competitor in the video game console wars",
+        "They competed by attempting to place technological capability at the forefront o",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-21T02:48:11.429Z"
+    },
+    "69472541b2f070bd": {
+      "url": "https://zenn.dev/miyan/articles/claude-code-goal-completion-loop",
+      "summaryJa": [
+        "Claude Code に大きな仕事を頼むと、「途中までやって『完了しました』と止まる」「様子を見て『続けて』と打ち続ける」という場面に当たります。",
+        "/goal は、この「終わりの判定」を仕組み化するコマンドです。",
+        "完了条件を1つ渡すと、Claude は条件を満たすまで自分でターンを重ね、各ターンの終わりに、作業しているモデルとは別の小型モデル（以下、評価モデル）が「条件を"
+      ],
+      "cachedAt": "2026-12-21T02:48:11.429Z"
+    },
+    "19ec622511b8aa93": {
+      "url": "https://zenn.dev/ashimanski/articles/13ec209da6f7be",
+      "summaryJa": [
+        "Gemini の会話をまとめて取り出す方法は、Google データ エクスポート（Takeout）しかありません。",
+        "ただ、届く JSON はプロンプト1回ごとの記録で、会話という単位がありません。",
+        "この記事では、Takeout で何を選べば会話が入るのか、JSON の中身がどうなっているか、それを会話ごとの Markdown に組み直す Node スクリプ"
+      ],
+      "cachedAt": "2026-12-21T02:48:11.429Z"
+    },
+    "3b4877ad1cb3f0fe": {
+      "url": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
+      "summaryJa": [
+        "It’s a sad indictment of 2026 that when we see a seemingly impressive piece of w",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-21T02:48:11.429Z"
+    },
+    "7766c194f888436d": {
+      "url": "https://tech.speee.jp/entry/think-requirements-before-ai-builds",
+      "summaryJa": [
+        "※この記事は、2026 Speee Advent Calendar 21日目の記事です。",
+        "昨日の記事はこちら はじめに こんにちは、DX 事業本部でエンジニアをしている 22 新卒の高島です。",
+        "去年のアドベントカレンダーでは、R&D を地に足をつけて進めるやり方について書きました。"
+      ],
+      "cachedAt": "2026-12-21T02:48:11.429Z"
     }
   }
 }

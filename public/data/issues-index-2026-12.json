@@ -288,6 +288,13 @@
       "edition": "morning",
       "theme": "対話の型と、思考を移す構造",
       "path": "issues/2026-12-21-morning.json"
+    },
+    {
+      "issueNo": 328,
+      "date": "2026-12-21",
+      "edition": "midday",
+      "theme": "積層の透明度と、文脈の剪定",
+      "path": "issues/2026-12-21-midday.json"
     }
   ]
 }

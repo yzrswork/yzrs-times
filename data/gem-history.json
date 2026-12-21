@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-fbb33e73",
-      "url": "https://github.com/earlephilhower/arduino-pico",
-      "date": "2026-11-21"
-    },
-    {
-      "id": "github-gems-94f327c8",
-      "url": "https://github.com/Zer0-bit/gaggiuino",
-      "date": "2026-11-21"
-    },
-    {
       "id": "indieblog-1c068077",
       "url": "https://www.rasulkireev.com/in-search-of-great-automations/?utm_source=indieblog.page&utm_medium=random&utm_campaign=indieblog.page",
       "date": "2026-11-22"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-c22bfac4",
       "url": "https://github.com/nRF24/RF24",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "github-gems-fbb33e73",
+      "url": "https://github.com/earlephilhower/arduino-pico",
       "date": "2026-12-21"
     }
   ]
