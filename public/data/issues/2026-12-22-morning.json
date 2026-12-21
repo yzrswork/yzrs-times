@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 329,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-22",
+  "dateDisplay": "Tuesday, December 22, 2026",
+  "pressTimeJst": "2026-12-22 05:00",
+  "generatedAt": "2026-12-21T20:17:47.417Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "運用現場の道具化と、手元環境の調整",
+    "note": "ツールを使い倒した先の課題感と、作業場を整える小技に触れて次の手を考える朝。"
+  },
+  "editorial": {
+    "comment": "『WinScript』を使ってWindows OS上の不要な機能や過剰なAI背景処理をスクリプトで整理してみるのがおすすめです。手元の作業環境から不要なノイズを取り除くことで、開発や工作の集中力を高める環境作りを実践できます。自分の開発端末に合わせたスクリプト調整を週末にぜひ試してみてください。 —— YZRS Times 編集長",
+    "passedOver": "金融機関における大規模な情報漏えい疑いやアプリ不正送金報道は多数ありましたが、手元の開発・工作に直接関わる自衛措置の視点に乏しいため見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "晴れ時々曇り",
+    "icon": "partly-cloudy",
+    "tempMax": 10,
+    "tempMin": 1,
+    "precipChancePct": 2
+  },
+  "market": {
+    "fearGreed": {
+      "value": 14,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 44739,
+        "priceJpy": 7233246,
+        "change24hPct": -4.62,
+        "sparkline7d": [
+          46770.58,
+          44252.25,
+          45058.37,
+          44772.35,
+          47123.28,
+          46139.79,
+          44789.99
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1476.12,
+        "priceJpy": 238656,
+        "change24hPct": -5.12,
+        "sparkline7d": [
+          1446.47,
+          1379.33,
+          1395.69,
+          1429.71,
+          1567.94,
+          1523.39,
+          1473.4
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.111227,
+        "priceJpy": 17.98,
+        "change24hPct": -5.68,
+        "sparkline7d": [
+          0.120763,
+          0.11653,
+          0.114921,
+          0.11759,
+          0.120206,
+          0.11757,
+          0.111227
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 174.27,
+        "priceJpy": 28175,
+        "change24hPct": -5.85,
+        "sparkline7d": [
+          184,
+          179,
+          180.61,
+          177.07,
+          186.11,
+          184.49,
+          174.08
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hn-front-71f6326b",
+    "hatebu-it-dc006b9e",
+    "hatebu-it-6ffd0720"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "yahoo-topics-d9722822",
+        "nhk-top-d082abfa",
+        "nhk-world-7d092bce"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hn-front-c6bf9134"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-f1dc74ec",
+        "gtrends-jp-f08614ac"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hn-front-71f6326b",
+      "title": "Ask HN: So, where is all the improvement?",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-21T17:27:26.000Z",
+      "summaryJa": [
+        "Good coding AI has been around for a little more than a year.",
+        "In my company, we&#x27;ve been using it day in day out since Claude code came ou",
+        "We fixed a lot of bugs, refactored many processes, created a lot of new tools, r"
+      ],
+      "category": "tech",
+      "keywords": [
+        "improvement"
+      ],
+      "heat": {
+        "temperature": 81,
+        "signals": {
+          "hnPoints": 214,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 75.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-dc006b9e",
+      "title": "仕様を知る人がいない、10年以上続くサービスを AI とどう作り直したか | CyberAgent Developers Blog",
+      "url": "https://developers.cyberagent.co.jp/blog/archives/68521/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-21T12:08:08.000Z",
+      "summaryJa": [
+        "10年以上続くサービスを、AI をフル活用して1年かけて作り直しました。",
+        "最初に選んだやり方がうまくいかず、途中で何をどう切り替えたのかを、サーバーとアプリそれぞれの担当者の対談で振り返ります。",
+        "はじめに 今回作り直したのは、サービス開始から10年以上続く SNS アプリです。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "仕様を知る人がいない",
+        "AI",
+        "CyberAgent",
+        "Developers"
+      ],
+      "heat": {
+        "temperature": 79,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 27,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 3.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-6ffd0720",
+      "title": "Windowsの不要機能を一括除去する「WinScript」v3.0.0が公開、AI機能の削除を強化／全129の調整項目を独立したPowerShellスクリプトに再構成",
+      "url": "https://forest.watch.impress.co.jp/docs/news/2166414.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-21T04:31:03.000Z",
+      "summaryJa": [
+        "Windowsの不要機能を一括除去する「WinScript」v3.0.0が公開、AI機能の削除を強化",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "Windowsの不要機能を一括除去する",
+        "WinScript",
+        "v3.0.0が公開"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 119,
+          "ageHours": 16,
+          "crossSources": 1,
+          "velocity": 7.5
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-d9722822",
+      "title": "22日朝 関東内陸部は路面凍結注意",
+      "url": "https://news.yahoo.co.jp/pickup/6607110?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-21T13:17:30.000Z",
+      "summaryJa": [
+        "22日朝 関東内陸部は路面凍結注意",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "22日朝",
+        "関東内陸部は路面凍結注意"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-d082abfa",
+      "title": "外国の代理人届け出制度創設へ 有識者会議が提言骨子まとめる",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261221de95052",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-21T12:34:17.000Z",
+      "summaryJa": [
+        "海外からの不当な干渉を防ぐため、政府の有識者会議は、外国政府の指示に基づいて日本国内で活動する代理人の届け出を義務づける新たな制度の内容を盛り込んだ提言の骨子を",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "外国の代理人届け出制度創設へ",
+        "有識者会議が提言骨子まとめる"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-7d092bce",
+      "title": "ゼレンスキー大統領“ドイツから防空システム追加供与”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261221de95381",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-21T12:55:29.000Z",
+      "summaryJa": [
+        "ウクライナで防空能力の強化が課題となる中、ゼレンスキー大統領は、ドイツから新たな防空システムが追加で供与されたと述べ、謝意を示しました。",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "ゼレンスキー大統領",
+        "ドイツから防空システム追加供与"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-c6bf9134",
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-21T17:05:56.000Z",
+      "summaryJa": [
+        "Pi Roam",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Pi",
+        "Roam"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 427,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 133.5
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-f1dc74ec",
+      "title": "満月",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%BA%80%E6%9C%88",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-21T18:10:00.000Z",
+      "summaryJa": [
+        "満月",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "満月"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-f08614ac",
+      "title": "gpt-ada",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=gpt-ada",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-21T17:10:00.000Z",
+      "summaryJa": [
+        "gpt-ada",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "gpt",
+        "ada"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-c56cc1a2",
+      "title": "evancohen/smart-mirror — The fairest of them all. A DIY voice controlled smart mirror with IoT integration.",
+      "url": "https://github.com/evancohen/smart-mirror",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-21T18:28:34Z",
+      "summaryJa": [
+        "The fairest of them all.",
+        "A DIY voice controlled smart mirror with IoT integration.",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "evancohen/smart",
+        "mirror",
+        "fairest",
+        "DIY",
+        "voice"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "既存の鏡とディスプレイ、マイコンを組み合わせてスマート表示機を作り上げるDIYプロジェクトです。廃品筐体の再利用や小型ディスプレイを使った情報表示器の制作に直接役立つ設計思想が詰まっています。"
+  },
+  "unavailableSources": []
+}
