@@ -1,78 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "6f2b6c7839ed7186": {
-      "url": "https://zenn.dev/koichi73/articles/pokemon-go-plus-teardown-esp32",
-      "summaryJa": [
-        "はじめに 以前こんなものを作りました。",
-        "https://x.",
-        "com/Koichi73_/status/2100180485985226755 ポケモンスリープの計測に使う「Pokémon GO Plus +」を分解して、"
-      ],
-      "cachedAt": "2026-09-23T02:50:08.179Z"
-    },
-    "3f952029653a2bfa": {
-      "url": "https://zenn.dev/tanakh/articles/c-code-in-rust",
-      "summaryJa": [
-        "C言語のコードをRustの中に書けるようにするライブラリ cinrs を作りました。",
-        "https://github.",
-        "com/tanakh/cinrs https://crates."
-      ],
-      "cachedAt": "2026-09-23T02:50:08.179Z"
-    },
-    "267168497ec5ef9e": {
-      "url": "https://foxscript.org/",
-      "summaryJa": [
-        "Visual FoxPro stopped at version 9 in 2007.",
-        "A surprising amount of it is still running, in 32 bits, because rewriting a 20-y",
-        "A customer wanted to keep milking their app for the foreseeable future, so here "
-      ],
-      "cachedAt": "2026-09-23T02:50:08.180Z"
-    },
-    "e2e4c2b368761955": {
-      "url": "https://qiita.com/kemuniku/items/71f509c9487199c4718a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "はじめに Pythonの処理系の一つである 「PyPy」では、条件を満たす配列に対して内部の構造を変えることで最適化が行われています。",
-        "下記のコードは import __pypy__ を前提とします。",
-        "また、64bit環境下のpypy3 ( 確認したバージョンはPyPy ."
-      ],
-      "cachedAt": "2026-09-23T02:50:08.180Z"
-    },
-    "7900b238d5c05a03": {
-      "url": "https://zenn.dev/subaru_hello/articles/biome-rust-first-contribution",
-      "summaryJa": [
-        "BiomeにnoReactObjectTypeAsDefaultPropというlintルールを追加しました。",
-        "Issue #7656 Pull Request #10634 eslint-plugin-reactのno-object-type-as-default-pr",
-        "この記事では、追加したルールの仕組みと、実装やレビューを通して学んだRustについてまとめます。"
-      ],
-      "cachedAt": "2026-09-23T02:50:08.180Z"
-    },
-    "63bc301917f1cb46": {
-      "url": "https://qiita.com/har1101/items/2822a4e3837f0be0729f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "こんにちは、ふくちです。",
-        "下記ハンズオンをしていて気づいたことがあるので備忘録的にまとめておきます。",
-        "Lambda MicroVMのイメージ構築時ライフサイクルフック タイトルにはわかりやすくヘルスチェックポートと記載しましたが、正式に言えば「ライフサイクルフッ"
-      ],
-      "cachedAt": "2026-09-23T02:50:08.180Z"
-    },
-    "0a72354e71910f5f": {
-      "url": "https://utcc.utoronto.ca/~cks/space/blog/tech/EditorsAreACommitment",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-23T02:50:08.180Z"
-    },
-    "5b4e9f78a133bd65": {
-      "url": "https://levmiseri.com/nospace",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-23T02:50:08.180Z"
-    },
     "5cc25c4929de125e": {
       "url": "https://pointinthecloud.com/2026-04-11-211700.html",
       "summaryJa": [
@@ -16146,6 +16074,105 @@
         "私たちのチームでは、事業として達成したいことから期ごとに作るものを決め、それを開発目標にしています。"
       ],
       "cachedAt": "2026-12-22T02:50:47.920Z"
+    },
+    "dd3a5bb2e1da0ec7": {
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "summaryJa": [
+        "Starship Caught",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-22T20:20:59.711Z"
+    },
+    "679a6df9f788a238": {
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "summaryJa": [
+        "Claude Opus 5.6 requires data retention by default",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-22T20:20:59.711Z"
+    },
+    "ac036079a799dc4f": {
+      "url": "https://kawasin73.hatenablog.com/entry/2026/12/22/073327",
+      "summaryJa": [
+        "「賛成する人がほとんどいない、大切な真実はなんだろう？",
+        "」どうも、かわしんです。",
+        "自分は、とある OS のパフォーマンス改善をしている某外資のシニアソフトウェアエンジニアです。"
+      ],
+      "cachedAt": "2026-12-22T20:20:59.711Z"
+    },
+    "7cd4200107d6f343": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261222de96010",
+      "summaryJa": [
+        "2025年の平日の通勤による外出は、前回・2021年の調査より増えて新型コロナウイルスによる影響が広がる前とほぼ同じ水準になったことが国土交通省の調査で分かりま",
+        "国土交通省は「コロナ禍のあと、出社…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-22T20:20:59.711Z"
+    },
+    "56b87e6488b6f5ad": {
+      "url": "https://news.yahoo.co.jp/pickup/6607251?source=rss",
+      "summaryJa": [
+        "岩手の日テレ系フジ系 経営統合へ",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-22T20:20:59.711Z"
+    },
+    "61a8819a65f0cf58": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95984",
+      "summaryJa": [
+        "介護報酬の改定をめぐり、政府は、物価高への対応や介護現場で働く人たちの処遇改善などにつなげるため、来年度から、全体で3.",
+        "71％引き上げる方向で最終調整に入りました。",
+        "引き上げ率は介護保険制度の導入以降、…"
+      ],
+      "cachedAt": "2026-12-22T20:20:59.711Z"
+    },
+    "3e5bf4c21d6822ce": {
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "summaryJa": [
+        "Mistral Discovery: Frontier AI in the hands of sci",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-22T20:20:59.711Z"
+    },
+    "19380a840a97e1a8": {
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "summaryJa": [
+        "Rattle, Anthropic's new language: 70% from open so",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-22T20:20:59.711Z"
+    },
+    "f58514aa28ffe38c": {
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/182340",
+      "summaryJa": [
+        "2026年12月21日、セキュリティ企業は悪用の報告が相次ぐiPhone向けの攻撃ツール「Coruna」「DarkSword」による新たな攻撃を確認したと公表し",
+        "ここでは関連する情報をまとめます。",
+        "CorunaとDarkSwordとは何か CorunaとDarkSwordはiOSの複数の脆弱性を組み合わせ、Webページの読み込みをきっかけにiPhoneへ侵"
+      ],
+      "cachedAt": "2026-12-22T20:20:59.711Z"
+    },
+    "dc49b4137e6441a8": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%95%B7%E5%B4%8E%E3%83%A9%E3%83%B3%E3%82%BF%E3%83%B3%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB",
+      "summaryJa": [
+        "長崎ランタンフェスティバル",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-22T20:20:59.711Z"
+    },
+    "2745c7d1f4621e54": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=s%26p500",
+      "summaryJa": [
+        "s&p500",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-22T20:20:59.711Z"
     }
   }
 }

@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 331,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-23",
+  "dateDisplay": "Wednesday, December 23, 2026",
+  "pressTimeJst": "2026-12-23 05:00",
+  "generatedAt": "2026-12-22T20:17:43.438Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-flash-latest",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "巨大機構の捕捉と、道具立ての再定義",
+    "note": "空中で巨体を掴み取る物理工学の到達と、開発環境の基盤規約の変容が重なる朝。"
+  },
+  "editorial": {
+    "comment": "今週はローカル環境で動く軽量モデルの選定やAPIの切り替え検証を試すのがおすすめです。大規模サービスの利用規約や保持方針はいつ変わるか分からないため、手元の自動化タスクを外部依存から一段切り離し、必要最小限のデータだけを安全に渡す構成へ整理しておくと作業がぐっと身軽になります。 —— YZRS Times 編集長",
+    "passedOver": "NHK ONEやはてなブログの情報漏えい事案が相次ぎましたが、手元で直ちに対処できる技術情報が少なかったため割愛しました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "弱い雨",
+    "icon": "rain",
+    "tempMax": 13,
+    "tempMin": 3,
+    "precipChancePct": 9
+  },
+  "market": {
+    "fearGreed": {
+      "value": 12,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 45430,
+        "priceJpy": 7344995,
+        "change24hPct": 1.61,
+        "sparkline7d": [
+          45413.57,
+          43997.73,
+          44679.31,
+          47217.71,
+          46354.25,
+          45049.29,
+          45269.1
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1479.07,
+        "priceJpy": 239131,
+        "change24hPct": 0.23,
+        "sparkline7d": [
+          1406.41,
+          1359.26,
+          1426.49,
+          1574.92,
+          1546.25,
+          1478.53,
+          1474.98
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.111687,
+        "priceJpy": 18.06,
+        "change24hPct": 0.3,
+        "sparkline7d": [
+          0.118624,
+          0.113481,
+          0.118534,
+          0.121409,
+          0.117517,
+          0.110936,
+          0.111012
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 178.06,
+        "priceJpy": 28788,
+        "change24hPct": 2.13,
+        "sparkline7d": [
+          180.79,
+          175.53,
+          179.64,
+          187.8,
+          182.73,
+          173.5,
+          176.45
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hn-front-5b48a608",
+    "hn-front-6ac888bb",
+    "hatebu-it-ac036079"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-7cd42001",
+        "yahoo-topics-56b87e64",
+        "nhk-top-61a8819a"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hn-front-6724c077",
+        "hn-front-b85d7c57",
+        "hatebu-it-f58514aa"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-dc49b413",
+        "gtrends-jp-2745c7d1"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hn-front-5b48a608",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-22T19:46:26.000Z",
+      "summaryJa": [
+        "Starship Caught",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Starship",
+        "Caught"
+      ],
+      "heat": {
+        "temperature": 91,
+        "signals": {
+          "hnPoints": 119,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 228.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-6ac888bb",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-22T17:21:32.000Z",
+      "summaryJa": [
+        "Claude Opus 5.6 requires data retention by default",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Claude",
+        "Opus",
+        "requires",
+        "data",
+        "retention"
+      ],
+      "heat": {
+        "temperature": 86,
+        "signals": {
+          "hnPoints": 479,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 163.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-ac036079",
+      "title": "2 年後自分の仕事はもうないかもしれない - kawasin73のブログ",
+      "url": "https://kawasin73.hatenablog.com/entry/2026/12/22/073327",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-22T01:20:11.000Z",
+      "summaryJa": [
+        "「賛成する人がほとんどいない、大切な真実はなんだろう？",
+        "」どうも、かわしんです。",
+        "自分は、とある OS のパフォーマンス改善をしている某外資のシニアソフトウェアエンジニアです。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "年後自分の仕事はもうないかもしれない",
+        "kawasin73のブログ"
+      ],
+      "heat": {
+        "temperature": 79,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 332,
+          "ageHours": 19,
+          "crossSources": 1,
+          "velocity": 17.5
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-7cd42001",
+      "title": "平日の通勤コロナ禍前と同水準に「出社回帰が進む」",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261222de96010",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-22T20:09:39.000Z",
+      "summaryJa": [
+        "2025年の平日の通勤による外出は、前回・2021年の調査より増えて新型コロナウイルスによる影響が広がる前とほぼ同じ水準になったことが国土交通省の調査で分かりま",
+        "国土交通省は「コロナ禍のあと、出社…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "平日の通勤コロナ禍前と同水準に",
+        "出社回帰が進む"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-56b87e64",
+      "title": "岩手の日テレ系フジ系 経営統合へ",
+      "url": "https://news.yahoo.co.jp/pickup/6607251?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-22T13:57:35.000Z",
+      "summaryJa": [
+        "岩手の日テレ系フジ系 経営統合へ",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "岩手の日テレ系フジ系",
+        "経営統合へ"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-61a8819a",
+      "title": "介護報酬改定 来年度から全体で3.71％引き上げへ最終調整",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95984",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-22T13:36:00.000Z",
+      "summaryJa": [
+        "介護報酬の改定をめぐり、政府は、物価高への対応や介護現場で働く人たちの処遇改善などにつなげるため、来年度から、全体で3.",
+        "71％引き上げる方向で最終調整に入りました。",
+        "引き上げ率は介護保険制度の導入以降、…"
+      ],
+      "category": "news",
+      "keywords": [
+        "介護報酬改定"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-6724c077",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-22T15:58:09.000Z",
+      "summaryJa": [
+        "Mistral Discovery: Frontier AI in the hands of sci",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Mistral",
+        "Discovery",
+        "Frontier",
+        "AI",
+        "hands"
+      ],
+      "heat": {
+        "temperature": 87,
+        "signals": {
+          "hnPoints": 906,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 209.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-b85d7c57",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-22T17:56:45.000Z",
+      "summaryJa": [
+        "Rattle, Anthropic's new language: 70% from open so",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Rattle",
+        "Anthropic",
+        "language",
+        "source",
+        "net"
+      ],
+      "heat": {
+        "temperature": 81,
+        "signals": {
+          "hnPoints": 214,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 91.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-f58514aa",
+      "title": "iPhoneを狙う攻撃ツール「Coruna」「DarkSword」についてまとめてみた - piyolog",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/182340",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-22T10:15:09.000Z",
+      "summaryJa": [
+        "2026年12月21日、セキュリティ企業は悪用の報告が相次ぐiPhone向けの攻撃ツール「Coruna」「DarkSword」による新たな攻撃を確認したと公表し",
+        "ここでは関連する情報をまとめます。",
+        "CorunaとDarkSwordとは何か CorunaとDarkSwordはiOSの複数の脆弱性を組み合わせ、Webページの読み込みをきっかけにiPhoneへ侵"
+      ],
+      "category": "programming",
+      "keywords": [
+        "iPhoneを狙う攻撃ツール",
+        "Coruna",
+        "DarkSword",
+        "piyolog"
+      ],
+      "heat": {
+        "temperature": 80,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 110,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 11
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-dc49b413",
+      "title": "長崎ランタンフェスティバル",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%95%B7%E5%B4%8E%E3%83%A9%E3%83%B3%E3%82%BF%E3%83%B3%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-22T16:20:00.000Z",
+      "summaryJa": [
+        "長崎ランタンフェスティバル",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "長崎ランタンフェスティバル"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-2745c7d1",
+      "title": "s&p500",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=s%26p500",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-22T20:00:00.000Z",
+      "summaryJa": [
+        "s&p500",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "s&p500"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "show-hn-80cb349a",
+      "title": "Show HN: Elevators",
+      "url": "https://john.fun/elevators",
+      "source": "Show HN",
+      "sourceId": "show-hn",
+      "publishedAt": "2026-07-31T15:17:28.000Z",
+      "summaryJa": [
+        "Show HN: Elevators",
+        "出典: Show HN",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Elevators"
+      ],
+      "heat": {
+        "temperature": 77,
+        "signals": {
+          "hnPoints": 1680,
+          "hatebuCount": 0,
+          "ageHours": 3461,
+          "crossSources": 1,
+          "velocity": 0.5
+        }
+      },
+      "image": null
+    },
+    "reason": "複数台のエレベーターが乗客を運ぶ挙動を可視化・制御する、小さくまとまったシミュレータです。日常の当たり前をルール化して画面で動かす面白さに触れ、身の回りの仕組みをモデル化したくなります。"
+  },
+  "unavailableSources": []
+}

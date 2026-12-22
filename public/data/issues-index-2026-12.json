@@ -309,6 +309,13 @@
       "edition": "midday",
       "theme": "造形の積層停止と、永続化するコンテキスト",
       "path": "issues/2026-12-22-midday.json"
+    },
+    {
+      "issueNo": 331,
+      "date": "2026-12-23",
+      "edition": "morning",
+      "theme": "巨大機構の捕捉と、道具立ての再定義",
+      "path": "issues/2026-12-23-morning.json"
     }
   ]
 }
