@@ -1,87 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "485296b64667f5fe": {
-      "url": "https://konifar-zatsu.hatenadiary.jp/entry/2026/09/22/112134",
-      "summaryJa": [
-        "「思考は外注できるが理解は外注できない」という AI の関わり方を端的に表したﾂｲｯﾄがある。",
-        "you can outsource your thinking but you cannot outsource your understanding you ",
-        "."
-      ],
-      "cachedAt": "2026-09-22T20:22:49.780Z"
-    },
-    "6684d4e2605b8436": {
-      "url": "https://kitasenjudesign.com/zine/",
-      "summaryJa": [
-        "____ ____ ____ _ _ ____ __ _ ____ __ ____ _ _ ____ _ _ __ _ _ ____ ____ __ ___ _",
-        ".",
-        "."
-      ],
-      "cachedAt": "2026-09-22T20:22:49.780Z"
-    },
-    "1454e2b2779144e1": {
-      "url": "https://news.ntv.co.jp/category/society/e48899c1ab1445f683929740ef2b3aa6",
-      "summaryJa": [
-        "日本各地のオンライン古書店に対して、今年8月ごろから書籍の大量注文が相次いでいることがわかった。",
-        "古書店を取材すると「1日100冊売れる」「売上が5倍になった日もある」と話しており、業界内では「生成AI（人工知能）の学習データを集める目的ではないか」という見",
-        "さらに追跡取材を続けると、日本."
-      ],
-      "cachedAt": "2026-09-22T20:22:49.780Z"
-    },
-    "9d4a1894b5d2c0b0": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260922de51902",
-      "summaryJa": [
-        "高市総理大臣とアメリカのトランプ大統領との日米首脳会談は、日本時間の23日午前2時すぎからニューヨークの国連本部で始まりました。",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-22T20:22:49.780Z"
-    },
-    "8fa0b06c4f1bb833": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260923de51930",
-      "summaryJa": [
-        "アメリカのトランプ大統領は、国連総会に出席して演説し、このところ制裁などで圧力を強めているICC＝国際刑事裁判所について「反米的で邪悪な者たちからなる裁判所だ」",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-22T20:22:49.780Z"
-    },
-    "cfbc985b899d6b20": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260922de51928",
-      "summaryJa": [
-        "国連総会で各国の首脳による一般討論演説が始まり、グテーレス事務総長は各国の首脳らを前に超大国は自らの力の限界を認識するべきだと指摘し、国連を中心とした多国間体制",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-22T20:22:49.780Z"
-    },
-    "1923f75043af7a8e": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260922de51923",
-      "summaryJa": [
-        "アメリカの主要なテレビ局がトランプ大統領に関する代表取材を一時的に取りやめるなど大統領とメディアの対立が深まる中、ホワイトハウスが新たに24時間配信の「トランプ",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-22T20:22:49.780Z"
-    },
-    "99d7e9f2b8a1bf04": {
-      "url": "https://syu-m-5151.hatenablog.com/entry/2026/09/22/124945",
-      "summaryJa": [
-        "はじめに これまで、settings.",
-        "json、CLAUDE.",
-        "md、Commands、Hooks、Subagents、Skillsについて書いてきました。"
-      ],
-      "cachedAt": "2026-09-22T20:22:49.780Z"
-    },
-    "02b0234a30924fb4": {
-      "url": "https://www.pramit.gg/post/painting-trash-pandas-with-my-git-log?utm_source=indieblog.page&utm_medium=random&utm_campaign=indieblog.page",
-      "summaryJa": [
-        "painting trash pandas with my git log · pramit.gg",
-        "出典: indieblog.page（個人ブログ）",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-22T20:22:49.780Z"
-    },
     "6f2b6c7839ed7186": {
       "url": "https://zenn.dev/koichi73/articles/pokemon-go-plus-teardown-esp32",
       "summaryJa": [
@@ -16137,6 +16056,96 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-21T20:20:46.439Z"
+    },
+    "f2353ecec31be049": {
+      "url": "https://zenn.dev/ux_xu/articles/0def9496ab8354",
+      "summaryJa": [
+        "この記事は、ユカイ工学テックブログ アドベントカレンダー2026の15日目の記事です。",
+        "秘密のまま、捨てずに残しておきたい手書きの紙があります。",
+        "今回は、その紙を3Dプリントの途中で封じてタイムカプセルを作りました。"
+      ],
+      "cachedAt": "2026-12-22T02:50:47.919Z"
+    },
+    "94c5b116f7d652df": {
+      "url": "https://zenn.dev/bigbridge/articles/bc384f5e34be82",
+      "summaryJa": [
+        "別のプロジェクトを開くたび、Claude Code が初対面に戻る。",
+        "好みも、前に踏んだミスも、決めたはずの方針も、全部リセットされる。",
+        "これに困って、LLM Wiki の考え方を取り入れた。"
+      ],
+      "cachedAt": "2026-12-22T02:50:47.919Z"
+    },
+    "5c108b5ef108dd02": {
+      "url": "https://zenn.dev/ya7yuki9612/articles/0645a029439dda",
+      "summaryJa": [
+        "Raspberry Pi 5と7インチタッチディスプレイで作った卓上時計については、製作記録をZennで公開済みです。",
+        "この記事は、その続きとして2026年12月21日に行った天気表示まわりの改良をまとめたものです。",
+        "改良は3段階に分かれています。"
+      ],
+      "cachedAt": "2026-12-22T02:50:47.919Z"
+    },
+    "41e453cbc42bca81": {
+      "url": "https://zenn.dev/satoken/articles/makerfaireshenzhen-2026",
+      "summaryJa": [
+        "12/12 ~ 13 に深圳で行われたMaker Faire ShenzhenにTinyGo Keebとして参加して、展示をしてきました！",
+        "今回はMaker Faire Shenzhenを含めて深圳のレポートを記載します。",
+        "今回、以下のような日程で行動しました。"
+      ],
+      "cachedAt": "2026-12-22T02:50:47.919Z"
+    },
+    "b7ad3b804ef0fc9c": {
+      "url": "https://zenn.dev/sastle/articles/c838336efd1e53",
+      "summaryJa": [
+        "全体の経緯はnote本編「北極基板からはじまったテセウスの船」に書きました．この記事はそのうちマイコン用MCU基板の再設計の部分詳細です． テセウスの船プロジェ",
+        ".",
+        "."
+      ],
+      "cachedAt": "2026-12-22T02:50:47.919Z"
+    },
+    "ad7a1b430a30317c": {
+      "url": "https://zenn.dev/luup_developers/articles/iot-yamaguchi-20261222",
+      "summaryJa": [
+        "※この記事は Luup Advent Calendar 2026 の 22 日目の記事です。",
+        "だいぶ昔の話ですが、駅前の雑踏で不思議な楽器を演奏している人を見かけました。",
+        "おじさんが木箱についたハンドルを回すと、オルゴールのように音楽が鳴るのです。"
+      ],
+      "cachedAt": "2026-12-22T02:50:47.919Z"
+    },
+    "ca2fda64b592028e": {
+      "url": "https://zenn.dev/imochuhai/articles/0ccc6b91d1c0d5",
+      "summaryJa": [
+        "芋ちゅーはいです。",
+        "福井で小さな会社をやりながら、AI に仕事をどこまで任せられるかを毎日試しています。",
+        "1本目で、費用の数字を読みちがえた話を書きました。"
+      ],
+      "cachedAt": "2026-12-22T02:50:47.919Z"
+    },
+    "be8a44862d47dc94": {
+      "url": "https://zenn.dev/ronnie_hey/articles/obsidian-dataview-apple-health-voice-yaml-byok",
+      "summaryJa": [
+        "Obsidian でデイリーノートや第 2 の脳を運用していると、「今日はよく眠れなかったせいか午後の会議で消耗した」「発言量が多かった日は集中力が落ちる」とい",
+        "ところが実際に続けようとすると、たいてい次の 2 点で挫折します。",
+        "手入力が面倒：Apple ヘルスケアの睡眠時間・安静時心拍数・会議の要点を毎晩 Obsidian に転記するのは数日で止まる。"
+      ],
+      "cachedAt": "2026-12-22T02:50:47.919Z"
+    },
+    "1345cefd9f56c2dd": {
+      "url": "https://www.techno-edge.net/article/2026/12/22/6092.html",
+      "summaryJa": [
+        "Metaは12月21日（現地時間）、個人向けAIエージェント「Muse」に、ほかの利用者のMuseと連携する機能「Muse Network」を追加すると発表しま",
+        "利用者が信頼する相手のMuseと自分のMuseを接続し、予定の照合、情報の受け渡し、問い合わせへの回答、進捗の共有をMuse同士に任せます。",
+        "利用例は、夫婦や親が子どもの送迎."
+      ],
+      "cachedAt": "2026-12-22T02:50:47.920Z"
+    },
+    "f07a69ff5553d924": {
+      "url": "https://tech.speee.jp/entry/ai-delegate-human-own",
+      "summaryJa": [
+        "※この記事は、2026 Speee Advent Calendar22日目の記事です。",
+        "昨日の記事はこちら はじめに こんにちは、Speee で Housii というサービスの開発をしている新卒3年目エンジニアの北田です。",
+        "私たちのチームでは、事業として達成したいことから期ごとに作るものを決め、それを開発目標にしています。"
+      ],
+      "cachedAt": "2026-12-22T02:50:47.920Z"
     }
   }
 }

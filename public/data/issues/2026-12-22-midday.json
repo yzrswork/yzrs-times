@@ -1,0 +1,480 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 330,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-22",
+  "dateDisplay": "Tuesday, December 22, 2026",
+  "pressTimeJst": "2026-12-22 12:00",
+  "generatedAt": "2026-12-22T02:47:59.491Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "造形の積層停止と、永続化するコンテキスト",
+    "note": "昼休みに手元の工作とエージェント運用の知見を深める midday 版"
+  },
+  "editorial": {
+    "comment": "『手紙を「3Dプリントの途中」に封じ込める』の手法を使って、メッセージや小さなパーツを造形内部に密閉する実験を今週試すのがおすすめです。スライサーで指定レイヤーに一時停止を挟み、空洞に物を入れて再開するだけで、日常の3Dプリントにタイムカプセルのような体験を付け加えられます。手元にあるA1 miniで小さな記念品や鍵のタグを刷る際にぜひ組み込んでみてください。 —— YZRS Times 編集長",
+    "passedOver": "他社の大型AIモデル発表やプログラミング言語の細かな仕様変化に関する議論は、手元の工作や運用を直接動かす情報ではないため今回は見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "晴れ時々曇り",
+    "icon": "partly-cloudy",
+    "tempMax": 10,
+    "tempMin": 1,
+    "precipChancePct": 0
+  },
+  "market": {
+    "fearGreed": {
+      "value": 12,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 45486,
+        "priceJpy": 7357083,
+        "change24hPct": -0.64,
+        "sparkline7d": [
+          45552.7,
+          44718.54,
+          44922.18,
+          44059.37,
+          47151.35,
+          46580.37,
+          44973.26
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1503.87,
+        "priceJpy": 243243,
+        "change24hPct": -0.02,
+        "sparkline7d": [
+          1388.53,
+          1404.41,
+          1405.97,
+          1425.54,
+          1561.4,
+          1544.66,
+          1483.26
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.112039,
+        "priceJpy": 18.12,
+        "change24hPct": -2.14,
+        "sparkline7d": [
+          0.118215,
+          0.116385,
+          0.117709,
+          0.114449,
+          0.119672,
+          0.116994,
+          0.111204
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 181.62,
+        "priceJpy": 29377,
+        "change24hPct": 0.21,
+        "sparkline7d": [
+          181.66,
+          181.14,
+          183.4,
+          172.23,
+          183.74,
+          183.71,
+          178.19
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-3dprinter-f2353ece",
+    "zenn-claudecode-94c5b116",
+    "zenn-denshi-5c108b5e"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "zenn-denshi-41e453cb",
+        "zenn-denshi-b7ad3b80"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "zenn-3dprinter-ad7a1b43"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": []
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-ca2fda64",
+        "zenn-obsidian-be8a4486"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-1345cefd",
+        "hatebu-it-f07a69ff"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-3dprinter-f2353ece",
+      "title": "手紙を「3Dプリントの途中」に封じ込める",
+      "url": "https://zenn.dev/ux_xu/articles/0def9496ab8354",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-21T08:25:35.000Z",
+      "summaryJa": [
+        "この記事は、ユカイ工学テックブログ アドベントカレンダー2026の15日目の記事です。",
+        "秘密のまま、捨てずに残しておきたい手書きの紙があります。",
+        "今回は、その紙を3Dプリントの途中で封じてタイムカプセルを作りました。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "3Dプリントの途中"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 18,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-94c5b116",
+      "title": "LLM WikiをObsidianで実装したらClaudeCodeが使うほど賢くなった",
+      "url": "https://zenn.dev/bigbridge/articles/bc384f5e34be82",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-21T11:04:48.000Z",
+      "summaryJa": [
+        "別のプロジェクトを開くたび、Claude Code が初対面に戻る。",
+        "好みも、前に踏んだミスも、決めたはずの方針も、全部リセットされる。",
+        "これに困って、LLM Wiki の考え方を取り入れた。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "LLM"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 16,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-5c108b5e",
+      "title": "卓上時計の天気表示を改良した記録：衣装切り替えと天気カードのローテーション",
+      "url": "https://zenn.dev/ya7yuki9612/articles/0645a029439dda",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-21T14:02:11.000Z",
+      "summaryJa": [
+        "Raspberry Pi 5と7インチタッチディスプレイで作った卓上時計については、製作記録をZennで公開済みです。",
+        "この記事は、その続きとして2026年12月21日に行った天気表示まわりの改良をまとめたものです。",
+        "改良は3段階に分かれています。"
+      ],
+      "category": "make",
+      "keywords": [
+        "make"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-41e453cb",
+      "title": "Maker Faire ShenzhenでTinyGoの展示をしてきました",
+      "url": "https://zenn.dev/satoken/articles/makerfaireshenzhen-2026",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-21T14:47:46.000Z",
+      "summaryJa": [
+        "12/12 ~ 13 に深圳で行われたMaker Faire ShenzhenにTinyGo Keebとして参加して、展示をしてきました！",
+        "今回はMaker Faire Shenzhenを含めて深圳のレポートを記載します。",
+        "今回、以下のような日程で行動しました。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Maker",
+        "Faire"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-b7ad3b80",
+      "title": "テセウスの船：電池をつないでも起きない残量計 — BQ28Z620と保護FETの有効化",
+      "url": "https://zenn.dev/sastle/articles/c838336efd1e53",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-20T03:03:05.000Z",
+      "summaryJa": [
+        "全体の経緯はnote本編「北極基板からはじまったテセウスの船」に書きました．この記事はそのうちマイコン用MCU基板の再設計の部分詳細です． テセウスの船プロジェ",
+        ".",
+        "."
+      ],
+      "category": "make",
+      "keywords": [
+        "BQ28Z620と保護FETの有効化"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 48,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-ad7a1b43",
+      "title": "自動演奏パイプオルガンを作る",
+      "url": "https://zenn.dev/luup_developers/articles/iot-yamaguchi-20261222",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-21T15:00:07.000Z",
+      "summaryJa": [
+        "※この記事は Luup Advent Calendar 2026 の 22 日目の記事です。",
+        "だいぶ昔の話ですが、駅前の雑踏で不思議な楽器を演奏している人を見かけました。",
+        "おじさんが木箱についたハンドルを回すと、オルゴールのように音楽が鳴るのです。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "自動演奏パイプオルガンを作る"
+      ],
+      "heat": {
+        "temperature": 56,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-ca2fda64",
+      "title": "Claude Code の長い会話を --resume すると、1時間の前と後で費用が約10倍ちがった",
+      "url": "https://zenn.dev/imochuhai/articles/0ccc6b91d1c0d5",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-21T16:58:16.000Z",
+      "summaryJa": [
+        "芋ちゅーはいです。",
+        "福井で小さな会社をやりながら、AI に仕事をどこまで任せられるかを毎日試しています。",
+        "1本目で、費用の数字を読みちがえた話を書きました。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "resume",
+        "1時間の前と後で費用が約10倍ちがった"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-obsidian-be8a4486",
+      "title": "Obsidian × Apple ヘルスケア × 音声日記：12項目 YAML と Dataview クエリで第2の脳を作る",
+      "url": "https://zenn.dev/ronnie_hey/articles/obsidian-dataview-apple-health-voice-yaml-byok",
+      "source": "Zenn Obsidian",
+      "sourceId": "zenn-obsidian",
+      "publishedAt": "2026-12-21T23:30:05.000Z",
+      "summaryJa": [
+        "Obsidian でデイリーノートや第 2 の脳を運用していると、「今日はよく眠れなかったせいか午後の会議で消耗した」「発言量が多かった日は集中力が落ちる」とい",
+        "ところが実際に続けようとすると、たいてい次の 2 点で挫折します。",
+        "手入力が面倒：Apple ヘルスケアの睡眠時間・安静時心拍数・会議の要点を毎晩 Obsidian に転記するのは数日で止まる。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Obsidian",
+        "Apple",
+        "ヘルスケア",
+        "音声日記：12項目",
+        "YAML"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-1345cefd",
+      "title": "「Muse」同士がつながる「Muse Network」発表、家族や同僚と予定を調整　共有範囲は相手ごとに設定 | テクノエッジ TechnoEdge",
+      "url": "https://www.techno-edge.net/article/2026/12/22/6092.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-22T01:21:25.000Z",
+      "summaryJa": [
+        "Metaは12月21日（現地時間）、個人向けAIエージェント「Muse」に、ほかの利用者のMuseと連携する機能「Muse Network」を追加すると発表しま",
+        "利用者が信頼する相手のMuseと自分のMuseを接続し、予定の照合、情報の受け渡し、問い合わせへの回答、進捗の共有をMuse同士に任せます。",
+        "利用例は、夫婦や親が子どもの送迎."
+      ],
+      "category": "programming",
+      "keywords": [
+        "Muse",
+        "同士がつながる",
+        "Network",
+        "発表",
+        "家族や同僚と予定を調整"
+      ],
+      "heat": {
+        "temperature": 86,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 27,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 18.7
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-f07a69ff",
+      "title": "AI に任せる領域・人間が握る領域を見極めて開発生産性を上げていく - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/ai-delegate-human-own",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-22T02:33:40.000Z",
+      "summaryJa": [
+        "※この記事は、2026 Speee Advent Calendar22日目の記事です。",
+        "昨日の記事はこちら はじめに こんにちは、Speee で Housii というサービスの開発をしている新卒3年目エンジニアの北田です。",
+        "私たちのチームでは、事業として達成したいことから期ごとに作るものを決め、それを開発目標にしています。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "AI",
+        "Speee",
+        "DEVELOPER"
+      ],
+      "heat": {
+        "temperature": 88,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 11,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 22
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-1c66d8af",
+      "title": "Ka1-S/LYNX-SHARE — LYNX SHARE — lightweight open-source DAW in C++20/JUCE with the FL Studio workflow: Channel Rack, Piano Roll, Playlist, Mixer and .flp import",
+      "url": "https://github.com/Ka1-S/LYNX-SHARE",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-22T02:43:46Z",
+      "summaryJa": [
+        "LYNX SHARE — lightweight open-source DAW in C++20/JUCE with the FL Studio workfl",
+        "flp import",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "Ka1",
+        "S/LYNX",
+        "SHARE",
+        "LYNX",
+        "lightweight"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "C++20とJUCEで書かれたオープンソースの軽量DAWで、FL Studio風のトラック操作や.flp読み込みを実現しています。自作音源や表示器の制御ロジックを組む際の手触り感あふれるUI設計の参考として手に取りたい作品です。"
+  },
+  "unavailableSources": []
+}

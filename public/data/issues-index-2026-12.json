@@ -302,6 +302,13 @@
       "edition": "morning",
       "theme": "運用現場の道具化と、手元環境の調整",
       "path": "issues/2026-12-22-morning.json"
+    },
+    {
+      "issueNo": 330,
+      "date": "2026-12-22",
+      "edition": "midday",
+      "theme": "造形の積層停止と、永続化するコンテキスト",
+      "path": "issues/2026-12-22-midday.json"
     }
   ]
 }

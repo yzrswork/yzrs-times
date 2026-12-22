@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "indieblog-1c068077",
-      "url": "https://www.rasulkireev.com/in-search-of-great-automations/?utm_source=indieblog.page&utm_medium=random&utm_campaign=indieblog.page",
-      "date": "2026-11-22"
-    },
-    {
-      "id": "github-gems-0c605160",
-      "url": "https://github.com/OpenHD/OpenHD",
-      "date": "2026-11-22"
-    },
-    {
       "id": "github-gems-7ce9a417",
       "url": "https://github.com/Ryder191/haloflux",
       "date": "2026-11-23"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-c56cc1a2",
       "url": "https://github.com/evancohen/smart-mirror",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "github-gems-1c66d8af",
+      "url": "https://github.com/Ka1-S/LYNX-SHARE",
       "date": "2026-12-22"
     }
   ]
