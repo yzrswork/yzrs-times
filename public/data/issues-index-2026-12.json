@@ -323,6 +323,13 @@
       "edition": "midday",
       "theme": "物理の造形と、文脈を整える手技",
       "path": "issues/2026-12-23-midday.json"
+    },
+    {
+      "issueNo": 333,
+      "date": "2026-12-24",
+      "edition": "morning",
+      "theme": "対話し直す日常と、低層からの高速化",
+      "path": "issues/2026-12-24-morning.json"
     }
   ]
 }

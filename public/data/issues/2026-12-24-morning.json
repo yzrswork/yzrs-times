@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 333,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-24",
+  "dateDisplay": "Thursday, December 24, 2026",
+  "pressTimeJst": "2026-12-24 05:00",
+  "generatedAt": "2026-12-23T20:18:11.202Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "対話し直す日常と、低層からの高速化",
+    "note": "身近な雑務を任せるAIエージェントの動きと、汎用言語でハード性能を引き出す工夫から、手元の環境を再整列する朝。"
+  },
+  "editorial": {
+    "comment": "今週は「Beating optimized CUDA with ordinary Rust」の知見を参考に、手元のマイコンや小規模な推論処理のメモリ効率と最適化を見直してみるのがおすすめです。専用言語や巨大なライブラリに頼らず、汎用言語のままでリソースを絞り出すコード構成を試すと、小さな基板や端末での動作が格段に軽快になります。 —— YZRS Times 編集長",
+    "passedOver": "お名前.comの不正アクセスに関連する追加報道や他社の情報流出速報は、作り手の手元における直接の知見を優先するため見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "雨",
+    "icon": "rain",
+    "tempMax": 16,
+    "tempMin": 5,
+    "precipChancePct": 100
+  },
+  "market": {
+    "fearGreed": {
+      "value": 10,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 47044,
+        "priceJpy": 7613431,
+        "change24hPct": 3.62,
+        "sparkline7d": [
+          43749.25,
+          44773.93,
+          46905.59,
+          46524.6,
+          45101.3,
+          45435.96,
+          46883.5
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1515.25,
+        "priceJpy": 245224,
+        "change24hPct": 2.52,
+        "sparkline7d": [
+          1350.6,
+          1435.5,
+          1557.47,
+          1550.03,
+          1491.41,
+          1472.64,
+          1510.78
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.114507,
+        "priceJpy": 18.53,
+        "change24hPct": 2.77,
+        "sparkline7d": [
+          0.113184,
+          0.118746,
+          0.121054,
+          0.118159,
+          0.111483,
+          0.110994,
+          0.114385
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 182.07,
+        "priceJpy": 29466,
+        "change24hPct": 2.47,
+        "sparkline7d": [
+          174.42,
+          179.82,
+          186.09,
+          182.22,
+          176.69,
+          177.45,
+          182.52
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-5ba65dab",
+    "nhk-top-03c9da7d",
+    "hn-front-aa984c21"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-4f2a929a",
+        "nhk-world-3192034c",
+        "nhk-top-51ef0baa"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hatebu-it-81598d7c",
+        "hn-front-063b8352",
+        "hn-front-0ed81bc5"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-0c82f0fd",
+        "gtrends-jp-32af7deb"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-5ba65dab",
+      "title": "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2167342.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-23T07:22:47.000Z",
+      "summaryJa": [
+        "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "急成長の",
+        "Muse",
+        "気になるマネタイズは後回し",
+        "Metaが語った日本戦略"
+      ],
+      "heat": {
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 183,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 14.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-03c9da7d",
+      "title": "宇宙飛行士 諏訪理さん 初飛行を前に意気込み語る",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96580",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-23T19:35:02.000Z",
+      "summaryJa": [
+        "2027年3月以降にアメリカの民間宇宙船で初めての宇宙飛行を行う、宇宙飛行士の諏訪理さんが、都内で開かれたイベントで初フライトへの意気込みを語りました。",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "宇宙飛行士",
+        "諏訪理さん",
+        "初飛行を前に意気込み語る"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-aa984c21",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-23T16:29:20.000Z",
+      "summaryJa": [
+        "Beating optimized CUDA with ordinary Rust",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Beating",
+        "optimized",
+        "CUDA",
+        "ordinary",
+        "Rust"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 193,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 50.6
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-4f2a929a",
+      "title": "来年度予算案固まる 一般会計は過去最大 税収も過去最高に",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-23T20:00:38.000Z",
+      "summaryJa": [
+        "政府の来年度予算案が固まり、一般会計の総額を過去最大の151兆円余りとする一方、過去最高を見込む税収や基金の見直しなどで確保した税外収入に支えられ、新たな国債発",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "来年度予算案固まる",
+        "一般会計は過去最大",
+        "税収も過去最高に"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-3192034c",
+      "title": "韓国 最高裁長官弾劾可決に抗議の大規模学生デモ",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96519",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-23T16:55:26.000Z",
+      "summaryJa": [
+        "韓国の国会で最高裁判所の長官の弾劾を求める議案が可決されたことを受け、首都ソウルでは23日夜、弾劾は司法の独立を脅かすとして、大学生が大規模な抗議集会を開きまし",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "韓国",
+        "最高裁長官弾劾可決に抗議の大規模学生デモ"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-51ef0baa",
+      "title": "ロシアとウクライナ「クリスマス停戦」まもなく 合意順守焦点",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96584",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-23T19:33:29.000Z",
+      "summaryJa": [
+        "クリスマスにあわせたロシアとウクライナの一時的な停戦が、まもなく始まります。",
+        "これを前にウクライナでは、ロシアによる大規模な攻撃で少なくとも19人が死亡したと伝えられていて、停戦合意が守られるかが焦点で…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "ロシアとウクライナ",
+        "クリスマス停戦",
+        "合意順守焦点"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-81598d7c",
+      "title": "さてエンジニアというものが吹っ飛んだわけだが｜だいち | GENSHI AI",
+      "url": "https://note.com/ikora/n/n690011fc49a1",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-23T03:43:39.000Z",
+      "summaryJa": [
+        "エンジニアリングそのものが死んだわけではありません。",
+        "自然言語によるプログラミングは、かつてないほど活発です。",
+        "しかし、その一方で、エンジニアという職業を成立させていた様々な前提が、凄まじい勢いで崩壊し始めています。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "GENSHI",
+        "AI"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 361,
+          "ageHours": 17,
+          "crossSources": 1,
+          "velocity": 21.8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-063b8352",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-23T13:43:24.000Z",
+      "summaryJa": [
+        "Show HN: Inferrax – Rust and Metal 4.1 LLM engine ",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Inferrax",
+        "Rust",
+        "Metal",
+        "LLM",
+        "engine"
+      ],
+      "heat": {
+        "temperature": 81,
+        "signals": {
+          "hnPoints": 265,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 40.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-0ed81bc5",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-23T17:13:48.000Z",
+      "summaryJa": [
+        "Shellvetica",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Shellvetica"
+      ],
+      "heat": {
+        "temperature": 89,
+        "signals": {
+          "hnPoints": 528,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 171.8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-0c82f0fd",
+      "title": "モロゾフ クリスマスケーキ",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%A2%E3%83%AD%E3%82%BE%E3%83%95%20%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%AD",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-23T16:20:00.000Z",
+      "summaryJa": [
+        "モロゾフ クリスマスケーキ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "モロゾフ",
+        "クリスマスケーキ"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-32af7deb",
+      "title": "poll ai",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=poll%20ai",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-23T16:10:00.000Z",
+      "summaryJa": [
+        "poll ai",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "poll",
+        "ai"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-d4a9ebeb",
+      "title": "aitjcize/esp32-photoframe — Feature-rich firmware for ESP32-based e-paper displays with superior image quality.",
+      "url": "https://github.com/aitjcize/esp32-photoframe",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-22T15:29:40Z",
+      "summaryJa": [
+        "Feature-rich firmware for ESP32-based e-paper displays with superior image quali",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "aitjcize/esp32",
+        "photoframe",
+        "Feature",
+        "rich",
+        "firmware"
+      ],
+      "heat": {
+        "temperature": 46,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 29,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "ESP32と電子ペーパーを組み合わせ、高品質な画像描画と省電力を実現する写真立て向けファームウェアです。手元で制作しているRE:DRIVEなどの小さなE-ink表示器への応用として大きなヒントになります。"
+  },
+  "unavailableSources": []
+}
