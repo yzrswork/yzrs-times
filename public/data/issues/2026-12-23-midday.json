@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 332,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-23",
+  "dateDisplay": "Wednesday, December 23, 2026",
+  "pressTimeJst": "2026-12-23 12:00",
+  "generatedAt": "2026-12-23T02:47:39.302Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "物理の造形と、文脈を整える手技",
+    "note": "音を刻む3Dプリントや錯視立体の生成から、AIエージェントの指示ファイル制御まで、手元の道具と文脈を意図通りに動かす試行が揃いました。"
+  },
+  "editorial": {
+    "comment": "今週はClaude CodeのSKILL.mdの冒頭説明文を見直し、エージェントに必要なスキルだけを的確に読み込ませる調整を試すのがおすすめです。説明文をクリアに記述しておくだけで、トークンの無駄遣いを防ぎつつ作業指示の精度を一段高められます。 —— YZRS Times 編集長",
+    "passedOver": "年末年始の不正アクセスに伴う大規模なサービス計画停止に関する報道など、他社のセキュリティ運用速報は本号では見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "弱い雨",
+    "icon": "rain",
+    "tempMax": 13,
+    "tempMin": 3,
+    "precipChancePct": 8
+  },
+  "market": {
+    "fearGreed": {
+      "value": 10,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 47033,
+        "priceJpy": 7602549,
+        "change24hPct": 3.43,
+        "sparkline7d": [
+          44570.34,
+          45041.96,
+          44374.94,
+          47272.2,
+          46728.04,
+          44670.51,
+          47456.86
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1515.04,
+        "priceJpy": 244894,
+        "change24hPct": 0.76,
+        "sparkline7d": [
+          1388.61,
+          1401.46,
+          1426.63,
+          1562.26,
+          1542.76,
+          1469.73,
+          1527.29
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.113035,
+        "priceJpy": 18.27,
+        "change24hPct": 0.89,
+        "sparkline7d": [
+          0.11704,
+          0.116599,
+          0.116161,
+          0.12032,
+          0.117328,
+          0.110756,
+          0.114313
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 179.57,
+        "priceJpy": 29026,
+        "change24hPct": -1.02,
+        "sparkline7d": [
+          179.47,
+          181.52,
+          174.3,
+          184.32,
+          184.58,
+          173.22,
+          182.79
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-3dprinter-e6e253e7",
+    "zenn-claudecode-1c25832c",
+    "hackaday-3dp-67a73510"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "zenn-denshi-43d4f7c1",
+        "hackaday-262cd510",
+        "hackaday-cd4a4ef6"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "zenn-3dprinter-4b95106e",
+        "qiita-3dprinter-cbc42886"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": []
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-efe2890a",
+        "zenn-claudecode-9ad4827e",
+        "zenn-claudecode-3edf04b8"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hn-front-b22305dd",
+        "hatebu-it-ea059b27"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-3dprinter-e6e253e7",
+      "title": "Bambu Studioの自動修復で3MFのカラー塗装が消える原因と、KD-Tree色再投影（0-GPU）による解決法",
+      "url": "https://zenn.dev/idlehale3d/articles/e684f2e28af1b7",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-22T05:00:18.000Z",
+      "summaryJa": [
+        "Bambu Lab（X1C / P1S / A1 Mini + AMS）で Meshy AI・Tripo 3D・Hunyuan3D などの生成3Dモデルを印刷し",
+        "ところが、Windows版の「モデルの修復」を実行すると、せっかく塗った 4色マルチカラーの 3MF 塗装データ（paint_color）が丸ごと消えて単色グレ",
+        "さらに macOS 版 Bambu Studio では自動修復ボタン自体が使えません。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Bambu",
+        "KD",
+        "Tree色再投影",
+        "GPU"
+      ],
+      "heat": {
+        "temperature": 48,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 22,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-1c25832c",
+      "title": "Skillツールを呼ばなくても、Claude CodeはSKILL.mdを読んでいる",
+      "url": "https://zenn.dev/ts/articles/how-claude-code-reads-skill-md",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-22T23:30:05.000Z",
+      "summaryJa": [
+        "皆さんはClaude CodeのSKILL.",
+        "mdを使っていますか？",
+        "SKILL."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Skillツールを呼ばなくても",
+        "Claude",
+        "CodeはSKILL.mdを読んでいる"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3dp-67a73510",
+      "title": "3D Printing the FDM Version of Wax Audio Cylinders",
+      "url": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/",
+      "source": "Hackaday 3D Printer Hacks",
+      "sourceId": "hackaday-3dp",
+      "publishedAt": "2026-12-21T21:00:20.000Z",
+      "summaryJa": [
+        "Before the era of flat disc shellac and vinyl records, the go-to format for audi",
+        "出典: Hackaday 3D Printer Hacks",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "3D",
+        "Printing",
+        "FDM",
+        "Version",
+        "Wax"
+      ],
+      "heat": {
+        "temperature": 46,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 30,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-43d4f7c1",
+      "title": "基板開発スキル（Claude）の備忘録 その３｜トークンの節約",
+      "url": "https://zenn.dev/ux_xu/articles/pcb-skill-token",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-22T03:00:06.000Z",
+      "summaryJa": [
+        "この記事は ユカイ工学テックブログ アドベントカレンダー2026 の 16 日目の記事です。",
+        "7 日目のその１・その２の続きになります。",
+        "その２では、レビューをゲートとして作業手順に入れ、3 つのゲートをすべて実施させることができました。"
+      ],
+      "category": "make",
+      "keywords": [
+        "基板開発スキル",
+        "Claude"
+      ],
+      "heat": {
+        "temperature": 48,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 24,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-262cd510",
+      "title": "Tomy Tutor Transfer: a Bitbanged Serial Port in TMS9995 Assembly",
+      "url": "https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-22T21:00:43.000Z",
+      "summaryJa": [
+        "The Tomy Tutor was an interesting home computer from the early 1980s, being one ",
+        "Similar to the TMS9900-based TI-99/4A it features …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Tomy",
+        "Tutor",
+        "Transfer",
+        "Bitbanged",
+        "Serial"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-cd4a4ef6",
+      "title": "Making a 100 year old Airplane with 21st Century Technology",
+      "url": "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-22T12:00:13.000Z",
+      "summaryJa": [
+        "The years between World War One and World War Two saw some of the greatest advan",
+        "This Golden Age of Aviation saw airships, the beginnings of commercial aviation,",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "year",
+        "old",
+        "Airplane",
+        "21st",
+        "Century"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-4b95106e",
+      "title": "正面は♠、鏡の中では♥になる立体を、ブラウザで作れるようにした",
+      "url": "https://zenn.dev/torifo/articles/ambiguous-3d-studio",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-22T23:32:19.000Z",
+      "summaryJa": [
+        "正面から見ると♠なのに、横に置いた鏡には♥が映っている、そんな立体を見たことはないでしょうか。",
+        "明治大学の杉原厚吉さんの「変身立体」などで知られる、錯視立体と呼ばれるものです。",
+        "錯視立体は、大学のときに少しだけ勉強したことがあります。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "正面は♠",
+        "ブラウザで作れるようにした"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "qiita-3dprinter-cbc42886",
+      "title": "3Dプリント用リトファン（Lithophane）STLの失敗対策・スライサー推奨設定早見表と非多様体エッジ検証スクリプト",
+      "url": "https://qiita.com/leonchenchen2025/items/e0c4c94b2690adaef5b8",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-12-22T06:29:04.000Z",
+      "summaryJa": [
+        "3Dプリンターで写真を立体化する リトファン（Lithophane／透かし彫り） は、STL データの厚み設定やスライサーの向きを 1 つ間違えるだけで「真っ暗",
+        ".",
+        "."
+      ],
+      "category": "general",
+      "keywords": [
+        "3Dプリント用リトファン",
+        "Lithophane",
+        "STLの失敗対策"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 20,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-efe2890a",
+      "title": "スキルはMCPサーバーから配る時代へ——MCP SkillsのGA（SEP-2640）を最小実装で確かめた",
+      "url": "https://zenn.dev/jackey_watawata/articles/b13c260d3660de",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-22T23:39:01.000Z",
+      "summaryJa": [
+        "手順書（スキル）を、ローカルファイルではなくサーバーが配る仕組みが標準になりました。",
+        "対象読者：Agent SkillsやMCPサーバーを使っている・作っているエンジニア。",
+        "前提：Node."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "スキルはMCPサーバーから配る時代へ",
+        "MCP",
+        "SkillsのGA",
+        "SEP"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-9ad4827e",
+      "title": "AI の「テストは全件合格です」を、テストのログの最後の行で確かめる（40 行）",
+      "url": "https://zenn.dev/kuro_urakata/articles/11f24b5a91065b",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-22T23:00:07.000Z",
+      "summaryJa": [
+        "Claude Code や Codex は、作業の最後に「テストは全件合格です」と書いてくれます。",
+        "たいていは本当です。",
+        "ただ、たまに本当ではありません。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "AI",
+        "テストは全件合格です",
+        "テストのログの最後の行で確かめる"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-3edf04b8",
+      "title": "点と点が線になる。Obsidian に自分を書きためたら、人生設計と明日の予定がつながった",
+      "url": "https://zenn.dev/globis/articles/29732d80b6f9cb",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-22T15:00:10.000Z",
+      "summaryJa": [
+        "この記事は GLOBIS Advent Calendar 2026（Qiita） の 23 日目の記事です。",
+        "You can't connect the dots looking forward; you can only connect them looking ba",
+        "（スティーブ・ジョブズ、2005 年スタンフォード大学卒業式スピーチ） 点と点は、先を見てつなぐことはできない。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "点と点が線になる",
+        "Obsidian",
+        "人生設計と明日の予定がつながった"
+      ],
+      "heat": {
+        "temperature": 56,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-b22305dd",
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-22T13:38:26.000Z",
+      "summaryJa": [
+        "<a href=\"https:&#x2F;&#x2F;aurorasilicon.",
+        "org&#x2F;blog&#x2F;aurora-beta&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;aurorasil",
+        "org&#x2F;blog&#x2F;aurora-beta&#x2F;</a>"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Linux",
+        "Apple",
+        "Silicon",
+        "M1",
+        "M6"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 768,
+          "hatebuCount": 16,
+          "ageHours": 13,
+          "crossSources": 2,
+          "velocity": 58.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-ea059b27",
+      "title": "エンジニアとPMで議論しながら進めた、AI時代に適応するための開発スタイルの変化 - Speee DEVELOPER BLOG",
+      "url": "https://tech.speee.jp/entry/dev-style-shift-with-pm",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-23T02:31:33.000Z",
+      "summaryJa": [
+        "※この記事は、2026 Speee Advent Calendar23日目の記事です。",
+        "昨日の記事はこちら こんにちは。",
+        "SpeeeでHousiiというサービスの開発をしているエンジニアの山本です。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "エンジニアとPMで議論しながら進めた",
+        "Speee",
+        "DEVELOPER"
+      ],
+      "heat": {
+        "temperature": 90,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 10,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 20
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-c30261fb",
+      "title": "probonopd/MiniDexed — Dexed FM synthesizer similar to 8x DX7 (TX816/TX802) running on a bare metal Raspberry Pi (without a Linux kernel or operating system)",
+      "url": "https://github.com/probonopd/MiniDexed",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-11-15T12:57:02Z",
+      "summaryJa": [
+        "Dexed FM synthesizer similar to 8x DX7 (TX816/TX802) running on a bare metal Ras",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "probonopd/MiniDexed",
+        "Dexed",
+        "FM",
+        "synthesizer",
+        "similar"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 902,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "Linux OSすら介さずベアメタルでRaspberry PiをFM音源化する潔い設計が魅力的です。ジャンク筐体や外箱を使って自作オーディオ機器を作る際の強力なベースになります。"
+  },
+  "unavailableSources": []
+}

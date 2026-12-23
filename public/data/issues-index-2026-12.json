@@ -316,6 +316,13 @@
       "edition": "morning",
       "theme": "巨大機構の捕捉と、道具立ての再定義",
       "path": "issues/2026-12-23-morning.json"
+    },
+    {
+      "issueNo": 332,
+      "date": "2026-12-23",
+      "edition": "midday",
+      "theme": "物理の造形と、文脈を整える手技",
+      "path": "issues/2026-12-23-midday.json"
     }
   ]
 }

@@ -1,78 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "5cc25c4929de125e": {
-      "url": "https://pointinthecloud.com/2026-04-11-211700.html",
-      "summaryJa": [
-        "Fixing the Portobello Police Station Clock",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-23T20:19:30.562Z"
-    },
-    "afbdfd579f2483fc": {
-      "url": "https://engineer-ninaritai.com/ubuntu-rust-coreutils-2026/",
-      "summaryJa": [
-        "25.",
-        "10で先に既定化し、約半年にわたって実環境で使われたうえで26.",
-        "04 LTSへ入っています。"
-      ],
-      "cachedAt": "2026-09-23T20:19:30.562Z"
-    },
-    "a766a86ae42667af": {
-      "url": "https://togetter.com/li/2749334",
-      "summaryJa": [
-        "きの @life_is_2_long Postal Serviceっつーか、昨今のアメリカとかフランスのローファイ？",
-        "ソフトグランジ？",
-        "みたいな、LOSTNOTEとかPangolとかそういう、ね！"
-      ],
-      "cachedAt": "2026-09-23T20:19:30.562Z"
-    },
-    "178fb337ad10dcee": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260924de52079",
-      "summaryJa": [
-        "中国の習近平国家主席は、日本時間の24日朝、アメリカに到着します。",
-        "滞在中、ことし2回目となるトランプ大統領との首脳会談を行う予定で、経済・貿易分野やAIのほか、台湾やイラン情勢などについて、どのような…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-23T20:19:30.562Z"
-    },
-    "5b548d13cec93e73": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260923de52072",
-      "summaryJa": [
-        "台風25号に伴う記録的な大雨で、千葉県と神奈川県では土砂災害や川の氾濫による浸水被害が相次ぎ、これまでに10人が死亡、4人の行方がわからなくなっています。",
-        "また堤防が決壊した千葉県の北印旛沼周辺では浸水…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-23T20:19:30.562Z"
-    },
-    "33d77aa7c82b2c88": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260924de52083",
-      "summaryJa": [
-        "23日のニューヨーク外国為替市場では、この日に発表されたアメリカの景況感に関する指標が市場予想を大きく上回ったことで、円を売ってドルを買う動きが進み、円相場は一",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-23T20:19:30.562Z"
-    },
-    "2018431c93551e82": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260923de52073",
-      "summaryJa": [
-        "ドイツで鉄道の最新技術を集めた世界最大級の見本市が、22日、開幕し、日本をはじめ各国の企業がAIやロボットを活用した技術などを出展しています。",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-23T20:19:30.562Z"
-    },
-    "ef1b3a4772eab837": {
-      "url": "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
-      "summaryJa": [
-        "Claude discovers a novel enzyme system with CRISPR",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-23T20:19:30.562Z"
-    },
     "c14b95547a46e07f": {
       "url": "https://cartesian-theatrics.github.io/clj-manifold3d/journal/",
       "summaryJa": [
@@ -16173,6 +16101,123 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-22T20:20:59.711Z"
+    },
+    "e6e253e7de1a4e8f": {
+      "url": "https://zenn.dev/idlehale3d/articles/e684f2e28af1b7",
+      "summaryJa": [
+        "Bambu Lab（X1C / P1S / A1 Mini + AMS）で Meshy AI・Tripo 3D・Hunyuan3D などの生成3Dモデルを印刷し",
+        "ところが、Windows版の「モデルの修復」を実行すると、せっかく塗った 4色マルチカラーの 3MF 塗装データ（paint_color）が丸ごと消えて単色グレ",
+        "さらに macOS 版 Bambu Studio では自動修復ボタン自体が使えません。"
+      ],
+      "cachedAt": "2026-12-23T02:48:13.649Z"
+    },
+    "1c25832c02f56709": {
+      "url": "https://zenn.dev/ts/articles/how-claude-code-reads-skill-md",
+      "summaryJa": [
+        "皆さんはClaude CodeのSKILL.",
+        "mdを使っていますか？",
+        "SKILL."
+      ],
+      "cachedAt": "2026-12-23T02:48:13.649Z"
+    },
+    "67a7351007a72121": {
+      "url": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/",
+      "summaryJa": [
+        "Before the era of flat disc shellac and vinyl records, the go-to format for audi",
+        "出典: Hackaday 3D Printer Hacks",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-23T02:48:13.649Z"
+    },
+    "43d4f7c1a96f364d": {
+      "url": "https://zenn.dev/ux_xu/articles/pcb-skill-token",
+      "summaryJa": [
+        "この記事は ユカイ工学テックブログ アドベントカレンダー2026 の 16 日目の記事です。",
+        "7 日目のその１・その２の続きになります。",
+        "その２では、レビューをゲートとして作業手順に入れ、3 つのゲートをすべて実施させることができました。"
+      ],
+      "cachedAt": "2026-12-23T02:48:13.649Z"
+    },
+    "262cd510584a05f4": {
+      "url": "https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/",
+      "summaryJa": [
+        "The Tomy Tutor was an interesting home computer from the early 1980s, being one ",
+        "Similar to the TMS9900-based TI-99/4A it features …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-23T02:48:13.649Z"
+    },
+    "cd4a4ef6f830b7dd": {
+      "url": "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/",
+      "summaryJa": [
+        "The years between World War One and World War Two saw some of the greatest advan",
+        "This Golden Age of Aviation saw airships, the beginnings of commercial aviation,",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-23T02:48:13.649Z"
+    },
+    "4b95106eac185716": {
+      "url": "https://zenn.dev/torifo/articles/ambiguous-3d-studio",
+      "summaryJa": [
+        "正面から見ると♠なのに、横に置いた鏡には♥が映っている、そんな立体を見たことはないでしょうか。",
+        "明治大学の杉原厚吉さんの「変身立体」などで知られる、錯視立体と呼ばれるものです。",
+        "錯視立体は、大学のときに少しだけ勉強したことがあります。"
+      ],
+      "cachedAt": "2026-12-23T02:48:13.649Z"
+    },
+    "cbc42886099243f0": {
+      "url": "https://qiita.com/leonchenchen2025/items/e0c4c94b2690adaef5b8",
+      "summaryJa": [
+        "3Dプリンターで写真を立体化する リトファン（Lithophane／透かし彫り） は、STL データの厚み設定やスライサーの向きを 1 つ間違えるだけで「真っ暗",
+        ".",
+        "."
+      ],
+      "cachedAt": "2026-12-23T02:48:13.649Z"
+    },
+    "efe2890a1611a832": {
+      "url": "https://zenn.dev/jackey_watawata/articles/b13c260d3660de",
+      "summaryJa": [
+        "手順書（スキル）を、ローカルファイルではなくサーバーが配る仕組みが標準になりました。",
+        "対象読者：Agent SkillsやMCPサーバーを使っている・作っているエンジニア。",
+        "前提：Node."
+      ],
+      "cachedAt": "2026-12-23T02:48:13.649Z"
+    },
+    "9ad4827ee0d50202": {
+      "url": "https://zenn.dev/kuro_urakata/articles/11f24b5a91065b",
+      "summaryJa": [
+        "Claude Code や Codex は、作業の最後に「テストは全件合格です」と書いてくれます。",
+        "たいていは本当です。",
+        "ただ、たまに本当ではありません。"
+      ],
+      "cachedAt": "2026-12-23T02:48:13.649Z"
+    },
+    "3edf04b8e91ebb93": {
+      "url": "https://zenn.dev/globis/articles/29732d80b6f9cb",
+      "summaryJa": [
+        "この記事は GLOBIS Advent Calendar 2026（Qiita） の 23 日目の記事です。",
+        "You can't connect the dots looking forward; you can only connect them looking ba",
+        "（スティーブ・ジョブズ、2005 年スタンフォード大学卒業式スピーチ） 点と点は、先を見てつなぐことはできない。"
+      ],
+      "cachedAt": "2026-12-23T02:48:13.649Z"
+    },
+    "8b2808fad620a8ee": {
+      "url": "https://aurorasilicon.org/",
+      "summaryJa": [
+        "<a href=\"https:&#x2F;&#x2F;aurorasilicon.",
+        "org&#x2F;blog&#x2F;aurora-beta&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;aurorasil",
+        "org&#x2F;blog&#x2F;aurora-beta&#x2F;</a>"
+      ],
+      "cachedAt": "2026-12-23T02:48:13.649Z"
+    },
+    "ea059b277a81fec5": {
+      "url": "https://tech.speee.jp/entry/dev-style-shift-with-pm",
+      "summaryJa": [
+        "※この記事は、2026 Speee Advent Calendar23日目の記事です。",
+        "昨日の記事はこちら こんにちは。",
+        "SpeeeでHousiiというサービスの開発をしているエンジニアの山本です。"
+      ],
+      "cachedAt": "2026-12-23T02:48:13.649Z"
     }
   }
 }
