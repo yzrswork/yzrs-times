@@ -337,6 +337,13 @@
       "edition": "midday",
       "theme": "検定する立体と、自律の調律",
       "path": "issues/2026-12-24-midday.json"
+    },
+    {
+      "issueNo": 335,
+      "date": "2026-12-25",
+      "edition": "morning",
+      "theme": "古チップの解析と、境界の再定義",
+      "path": "issues/2026-12-25-morning.json"
     }
   ]
 }

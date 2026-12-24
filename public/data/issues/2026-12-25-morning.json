@@ -1,0 +1,438 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 335,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-25",
+  "dateDisplay": "Friday, December 25, 2026",
+  "pressTimeJst": "2026-12-25 05:00",
+  "generatedAt": "2026-12-24T20:17:58.891Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "古チップの解析と、境界の再定義",
+    "note": "朝の5分で、往年の回路解析から最新ハード拡張、AI時代の開発体制までを巡る編成です。"
+  },
+  "editorial": {
+    "comment": "今週は「1980年代のメロディIC『UM66T』のROM再現」を手元で試すのがおすすめです。古いICのピッチと長さをコード化してマイコンで鳴らしてみると、限られた容量で音楽を作る回路の面白さが体感できます。 —— YZRS Times 編集長",
+    "passedOver": "お名前.comデスクトップクラウドの不正アクセスによるサービス終了など、他社インフラの事故ニュースは本号では見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "雨",
+    "icon": "rain",
+    "tempMax": 8,
+    "tempMin": 5,
+    "precipChancePct": 100
+  },
+  "market": {
+    "fearGreed": {
+      "value": 13,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 48220,
+        "priceJpy": 7804952,
+        "change24hPct": 2.49,
+        "sparkline7d": [
+          45839.28,
+          45715.36,
+          46459.51,
+          45941.89,
+          45569.7,
+          46533.81,
+          48627.18
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1530.12,
+        "priceJpy": 247668,
+        "change24hPct": 0.98,
+        "sparkline7d": [
+          1486.69,
+          1514.81,
+          1546.69,
+          1522.49,
+          1477.52,
+          1493.63,
+          1544.37
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.116941,
+        "priceJpy": 18.93,
+        "change24hPct": 2.12,
+        "sparkline7d": [
+          0.121438,
+          0.11808,
+          0.117939,
+          0.113291,
+          0.111694,
+          0.113063,
+          0.117939
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 181.33,
+        "priceJpy": 29350,
+        "change24hPct": -0.4,
+        "sparkline7d": [
+          184.74,
+          178.76,
+          182.71,
+          180.21,
+          178.57,
+          180.6,
+          183.98
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hn-front-4666d32c",
+    "hn-front-fcf18bc7",
+    "hatebu-it-cd092108"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-6abc2e0a",
+        "nhk-world-cd818757",
+        "nhk-top-e08db408"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hn-front-87d435ec"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-3b3c31b3",
+        "gtrends-jp-f82232cb"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hn-front-4666d32c",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-24T15:58:26.000Z",
+      "summaryJa": [
+        "<p><pre><code> Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shi",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Merry",
+        "Christmas"
+      ],
+      "heat": {
+        "temperature": 88,
+        "signals": {
+          "hnPoints": 520,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 120.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-fcf18bc7",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-24T15:42:51.000Z",
+      "summaryJa": [
+        "An Arm Hackintosh with a Metal driver for AMD RDNA",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Arm",
+        "Hackintosh",
+        "Metal",
+        "driver",
+        "AMD"
+      ],
+      "heat": {
+        "temperature": 87,
+        "signals": {
+          "hnPoints": 304,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 66.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-cd092108",
+      "title": "AIによってやる気をなくしてしまったエンジニアの生き残り戦略",
+      "url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-24T11:09:55.000Z",
+      "summaryJa": [
+        "なんだかな。",
+        "#Table of Contents 育休を半年取りました、その後 今思えばバイブコーディング…だった？",
+        "戻ったら誰も手でコードを書いてなかった モデルもヤバいことになってた 仕様を読むのがめちゃくちゃしんどい チーム開発だから仕方ない…？"
+      ],
+      "category": "programming",
+      "keywords": [
+        "programming"
+      ],
+      "heat": {
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 118,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 12.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-6abc2e0a",
+      "title": "来年度予算案きょう閣議決定へ 一般会計は151.7兆円程度",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-24T19:58:24.000Z",
+      "summaryJa": [
+        "政府は25日、来年度（2027年度）の予算案を決定します。",
+        "一般会計の総額を過去最大の151兆7000億円程度とする一方、新たな国債発行額は39兆5000億円程度に抑えるとしています。",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "来年度予算案きょう閣議決定へ",
+        "一般会計は151.7兆円程度"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-cd818757",
+      "title": "ロシアとウクライナ クリスマス停戦始まる 維持されるかが焦点",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97212",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-24T13:53:13.000Z",
+      "summaryJa": [
+        "クリスマスにあわせたロシアとウクライナによる一時的な停戦が日本時間のけさ、始まりました。",
+        "ロシア側はウクライナ側による停戦違反が300件以上、確認されたと主張していて、停戦が48時間、維持されるかが…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "ロシアとウクライナ",
+        "クリスマス停戦始まる",
+        "維持されるかが焦点"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-e08db408",
+      "title": "京成電鉄脱線事故“25日か26日の運転再開目指す”始発取りやめ",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97242",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-24T20:06:04.000Z",
+      "summaryJa": [
+        "京成電鉄押上線で普通電車が脱線した事故で、京成電鉄は、運転を取りやめている区間について、25日か26日中の再開を目指すとしています。",
+        "25日の始発からの運転は引き続き取りやめるということです。",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "京成電鉄脱線事故",
+        "25日か26日の運転再開目指す",
+        "始発取りやめ"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-87d435ec",
+      "title": "An Ode to Header Files",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-24T18:33:57.000Z",
+      "summaryJa": [
+        "An Ode to Header Files",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Ode",
+        "Header",
+        "Files"
+      ],
+      "heat": {
+        "temperature": 80,
+        "signals": {
+          "hnPoints": 52,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 30
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-3b3c31b3",
+      "title": "贋作",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E8%B4%8B%E4%BD%9C",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-24T15:40:00.000Z",
+      "summaryJa": [
+        "贋作",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "贋作"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-f82232cb",
+      "title": "仮面ライダーディノザ",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E4%BB%AE%E9%9D%A2%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B6",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-24T15:40:00.000Z",
+      "summaryJa": [
+        "仮面ライダーディノザ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "仮面ライダーディノザ"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-9afe73ad",
+      "title": "compozy/compozy — An operating system for AI agents. The autonomous control plane for your agents: see and steer every Claude Code, Codex, and Cursor session. Always-on agents check in on their own, and you step in only when one needs you.",
+      "url": "https://github.com/compozy/compozy",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-24T20:15:30Z",
+      "summaryJa": [
+        "An operating system for AI agents.",
+        "The autonomous control plane for your agents: see and steer every Claude Code, C",
+        "Always-on agents check in on their own, and you step in only when one needs you."
+      ],
+      "category": "oss",
+      "keywords": [
+        "compozy/compozy",
+        "operating",
+        "system",
+        "AI",
+        "agents"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "Claude CodeなどのAIエージェントのセッションを一元管理・監視できる制御盤ソフトです。複数エージェントに雑務やコード作成を分担させる自作運用の整理に最適です。"
+  },
+  "unavailableSources": []
+}

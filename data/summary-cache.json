@@ -1,96 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "6c74bbcab5945845": {
-      "url": "https://zenn.dev/sprix_it/articles/f3ef77c1d46554",
-      "summaryJa": [
-        "背景・目的 Claude Codeなどで開発していると、こちらから依存の追加を指示していなくても、新しいライブラリを入れて実装を進めようとすることがあります。",
-        "サプライチェーン攻撃の話も最近はよく見かけるので、何を入れるのか確認せずに任せるのは少し怖いなと思っていました。",
-        "以前の記事で書いた通り、私は実装をかなり自動で回しています。"
-      ],
-      "cachedAt": "2026-09-25T02:50:11.605Z"
-    },
-    "13bd2282e159e207": {
-      "url": "https://blog.shibayu36.org/entry/2026/09/24/173000",
-      "summaryJa": [
-        "最近AIにブログ記事やドキュメントを書かせることが増えた。",
-        "しかしAIに書かせると、余計な前提や補足が多くて一番言いたいことが埋もれてしまう。",
-        "かといって「もっと短くして」と指示すると、今度は具体例など本当に大事な部分まで削られ、スカスカで伝わらない文書になる。"
-      ],
-      "cachedAt": "2026-09-25T02:50:11.605Z"
-    },
-    "351b98916d559090": {
-      "url": "https://forest.watch.impress.co.jp/docs/news/2142666.html",
-      "summaryJa": [
-        "「Python」のWindowsフルインストーラーが引退へ、「3.16」以降は提供されず／これからは",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-25T02:50:11.605Z"
-    },
-    "74bfdf1e70f01c20": {
-      "url": "https://f-droid.org/2026/09/24/f-droid-2.0-a-new-chapter-for-android-freedom.html",
-      "summaryJa": [
-        "F-Droid 2.0",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-25T02:50:11.605Z"
-    },
-    "f6d64bf47a86ef92": {
-      "url": "https://qiita.com/mnishiguchi/items/68ae0a6f2910dee5470b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "はじめに 先日、組込みシステム技術に関するサマーワークショップ SWEST28 に参加しました。",
-        "そこで、UIAPを開発されている埋田祐希さんによる UIAPduinoを使った組込み開発の講習 に参加し、UIAPduino Pro Micro CH32V00",
-        "."
-      ],
-      "cachedAt": "2026-09-25T02:50:11.605Z"
-    },
-    "4b9dc01df361a02f": {
-      "url": "https://qiita.com/poku_log/items/1bf31a869a2e8d081c8a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "1.",
-        "はじめに 想定読者 Jevという名前を見かけたけれど、何をするものなのかよく分からない方 「それ普通の分類モデルでは？",
-        "」と思った方 LLMのStructured Outputsとの違いが気になった方 AIモデルには詳しくないけれどアプリケーションへの組み込み方."
-      ],
-      "cachedAt": "2026-09-25T02:50:11.605Z"
-    },
-    "4077440fbab5c8f8": {
-      "url": "https://zenn.dev/takeyuwebinc/articles/4fd800c21ce84a",
-      "summaryJa": [
-        "はじめに こんにちは、竹内です。",
-        "先日、RubyLLM 2.",
-        "0 がリリースされました。"
-      ],
-      "cachedAt": "2026-09-25T02:50:11.605Z"
-    },
-    "e69a2844d3d1c8d3": {
-      "url": "https://go.dev/blog/simd-experiment",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-25T02:50:11.605Z"
-    },
-    "63821dc9a92b68f1": {
-      "url": "https://www.pagetable.com/300",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-25T02:50:11.605Z"
-    },
-    "ce6eec4d68e5e666": {
-      "url": "https://blog.coredump.cx/p/memory-the-forgotten-history",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-25T02:50:11.605Z"
-    },
     "77893e999609ec04": {
       "url": "https://togetter.com/li/2750223",
       "summaryJa": [
@@ -16290,6 +16200,87 @@
         "kickflowでは、セールスやカスタマーサクセスなどお客様との接点があるビジネスチームと、サポート窓口を担当するテクニカルサポートチームが、お客様から技術的な"
       ],
       "cachedAt": "2026-12-24T02:48:13.848Z"
+    },
+    "a38c0f5271e59745": {
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "summaryJa": [
+        "<p><pre><code> Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shi",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-24T20:18:38.282Z"
+    },
+    "073f56fa4b20f446": {
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "summaryJa": [
+        "An Arm Hackintosh with a Metal driver for AMD RDNA",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-24T20:18:38.282Z"
+    },
+    "cd09210885560b22": {
+      "url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
+      "summaryJa": [
+        "なんだかな。",
+        "#Table of Contents 育休を半年取りました、その後 今思えばバイブコーディング…だった？",
+        "戻ったら誰も手でコードを書いてなかった モデルもヤバいことになってた 仕様を読むのがめちゃくちゃしんどい チーム開発だから仕方ない…？"
+      ],
+      "cachedAt": "2026-12-24T20:18:38.282Z"
+    },
+    "6abc2e0afa5ef65b": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
+      "summaryJa": [
+        "政府は25日、来年度（2027年度）の予算案を決定します。",
+        "一般会計の総額を過去最大の151兆7000億円程度とする一方、新たな国債発行額は39兆5000億円程度に抑えるとしています。",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-24T20:18:38.283Z"
+    },
+    "cd81875734665ed5": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97212",
+      "summaryJa": [
+        "クリスマスにあわせたロシアとウクライナによる一時的な停戦が日本時間のけさ、始まりました。",
+        "ロシア側はウクライナ側による停戦違反が300件以上、確認されたと主張していて、停戦が48時間、維持されるかが…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-24T20:18:38.283Z"
+    },
+    "e08db40841204c6c": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97242",
+      "summaryJa": [
+        "京成電鉄押上線で普通電車が脱線した事故で、京成電鉄は、運転を取りやめている区間について、25日か26日中の再開を目指すとしています。",
+        "25日の始発からの運転は引き続き取りやめるということです。",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-24T20:18:38.283Z"
+    },
+    "dc51b86607f6389c": {
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "summaryJa": [
+        "An Ode to Header Files",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-24T20:18:38.283Z"
+    },
+    "3b3c31b3167f8387": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E8%B4%8B%E4%BD%9C",
+      "summaryJa": [
+        "贋作",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-24T20:18:38.283Z"
+    },
+    "f82232cb94f1508a": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E4%BB%AE%E9%9D%A2%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B6",
+      "summaryJa": [
+        "仮面ライダーディノザ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-24T20:18:38.283Z"
     }
   }
 }
