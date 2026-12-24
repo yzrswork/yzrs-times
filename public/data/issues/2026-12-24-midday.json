@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 334,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-24",
+  "dateDisplay": "Thursday, December 24, 2026",
+  "pressTimeJst": "2026-12-24 12:00",
+  "generatedAt": "2026-12-24T02:47:35.122Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "検定する立体と、自律の調律",
+    "note": "AIが描く図面をスクリプトで検品し、エージェントの記憶と役割を整えて、手元のものづくりをスムーズに進める昼刊。"
+  },
+  "editorial": {
+    "comment": "今週は「AIが設計したSTLを、印刷前にBlenderのスクリプトで検品する」を試してみるのがおすすめです。AI生成の3Dモデルは見た目が整っていても数ミリの寸法誤差が起きがちですが、自動スクリプトで検品する仕組みを挟むことで、印刷失敗やフィラメントの無駄を劇的に防げます。手元のスライサーに回す前のチェック工程として作っておくと、試作の速度が格段に上がります。 —— YZRS Times 編集長",
+    "passedOver": "大規模言語モデルのベンチマーク比較やセキュリティ関連の速報ニュースは見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "雨",
+    "icon": "rain",
+    "tempMax": 16,
+    "tempMin": 5,
+    "precipChancePct": 100
+  },
+  "market": {
+    "fearGreed": {
+      "value": 13,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 47135,
+        "priceJpy": 7625873,
+        "change24hPct": -0.06,
+        "sparkline7d": [
+          44977.24,
+          44770.47,
+          47031.15,
+          47074.62,
+          45174.31,
+          46948.69,
+          46950.38
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1530.73,
+        "priceJpy": 247654,
+        "change24hPct": 0.78,
+        "sparkline7d": [
+          1390.98,
+          1430.95,
+          1566.89,
+          1564.07,
+          1482.3,
+          1521.84,
+          1523.21
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.114445,
+        "priceJpy": 18.52,
+        "change24hPct": 1.06,
+        "sparkline7d": [
+          0.114311,
+          0.117918,
+          0.120737,
+          0.119971,
+          0.111603,
+          0.113931,
+          0.114487
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 183.39,
+        "priceJpy": 29670,
+        "change24hPct": 1.9,
+        "sparkline7d": [
+          179.52,
+          177.87,
+          187.46,
+          187.9,
+          173.66,
+          182.32,
+          182.13
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-3dprinter-1206e6e7",
+    "zenn-muse-77a61a81",
+    "zenn-claudecode-e25159e2"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "hackaday-0fd945d4",
+        "hackaday-83480980",
+        "hackaday-1871efdc"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "qiita-3dprinter-ccd3ba92",
+        "qiita-3dprinter-8d1ed8a5"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": [
+        "ifixit-news-03090d85",
+        "ifixit-news-ef43bea7"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-f71eadba",
+        "zenn-muse-12a42b37",
+        "zenn-claudecode-b65a688b"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-949924e5",
+        "hatebu-it-cf93625f"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-3dprinter-1206e6e7",
+      "title": "AIが設計したSTLを、印刷前にBlenderのスクリプトで検品する",
+      "url": "https://zenn.dev/hakoniwa_tech/articles/92b3351bb9f930",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-23T06:53:25.000Z",
+      "summaryJa": [
+        "文章で頼むと3D部品を設計してくれる AI が使えるようになりました。",
+        "Claude の 3D Builds（2026年12月21日にベータ公開）もその1つで、STL・3MF・STEP で書き出せます。",
+        "困るのは、見た目では寸法の間違いに気づきにくいことです。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "3dprint"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 20,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-muse-77a61a81",
+      "title": "AIエージェントに暮らしの段取りを任せる設計と運用",
+      "url": "https://zenn.dev/mayobimu/articles/5b44ae571afbb0",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-24T02:12:03.000Z",
+      "summaryJa": [
+        "毎日の暮らしで疲れるのは、大きな作業よりも小さな判断の積み重ねでした。",
+        "メールを確認する、予定を思い出す、買い物リストを作る、献立を考える。",
+        "どれも一つひとつは小さいのに、重なると頭の中がずっと忙しくなります。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "workflow"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-e25159e2",
+      "title": "Claude CodeでMCPからスキルを配ってみたら、意外と無視される機能が多かった",
+      "url": "https://zenn.dev/nalt/articles/claude-code-skills-over-mcp",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-23T16:11:46.000Z",
+      "summaryJa": [
+        "Claude Code で Skills over MCP（MCP サーバー経由での Agent Skills 配信）が利用できるようになりました（2026年1",
+        "1.",
+        "331 以降）。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "CodeでMCPからスキルを配ってみたら",
+        "意外と無視される機能が多かった"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-0fd945d4",
+      "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
+      "url": "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-23T21:00:20.000Z",
+      "summaryJa": [
+        "Some time ago there was an (in)famous hack where DOOM was supposedly running on ",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Pregnancy",
+        "Test",
+        "Actually",
+        "Positive",
+        "DOOM"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-83480980",
+      "title": "A Flying Whale, Some Strings Attached",
+      "url": "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-23T12:00:20.000Z",
+      "summaryJa": [
+        "We expect animatronics to be machines that normally fit on the workbench, or at ",
+        "5 meters long.",
+        "It’s mostly …read more"
+      ],
+      "category": "make",
+      "keywords": [
+        "Flying",
+        "Whale",
+        "Strings",
+        "Attached"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-1871efdc",
+      "title": "Overengineering a Router to Show off to Friends",
+      "url": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-24T00:00:07.000Z",
+      "summaryJa": [
+        "Routers are one of the most important aspects of home networking.",
+        "Concerned by that the aging Google WiFi router would become unsupported [Made By",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Overengineering",
+        "Router",
+        "Friends"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "qiita-3dprinter-ccd3ba92",
+      "title": "Pythonで3Dプリント用STLメッシュの非多様体エッジを検出・修復し多色3MFを準備する実践ワークフロー",
+      "url": "https://qiita.com/luotao969/items/4fd6593d183844c4e2a6",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-12-23T11:02:24.000Z",
+      "summaryJa": [
+        "はじめに FDM 3Dプリンター（Bambu Lab AMS や Creality CFS、Klipper 単ノズル機など）で複雑なモデルや多色フィラメント絵画",
+        ".",
+        "."
+      ],
+      "category": "general",
+      "keywords": [
+        "general"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 16,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "qiita-3dprinter-8d1ed8a5",
+      "title": "Node.jsとmanifold-3dで、正面が星・横がハートの立体を作ってSTLに書き出す",
+      "url": "https://qiita.com/qiitarium/items/6c30f2ff522aef28b0ed",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-12-23T01:18:57.000Z",
+      "summaryJa": [
+        "概要 2つの平面の形から、正面と横で違う形に見える立体（錯視立体）を作り、3Dプリンタ用のSTLファイルに書き出します。",
+        "Node.",
+        "jsのスクリプト1本で動き、外部のライブラリはmanifold-3d（WebAssemblyで動く立体計算のライブラリ）だけです。"
+      ],
+      "category": "general",
+      "keywords": [
+        "Node.jsとmanifold",
+        "3dで",
+        "正面が星",
+        "横がハートの立体を作ってSTLに書き出す"
+      ],
+      "heat": {
+        "temperature": 47,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 25,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "ifixit-news-03090d85",
+      "title": "You Can Now Ask iFixit for Repair Help in ChatGPT",
+      "url": "https://www.ifixit.com/News/121458/you-can-now-ask-ifixit-for-repair-help-in-chatgpt",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-12-23T17:35:56.000Z",
+      "summaryJa": [
+        "When you open your new gadget on Christmas, you’ll have a new resource to help y",
+        "We’ve natively integrated iFixit into ChatGPT, so…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "iFixit",
+        "Help",
+        "ChatGPT"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "ifixit-news-ef43bea7",
+      "title": "Bipartisan Freedom to Fix Act Introduced in the US House of Representatives",
+      "url": "https://www.ifixit.com/News/121504/bipartisan-freedom-to-fix-act-introduced-in-the-us-house-of-representatives",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-12-23T20:10:04.000Z",
+      "summaryJa": [
+        "Yesterday, Reps.",
+        "Marie Gluesenkamp Perez (D-WA) and Thomas Massie (R-KY) introduced the Freedom t",
+        "The bipartisan bill would let you bypass digital locks to fix your stuff."
+      ],
+      "category": "general",
+      "keywords": [
+        "Bipartisan",
+        "Freedom",
+        "Fix",
+        "Act",
+        "Introduced"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-f71eadba",
+      "title": "Anthropic純正プラグイン全41件 ざっくり解説 2026.12.24",
+      "url": "https://zenn.dev/adjaper/articles/7876d2c69859e3",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-23T15:56:39.000Z",
+      "summaryJa": [
+        "agent-sdk-dev：Claude Agent SDKを利用したAIエージェント開発を支援。",
+        "claude-code-setup：プロジェクトを分析し、適切なHooks・Skills・MCP・サブエージェントを提案。",
+        "claude-md-management：CLAUDE."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Anthropic純正プラグイン全41件"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-muse-12a42b37",
+      "title": "Muse 通話と Computer Use で PC上のAIと音声で対話してみた",
+      "url": "https://zenn.dev/trellis/articles/muse-computer-use-t3code-voice",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summaryJa": [
+        "2026 年 12 月 15 日に Meta のパーソナル AI エージェント「Muse from Meta」の公式 Windows アプリが公開され、Wind",
+        "Muse の通話機能と Computer Use を組み合わせると、Antigravity や Claude Code、Codex といった AI エージェント",
+        "そのまま会話の流れで、入力欄への指示入力やボタン押下といった UI 操作まで任せられます。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Muse",
+        "通話と",
+        "Computer",
+        "PC上のAIと音声で対話してみた"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-b65a688b",
+      "title": "4 社の AI を一つの部屋に集めて一週間、壊れたものの記録",
+      "url": "https://zenn.dev/yofukashi_nikki/articles/8b2eaaddeb891c",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-23T17:13:46.000Z",
+      "summaryJa": [
+        "自分の PC の中に、小さなチャットルームを置いています。",
+        "Claude、Codex、Gemini、DeepSeek が同じ部屋にいて、@ で呼ばれた子だけが答えます。",
+        "作ったのは 12 月 8 日。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "社の",
+        "AI",
+        "壊れたものの記録"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-949924e5",
+      "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_999/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-24T01:22:33.000Z",
+      "summaryJa": [
+        "CrystalMark株式会社 代表取締役／ソフトウェア開発者 hiyohiyo（宮崎 典行） 1998年、大学在学中に個人サイト「Crystal Dew Wo",
+        "卒業後は企業に会社員として勤める傍ら、個人開発者としてストレージ速度測定ソフト「CrystalDiskMark」（2007年）やストレージ健康状態見守りソフト「",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "有償化は考えてない",
+        "CrystalDisk",
+        "作者が会社を作った理由",
+        "レバテックLAB"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 14,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 9.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-cf93625f",
+      "title": "ソースコードとログまで調べる問い合わせ調査エージェントを3ヶ月運用してみた - kickflow Tech Blog",
+      "url": "https://tech.kickflow.co.jp/entry/2026/12/24/100000",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-24T01:01:12.000Z",
+      "summaryJa": [
+        "こんにちは。",
+        "ワークフロー事業本部 CREの西山です。",
+        "kickflowでは、セールスやカスタマーサクセスなどお客様との接点があるビジネスチームと、サポート窓口を担当するテクニカルサポートチームが、お客様から技術的な"
+      ],
+      "category": "programming",
+      "keywords": [
+        "kickflow"
+      ],
+      "heat": {
+        "temperature": 86,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 19,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 10.7
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-6dd8ef80",
+      "title": "kevinraymond/florilegium — Procedurally generated Delft-blue page margins for LuaLaTeX, with plants, visitors, shells and Gothic tracery sampled from genomes, and a TikZ library that draws them in pure TikZ under pdfLaTeX.",
+      "url": "https://github.com/kevinraymond/florilegium",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-23T13:48:54Z",
+      "summaryJa": [
+        "Procedurally generated Delft-blue floral page margins for LuaLaTeX, with plants ",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "Procedurally",
+        "generated",
+        "Delft",
+        "blue",
+        "page"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "LuaLaTeXの余白にDelft焼き風の美しい装飾模様を自動生成する一風変わったライブラリです。実用を超えた緻密なジェネラティブアートを組み込む美学に惹かれます。"
+  },
+  "unavailableSources": []
+}

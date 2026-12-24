@@ -330,6 +330,13 @@
       "edition": "morning",
       "theme": "対話し直す日常と、低層からの高速化",
       "path": "issues/2026-12-24-morning.json"
+    },
+    {
+      "issueNo": 334,
+      "date": "2026-12-24",
+      "edition": "midday",
+      "theme": "検定する立体と、自律の調律",
+      "path": "issues/2026-12-24-midday.json"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 333,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 334,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2026-12-24",
   "dateDisplay": "Thursday, December 24, 2026",
-  "pressTimeJst": "2026-12-24 05:00",
-  "generatedAt": "2026-12-23T20:18:11.202Z",
+  "pressTimeJst": "2026-12-24 12:00",
+  "generatedAt": "2026-12-24T02:47:35.122Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,12 +14,12 @@
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "対話し直す日常と、低層からの高速化",
-    "note": "身近な雑務を任せるAIエージェントの動きと、汎用言語でハード性能を引き出す工夫から、手元の環境を再整列する朝。"
+    "title": "検定する立体と、自律の調律",
+    "note": "AIが描く図面をスクリプトで検品し、エージェントの記憶と役割を整えて、手元のものづくりをスムーズに進める昼刊。"
   },
   "editorial": {
-    "comment": "今週は「Beating optimized CUDA with ordinary Rust」の知見を参考に、手元のマイコンや小規模な推論処理のメモリ効率と最適化を見直してみるのがおすすめです。専用言語や巨大なライブラリに頼らず、汎用言語のままでリソースを絞り出すコード構成を試すと、小さな基板や端末での動作が格段に軽快になります。 —— YZRS Times 編集長",
-    "passedOver": "お名前.comの不正アクセスに関連する追加報道や他社の情報流出速報は、作り手の手元における直接の知見を優先するため見送りました。",
+    "comment": "今週は「AIが設計したSTLを、印刷前にBlenderのスクリプトで検品する」を試してみるのがおすすめです。AI生成の3Dモデルは見た目が整っていても数ミリの寸法誤差が起きがちですが、自動スクリプトで検品する仕組みを挟むことで、印刷失敗やフィラメントの無駄を劇的に防げます。手元のスライサーに回す前のチェック工程として作っておくと、試作の速度が格段に上がります。 —— YZRS Times 編集長",
+    "passedOver": "大規模言語モデルのベンチマーク比較やセキュリティ関連の速報ニュースは見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
@@ -32,158 +32,169 @@
   },
   "market": {
     "fearGreed": {
-      "value": 10,
+      "value": 13,
       "label": "Extreme Fear"
     },
     "coins": [
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 47044,
-        "priceJpy": 7613431,
-        "change24hPct": 3.62,
+        "priceUsd": 47135,
+        "priceJpy": 7625873,
+        "change24hPct": -0.06,
         "sparkline7d": [
-          43749.25,
-          44773.93,
-          46905.59,
-          46524.6,
-          45101.3,
-          45435.96,
-          46883.5
+          44977.24,
+          44770.47,
+          47031.15,
+          47074.62,
+          45174.31,
+          46948.69,
+          46950.38
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1515.25,
-        "priceJpy": 245224,
-        "change24hPct": 2.52,
+        "priceUsd": 1530.73,
+        "priceJpy": 247654,
+        "change24hPct": 0.78,
         "sparkline7d": [
-          1350.6,
-          1435.5,
-          1557.47,
-          1550.03,
-          1491.41,
-          1472.64,
-          1510.78
+          1390.98,
+          1430.95,
+          1566.89,
+          1564.07,
+          1482.3,
+          1521.84,
+          1523.21
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.114507,
-        "priceJpy": 18.53,
-        "change24hPct": 2.77,
+        "priceUsd": 0.114445,
+        "priceJpy": 18.52,
+        "change24hPct": 1.06,
         "sparkline7d": [
-          0.113184,
-          0.118746,
-          0.121054,
-          0.118159,
-          0.111483,
-          0.110994,
-          0.114385
+          0.114311,
+          0.117918,
+          0.120737,
+          0.119971,
+          0.111603,
+          0.113931,
+          0.114487
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 182.07,
-        "priceJpy": 29466,
-        "change24hPct": 2.47,
+        "priceUsd": 183.39,
+        "priceJpy": 29670,
+        "change24hPct": 1.9,
         "sparkline7d": [
-          174.42,
-          179.82,
-          186.09,
-          182.22,
-          176.69,
-          177.45,
-          182.52
+          179.52,
+          177.87,
+          187.46,
+          187.9,
+          173.66,
+          182.32,
+          182.13
         ]
       }
     ]
   },
   "top": [
-    "hatebu-it-5ba65dab",
-    "nhk-top-03c9da7d",
-    "hn-front-aa984c21"
+    "zenn-3dprinter-1206e6e7",
+    "zenn-muse-77a61a81",
+    "zenn-claudecode-e25159e2"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-top-4f2a929a",
-        "nhk-world-3192034c",
-        "nhk-top-51ef0baa"
+        "hackaday-0fd945d4",
+        "hackaday-83480980",
+        "hackaday-1871efdc"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
       "articleIds": [
-        "hatebu-it-81598d7c",
-        "hn-front-063b8352",
-        "hn-front-0ed81bc5"
+        "qiita-3dprinter-ccd3ba92",
+        "qiita-3dprinter-8d1ed8a5"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "repair",
+      "title": "直す",
       "articleIds": [
-        "gtrends-jp-0c82f0fd",
-        "gtrends-jp-32af7deb"
+        "ifixit-news-03090d85",
+        "ifixit-news-ef43bea7"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-f71eadba",
+        "zenn-muse-12a42b37",
+        "zenn-claudecode-b65a688b"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-949924e5",
+        "hatebu-it-cf93625f"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hatebu-it-5ba65dab",
-      "title": "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2167342.html",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-23T07:22:47.000Z",
+      "id": "zenn-3dprinter-1206e6e7",
+      "title": "AIが設計したSTLを、印刷前にBlenderのスクリプトで検品する",
+      "url": "https://zenn.dev/hakoniwa_tech/articles/92b3351bb9f930",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-23T06:53:25.000Z",
       "summaryJa": [
-        "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
+        "文章で頼むと3D部品を設計してくれる AI が使えるようになりました。",
+        "Claude の 3D Builds（2026年12月21日にベータ公開）もその1つで、STL・3MF・STEP で書き出せます。",
+        "困るのは、見た目では寸法の間違いに気づきにくいことです。"
       ],
-      "category": "programming",
+      "category": "3dprint",
       "keywords": [
-        "急成長の",
-        "Muse",
-        "気になるマネタイズは後回し",
-        "Metaが語った日本戦略"
+        "3dprint"
       ],
       "heat": {
-        "temperature": 83,
+        "temperature": 49,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 183,
-          "ageHours": 13,
+          "hatebuCount": 0,
+          "ageHours": 20,
           "crossSources": 1,
-          "velocity": 14.2
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "nhk-top-03c9da7d",
-      "title": "宇宙飛行士 諏訪理さん 初飛行を前に意気込み語る",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96580",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-23T19:35:02.000Z",
+      "id": "zenn-muse-77a61a81",
+      "title": "AIエージェントに暮らしの段取りを任せる設計と運用",
+      "url": "https://zenn.dev/mayobimu/articles/5b44ae571afbb0",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-24T02:12:03.000Z",
       "summaryJa": [
-        "2027年3月以降にアメリカの民間宇宙船で初めての宇宙飛行を行う、宇宙飛行士の諏訪理さんが、都内で開かれたイベントで初フライトへの意気込みを語りました。",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
+        "毎日の暮らしで疲れるのは、大きな作業よりも小さな判断の積み重ねでした。",
+        "メールを確認する、予定を思い出す、買い物リストを作る、献立を考える。",
+        "どれも一つひとつは小さいのに、重なると頭の中がずっと忙しくなります。"
       ],
-      "category": "news",
+      "category": "workflow",
       "keywords": [
-        "宇宙飛行士",
-        "諏訪理さん",
-        "初飛行を前に意気込み語る"
+        "workflow"
       ],
       "heat": {
         "temperature": 55,
@@ -198,61 +209,29 @@
       "image": null
     },
     {
-      "id": "hn-front-aa984c21",
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-23T16:29:20.000Z",
+      "id": "zenn-claudecode-e25159e2",
+      "title": "Claude CodeでMCPからスキルを配ってみたら、意外と無視される機能が多かった",
+      "url": "https://zenn.dev/nalt/articles/claude-code-skills-over-mcp",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-23T16:11:46.000Z",
       "summaryJa": [
-        "Beating optimized CUDA with ordinary Rust",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
+        "Claude Code で Skills over MCP（MCP サーバー経由での Agent Skills 配信）が利用できるようになりました（2026年1",
+        "1.",
+        "331 以降）。"
       ],
-      "category": "tech",
+      "category": "workflow",
       "keywords": [
-        "Beating",
-        "optimized",
-        "CUDA",
-        "ordinary",
-        "Rust"
+        "Claude",
+        "CodeでMCPからスキルを配ってみたら",
+        "意外と無視される機能が多かった"
       ],
       "heat": {
-        "temperature": 82,
-        "signals": {
-          "hnPoints": 193,
-          "hatebuCount": 0,
-          "ageHours": 4,
-          "crossSources": 1,
-          "velocity": 50.6
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-4f2a929a",
-      "title": "来年度予算案固まる 一般会計は過去最大 税収も過去最高に",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-23T20:00:38.000Z",
-      "summaryJa": [
-        "政府の来年度予算案が固まり、一般会計の総額を過去最大の151兆円余りとする一方、過去最高を見込む税収や基金の見直しなどで確保した税外収入に支えられ、新たな国債発",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "来年度予算案固まる",
-        "一般会計は過去最大",
-        "税収も過去最高に"
-      ],
-      "heat": {
-        "temperature": 55,
+        "temperature": 52,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 11,
           "crossSources": 1,
           "velocity": 0
         }
@@ -260,21 +239,85 @@
       "image": null
     },
     {
-      "id": "nhk-world-3192034c",
-      "title": "韓国 最高裁長官弾劾可決に抗議の大規模学生デモ",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261223de96519",
-      "source": "NHKニュース 国際",
-      "sourceId": "nhk-world",
-      "publishedAt": "2026-12-23T16:55:26.000Z",
+      "id": "hackaday-0fd945d4",
+      "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
+      "url": "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-23T21:00:20.000Z",
       "summaryJa": [
-        "韓国の国会で最高裁判所の長官の弾劾を求める議案が可決されたことを受け、首都ソウルでは23日夜、弾劾は司法の独立を脅かすとして、大学生が大規模な抗議集会を開きまし",
-        "出典: NHKニュース 国際",
+        "Some time ago there was an (in)famous hack where DOOM was supposedly running on ",
+        "出典: Hackaday",
         "詳細は元記事を参照してください。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "韓国",
-        "最高裁長官弾劾可決に抗議の大規模学生デモ"
+        "Pregnancy",
+        "Test",
+        "Actually",
+        "Positive",
+        "DOOM"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-83480980",
+      "title": "A Flying Whale, Some Strings Attached",
+      "url": "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-23T12:00:20.000Z",
+      "summaryJa": [
+        "We expect animatronics to be machines that normally fit on the workbench, or at ",
+        "5 meters long.",
+        "It’s mostly …read more"
+      ],
+      "category": "make",
+      "keywords": [
+        "Flying",
+        "Whale",
+        "Strings",
+        "Attached"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-1871efdc",
+      "title": "Overengineering a Router to Show off to Friends",
+      "url": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-24T00:00:07.000Z",
+      "summaryJa": [
+        "Routers are one of the most important aspects of home networking.",
+        "Concerned by that the aging Google WiFi router would become unsupported [Made By",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Overengineering",
+        "Router",
+        "Friends"
       ],
       "heat": {
         "temperature": 54,
@@ -289,178 +332,270 @@
       "image": null
     },
     {
-      "id": "nhk-top-51ef0baa",
-      "title": "ロシアとウクライナ「クリスマス停戦」まもなく 合意順守焦点",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de96584",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-23T19:33:29.000Z",
+      "id": "qiita-3dprinter-ccd3ba92",
+      "title": "Pythonで3Dプリント用STLメッシュの非多様体エッジを検出・修復し多色3MFを準備する実践ワークフロー",
+      "url": "https://qiita.com/luotao969/items/4fd6593d183844c4e2a6",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-12-23T11:02:24.000Z",
       "summaryJa": [
-        "クリスマスにあわせたロシアとウクライナの一時的な停戦が、まもなく始まります。",
-        "これを前にウクライナでは、ロシアによる大規模な攻撃で少なくとも19人が死亡したと伝えられていて、停戦合意が守られるかが焦点で…",
-        "詳細は元記事を参照してください。"
+        "はじめに FDM 3Dプリンター（Bambu Lab AMS や Creality CFS、Klipper 単ノズル機など）で複雑なモデルや多色フィラメント絵画",
+        ".",
+        "."
       ],
-      "category": "news",
+      "category": "general",
       "keywords": [
-        "ロシアとウクライナ",
-        "クリスマス停戦",
-        "合意順守焦点"
+        "general"
       ],
       "heat": {
-        "temperature": 60,
+        "temperature": 50,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 2,
+          "ageHours": 16,
+          "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "hatebu-it-81598d7c",
-      "title": "さてエンジニアというものが吹っ飛んだわけだが｜だいち | GENSHI AI",
-      "url": "https://note.com/ikora/n/n690011fc49a1",
+      "id": "qiita-3dprinter-8d1ed8a5",
+      "title": "Node.jsとmanifold-3dで、正面が星・横がハートの立体を作ってSTLに書き出す",
+      "url": "https://qiita.com/qiitarium/items/6c30f2ff522aef28b0ed",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-12-23T01:18:57.000Z",
+      "summaryJa": [
+        "概要 2つの平面の形から、正面と横で違う形に見える立体（錯視立体）を作り、3Dプリンタ用のSTLファイルに書き出します。",
+        "Node.",
+        "jsのスクリプト1本で動き、外部のライブラリはmanifold-3d（WebAssemblyで動く立体計算のライブラリ）だけです。"
+      ],
+      "category": "general",
+      "keywords": [
+        "Node.jsとmanifold",
+        "3dで",
+        "正面が星",
+        "横がハートの立体を作ってSTLに書き出す"
+      ],
+      "heat": {
+        "temperature": 47,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 25,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "ifixit-news-03090d85",
+      "title": "You Can Now Ask iFixit for Repair Help in ChatGPT",
+      "url": "https://www.ifixit.com/News/121458/you-can-now-ask-ifixit-for-repair-help-in-chatgpt",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-12-23T17:35:56.000Z",
+      "summaryJa": [
+        "When you open your new gadget on Christmas, you’ll have a new resource to help y",
+        "We’ve natively integrated iFixit into ChatGPT, so…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "general",
+      "keywords": [
+        "iFixit",
+        "Help",
+        "ChatGPT"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "ifixit-news-ef43bea7",
+      "title": "Bipartisan Freedom to Fix Act Introduced in the US House of Representatives",
+      "url": "https://www.ifixit.com/News/121504/bipartisan-freedom-to-fix-act-introduced-in-the-us-house-of-representatives",
+      "source": "iFixit News",
+      "sourceId": "ifixit-news",
+      "publishedAt": "2026-12-23T20:10:04.000Z",
+      "summaryJa": [
+        "Yesterday, Reps.",
+        "Marie Gluesenkamp Perez (D-WA) and Thomas Massie (R-KY) introduced the Freedom t",
+        "The bipartisan bill would let you bypass digital locks to fix your stuff."
+      ],
+      "category": "general",
+      "keywords": [
+        "Bipartisan",
+        "Freedom",
+        "Fix",
+        "Act",
+        "Introduced"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-f71eadba",
+      "title": "Anthropic純正プラグイン全41件 ざっくり解説 2026.12.24",
+      "url": "https://zenn.dev/adjaper/articles/7876d2c69859e3",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-23T15:56:39.000Z",
+      "summaryJa": [
+        "agent-sdk-dev：Claude Agent SDKを利用したAIエージェント開発を支援。",
+        "claude-code-setup：プロジェクトを分析し、適切なHooks・Skills・MCP・サブエージェントを提案。",
+        "claude-md-management：CLAUDE."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Anthropic純正プラグイン全41件"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-muse-12a42b37",
+      "title": "Muse 通話と Computer Use で PC上のAIと音声で対話してみた",
+      "url": "https://zenn.dev/trellis/articles/muse-computer-use-t3code-voice",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "summaryJa": [
+        "2026 年 12 月 15 日に Meta のパーソナル AI エージェント「Muse from Meta」の公式 Windows アプリが公開され、Wind",
+        "Muse の通話機能と Computer Use を組み合わせると、Antigravity や Claude Code、Codex といった AI エージェント",
+        "そのまま会話の流れで、入力欄への指示入力やボタン押下といった UI 操作まで任せられます。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Muse",
+        "通話と",
+        "Computer",
+        "PC上のAIと音声で対話してみた"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-b65a688b",
+      "title": "4 社の AI を一つの部屋に集めて一週間、壊れたものの記録",
+      "url": "https://zenn.dev/yofukashi_nikki/articles/8b2eaaddeb891c",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-23T17:13:46.000Z",
+      "summaryJa": [
+        "自分の PC の中に、小さなチャットルームを置いています。",
+        "Claude、Codex、Gemini、DeepSeek が同じ部屋にいて、@ で呼ばれた子だけが答えます。",
+        "作ったのは 12 月 8 日。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "社の",
+        "AI",
+        "壊れたものの記録"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-949924e5",
+      "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
+      "url": "https://levtech.jp/media/detail_999/",
       "source": "はてなブックマーク テクノロジー",
       "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-23T03:43:39.000Z",
+      "publishedAt": "2026-12-24T01:22:33.000Z",
       "summaryJa": [
-        "エンジニアリングそのものが死んだわけではありません。",
-        "自然言語によるプログラミングは、かつてないほど活発です。",
-        "しかし、その一方で、エンジニアという職業を成立させていた様々な前提が、凄まじい勢いで崩壊し始めています。"
+        "CrystalMark株式会社 代表取締役／ソフトウェア開発者 hiyohiyo（宮崎 典行） 1998年、大学在学中に個人サイト「Crystal Dew Wo",
+        "卒業後は企業に会社員として勤める傍ら、個人開発者としてストレージ速度測定ソフト「CrystalDiskMark」（2007年）やストレージ健康状態見守りソフト「",
+        "."
       ],
       "category": "programming",
       "keywords": [
-        "GENSHI",
-        "AI"
+        "有償化は考えてない",
+        "CrystalDisk",
+        "作者が会社を作った理由",
+        "レバテックLAB"
       ],
       "heat": {
         "temperature": 85,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 361,
-          "ageHours": 17,
+          "hatebuCount": 14,
+          "ageHours": 1,
           "crossSources": 1,
-          "velocity": 21.8
+          "velocity": 9.9
         }
       },
       "image": null
     },
     {
-      "id": "hn-front-063b8352",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-23T13:43:24.000Z",
+      "id": "hatebu-it-cf93625f",
+      "title": "ソースコードとログまで調べる問い合わせ調査エージェントを3ヶ月運用してみた - kickflow Tech Blog",
+      "url": "https://tech.kickflow.co.jp/entry/2026/12/24/100000",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-24T01:01:12.000Z",
       "summaryJa": [
-        "Show HN: Inferrax – Rust and Metal 4.1 LLM engine ",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
+        "こんにちは。",
+        "ワークフロー事業本部 CREの西山です。",
+        "kickflowでは、セールスやカスタマーサクセスなどお客様との接点があるビジネスチームと、サポート窓口を担当するテクニカルサポートチームが、お客様から技術的な"
       ],
-      "category": "tech",
+      "category": "programming",
       "keywords": [
-        "Inferrax",
-        "Rust",
-        "Metal",
-        "LLM",
-        "engine"
+        "kickflow"
       ],
       "heat": {
-        "temperature": 81,
-        "signals": {
-          "hnPoints": 265,
-          "hatebuCount": 0,
-          "ageHours": 7,
-          "crossSources": 1,
-          "velocity": 40.3
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-0ed81bc5",
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-23T17:13:48.000Z",
-      "summaryJa": [
-        "Shellvetica",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
-      "keywords": [
-        "Shellvetica"
-      ],
-      "heat": {
-        "temperature": 89,
-        "signals": {
-          "hnPoints": 528,
-          "hatebuCount": 0,
-          "ageHours": 3,
-          "crossSources": 1,
-          "velocity": 171.8
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-0c82f0fd",
-      "title": "モロゾフ クリスマスケーキ",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%A2%E3%83%AD%E3%82%BE%E3%83%95%20%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%B1%E3%83%BC%E3%82%AD",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-23T16:20:00.000Z",
-      "summaryJa": [
-        "モロゾフ クリスマスケーキ",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "モロゾフ",
-        "クリスマスケーキ"
-      ],
-      "heat": {
-        "temperature": 54,
+        "temperature": 86,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 4,
+          "hatebuCount": 19,
+          "ageHours": 2,
           "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-32af7deb",
-      "title": "poll ai",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=poll%20ai",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-23T16:10:00.000Z",
-      "summaryJa": [
-        "poll ai",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "poll",
-        "ai"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 4,
-          "crossSources": 1,
-          "velocity": 0
+          "velocity": 10.7
         }
       },
       "image": null
@@ -468,38 +603,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-d4a9ebeb",
-      "title": "aitjcize/esp32-photoframe — Feature-rich firmware for ESP32-based e-paper displays with superior image quality.",
-      "url": "https://github.com/aitjcize/esp32-photoframe",
+      "id": "github-gems-6dd8ef80",
+      "title": "kevinraymond/florilegium — Procedurally generated Delft-blue page margins for LuaLaTeX, with plants, visitors, shells and Gothic tracery sampled from genomes, and a TikZ library that draws them in pure TikZ under pdfLaTeX.",
+      "url": "https://github.com/kevinraymond/florilegium",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-22T15:29:40Z",
+      "publishedAt": "2026-12-23T13:48:54Z",
       "summaryJa": [
-        "Feature-rich firmware for ESP32-based e-paper displays with superior image quali",
+        "Procedurally generated Delft-blue floral page margins for LuaLaTeX, with plants ",
         "出典: GitHub 小さなOSS",
         "詳細は元記事を参照してください。"
       ],
       "category": "oss",
       "keywords": [
-        "aitjcize/esp32",
-        "photoframe",
-        "Feature",
-        "rich",
-        "firmware"
+        "Procedurally",
+        "generated",
+        "Delft",
+        "blue",
+        "page"
       ],
       "heat": {
-        "temperature": 46,
+        "temperature": 51,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 29,
+          "ageHours": 13,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "ESP32と電子ペーパーを組み合わせ、高品質な画像描画と省電力を実現する写真立て向けファームウェアです。手元で制作しているRE:DRIVEなどの小さなE-ink表示器への応用として大きなヒントになります。"
+    "reason": "LuaLaTeXの余白にDelft焼き風の美しい装飾模様を自動生成する一風変わったライブラリです。実用を超えた緻密なジェネラティブアートを組み込む美学に惹かれます。"
   },
   "unavailableSources": []
 }

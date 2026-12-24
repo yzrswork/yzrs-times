@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-de94282f",
-      "url": "https://github.com/aceinnolab/Inkycal",
-      "date": "2026-11-24"
-    },
-    {
-      "id": "github-gems-5aeac1f1",
-      "url": "https://github.com/ReKindleOS/ReKindle",
-      "date": "2026-11-24"
-    },
-    {
       "id": "github-gems-09bae87e",
       "url": "https://github.com/zeeyado/koassistant.koplugin",
       "date": "2026-11-25"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-d4a9ebeb",
       "url": "https://github.com/aitjcize/esp32-photoframe",
+      "date": "2026-12-24"
+    },
+    {
+      "id": "github-gems-6dd8ef80",
+      "url": "https://github.com/kevinraymond/florilegium",
       "date": "2026-12-24"
     }
   ]
