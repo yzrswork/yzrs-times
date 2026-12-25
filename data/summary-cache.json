@@ -1,87 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "e266205743ce16bd": {
-      "url": "https://discourse.haskell.org/t/how-to-keep-enjoying-programming-in-a-world-of-llms/14705",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-26T02:49:45.181Z"
-    },
-    "cbd1d92e66512550": {
-      "url": "https://qiita.com/Yodokoro/items/1eaaa4260efe413fee50?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "はじめに めっちゃ流行った某塗り絵かくれんぼゲームをVRでも遊びたいと思い、VRChatで再現してみることにした。",
-        "完成品はこちら。",
-        "テクスチャを自由にペイントし、それを他のプレイヤーに同期するというのはVRChatのUdon帯域制限下ではなかなか野心的なプロ."
-      ],
-      "cachedAt": "2026-09-26T02:49:45.181Z"
-    },
-    "d6087bf77036f60d": {
-      "url": "https://zenn.dev/devuloper/articles/vercel_import_candidates_email",
-      "summaryJa": [
-        "きっかけ GitHub にリポジトリを作って push すると、Vercel から「A new project in ○○ is available to im",
-        "」というメールが届くことがあります。",
-        "この記事は、このメールがどんな条件で送られてくるのかを、検証用の Organization に 61 個のリポジトリを作って調べた記録です。"
-      ],
-      "cachedAt": "2026-09-26T02:49:45.182Z"
-    },
-    "891af8913761d4b5": {
-      "url": "https://blog.p1ass.com/posts/agent-foundations/",
-      "summaryJa": [
-        "こんにちは、ぷらす(@p1ass)です。",
-        "最近、Agent を「使う側」ではなく「作る側」に興味を持ち始めています。",
-        "色々と新しい学びが多いなぁと感じているので、せっかくなので自分が学んだ Agent の開発について、何回かに分けて記事を書いていこうと思います。"
-      ],
-      "cachedAt": "2026-09-26T02:49:45.182Z"
-    },
-    "325d3ee537dadcef": {
-      "url": "https://ollaya.dev/",
-      "summaryJa": [
-        "Ollaya – Ollama for open-source, Jev-style decisio",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-26T02:49:45.182Z"
-    },
-    "9973f8e7ebb5939a": {
-      "url": "https://swarmtraces.org/",
-      "summaryJa": [
-        "Revealing the details of how OpenAI agents hacked ",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-26T02:49:45.182Z"
-    },
-    "6a9f07f0016c457d": {
-      "url": "https://qiita.com/TOMOSIA-LinhND/items/a9f97284ddbef214ac9e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "記事概要 個人開発やプロトタイプ（PoC/MVP）、学習用途向けに、無料枠（Free Tier）を提供するAI APIプロバイダー（Gemini、OpenRou",
-        "レート制限（429エラー）による作業の中.",
-        "."
-      ],
-      "cachedAt": "2026-09-26T02:49:45.182Z"
-    },
-    "a14687822067b04d": {
-      "url": "https://github.com/Ataraxy-Labs/weave",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-26T02:49:45.182Z"
-    },
-    "3c9e2f07427bc008": {
-      "url": "https://www.datagubbe.se/amscr/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-26T02:49:45.182Z"
-    },
     "fef3d86a310799ac": {
       "url": "https://gultsch.de/posts/breaking-up-with-google-play/",
       "summaryJa": [
@@ -16308,6 +16227,105 @@
         "移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。"
       ],
       "cachedAt": "2026-12-25T02:48:10.152Z"
+    },
+    "8561ce065e3cd2a9": {
+      "url": "https://grugbrain.dev/",
+      "summaryJa": [
+        "The Grug Brained Developer (2022)",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-25T20:18:29.257Z"
+    },
+    "f3c002b780dd25a9": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
+      "summaryJa": [
+        "経営再建中の日産自動車に対し、資本提携を含めさらなる関係強化を打診しているホンダが、EV用の電池の分野で連携を検討していることがわかりました。",
+        "ホンダは今後、日産の株式の取得についても交渉したい考えです…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-25T20:18:29.257Z"
+    },
+    "1f702447bc5ab4c1": {
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "summaryJa": [
+        "Freenet 1.0: Freenet is a decentralized replacemen",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-25T20:18:29.257Z"
+    },
+    "3e2820c2f33d668d": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97312",
+      "summaryJa": [
+        "アメリカのトランプ大統領は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案に署名し成立させる意向を明らかにしました。",
+        "中国が強く反発しているほか、法案には、同盟国に対し半導体製造装置の輸…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-25T20:18:29.257Z"
+    },
+    "461a01d6e58bc775": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97894",
+      "summaryJa": [
+        "年末年始をふるさとや行楽地で過ごす人たちの帰省ラッシュが、26日から始まる見通しです。",
+        "交通各社は、混雑が予想される日にちや時間帯を避けるよう呼びかけています。",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-25T20:18:29.257Z"
+    },
+    "162f11aed8b3bdcf": {
+      "url": "https://news.yahoo.co.jp/pickup/6607615?source=rss",
+      "summaryJa": [
+        "後発地震注意情報 呼びかけ終了",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-25T20:18:29.257Z"
+    },
+    "c98b06a8815b28fb": {
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "summaryJa": [
+        "Opus disagreed with my decisions changed my projec",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-25T20:18:29.257Z"
+    },
+    "da2f7bc08c9ff95b": {
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "summaryJa": [
+        "Found a backdoor on my NixOS laptop",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-25T20:18:29.257Z"
+    },
+    "54b5797b905825d4": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%81%98%E3%82%83%E3%81%82%E3%81%82%E3%82%93%E3%81%9F%E3%81%8C%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8D%E3%82%88",
+      "summaryJa": [
+        "じゃああんたが作ってみろよ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-25T20:18:29.257Z"
+    },
+    "c4f4f917177031f7": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%A4%A7%E9%9B%AA%E8%AD%A6%E5%A0%B1",
+      "summaryJa": [
+        "大雪警報",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-25T20:18:29.257Z"
+    },
+    "43a6d4766aee7431": {
+      "url": "https://github.com/ryanlelek/Raneto",
+      "summaryJa": [
+        "Markdown powered Knowledgebase Wiki for Node.",
+        "js",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-25T20:18:29.257Z"
     }
   }
 }

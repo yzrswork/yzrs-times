@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 337,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-26",
+  "dateDisplay": "Saturday, December 26, 2026",
+  "pressTimeJst": "2026-12-26 05:00",
+  "generatedAt": "2026-12-25T20:17:48.599Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "シンプルさへの回帰と技術連携の芽",
+    "note": "複雑化する開発現場への反省とシンプルな分散技術、産業間の連携構造など原点を見つめ直す話題が集まった朝。"
+  },
+  "editorial": {
+    "comment": "今週は「The Grug Brained Developer」の思想を読み返し、自分のコードや手元の自動化スクリプトから不要な複雑さを削ぎ落とす作業を試すのがおすすめです。過剰な抽象化を排してコード量を減らすと、メンテナンス性が劇的に改善します。 —— YZRS Times 編集長",
+    "passedOver": "マイナポータルやセカンドストリート、ゆうチョ銀行など複数の個人情報漏えい・不正アクセス報道が見送られました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "曇り",
+    "icon": "cloudy",
+    "tempMax": 7,
+    "tempMin": 2,
+    "precipChancePct": 80
+  },
+  "market": {
+    "fearGreed": {
+      "value": 15,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 49303,
+        "priceJpy": 7980347,
+        "change24hPct": 2.32,
+        "sparkline7d": [
+          45737.33,
+          47042.9,
+          45559.15,
+          44922.53,
+          47159.46,
+          48996.92,
+          49457.47
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1573.22,
+        "priceJpy": 254645,
+        "change24hPct": 2.88,
+        "sparkline7d": [
+          1497.99,
+          1563.25,
+          1503.85,
+          1451.64,
+          1515.08,
+          1573.96,
+          1575.58
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.117706,
+        "priceJpy": 19.05,
+        "change24hPct": 0.59,
+        "sparkline7d": [
+          0.117371,
+          0.120755,
+          0.115054,
+          0.110182,
+          0.113776,
+          0.11946,
+          0.117688
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 186.04,
+        "priceJpy": 30113,
+        "change24hPct": 2.67,
+        "sparkline7d": [
+          178.69,
+          184.08,
+          180.9,
+          175.77,
+          180.95,
+          184.91,
+          185.61
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hn-front-13d6d9b6",
+    "nhk-top-f3c002b7",
+    "hn-front-352fb2bb"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-world-3e2820c2",
+        "nhk-top-461a01d6",
+        "yahoo-topics-162f11ae"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hn-front-c769f77c",
+        "hn-front-089617c7"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-54b5797b",
+        "gtrends-jp-c4f4f917"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hn-front-13d6d9b6",
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-25T13:35:44.000Z",
+      "summaryJa": [
+        "The Grug Brained Developer (2022)",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Grug",
+        "Brained",
+        "Developer"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 485,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 72.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-f3c002b7",
+      "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-25T16:10:03.000Z",
+      "summaryJa": [
+        "経営再建中の日産自動車に対し、資本提携を含めさらなる関係強化を打診しているホンダが、EV用の電池の分野で連携を検討していることがわかりました。",
+        "ホンダは今後、日産の株式の取得についても交渉したい考えです…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "ホンダ",
+        "日産とEV用電池で連携を検討",
+        "株式取得も交渉したい考え"
+      ],
+      "heat": {
+        "temperature": 59,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-352fb2bb",
+      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-25T18:01:56.000Z",
+      "summaryJa": [
+        "Freenet 1.0: Freenet is a decentralized replacemen",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Freenet",
+        "decentralized",
+        "replacement",
+        "World",
+        "Wide"
+      ],
+      "heat": {
+        "temperature": 87,
+        "signals": {
+          "hnPoints": 210,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 92.7
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-3e2820c2",
+      "title": "トランプ大統領“半導体の輸出規制強化法案に署名成立させる”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97312",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-25T14:17:24.000Z",
+      "summaryJa": [
+        "アメリカのトランプ大統領は、中国などへの先端半導体や半導体製造装置の輸出規制を強化する法案に署名し成立させる意向を明らかにしました。",
+        "中国が強く反発しているほか、法案には、同盟国に対し半導体製造装置の輸…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "トランプ大統領",
+        "半導体の輸出規制強化法案に署名成立させる"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-461a01d6",
+      "title": "年末年始の帰省ラッシュ26日から 混雑の見通しは",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261225de97894",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-25T20:08:47.000Z",
+      "summaryJa": [
+        "年末年始をふるさとや行楽地で過ごす人たちの帰省ラッシュが、26日から始まる見通しです。",
+        "交通各社は、混雑が予想される日にちや時間帯を避けるよう呼びかけています。",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "年末年始の帰省ラッシュ26日から",
+        "混雑の見通しは"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-162f11ae",
+      "title": "後発地震注意情報 呼びかけ終了",
+      "url": "https://news.yahoo.co.jp/pickup/6607615?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-25T13:40:19.000Z",
+      "summaryJa": [
+        "後発地震注意情報 呼びかけ終了",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "後発地震注意情報",
+        "呼びかけ終了"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-c769f77c",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-25T12:45:18.000Z",
+      "summaryJa": [
+        "Opus disagreed with my decisions changed my projec",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Opus",
+        "disagreed",
+        "decisions",
+        "changed",
+        "project"
+      ],
+      "heat": {
+        "temperature": 87,
+        "signals": {
+          "hnPoints": 746,
+          "hatebuCount": 0,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 98.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-089617c7",
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-25T14:59:10.000Z",
+      "summaryJa": [
+        "Found a backdoor on my NixOS laptop",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Found",
+        "backdoor",
+        "NixOS",
+        "laptop"
+      ],
+      "heat": {
+        "temperature": 83,
+        "signals": {
+          "hnPoints": 416,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 78.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-54b5797b",
+      "title": "じゃああんたが作ってみろよ",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%81%98%E3%82%83%E3%81%82%E3%81%82%E3%82%93%E3%81%9F%E3%81%8C%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8D%E3%82%88",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-25T17:40:00.000Z",
+      "summaryJa": [
+        "じゃああんたが作ってみろよ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "trends"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-c4f4f917",
+      "title": "大雪警報",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%A4%A7%E9%9B%AA%E8%AD%A6%E5%A0%B1",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-25T18:00:00.000Z",
+      "summaryJa": [
+        "大雪警報",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "大雪警報"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-d18e4bb7",
+      "title": "ryanlelek/Raneto — Markdown powered Knowledgebase Wiki for Node.js",
+      "url": "https://github.com/ryanlelek/Raneto",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-25T19:56:26Z",
+      "summaryJa": [
+        "Markdown powered Knowledgebase Wiki for Node.",
+        "js",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "ryanlelek/Raneto",
+        "Markdown",
+        "powered",
+        "Knowledgebase",
+        "Wiki"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "Markdownファイルを配置するだけで動作するシンプルなナレッジベース構築ツールです。複雑なデータベースを持たず、手元のメモや開発記録を素早く静的Wikiとして集約したい作業環境にぴったりです。"
+  },
+  "unavailableSources": []
+}

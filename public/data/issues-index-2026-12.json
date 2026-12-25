@@ -351,6 +351,13 @@
       "edition": "midday",
       "theme": "物理モジュールと自律コマンドの安全領域",
       "path": "issues/2026-12-25-midday.json"
+    },
+    {
+      "issueNo": 337,
+      "date": "2026-12-26",
+      "edition": "morning",
+      "theme": "シンプルさへの回帰と技術連携の芽",
+      "path": "issues/2026-12-26-morning.json"
     }
   ]
 }
