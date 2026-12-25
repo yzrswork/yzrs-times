@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 336,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-25",
+  "dateDisplay": "Friday, December 25, 2026",
+  "pressTimeJst": "2026-12-25 12:00",
+  "generatedAt": "2026-12-25T02:47:32.844Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "物理モジュールと自律コマンドの安全領域",
+    "note": "キーボードへの基板埋め込みやCLIの安全制御など、手元の物理とソフトの制御域を整える試み"
+  },
+  "editorial": {
+    "comment": "今週は「Touch IDを分割キーボードへ移植する実験」を手元で試すのがおすすめです。既存キーボードの基板を分解して切り出し、3Dプリンタでぴったりのベゼルを刷って組み込む作業は、自作機器の完成度を一気に高めてくれます。 —— YZRS Times 編集長",
+    "passedOver": "バックドア問題などのセキュリティ時事やMetaの裁判ニュースは、手元の工作・仕組み作りに直接つながらないため見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "雨",
+    "icon": "rain",
+    "tempMax": 8,
+    "tempMin": 5,
+    "precipChancePct": 100
+  },
+  "market": {
+    "fearGreed": {
+      "value": 15,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 49507,
+        "priceJpy": 8013336,
+        "change24hPct": 4.98,
+        "sparkline7d": [
+          45174.41,
+          47030.37,
+          46453.27,
+          45128.91,
+          45327.85,
+          47125.89,
+          49308.55
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1567.27,
+        "priceJpy": 253682,
+        "change24hPct": 2.33,
+        "sparkline7d": [
+          1448.02,
+          1566.32,
+          1548.91,
+          1489.46,
+          1468.52,
+          1520.92,
+          1559.78
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.119917,
+        "priceJpy": 19.41,
+        "change24hPct": 4.74,
+        "sparkline7d": [
+          0.119812,
+          0.121065,
+          0.117693,
+          0.111522,
+          0.110504,
+          0.114412,
+          0.119384
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 184.49,
+        "priceJpy": 29862,
+        "change24hPct": 0.65,
+        "sparkline7d": [
+          180.78,
+          186.56,
+          183.28,
+          173.49,
+          176.19,
+          182.63,
+          184.06
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-3dprinter-82fe954f",
+    "zenn-claudecode-123cbad1",
+    "hackaday-ace23cb6"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "hackaday-bb03175e",
+        "zenn-denshi-04e980a9"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "hackaday-3dp-ae3a354a"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": []
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-96b44e1a",
+        "zenn-claudecode-861107a6"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-3238fd9b",
+        "hatebu-it-3e0c08f2"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-3dprinter-82fe954f",
+      "title": "Touch IDが欲しすぎて、Magic Keyboardを分解して分割キーボードに埋め込んだ",
+      "url": "https://zenn.dev/trust/articles/roba-touchid-magic-keyboard",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-24T05:50:29.000Z",
+      "summaryJa": [
+        "注意事項 リチウムイオン電池の配線を変更しています。",
+        "配線を誤るとショートして発火するおそれがあります。",
+        "この記事の配線図や手順は、実際に行った改造をブログ用に簡略化したもので、省略している部分があります。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Touch",
+        "IDが欲しすぎて",
+        "Magic"
+      ],
+      "heat": {
+        "temperature": 48,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 21,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-123cbad1",
+      "title": "無人の Claude Code が pkill -f \"cat\" を打った直後、Claude のアプリが落ちた",
+      "url": "https://zenn.dev/waitlab/articles/claude-code-pkill-f-partial-match",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-24T23:57:09.000Z",
+      "summaryJa": [
+        "誰も画面を見ていない Claude Code のセッションが、固まった cat を終わらせようとして pkill -f \"cat\" を打ちました。",
+        "直後に Claude のデスクトップアプリが終了の処理に入り、同時に動いていた別のセッションも落ち、スマホから様子を見る接続も切れました。",
+        "固まった cat を pkill で片付けようとしたのは、これで 3 回目でした。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "無人の",
+        "Claude",
+        "Code",
+        "pkill",
+        "cat"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-ace23cb6",
+      "title": "C-Portify: USB-B Replacement That Fits",
+      "url": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-25T00:00:03.000Z",
+      "summaryJa": [
+        "We probably all have a handful of devices sitting around with that old USB-B por",
+        "For a good while it was the de facto way to connect to …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Portify",
+        "USB",
+        "Replacement",
+        "Fits"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-bb03175e",
+      "title": "One of the Last CRT Televisions, Modded with European SCART Flair",
+      "url": "https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-24T21:00:10.000Z",
+      "summaryJa": [
+        "There were a few years there in the mid-2000’s where display technology straddle",
+        "Rudimentary LCD televisions were on the same shelf with the tried and true analo",
+        "…read more"
+      ],
+      "category": "make",
+      "keywords": [
+        "Last",
+        "CRT",
+        "Televisions",
+        "Modded",
+        "European"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-04e980a9",
+      "title": "マイクロマウス向けに配布された薄型ステッピングモーターを使いこなすには",
+      "url": "https://zenn.dev/rising_sun/articles/micromouse-pkp242d23a2",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-18T11:45:52.000Z",
+      "summaryJa": [
+        "この記事はマイクロマウス学生 Advent Calendar 2026の12月18日の記事です。",
+        "昨日（12月17日）は、クダゴンベさんの「ライントレースあれこれ」でした。",
+        "大和大学ものづくり工房に所属している大学4回生です。"
+      ],
+      "category": "make",
+      "keywords": [
+        "make"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 159,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3dp-ae3a354a",
+      "title": "Fixture Based 3D Printing for No Supports",
+      "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+      "source": "Hackaday 3D Printer Hacks",
+      "sourceId": "hackaday-3dp",
+      "publishedAt": "2026-12-24T09:00:07.000Z",
+      "summaryJa": [
+        "One of the worst elements of traditional FDM 3D printing are the supports.",
+        "Of course, the best way to get rid of this issue is to design around it and …rea",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Fixture",
+        "Based",
+        "3D",
+        "Printing",
+        "Supports"
+      ],
+      "heat": {
+        "temperature": 59,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 18,
+          "crossSources": 3,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-96b44e1a",
+      "title": "Claude Code の危ない操作の止め方の雛形と確かめ方（設定・フック・Git での戻し方）",
+      "url": "https://zenn.dev/minoryorg/books/claude-code-safe-delegation",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-25T00:28:24.000Z",
+      "summaryJa": [
+        "Claude Code に毎日の作業を任せ始め、確認の画面を全部許可するのは怖いと感じている人のための本です。",
+        "作業フォルダやホームの削除・戻せない Git・データベースを消す命令・鍵の読み取り・作業フォルダの外の書き換えを止める設定とフックを、Python を書かずに置",
+        "手に入るのは、settings."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "設定",
+        "フック",
+        "Git"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-861107a6",
+      "title": "AI同士の受け渡しを「票1本」にしたら、滞留していた9件が一晩で片付いた — ただし中身は正直に書く",
+      "url": "https://zenn.dev/makoshino/articles/agent-ticket-one-route",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-24T23:32:54.000Z",
+      "summaryJa": [
+        "12月24日の午前10時11分、共有フォルダの中身が一気に動きました。",
+        "受付待ちの箱に9件、作業中の箱に4件、完了の箱に5件。",
+        "それが数分のあいだに、受付待ち0件、完了29件になりました。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "票1本",
+        "滞留していた9件が一晩で片付いた"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-3238fd9b",
+      "title": "AI エージェントにも使われる前提で運用 CLI を設計する - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-24T23:20:37.000Z",
+      "summaryJa": [
+        "はじめに こんにちは、ソフトウェアエンジニアの nilpoona です。",
+        "社内向けプロダクトの運用 CLI ツールを Go で開発したので、その CLI ツールの設計判断の話をします。",
+        "最近は人が直接コマンドを打つより、Claude Code のような AI エージェント経由で CLI を叩くことが多いと思います。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "AI",
+        "エージェントにも使われる前提で運用",
+        "CLI",
+        "カミナシ",
+        "エンジニアブログ"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 41,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 11.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-3e0c08f2",
+      "title": "2026年末、AI コーディング環境の現在地",
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-24T10:07:04.000Z",
+      "summaryJa": [
+        "2026年もたくさんのツールを試しました。",
+        "AI コーディングのワークフローも作っては捨ての繰り返しでした。",
+        "移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "2026年末",
+        "AI",
+        "コーディング環境の現在地"
+      ],
+      "heat": {
+        "temperature": 88,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 281,
+          "ageHours": 17,
+          "crossSources": 2,
+          "velocity": 16.9
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-09bae87e",
+      "title": "zeeyado/koassistant.koplugin — A powerful AI assistant integrated into KOReader.",
+      "url": "https://github.com/zeeyado/koassistant.koplugin",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-24T21:12:13Z",
+      "summaryJa": [
+        "A powerful AI assistant integrated into KOReader.",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "powerful",
+        "AI",
+        "assistant",
+        "integrated",
+        "KOReader"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "電子書籍リーダーKOReaderにAIアシスタントを組み込み読書体験を拡張する小型プラグインです。手元のお気に入りデバイスをソフト側から静かに便利にする改造思想が詰まっています。"
+  },
+  "unavailableSources": []
+}

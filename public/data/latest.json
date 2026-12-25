@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 335,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 336,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2026-12-25",
   "dateDisplay": "Friday, December 25, 2026",
-  "pressTimeJst": "2026-12-25 05:00",
-  "generatedAt": "2026-12-24T20:17:58.891Z",
+  "pressTimeJst": "2026-12-25 12:00",
+  "generatedAt": "2026-12-25T02:47:32.844Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,12 +14,12 @@
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "古チップの解析と、境界の再定義",
-    "note": "朝の5分で、往年の回路解析から最新ハード拡張、AI時代の開発体制までを巡る編成です。"
+    "title": "物理モジュールと自律コマンドの安全領域",
+    "note": "キーボードへの基板埋め込みやCLIの安全制御など、手元の物理とソフトの制御域を整える試み"
   },
   "editorial": {
-    "comment": "今週は「1980年代のメロディIC『UM66T』のROM再現」を手元で試すのがおすすめです。古いICのピッチと長さをコード化してマイコンで鳴らしてみると、限られた容量で音楽を作る回路の面白さが体感できます。 —— YZRS Times 編集長",
-    "passedOver": "お名前.comデスクトップクラウドの不正アクセスによるサービス終了など、他社インフラの事故ニュースは本号では見送りました。",
+    "comment": "今週は「Touch IDを分割キーボードへ移植する実験」を手元で試すのがおすすめです。既存キーボードの基板を分解して切り出し、3Dプリンタでぴったりのベゼルを刷って組み込む作業は、自作機器の完成度を一気に高めてくれます。 —— YZRS Times 編集長",
+    "passedOver": "バックドア問題などのセキュリティ時事やMetaの裁判ニュースは、手元の工作・仕組み作りに直接つながらないため見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
@@ -32,220 +32,144 @@
   },
   "market": {
     "fearGreed": {
-      "value": 13,
+      "value": 15,
       "label": "Extreme Fear"
     },
     "coins": [
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 48220,
-        "priceJpy": 7804952,
-        "change24hPct": 2.49,
+        "priceUsd": 49507,
+        "priceJpy": 8013336,
+        "change24hPct": 4.98,
         "sparkline7d": [
-          45839.28,
-          45715.36,
-          46459.51,
-          45941.89,
-          45569.7,
-          46533.81,
-          48627.18
+          45174.41,
+          47030.37,
+          46453.27,
+          45128.91,
+          45327.85,
+          47125.89,
+          49308.55
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1530.12,
-        "priceJpy": 247668,
-        "change24hPct": 0.98,
+        "priceUsd": 1567.27,
+        "priceJpy": 253682,
+        "change24hPct": 2.33,
         "sparkline7d": [
-          1486.69,
-          1514.81,
-          1546.69,
-          1522.49,
-          1477.52,
-          1493.63,
-          1544.37
+          1448.02,
+          1566.32,
+          1548.91,
+          1489.46,
+          1468.52,
+          1520.92,
+          1559.78
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.116941,
-        "priceJpy": 18.93,
-        "change24hPct": 2.12,
+        "priceUsd": 0.119917,
+        "priceJpy": 19.41,
+        "change24hPct": 4.74,
         "sparkline7d": [
-          0.121438,
-          0.11808,
-          0.117939,
-          0.113291,
-          0.111694,
-          0.113063,
-          0.117939
+          0.119812,
+          0.121065,
+          0.117693,
+          0.111522,
+          0.110504,
+          0.114412,
+          0.119384
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 181.33,
-        "priceJpy": 29350,
-        "change24hPct": -0.4,
+        "priceUsd": 184.49,
+        "priceJpy": 29862,
+        "change24hPct": 0.65,
         "sparkline7d": [
-          184.74,
-          178.76,
-          182.71,
-          180.21,
-          178.57,
-          180.6,
-          183.98
+          180.78,
+          186.56,
+          183.28,
+          173.49,
+          176.19,
+          182.63,
+          184.06
         ]
       }
     ]
   },
   "top": [
-    "hn-front-4666d32c",
-    "hn-front-fcf18bc7",
-    "hatebu-it-cd092108"
+    "zenn-3dprinter-82fe954f",
+    "zenn-claudecode-123cbad1",
+    "hackaday-ace23cb6"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-top-6abc2e0a",
-        "nhk-world-cd818757",
-        "nhk-top-e08db408"
+        "hackaday-bb03175e",
+        "zenn-denshi-04e980a9"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
       "articleIds": [
-        "hn-front-87d435ec"
+        "hackaday-3dp-ae3a354a"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "repair",
+      "title": "直す",
+      "articleIds": []
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
       "articleIds": [
-        "gtrends-jp-3b3c31b3",
-        "gtrends-jp-f82232cb"
+        "zenn-claudecode-96b44e1a",
+        "zenn-claudecode-861107a6"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-3238fd9b",
+        "hatebu-it-3e0c08f2"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hn-front-4666d32c",
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-24T15:58:26.000Z",
+      "id": "zenn-3dprinter-82fe954f",
+      "title": "Touch IDが欲しすぎて、Magic Keyboardを分解して分割キーボードに埋め込んだ",
+      "url": "https://zenn.dev/trust/articles/roba-touchid-magic-keyboard",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-24T05:50:29.000Z",
       "summaryJa": [
-        "<p><pre><code> Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shi",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
+        "注意事項 リチウムイオン電池の配線を変更しています。",
+        "配線を誤るとショートして発火するおそれがあります。",
+        "この記事の配線図や手順は、実際に行った改造をブログ用に簡略化したもので、省略している部分があります。"
       ],
-      "category": "tech",
+      "category": "3dprint",
       "keywords": [
-        "Merry",
-        "Christmas"
+        "Touch",
+        "IDが欲しすぎて",
+        "Magic"
       ],
       "heat": {
-        "temperature": 88,
-        "signals": {
-          "hnPoints": 520,
-          "hatebuCount": 0,
-          "ageHours": 4,
-          "crossSources": 1,
-          "velocity": 120.2
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-fcf18bc7",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-24T15:42:51.000Z",
-      "summaryJa": [
-        "An Arm Hackintosh with a Metal driver for AMD RDNA",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
-      "keywords": [
-        "Arm",
-        "Hackintosh",
-        "Metal",
-        "driver",
-        "AMD"
-      ],
-      "heat": {
-        "temperature": 87,
-        "signals": {
-          "hnPoints": 304,
-          "hatebuCount": 0,
-          "ageHours": 5,
-          "crossSources": 1,
-          "velocity": 66.3
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-cd092108",
-      "title": "AIによってやる気をなくしてしまったエンジニアの生き残り戦略",
-      "url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-24T11:09:55.000Z",
-      "summaryJa": [
-        "なんだかな。",
-        "#Table of Contents 育休を半年取りました、その後 今思えばバイブコーディング…だった？",
-        "戻ったら誰も手でコードを書いてなかった モデルもヤバいことになってた 仕様を読むのがめちゃくちゃしんどい チーム開発だから仕方ない…？"
-      ],
-      "category": "programming",
-      "keywords": [
-        "programming"
-      ],
-      "heat": {
-        "temperature": 83,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 118,
-          "ageHours": 9,
-          "crossSources": 1,
-          "velocity": 12.9
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-6abc2e0a",
-      "title": "来年度予算案きょう閣議決定へ 一般会計は151.7兆円程度",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97225",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-24T19:58:24.000Z",
-      "summaryJa": [
-        "政府は25日、来年度（2027年度）の予算案を決定します。",
-        "一般会計の総額を過去最大の151兆7000億円程度とする一方、新たな国債発行額は39兆5000億円程度に抑えるとしています。",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "来年度予算案きょう閣議決定へ",
-        "一般会計は151.7兆円程度"
-      ],
-      "heat": {
-        "temperature": 55,
+        "temperature": 48,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 21,
           "crossSources": 1,
           "velocity": 0
         }
@@ -253,22 +177,87 @@
       "image": null
     },
     {
-      "id": "nhk-world-cd818757",
-      "title": "ロシアとウクライナ クリスマス停戦始まる 維持されるかが焦点",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97212",
-      "source": "NHKニュース 国際",
-      "sourceId": "nhk-world",
-      "publishedAt": "2026-12-24T13:53:13.000Z",
+      "id": "zenn-claudecode-123cbad1",
+      "title": "無人の Claude Code が pkill -f \"cat\" を打った直後、Claude のアプリが落ちた",
+      "url": "https://zenn.dev/waitlab/articles/claude-code-pkill-f-partial-match",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-24T23:57:09.000Z",
       "summaryJa": [
-        "クリスマスにあわせたロシアとウクライナによる一時的な停戦が日本時間のけさ、始まりました。",
-        "ロシア側はウクライナ側による停戦違反が300件以上、確認されたと主張していて、停戦が48時間、維持されるかが…",
+        "誰も画面を見ていない Claude Code のセッションが、固まった cat を終わらせようとして pkill -f \"cat\" を打ちました。",
+        "直後に Claude のデスクトップアプリが終了の処理に入り、同時に動いていた別のセッションも落ち、スマホから様子を見る接続も切れました。",
+        "固まった cat を pkill で片付けようとしたのは、これで 3 回目でした。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "無人の",
+        "Claude",
+        "Code",
+        "pkill",
+        "cat"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-ace23cb6",
+      "title": "C-Portify: USB-B Replacement That Fits",
+      "url": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-25T00:00:03.000Z",
+      "summaryJa": [
+        "We probably all have a handful of devices sitting around with that old USB-B por",
+        "For a good while it was the de facto way to connect to …read more",
         "詳細は元記事を参照してください。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "ロシアとウクライナ",
-        "クリスマス停戦始まる",
-        "維持されるかが焦点"
+        "Portify",
+        "USB",
+        "Replacement",
+        "Fits"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-bb03175e",
+      "title": "One of the Last CRT Televisions, Modded with European SCART Flair",
+      "url": "https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-24T21:00:10.000Z",
+      "summaryJa": [
+        "There were a few years there in the mid-2000’s where display technology straddle",
+        "Rudimentary LCD televisions were on the same shelf with the tried and true analo",
+        "…read more"
+      ],
+      "category": "make",
+      "keywords": [
+        "Last",
+        "CRT",
+        "Televisions",
+        "Modded",
+        "European"
       ],
       "heat": {
         "temperature": 53,
@@ -283,29 +272,27 @@
       "image": null
     },
     {
-      "id": "nhk-top-e08db408",
-      "title": "京成電鉄脱線事故“25日か26日の運転再開目指す”始発取りやめ",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261224de97242",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-24T20:06:04.000Z",
+      "id": "zenn-denshi-04e980a9",
+      "title": "マイクロマウス向けに配布された薄型ステッピングモーターを使いこなすには",
+      "url": "https://zenn.dev/rising_sun/articles/micromouse-pkp242d23a2",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-18T11:45:52.000Z",
       "summaryJa": [
-        "京成電鉄押上線で普通電車が脱線した事故で、京成電鉄は、運転を取りやめている区間について、25日か26日中の再開を目指すとしています。",
-        "25日の始発からの運転は引き続き取りやめるということです。",
-        "詳細は元記事を参照してください。"
+        "この記事はマイクロマウス学生 Advent Calendar 2026の12月18日の記事です。",
+        "昨日（12月17日）は、クダゴンベさんの「ライントレースあれこれ」でした。",
+        "大和大学ものづくり工房に所属している大学4回生です。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "京成電鉄脱線事故",
-        "25日か26日の運転再開目指す",
-        "始発取りやめ"
+        "make"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 40,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 159,
           "crossSources": 1,
           "velocity": 0
         }
@@ -313,57 +300,92 @@
       "image": null
     },
     {
-      "id": "hn-front-87d435ec",
-      "title": "An Ode to Header Files",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-24T18:33:57.000Z",
+      "id": "hackaday-3dp-ae3a354a",
+      "title": "Fixture Based 3D Printing for No Supports",
+      "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+      "source": "Hackaday 3D Printer Hacks",
+      "sourceId": "hackaday-3dp",
+      "publishedAt": "2026-12-24T09:00:07.000Z",
       "summaryJa": [
-        "An Ode to Header Files",
-        "出典: Hacker News",
+        "One of the worst elements of traditional FDM 3D printing are the supports.",
+        "Of course, the best way to get rid of this issue is to design around it and …rea",
         "詳細は元記事を参照してください。"
       ],
-      "category": "tech",
+      "category": "3dprint",
       "keywords": [
-        "Ode",
-        "Header",
-        "Files"
+        "Fixture",
+        "Based",
+        "3D",
+        "Printing",
+        "Supports"
       ],
       "heat": {
-        "temperature": 80,
+        "temperature": 59,
         "signals": {
-          "hnPoints": 52,
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 18,
+          "crossSources": 3,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-96b44e1a",
+      "title": "Claude Code の危ない操作の止め方の雛形と確かめ方（設定・フック・Git での戻し方）",
+      "url": "https://zenn.dev/minoryorg/books/claude-code-safe-delegation",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-25T00:28:24.000Z",
+      "summaryJa": [
+        "Claude Code に毎日の作業を任せ始め、確認の画面を全部許可するのは怖いと感じている人のための本です。",
+        "作業フォルダやホームの削除・戻せない Git・データベースを消す命令・鍵の読み取り・作業フォルダの外の書き換えを止める設定とフックを、Python を書かずに置",
+        "手に入るのは、settings."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "設定",
+        "フック",
+        "Git"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
           "hatebuCount": 0,
           "ageHours": 2,
           "crossSources": 1,
-          "velocity": 30
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "gtrends-jp-3b3c31b3",
-      "title": "贋作",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E8%B4%8B%E4%BD%9C",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-24T15:40:00.000Z",
+      "id": "zenn-claudecode-861107a6",
+      "title": "AI同士の受け渡しを「票1本」にしたら、滞留していた9件が一晩で片付いた — ただし中身は正直に書く",
+      "url": "https://zenn.dev/makoshino/articles/agent-ticket-one-route",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-24T23:32:54.000Z",
       "summaryJa": [
-        "贋作",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
+        "12月24日の午前10時11分、共有フォルダの中身が一気に動きました。",
+        "受付待ちの箱に9件、作業中の箱に4件、完了の箱に5件。",
+        "それが数分のあいだに、受付待ち0件、完了29件になりました。"
       ],
-      "category": "trends",
+      "category": "workflow",
       "keywords": [
-        "贋作"
+        "票1本",
+        "滞留していた9件が一晩で片付いた"
       ],
       "heat": {
         "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 5,
+          "ageHours": 3,
           "crossSources": 1,
           "velocity": 0
         }
@@ -371,29 +393,63 @@
       "image": null
     },
     {
-      "id": "gtrends-jp-f82232cb",
-      "title": "仮面ライダーディノザ",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E4%BB%AE%E9%9D%A2%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%83%87%E3%82%A3%E3%83%8E%E3%82%B6",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-24T15:40:00.000Z",
+      "id": "hatebu-it-3238fd9b",
+      "title": "AI エージェントにも使われる前提で運用 CLI を設計する - カミナシ エンジニアブログ",
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-24T23:20:37.000Z",
       "summaryJa": [
-        "仮面ライダーディノザ",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
+        "はじめに こんにちは、ソフトウェアエンジニアの nilpoona です。",
+        "社内向けプロダクトの運用 CLI ツールを Go で開発したので、その CLI ツールの設計判断の話をします。",
+        "最近は人が直接コマンドを打つより、Claude Code のような AI エージェント経由で CLI を叩くことが多いと思います。"
       ],
-      "category": "trends",
+      "category": "programming",
       "keywords": [
-        "仮面ライダーディノザ"
+        "AI",
+        "エージェントにも使われる前提で運用",
+        "CLI",
+        "カミナシ",
+        "エンジニアブログ"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 84,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 5,
+          "hatebuCount": 41,
+          "ageHours": 3,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 11.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-3e0c08f2",
+      "title": "2026年末、AI コーディング環境の現在地",
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-24T10:07:04.000Z",
+      "summaryJa": [
+        "2026年もたくさんのツールを試しました。",
+        "AI コーディングのワークフローも作っては捨ての繰り返しでした。",
+        "移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "2026年末",
+        "AI",
+        "コーディング環境の現在地"
+      ],
+      "heat": {
+        "temperature": 88,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 281,
+          "ageHours": 17,
+          "crossSources": 2,
+          "velocity": 16.9
         }
       },
       "image": null
@@ -401,38 +457,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-9afe73ad",
-      "title": "compozy/compozy — An operating system for AI agents. The autonomous control plane for your agents: see and steer every Claude Code, Codex, and Cursor session. Always-on agents check in on their own, and you step in only when one needs you.",
-      "url": "https://github.com/compozy/compozy",
+      "id": "github-gems-09bae87e",
+      "title": "zeeyado/koassistant.koplugin — A powerful AI assistant integrated into KOReader.",
+      "url": "https://github.com/zeeyado/koassistant.koplugin",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-24T20:15:30Z",
+      "publishedAt": "2026-12-24T21:12:13Z",
       "summaryJa": [
-        "An operating system for AI agents.",
-        "The autonomous control plane for your agents: see and steer every Claude Code, C",
-        "Always-on agents check in on their own, and you step in only when one needs you."
+        "A powerful AI assistant integrated into KOReader.",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
       ],
       "category": "oss",
       "keywords": [
-        "compozy/compozy",
-        "operating",
-        "system",
+        "powerful",
         "AI",
-        "agents"
+        "assistant",
+        "integrated",
+        "KOReader"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 53,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 6,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "Claude CodeなどのAIエージェントのセッションを一元管理・監視できる制御盤ソフトです。複数エージェントに雑務やコード作成を分担させる自作運用の整理に最適です。"
+    "reason": "電子書籍リーダーKOReaderにAIアシスタントを組み込み読書体験を拡張する小型プラグインです。手元のお気に入りデバイスをソフト側から静かに便利にする改造思想が詰まっています。"
   },
   "unavailableSources": []
 }

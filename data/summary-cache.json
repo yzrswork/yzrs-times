@@ -1,69 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "77893e999609ec04": {
-      "url": "https://togetter.com/li/2750223",
-      "summaryJa": [
-        "限界エンジニア @moti256 議事録をAIに要約させてチームに共有してたんだけど、ある日部長に、先週の会議って結論出たっけって聞かれて。",
-        "要約を見返したら、ちゃんと結論が書いてあるんだよね。",
-        "ただ録音を聞き直したら、誰もそんなこと言ってませんでした。"
-      ],
-      "cachedAt": "2026-09-25T20:19:20.000Z"
-    },
-    "baa157c4347cdaba": {
-      "url": "https://blogs.itmedia.co.jp/magic/2026/09/post_157.html",
-      "summaryJa": [
-        "★「業務改革≒プロセスの見直し」と思っていた時期が僕にもあった 業務改革を仕事にしているし、ズバリ「業務改革の教科書」という本も書いているので、amazonで「",
-        "その際に目につくのは「業務フローの書き方」みたいな本だ。",
-        "少しずつ切り口を変えて、とてもたくさんある。"
-      ],
-      "cachedAt": "2026-09-25T20:19:20.000Z"
-    },
-    "744492fe31f0c90d": {
-      "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2143157.html",
-      "summaryJa": [
-        "スマート冷蔵庫のファームウェアアップデート失敗で冷蔵機能が停止、食品が腐る事態に【やじうまWatch",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-25T20:19:20.000Z"
-    },
-    "3e449510262f6f4c": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260926de52516",
-      "summaryJa": [
-        "25日の外国為替市場ではドルを売って円を買う動きが急速に進み、円相場は一時、1ドル＝156円台まで値上がりしました。",
-        "投資家の間で日米の通貨当局による協調介入の可能性などが意識されたためで、1日で2円余…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-25T20:19:20.000Z"
-    },
-    "1cf0f9c01547b6ed": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260925de52402",
-      "summaryJa": [
-        "18歳未満の選挙運動が公職選挙法の規定で禁止されているのは憲法違反だとして、17歳から20歳までの4人が国を訴えた裁判で、東京地方裁判所は「精神的自由に対する重",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-25T20:19:20.000Z"
-    },
-    "694098eba9063f62": {
-      "url": "https://news.yahoo.co.jp/pickup/6596559?source=rss",
-      "summaryJa": [
-        "台風25号 死者12人行方不明3人に",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-25T20:19:20.000Z"
-    },
-    "a0a47974457b390b": {
-      "url": "https://github.com/lissy93/portainer-templates",
-      "summaryJa": [
-        "🚢 500+ 1-click Portainer app templates",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-25T20:19:20.000Z"
-    },
     "e266205743ce16bd": {
       "url": "https://discourse.haskell.org/t/how-to-keep-enjoying-programming-in-a-world-of-llms/14705",
       "summaryJa": [
@@ -16281,6 +16218,96 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-24T20:18:38.283Z"
+    },
+    "82fe954fbca7668d": {
+      "url": "https://zenn.dev/trust/articles/roba-touchid-magic-keyboard",
+      "summaryJa": [
+        "注意事項 リチウムイオン電池の配線を変更しています。",
+        "配線を誤るとショートして発火するおそれがあります。",
+        "この記事の配線図や手順は、実際に行った改造をブログ用に簡略化したもので、省略している部分があります。"
+      ],
+      "cachedAt": "2026-12-25T02:48:10.152Z"
+    },
+    "123cbad1a4fbe525": {
+      "url": "https://zenn.dev/waitlab/articles/claude-code-pkill-f-partial-match",
+      "summaryJa": [
+        "誰も画面を見ていない Claude Code のセッションが、固まった cat を終わらせようとして pkill -f \"cat\" を打ちました。",
+        "直後に Claude のデスクトップアプリが終了の処理に入り、同時に動いていた別のセッションも落ち、スマホから様子を見る接続も切れました。",
+        "固まった cat を pkill で片付けようとしたのは、これで 3 回目でした。"
+      ],
+      "cachedAt": "2026-12-25T02:48:10.152Z"
+    },
+    "ace23cb64bd2d391": {
+      "url": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
+      "summaryJa": [
+        "We probably all have a handful of devices sitting around with that old USB-B por",
+        "For a good while it was the de facto way to connect to …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-25T02:48:10.152Z"
+    },
+    "bb03175ec012566a": {
+      "url": "https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/",
+      "summaryJa": [
+        "There were a few years there in the mid-2000’s where display technology straddle",
+        "Rudimentary LCD televisions were on the same shelf with the tried and true analo",
+        "…read more"
+      ],
+      "cachedAt": "2026-12-25T02:48:10.152Z"
+    },
+    "04e980a9cd070902": {
+      "url": "https://zenn.dev/rising_sun/articles/micromouse-pkp242d23a2",
+      "summaryJa": [
+        "この記事はマイクロマウス学生 Advent Calendar 2026の12月18日の記事です。",
+        "昨日（12月17日）は、クダゴンベさんの「ライントレースあれこれ」でした。",
+        "大和大学ものづくり工房に所属している大学4回生です。"
+      ],
+      "cachedAt": "2026-12-25T02:48:10.152Z"
+    },
+    "ae3a354a7d4c9eb4": {
+      "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+      "summaryJa": [
+        "One of the worst elements of traditional FDM 3D printing are the supports.",
+        "Of course, the best way to get rid of this issue is to design around it and …rea",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-25T02:48:10.152Z"
+    },
+    "96b44e1a1fa3a9a7": {
+      "url": "https://zenn.dev/minoryorg/books/claude-code-safe-delegation",
+      "summaryJa": [
+        "Claude Code に毎日の作業を任せ始め、確認の画面を全部許可するのは怖いと感じている人のための本です。",
+        "作業フォルダやホームの削除・戻せない Git・データベースを消す命令・鍵の読み取り・作業フォルダの外の書き換えを止める設定とフックを、Python を書かずに置",
+        "手に入るのは、settings."
+      ],
+      "cachedAt": "2026-12-25T02:48:10.152Z"
+    },
+    "861107a6fda162f2": {
+      "url": "https://zenn.dev/makoshino/articles/agent-ticket-one-route",
+      "summaryJa": [
+        "12月24日の午前10時11分、共有フォルダの中身が一気に動きました。",
+        "受付待ちの箱に9件、作業中の箱に4件、完了の箱に5件。",
+        "それが数分のあいだに、受付待ち0件、完了29件になりました。"
+      ],
+      "cachedAt": "2026-12-25T02:48:10.152Z"
+    },
+    "3238fd9bcf21ec2f": {
+      "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents",
+      "summaryJa": [
+        "はじめに こんにちは、ソフトウェアエンジニアの nilpoona です。",
+        "社内向けプロダクトの運用 CLI ツールを Go で開発したので、その CLI ツールの設計判断の話をします。",
+        "最近は人が直接コマンドを打つより、Claude Code のような AI エージェント経由で CLI を叩くことが多いと思います。"
+      ],
+      "cachedAt": "2026-12-25T02:48:10.152Z"
+    },
+    "3e0c08f23b228b0d": {
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "summaryJa": [
+        "2026年もたくさんのツールを試しました。",
+        "AI コーディングのワークフローも作っては捨ての繰り返しでした。",
+        "移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。"
+      ],
+      "cachedAt": "2026-12-25T02:48:10.152Z"
     }
   }
 }

@@ -344,6 +344,13 @@
       "edition": "morning",
       "theme": "古チップの解析と、境界の再定義",
       "path": "issues/2026-12-25-morning.json"
+    },
+    {
+      "issueNo": 336,
+      "date": "2026-12-25",
+      "edition": "midday",
+      "theme": "物理モジュールと自律コマンドの安全領域",
+      "path": "issues/2026-12-25-midday.json"
     }
   ]
 }
