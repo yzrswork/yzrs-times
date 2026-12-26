@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "show-hn-50b1136f",
-      "url": "https://dosaygo-studio.github.io/hn-front-page-2035/news",
-      "date": "2026-11-26"
-    },
-    {
-      "id": "show-hn-5293a25e",
-      "url": "https://cannoneyed.com/isometric-nyc/",
-      "date": "2026-11-26"
-    },
-    {
       "id": "github-gems-dfada582",
       "url": "https://github.com/TNT-Likely/BeeCount",
       "date": "2026-11-27"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-d18e4bb7",
       "url": "https://github.com/ryanlelek/Raneto",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "github-gems-37d038f0",
+      "url": "https://github.com/davidondrej/cloudroom",
       "date": "2026-12-26"
     }
   ]

@@ -358,6 +358,13 @@
       "edition": "morning",
       "theme": "シンプルさへの回帰と技術連携の芽",
       "path": "issues/2026-12-26-morning.json"
+    },
+    {
+      "issueNo": 338,
+      "date": "2026-12-26",
+      "edition": "midday",
+      "theme": "卓上の仕掛けと記憶の輪郭",
+      "path": "issues/2026-12-26-midday.json"
     }
   ]
 }
