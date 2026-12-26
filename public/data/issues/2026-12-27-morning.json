@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 339,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-27",
+  "dateDisplay": "Sunday, December 27, 2026",
+  "pressTimeJst": "2026-12-27 05:00",
+  "generatedAt": "2026-12-26T20:17:44.498Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "自作端末の接続とコードの手触り",
+    "note": "AIエージェントを物理デバイスに組み込む基盤の登場と、生成時代におけるコード読解の意義に触れる朝です。"
+  },
+  "editorial": {
+    "comment": "今週は、ESP32とMeta Muse Gadgets SDKを使った自作AI端末の試作をおすすめします。手元のマイコン基板と小さな画面を組み合わせて、卓上で話しかけられる専用デバイスを作るプロトタイピングが非常に魅力的です。 —— YZRS Times 編集長",
+    "passedOver": "海外の事故ニュースや一般的なスポーツ・芸能トピックスを多数見送りました。作り手の手元での検証や実作に直接結びつく話題を最優先で編成しています。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "晴れ",
+    "icon": "sunny",
+    "tempMax": 7,
+    "tempMin": 0,
+    "precipChancePct": 2
+  },
+  "market": {
+    "fearGreed": {
+      "value": 15,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 49339,
+        "priceJpy": 7986821,
+        "change24hPct": 0.13,
+        "sparkline7d": [
+          46901.31,
+          46416.44,
+          45777.08,
+          47389.18,
+          48180.34,
+          49470.1,
+          49583.81
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1574.81,
+        "priceJpy": 254922,
+        "change24hPct": 0.15,
+        "sparkline7d": [
+          1543.33,
+          1540.71,
+          1506.39,
+          1526.34,
+          1565.64,
+          1576.07,
+          1581.57
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.115696,
+        "priceJpy": 18.73,
+        "change24hPct": -1.69,
+        "sparkline7d": [
+          0.118696,
+          0.115891,
+          0.111874,
+          0.113416,
+          0.116617,
+          0.118529,
+          0.11608
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 185.39,
+        "priceJpy": 30011,
+        "change24hPct": -0.3,
+        "sparkline7d": [
+          181.92,
+          182.52,
+          184.1,
+          180.68,
+          183.18,
+          185.89,
+          185.7
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-204b4914",
+    "hatebu-it-59b5b4b4",
+    "hn-front-14bc8ced"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-614fa885",
+        "nhk-top-2adbf326",
+        "yahoo-topics-8e2e1861"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hn-front-0a0e06ba",
+        "hatebu-it-a2e454f5",
+        "hatebu-it-c84df8a0"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-1bfa19ab",
+        "gtrends-jp-b03c4a75"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-204b4914",
+      "title": "Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG",
+      "url": "https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-26T03:39:32.000Z",
+      "summaryJa": [
+        "https://gadgets.",
+        "muse.",
+        "ai/ Metaが、パーソナルAIエージェント「Muse」と連携するデバイスを自作するためのプロジェクト「Muse Gadgets」を公開しています。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "TALPKEYBOARD"
+      ],
+      "heat": {
+        "temperature": 80,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 108,
+          "ageHours": 17,
+          "crossSources": 1,
+          "velocity": 6.5
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-59b5b4b4",
+      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-25T17:30:31.000Z",
+      "summaryJa": [
+        "デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.",
+        "18.",
+        "3）で確認しています。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "Claude",
+        "色を名前で話せるようになった"
+      ],
+      "heat": {
+        "temperature": 78,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 265,
+          "ageHours": 27,
+          "crossSources": 1,
+          "velocity": 9.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-14bc8ced",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-26T15:10:46.000Z",
+      "summaryJa": [
+        "We have a serious supply and demand problem in software right now.",
+        "There are thousands of amazing non &quot;fire and forget slop&quot; projects bei",
+        "<p>Every person that is part of a niche community or used to be the au"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Everyone",
+        "something",
+        "anything"
+      ],
+      "heat": {
+        "temperature": 88,
+        "signals": {
+          "hnPoints": 810,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 158.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-614fa885",
+      "title": "日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261226de97921",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-26T15:26:43.000Z",
+      "summaryJa": [
+        "冬型の気圧配置とこの冬一番の強い寒気が流れ込んでいる影響で、26日午後11時ころは新潟県から近畿にかけての日本海側などで雪が強く降っています。",
+        "27日にかけて東日本と西日本の日本海側を中心に大雪となり太…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "日本海側で大雪",
+        "27日にかけ積雪増える見込み",
+        "交通影響に警戒"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-2adbf326",
+      "title": "フィギュア全日本選手権 中井亜美が初優勝 女子シングル",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261226de98272",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-26T13:04:00.000Z",
+      "summaryJa": [
+        "フィギュアスケートの全日本選手権は大会2日目の26日、女子シングル後半のフリーが行われ、ことしのオリンピックで銅メダルを獲得した中井亜美選手がミスなくまとめ、2",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "フィギュア全日本選手権",
+        "中井亜美が初優勝",
+        "女子シングル"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-8e2e1861",
+      "title": "観光公害で苦情 市が駐車場閉鎖",
+      "url": "https://news.yahoo.co.jp/pickup/6607731?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-26T14:07:40.000Z",
+      "summaryJa": [
+        "観光公害で苦情 市が駐車場閉鎖",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "観光公害で苦情",
+        "市が駐車場閉鎖"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-0a0e06ba",
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-26T16:42:17.000Z",
+      "summaryJa": [
+        "TLDR; Code is the most precise behavior specification of a program.",
+        "Natural language does not offer a precise substitute.",
+        "Even if we don’t write code, reading code produces the best mental model of what"
+      ],
+      "category": "tech",
+      "keywords": [
+        "whole",
+        "stop",
+        "reading",
+        "code",
+        "posts"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 163,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 45.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-a2e454f5",
+      "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
+      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-26T04:24:26.000Z",
+      "summaryJa": [
+        "ソフトウェアファクトリーというハイプ 今年の後半戦はソフトウェアファクトリーという概念が流行りました。",
+        "何をやっているのか詳しくは知らないが、イケてる企業はこぞって自社の独自ファクトリーを作っている、DevinのようなSaaSではダメらしい。",
+        "Lauren Tan（通称 poteto）氏が言う事には、導入したら全自動でいい感."
+      ],
+      "category": "programming",
+      "keywords": [
+        "programming"
+      ],
+      "heat": {
+        "temperature": 79,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 68,
+          "ageHours": 16,
+          "crossSources": 1,
+          "velocity": 4.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-c84df8a0",
+      "title": "エンジニアという仕事を緩やかに消滅させ、「暇と退屈」を再獲得していくための個人と組織の覚書｜Yohei Kajiwara",
+      "url": "https://note.com/universax/n/n24a54bb0d268",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-25T12:08:04.000Z",
+      "summaryJa": [
+        "今年ももう終わり。",
+        "あれ、ギュラった？",
+        "！"
+      ],
+      "category": "programming",
+      "keywords": [
+        "エンジニアという仕事を緩やかに消滅させ",
+        "暇と退屈",
+        "Kajiwara"
+      ],
+      "heat": {
+        "temperature": 80,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 331,
+          "ageHours": 32,
+          "crossSources": 1,
+          "velocity": 10.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-1bfa19ab",
+      "title": "角田夏実",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E8%A7%92%E7%94%B0%E5%A4%8F%E5%AE%9F",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-26T16:10:00.000Z",
+      "summaryJa": [
+        "角田夏実",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "角田夏実"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-b03c4a75",
+      "title": "トライアウト",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-26T16:50:00.000Z",
+      "summaryJa": [
+        "トライアウト",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "トライアウト"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-2b1f76fa",
+      "title": "lklynet/aurral — Find new music, get it, and play it, all on your own server.",
+      "url": "https://github.com/lklynet/aurral",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-26T20:15:42Z",
+      "summaryJa": [
+        "Find new music, get it, and play it, all on your own server.",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "lklynet/aurral",
+        "Find",
+        "music",
+        "play"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "自分のサーバー上で音楽の発見から取得・再生までを自己完結させるプライベートツールです。手元環境に所有権を取り戻す個人開発の熱量が詰まっています。"
+  },
+  "unavailableSources": []
+}

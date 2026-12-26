@@ -365,6 +365,13 @@
       "edition": "midday",
       "theme": "卓上の仕掛けと記憶の輪郭",
       "path": "issues/2026-12-26-midday.json"
+    },
+    {
+      "issueNo": 339,
+      "date": "2026-12-27",
+      "edition": "morning",
+      "theme": "自作端末の接続とコードの手触り",
+      "path": "issues/2026-12-27-morning.json"
     }
   ]
 }

@@ -1,78 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "43a70cae51ba4e1a": {
-      "url": "https://www.davepagurek.com/blog/p5-compute-shaders/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-27T02:50:42.320Z"
-    },
-    "334a6646400953dd": {
-      "url": "https://github.com/reladraw/reladraw",
-      "summaryJa": [
-        "I love making diagrams to help understand, plan, etc.",
-        "However, the options are (A) auto-placement languages like Mermaid or Graphviz (",
-        "io which are powerful but are very time consuming (and inefficient for agents to"
-      ],
-      "cachedAt": "2026-09-27T02:50:42.320Z"
-    },
-    "628f26f3a0ceda38": {
-      "url": "https://zenn.dev/mazrean/articles/bd9b563ace18db",
-      "summaryJa": [
-        "自分は Go Proposal Weekly Digest というサイトを個人で運用しています。",
-        "Go 言語の Proposal と呼ばれる言語機能追加の提案を毎週 Claude Code がまとめるサイトで、公開してからそろそろ 8か月程度が立つものになり",
-        "ありがたいことにユーザーが一定数付いて毎週 200PV 程度が安定してあるのですが、懐事情関係."
-      ],
-      "cachedAt": "2026-09-27T02:50:42.321Z"
-    },
-    "c9867470377b335d": {
-      "url": "https://zenn.dev/dotdtech_blog/articles/65d51bc72d7ee9",
-      "summaryJa": [
-        "はじめに AI にコードを書かせているのに、開発が速くならない。",
-        "この感覚を持っている人は多いと思います。",
-        "書かせるのは一瞬なのに、確認と手戻りで1日が終わる。"
-      ],
-      "cachedAt": "2026-09-27T02:50:42.321Z"
-    },
-    "26e4a0b99705e91b": {
-      "url": "https://qiita.com/satoshi_061/items/0ea5b53974504fc5f1c4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "はじめに Claude Code の hooks で「作業が完了したら macOS の通知＋音声で知らせる」設定をしていました。",
-        "ところが、サブエージェントをよく使うようになってから、作業の途中で何度も「作業が完了したよ」と鳴るようになりました。",
-        "どれが本当の完了なのか分か."
-      ],
-      "cachedAt": "2026-09-27T02:50:42.321Z"
-    },
-    "02b3ff0bbc956209": {
-      "url": "https://qiita.com/TechStudioLab/items/1d08c21fd53cecaff4c4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "はじめに FlutterでiOSアプリを作っていると、Apple固有の新しいAPIを使いたい場面があります。",
-        "Foundation Modelsもその一つです。",
-        "Apple Intelligenceを支えるオンデバイスモデルへ、SwiftのFoundationModelsフ."
-      ],
-      "cachedAt": "2026-09-27T02:50:42.321Z"
-    },
-    "381c22846ca0587c": {
-      "url": "https://eli.thegreenplace.net/2026/rusty-thoughts-on-parse-dont-validate/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-27T02:50:42.321Z"
-    },
-    "7b430d1581e46377": {
-      "url": "https://modernmotherfuckingwebsite.dreamstation.systems/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-27T02:50:42.321Z"
-    },
     "b6f3c988b4d6f119": {
       "url": "https://unsung.aresluna.org/they-had-no-concept-of-a-duty-of-care-to-their-users/",
       "summaryJa": [
@@ -16353,6 +16281,114 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-26T02:48:01.765Z"
+    },
+    "204b4914021c8db4": {
+      "url": "https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai",
+      "summaryJa": [
+        "https://gadgets.",
+        "muse.",
+        "ai/ Metaが、パーソナルAIエージェント「Muse」と連携するデバイスを自作するためのプロジェクト「Muse Gadgets」を公開しています。"
+      ],
+      "cachedAt": "2026-12-26T20:18:07.355Z"
+    },
+    "59b5b4b4dbc3b89a": {
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "summaryJa": [
+        "デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.",
+        "18.",
+        "3）で確認しています。"
+      ],
+      "cachedAt": "2026-12-26T20:18:07.355Z"
+    },
+    "e81b43a442df600c": {
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "summaryJa": [
+        "We have a serious supply and demand problem in software right now.",
+        "There are thousands of amazing non &quot;fire and forget slop&quot; projects bei",
+        "<p>Every person that is part of a niche community or used to be the au"
+      ],
+      "cachedAt": "2026-12-26T20:18:07.355Z"
+    },
+    "614fa885ceadb1f3": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261226de97921",
+      "summaryJa": [
+        "冬型の気圧配置とこの冬一番の強い寒気が流れ込んでいる影響で、26日午後11時ころは新潟県から近畿にかけての日本海側などで雪が強く降っています。",
+        "27日にかけて東日本と西日本の日本海側を中心に大雪となり太…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-26T20:18:07.355Z"
+    },
+    "2adbf32697cc3d62": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261226de98272",
+      "summaryJa": [
+        "フィギュアスケートの全日本選手権は大会2日目の26日、女子シングル後半のフリーが行われ、ことしのオリンピックで銅メダルを獲得した中井亜美選手がミスなくまとめ、2",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-26T20:18:07.355Z"
+    },
+    "8e2e18611a9e11d4": {
+      "url": "https://news.yahoo.co.jp/pickup/6607731?source=rss",
+      "summaryJa": [
+        "観光公害で苦情 市が駐車場閉鎖",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-26T20:18:07.355Z"
+    },
+    "004ddbda82224e93": {
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "summaryJa": [
+        "TLDR; Code is the most precise behavior specification of a program.",
+        "Natural language does not offer a precise substitute.",
+        "Even if we don’t write code, reading code produces the best mental model of what"
+      ],
+      "cachedAt": "2026-12-26T20:18:07.355Z"
+    },
+    "a2e454f5d15b4ecb": {
+      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+      "summaryJa": [
+        "ソフトウェアファクトリーというハイプ 今年の後半戦はソフトウェアファクトリーという概念が流行りました。",
+        "何をやっているのか詳しくは知らないが、イケてる企業はこぞって自社の独自ファクトリーを作っている、DevinのようなSaaSではダメらしい。",
+        "Lauren Tan（通称 poteto）氏が言う事には、導入したら全自動でいい感."
+      ],
+      "cachedAt": "2026-12-26T20:18:07.355Z"
+    },
+    "c84df8a0a4687aa8": {
+      "url": "https://note.com/universax/n/n24a54bb0d268",
+      "summaryJa": [
+        "今年ももう終わり。",
+        "あれ、ギュラった？",
+        "！"
+      ],
+      "cachedAt": "2026-12-26T20:18:07.355Z"
+    },
+    "1bfa19ab6226f9e8": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E8%A7%92%E7%94%B0%E5%A4%8F%E5%AE%9F",
+      "summaryJa": [
+        "角田夏実",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-26T20:18:07.355Z"
+    },
+    "b03c4a75316dbf7e": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88",
+      "summaryJa": [
+        "トライアウト",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-26T20:18:07.355Z"
+    },
+    "56fc11ead38cd6e3": {
+      "url": "https://github.com/lklynet/aurral",
+      "summaryJa": [
+        "Find new music, get it, and play it, all on your own server.",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-26T20:18:07.355Z"
     }
   }
 }
