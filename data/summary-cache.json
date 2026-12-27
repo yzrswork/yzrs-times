@@ -1,78 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "9f2d3e7375009da9": {
-      "url": "https://terminalbytes.com/reverse-engineering-ipod-classic-mikey-chip/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-28T02:49:00.773Z"
-    },
-    "37845540e678967d": {
-      "url": "https://zenn.dev/poipoionigiri/articles/3826f7675d39fd",
-      "summaryJa": [
-        "登壇してお話ししました C# Kaigi 2026で「すこし踏み込む CancellationToken —— .",
-        "NETの実装とか他言語比較とか」というタイトルでお話ししてきました． CancellationToken の内部実装とか，Python，Go，Rustとの比較と",
-        "NETの協調的キャンセルの仕組みを紹介しました． 資料はこちら． https://speakerdeck."
-      ],
-      "cachedAt": "2026-09-28T02:49:00.774Z"
-    },
-    "1004dea70d653ee9": {
-      "url": "https://trekhleb.dev/blog/2021/self-parking-car-evolution/",
-      "summaryJa": [
-        "Self-parking car using genetic algorithm (2021)",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-28T02:49:00.774Z"
-    },
-    "a3f87b429b1324d9": {
-      "url": "https://iain.rocks/blog/dont-couple-your-go-code-to-github",
-      "summaryJa": [
-        "Don't couple your Go code to GitHub",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-28T02:49:00.774Z"
-    },
-    "bfb983755a3e8f12": {
-      "url": "https://qiita.com/har1101/items/71a1b09a844d6b8c793d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "こんにちは、ふくちです。",
-        "前回のブログを読んだうえで見ていただくと良いと思います。",
-        "Honoってあるじゃないですか。"
-      ],
-      "cachedAt": "2026-09-28T02:49:00.774Z"
-    },
-    "ebca7b01ae128698": {
-      "url": "https://qiita.com/saitojo1106/items/c93503df339f7b503aef?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "自己紹介と導入 joです。",
-        "東北工業大学の情報通信工学科で学びながら、インターンや個人開発でWeb・AI周辺のものを作っています。",
-        "普段から新しい技術を試し、実際に使ってみて面倒なところを小さなツールにするのが好きです。"
-      ],
-      "cachedAt": "2026-09-28T02:49:00.774Z"
-    },
-    "9e7305607d139e0b": {
-      "url": "https://qiita.com/yakumo_09/items/6f1d5f820449a352cb75?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "はじめに ここ最近、3Dモデルやアバターを AWS と組み合わせて使うことが増えてきました。",
-        "そのときに気づいた注意点や、先に決めておいたほうがいいことをまとめておきます。",
-        "3Dモデルを扱う記事は、だいたいローカルにファイルを置いてUnityやUnreal Engineで動."
-      ],
-      "cachedAt": "2026-09-28T02:49:00.774Z"
-    },
-    "cb672a40efd1b732": {
-      "url": "https://rustunit.com/blog/2026/09-04-bevy-ios-crates-objc2/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-28T02:49:00.774Z"
-    },
     "22b6c458c92b2c94": {
       "url": "https://forest.watch.impress.co.jp/docs/news/2143595.html",
       "summaryJa": [
@@ -16398,6 +16326,96 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-27T02:48:03.585Z"
+    },
+    "5060d3d48eef11e1": {
+      "url": "https://togetter.com/li/2790548",
+      "summaryJa": [
+        "ケン @LBomOmzwA7p8hba みんなMuseやってる… ジェミニとかチャッピーとなんか違うの？",
+        "と言うか自分が徐々にIT乗り遅れ中年みたいになってる 2026-12-23 11:08:21 ケン @LBomOmzwA7p8hba 21年末に株を始めるも才能",
+        "ケアマネ兼漫画家。"
+      ],
+      "cachedAt": "2026-12-27T20:18:50.259Z"
+    },
+    "6ab94aaaf7bbd6df": {
+      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+      "summaryJa": [
+        "はじめに ping と言えば setuid されたプログラムの代表格である。",
+        "ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。",
+        "そう思っていた。"
+      ],
+      "cachedAt": "2026-12-27T20:18:50.259Z"
+    },
+    "33dd5ce3a70dd88f": {
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "summaryJa": [
+        "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-27T20:18:50.259Z"
+    },
+    "883f35c1bd660b38": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
+      "summaryJa": [
+        "フィギュアスケートで数々の実績を残した浅田真央さんや荒川静香さんを指導するなど名コーチとして知られるロシア人のタチアナ・タラソワさんが死去しました。",
+        "79歳でした。",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-27T20:18:50.259Z"
+    },
+    "a7462c9eed6f13d8": {
+      "url": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
+      "summaryJa": [
+        "三井住友FG 印大手銀の買収検討",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-27T20:18:50.259Z"
+    },
+    "5644b139e6acb6df": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98479",
+      "summaryJa": [
+        "27日に投票が行われた宮崎県知事選挙は、元知事の東国原英夫氏が、5期目を目指した現職らを抑え、2回目の当選を果たしました。",
+        "東国原氏は、16年ぶりに知事に復帰することになります。",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-27T20:18:50.259Z"
+    },
+    "43dd6faf853d507d": {
+      "url": "https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html",
+      "summaryJa": [
+        "本ガイドラインは、データフローダイアグラム（DFD）を作成する際の記法をまとめる。",
+        "位置づけ・免責事項は Introduction を参照。",
+        "DFDの目的 ​システムは、データを受け取って加工し、データを出力するプロセスの集まりに分割できる。"
+      ],
+      "cachedAt": "2026-12-27T20:18:50.259Z"
+    },
+    "517c58ad86a7f294": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=iphone18pro",
+      "summaryJa": [
+        "iphone18pro",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-27T20:18:50.260Z"
+    },
+    "ac0e98c031362216": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E4%B9%97%E3%82%8A%E7%B6%99%E3%81%8E%E3%81%AE%E6%97%85",
+      "summaryJa": [
+        "ローカル路線バス乗り継ぎの旅",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-27T20:18:50.260Z"
+    },
+    "6929a0799517053b": {
+      "url": "https://github.com/LuwuDynamics/xgoduck_hardware",
+      "summaryJa": [
+        "Build your own robot duck.",
+        "XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, adapted",
+        "Includes mechanical models, PCB designs, a BOM, and an assembly guide."
+      ],
+      "cachedAt": "2026-12-27T20:18:50.260Z"
     }
   }
 }

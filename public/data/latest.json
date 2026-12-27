@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 340,
-  "edition": "midday",
-  "editionTitle": "Midday Edition",
-  "date": "2026-12-27",
-  "dateDisplay": "Sunday, December 27, 2026",
-  "pressTimeJst": "2026-12-27 12:00",
-  "generatedAt": "2026-12-27T02:47:34.343Z",
+  "issueNo": 341,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-28",
+  "dateDisplay": "Monday, December 28, 2026",
+  "pressTimeJst": "2026-12-28 05:00",
+  "generatedAt": "2026-12-27T20:17:43.421Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,21 +14,21 @@
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "廃部品の転用と運用の手触り",
-    "note": "使い捨て機器の部品転用からAIエージェントの制御まで、手元の素材や環境を再利用・再設計する工夫を集めた。"
+    "title": "使い分けの検証と内部構造の探求",
+    "note": "AIエージェントの使い勝手の比較から身近なコマンドの裏側まで、当たり前を見直して手元を動かすきっかけを集めました。"
   },
   "editorial": {
-    "comment": "今週は、使い捨て電子タバコの基板や画面を取り出してメトロノームなどの小道具を作る、廃品パーツの再利用工作をおすすめします。手元に眠っているジャンク基板や画面を活用して、自分だけの卓上デバイスを作るプロトタイピングが刺激的です。 —— YZRS Times 編集長",
-    "passedOver": "他社の情報漏えい速報やAIによる雇用消失の警鐘記事など、手元の作業に直接つながりにくい時事ニュースは見送りました。",
+    "comment": "今週は、いつも使っている基本コマンドの仕組みを調べ直す「pingの内部実装の確認」をおすすめします。特権の扱いが現代のLinuxでどう変化したかを自分の環境で手元検証してみると、長年の知識が更新されて面白い発見があります。 —— YZRS Times 編集長",
+    "passedOver": "AIエージェントの誤操作や勝手な予約といったセキュリティ・トラブル報道は、読者の手元運用で直ちに試せる検証記事に絞り今回は見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
-    "summary": "晴れ",
+    "summary": "快晴",
     "icon": "sunny",
-    "tempMax": 8,
+    "tempMax": 10,
     "tempMin": 0,
-    "precipChancePct": 2
+    "precipChancePct": 0
   },
   "market": {
     "fearGreed": {
@@ -39,134 +39,324 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 49202,
-        "priceJpy": 7966859,
-        "change24hPct": -1.12,
+        "priceUsd": 50066,
+        "priceJpy": 8105232,
+        "change24hPct": 1.49,
         "sparkline7d": [
-          46972.04,
-          45742.97,
-          45332.38,
-          46867.45,
-          49773.14,
-          49373.47,
-          49214.05
+          46854.18,
+          44995.41,
+          46994.99,
+          47780.47,
+          50412.06,
+          49300.77,
+          50170.98
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1576.77,
-        "priceJpy": 255311,
-        "change24hPct": -0.42,
+        "priceUsd": 1604.48,
+        "priceJpy": 259749,
+        "change24hPct": 1.82,
         "sparkline7d": [
-          1562.2,
-          1513.09,
-          1465.5,
-          1507.83,
-          1581.25,
-          1573.07,
-          1577.04
+          1554.46,
+          1485.78,
+          1516.22,
+          1552.58,
+          1612.17,
+          1575.41,
+          1606.94
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.114863,
-        "priceJpy": 18.6,
-        "change24hPct": -3.14,
+        "priceUsd": 0.114964,
+        "priceJpy": 18.61,
+        "change24hPct": -0.66,
         "sparkline7d": [
-          0.119304,
-          0.114413,
-          0.111127,
-          0.113082,
-          0.120003,
-          0.117758,
-          0.115145
+          0.117864,
+          0.111367,
+          0.113058,
+          0.11621,
+          0.120881,
+          0.116176,
+          0.115155
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 184.25,
-        "priceJpy": 29834,
-        "change24hPct": -1.35,
+        "priceUsd": 187.78,
+        "priceJpy": 30399,
+        "change24hPct": 1.28,
         "sparkline7d": [
-          182.54,
-          180.77,
-          177.22,
-          181.34,
-          186.27,
-          185.94,
-          184.39
+          184.86,
+          176.63,
+          179,
+          182.77,
+          190.3,
+          185.46,
+          189.07
         ]
       }
     ]
   },
   "top": [
-    "hackaday-e35213ed",
-    "zenn-3dprinter-35a98e3c",
-    "hatebu-it-4be4aacc"
+    "hatebu-it-5060d3d4",
+    "hatebu-it-6ab94aaa",
+    "hn-front-4d57625b"
   ],
   "sections": [
     {
-      "id": "make",
-      "title": "作る",
+      "id": "news",
+      "title": "時事",
       "articleIds": [
-        "hackaday-2f9faa80",
-        "zenn-denshi-b60173ee"
+        "nhk-top-883f35c1",
+        "yahoo-topics-a7462c9e",
+        "nhk-top-5644b139"
       ]
     },
     {
-      "id": "3d-printing",
-      "title": "3Dプリンタ",
+      "id": "tech",
+      "title": "世界のテック",
       "articleIds": [
-        "qiita-3dprinter-40216aab"
+        "hatebu-it-43dd6faf"
       ]
     },
     {
-      "id": "repair",
-      "title": "直す",
+      "id": "trends",
+      "title": "トレンド",
       "articleIds": [
-        "hackaday-87d95da0",
-        "ifixit-news-b7365da9"
-      ]
-    },
-    {
-      "id": "systems",
-      "title": "仕組みにする・残す",
-      "articleIds": [
-        "zenn-claudecode-96a90c32",
-        "zenn-claudecode-0e56e04d"
-      ]
-    },
-    {
-      "id": "tech-buzz",
-      "title": "技術の話題",
-      "articleIds": [
-        "hn-front-9f4bd1a9",
-        "hn-front-b4ed3e3c"
+        "gtrends-jp-517c58ad",
+        "gtrends-jp-ac0e98c0"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hackaday-e35213ed",
-      "title": "Vape breathes New Life as Metronome",
-      "url": "https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-27T00:00:23.000Z",
+      "id": "hatebu-it-5060d3d4",
+      "title": "「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も",
+      "url": "https://togetter.com/li/2790548",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-27T08:02:05.000Z",
       "summaryJa": [
-        "To a hardware hackers delight, microcontrollers, displays and batteries are avai",
-        "For [fernangus], a vapes board, display, battery and USB-C charging …read more",
+        "ケン @LBomOmzwA7p8hba みんなMuseやってる… ジェミニとかチャッピーとなんか違うの？",
+        "と言うか自分が徐々にIT乗り遅れ中年みたいになってる 2026-12-23 11:08:21 ケン @LBomOmzwA7p8hba 21年末に株を始めるも才能",
+        "ケアマネ兼漫画家。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "programming"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 240,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 19.6
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-6ab94aaa",
+      "title": "ping はもう setuid されていないし、raw socket も使ってない",
+      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-27T09:26:20.000Z",
+      "summaryJa": [
+        "はじめに ping と言えば setuid されたプログラムの代表格である。",
+        "ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。",
+        "そう思っていた。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "ping",
+        "setuid",
+        "raw",
+        "socket"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 113,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 10.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-4d57625b",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-27T16:51:00.000Z",
+      "summaryJa": [
+        "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "出典: Hacker News",
         "詳細は元記事を参照してください。"
       ],
-      "category": "make",
+      "category": "tech",
       "keywords": [
-        "Vape",
-        "breathes",
-        "Life",
-        "Metronome"
+        "JSON",
+        "Huang",
+        "algorithm",
+        "parsing",
+        "GPUs"
+      ],
+      "heat": {
+        "temperature": 90,
+        "signals": {
+          "hnPoints": 260,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 75.5
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-883f35c1",
+      "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-27T16:15:23.000Z",
+      "summaryJa": [
+        "フィギュアスケートで数々の実績を残した浅田真央さんや荒川静香さんを指導するなど名コーチとして知られるロシア人のタチアナ・タラソワさんが死去しました。",
+        "79歳でした。",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "タチアナ",
+        "タラソワさん死去",
+        "フィギュアで浅田真央さんら指導"
+      ],
+      "heat": {
+        "temperature": 59,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-a7462c9e",
+      "title": "三井住友FG 印大手銀の買収検討",
+      "url": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-27T13:41:55.000Z",
+      "summaryJa": [
+        "三井住友FG 印大手銀の買収検討",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "三井住友FG",
+        "印大手銀の買収検討"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-5644b139",
+      "title": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98479",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-27T16:01:45.000Z",
+      "summaryJa": [
+        "27日に投票が行われた宮崎県知事選挙は、元知事の東国原英夫氏が、5期目を目指した現職らを抑え、2回目の当選を果たしました。",
+        "東国原氏は、16年ぶりに知事に復帰することになります。",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "宮崎県知事選",
+        "東国原英夫氏が当選",
+        "16年ぶり復帰へ"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-43dd6faf",
+      "title": "DFDガイドライン",
+      "url": "https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-27T05:13:26.000Z",
+      "summaryJa": [
+        "本ガイドラインは、データフローダイアグラム（DFD）を作成する際の記法をまとめる。",
+        "位置づけ・免責事項は Introduction を参照。",
+        "DFDの目的 ​システムは、データを受け取って加工し、データを出力するプロセスの集まりに分割できる。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "DFDガイドライン"
+      ],
+      "heat": {
+        "temperature": 81,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 155,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 10.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-517c58ad",
+      "title": "iphone18pro",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=iphone18pro",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-27T17:30:00.000Z",
+      "summaryJa": [
+        "iphone18pro",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "iphone18pro"
       ],
       "heat": {
         "temperature": 54,
@@ -181,333 +371,29 @@
       "image": null
     },
     {
-      "id": "zenn-3dprinter-35a98e3c",
-      "title": "ｽﾀｯｸﾁｬﾝを3Dプリントするときのコツ：フィラメント選びから冬の定着対策、サポート外しまで",
-      "url": "https://zenn.dev/mongonta/articles/mongonta-stackchan-3dprint-tips",
-      "source": "Zenn 3Dプリンター",
-      "sourceId": "zenn-3dprinter",
-      "publishedAt": "2026-12-26T09:18:26.000Z",
+      "id": "gtrends-jp-ac0e98c0",
+      "title": "ローカル路線バス乗り継ぎの旅",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E4%B9%97%E3%82%8A%E7%B6%99%E3%81%8E%E3%81%AE%E6%97%85",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-27T19:00:00.000Z",
       "summaryJa": [
-        "こんにちは、タカヲです('ω') 私はｽﾀｯｸﾁｬﾝのケースを自分で設計して、3Dプリンタでたくさん印刷してきました。",
-        "最初はAnycubic i3Megaから始めて、Voxelab Aquila S2、Creality Ender3 S1やK1、Bambu Lab A1 min",
-        "その間、シェルが割れたり、冬になってプレートから剥がれたり、サポートが取れなくて苦労したりと、失敗もたくさんあります。"
-      ],
-      "category": "3dprint",
-      "keywords": [
-        "サポート外しまで"
-      ],
-      "heat": {
-        "temperature": 50,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 17,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-4be4aacc",
-      "title": "さよならローカルCLI、Claude Projectsへようこそ",
-      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-26T10:29:39.000Z",
-      "summaryJa": [
-        "Boris氏の現在の開発スタイルが話題 ターミナルでCLIでClaude Codeに指示出すのやめたよ 普段ターミナルでclaudeをCLIで叩いている人ほど「",
-        "？",
-        "」となる 1/ 自分の仕事の95%はProjectsで完結していて、残りの5%はSlackでのメンションにあたるTagだ。"
-      ],
-      "category": "programming",
-      "keywords": [
-        "Claude",
-        "Projectsへようこそ"
-      ],
-      "heat": {
-        "temperature": 82,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 300,
-          "ageHours": 16,
-          "crossSources": 1,
-          "velocity": 18.4
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-2f9faa80",
-      "title": "Sunset Vibes with a Camper Van Night Light",
-      "url": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-26T06:00:00.000Z",
-      "summaryJa": [
-        "We love projects that incorporate 3D printing, addressable LEDs, microcontroller",
-        "[Sentouka008] has created a beautiful project that is “farming aura” as the cool",
-        "This …read more"
-      ],
-      "category": "make",
-      "keywords": [
-        "Sunset",
-        "Vibes",
-        "Camper",
-        "Van",
-        "Night"
-      ],
-      "heat": {
-        "temperature": 49,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 21,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-denshi-b60173ee",
-      "title": "🤖ロボット用モータは熱で止まる🔥：データシートから「あと何秒耐えられるか」を計算する",
-      "url": "https://zenn.dev/ziyun510/articles/d72a7beb06958c",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-17T10:48:30.000Z",
-      "summaryJa": [
-        "家の中で働くロボットが、熱いスープの鍋を運んでいる途中で急に止まったらどうなるでしょうか。",
-        "腕の力が抜ければ鍋は落ち、足元にいる人がやけどをします。",
-        "この記事は、そうした「熱による停止」を、モータのデータシートから前もって計算する方法をまとめたものです。"
-      ],
-      "category": "make",
-      "keywords": [
-        "make"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 232,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "qiita-3dprinter-40216aab",
-      "title": "1枚の画像から3Dプリント用STLモデルを自動生成する実践ガイド（Modelfy 3D + PrusaSlicer）",
-      "url": "https://qiita.com/milescarter3d/items/dc1bddcd3c332cb632b4",
-      "source": "Qiita 3Dプリンター",
-      "sourceId": "qiita-3dprinter",
-      "publishedAt": "2026-12-25T01:45:53.000Z",
-      "summaryJa": [
-        "はじめに 1枚のコンセプト画像や参照写真から3Dプリント用のSTLモデルを作成する場合、従来の手作業モデリング（BlenderやFusion 360など）では数",
-        "一方で、AIによる画像→3D生成ツールを使うと数分でベースメッシュを得られます.",
-        "."
-      ],
-      "category": "general",
-      "keywords": [
-        "Modelfy",
-        "3D",
-        "PrusaSlicer"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 49,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-87d95da0",
-      "title": "Improving Atari Video Output By Several Decades",
-      "url": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-26T12:00:07.000Z",
-      "summaryJa": [
-        "Due to their popularity there are plenty of Atari 2600 systems still around, but",
-        "…read more",
+        "ローカル路線バス乗り継ぎの旅",
+        "出典: Google トレンド",
         "詳細は元記事を参照してください。"
       ],
-      "category": "make",
+      "category": "trends",
       "keywords": [
-        "Improving",
-        "Atari",
-        "Video",
-        "Output",
-        "Several"
+        "ローカル路線バス乗り継ぎの旅"
       ],
       "heat": {
-        "temperature": 50,
+        "temperature": 55,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 15,
+          "ageHours": 1,
           "crossSources": 1,
           "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "ifixit-news-b7365da9",
-      "title": "Your First Year With Every Gift Under the Tree",
-      "url": "https://www.ifixit.com/News/121479/your-first-year-with-every-gift-under-the-tree",
-      "source": "iFixit News",
-      "sourceId": "ifixit-news",
-      "publishedAt": "2026-12-26T13:30:00.000Z",
-      "summaryJa": [
-        "Christmas is over, so you’re likely the proud owner of at least one new gadget.",
-        "I’m sure that you’d like to sit back with your new stuff and enjoy the…",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "general",
-      "keywords": [
-        "Year",
-        "Every",
-        "Gift",
-        "Tree"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 13,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-claudecode-96a90c32",
-      "title": "AIエージェントは「止め方」から考える。検証と封じ込めの話",
-      "url": "https://zenn.dev/heki1224/articles/agent-containment",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-27T00:18:54.000Z",
-      "summaryJa": [
-        "AIエージェントに仕事を任せることが増えてきました。",
-        "コードを書かせる、調べものをさせる、長い手順を自律的に回させる。",
-        "任せる範囲が広がるほど気になるのが、途中で変な方向に行ったときに、どうやって気づいて、どうやって止めるか、という点です。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "AIエージェントは",
-        "止め方",
-        "検証と封じ込めの話"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 2,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-claudecode-0e56e04d",
-      "title": "AIエージェントを並べれば速くなるか。5週間で776件の質問が、人間の私に集まった",
-      "url": "https://zenn.dev/dairab001/articles/sdd-harness-07-human-turn",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-26T23:00:05.000Z",
-      "summaryJa": [
-        "AI のセッションを何本も並べて走らせていた 10 月、一覧の画面には「返事待ち」がずらりと並んでいました。",
-        "ところが、多くは私を待っていません。",
-        "下請けの AI の結果を待っているもの、もう終わっているものまで混ざっていました。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "AIエージェントを並べれば速くなるか",
-        "5週間で776件の質問が",
-        "人間の私に集まった"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 4,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-9f4bd1a9",
-      "title": "Simpler, Faster, Alternative to Nix",
-      "url": "https://namios.dev/#",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-26T13:08:10.000Z",
-      "summaryJa": [
-        "Simpler, Faster, Alternative to Nix",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
-      "keywords": [
-        "Simpler",
-        "Faster",
-        "Alternative",
-        "Nix"
-      ],
-      "heat": {
-        "temperature": 81,
-        "signals": {
-          "hnPoints": 330,
-          "hatebuCount": 0,
-          "ageHours": 14,
-          "crossSources": 1,
-          "velocity": 24.2
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-b4ed3e3c",
-      "title": "C/C++: Faster Than Light Compiler",
-      "url": "https://rysana.com/ftlc",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-26T20:23:20.000Z",
-      "summaryJa": [
-        "C/C++: Faster Than Light Compiler",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
-      "keywords": [
-        "C/C++",
-        "Faster",
-        "Light",
-        "Compiler"
-      ],
-      "heat": {
-        "temperature": 80,
-        "signals": {
-          "hnPoints": 126,
-          "hatebuCount": 0,
-          "ageHours": 6,
-          "crossSources": 1,
-          "velocity": 19.7
         }
       },
       "image": null
@@ -515,38 +401,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-305c5a30",
-      "title": "mainsail-crew/mainsail — Mainsail is the popular web interface for managing and controlling 3D printers with Klipper.",
-      "url": "https://github.com/mainsail-crew/mainsail",
+      "id": "github-gems-6c12ff0d",
+      "title": "LuwuDynamics/xgoduck_hardware — Build your own robot duck. XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, adapted from Pollen Robotics' Microduck. Includes mechanical models, PCB designs, a BOM, and an assembly guide. Build it, explore its motion, and make it your own.",
+      "url": "https://github.com/LuwuDynamics/xgoduck_hardware",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-26T22:29:23Z",
+      "publishedAt": "2026-12-22T05:51:13Z",
       "summaryJa": [
-        "Mainsail is the popular web interface for managing and controlling 3D printers w",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
+        "Build your own robot duck.",
+        "XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, adapted",
+        "Includes mechanical models, PCB designs, a BOM, and an assembly guide."
       ],
       "category": "oss",
       "keywords": [
-        "mainsail",
-        "crew/mainsail",
-        "popular",
-        "web",
-        "interface"
+        "robot",
+        "duck",
+        "XGO",
+        "3D",
+        "printable"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 40,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 4,
+          "ageHours": 134,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "3Dプリンタの遠隔管理とWebからの制御を快適にするオープンソースのインターフェースです。自作プリンタやKlipper導入機の手元操作を一変させる素晴らしい道具としておすすめします。"
+    "reason": "3Dプリンタと15個のサーボモーターで組み立てる二足歩行ロボットのオープンソース設計図です。A1 miniなどの卓上機で外装やフレームを刷り出し、マイコン制御の動的な工作に挑戦する絶好の教材になります。"
   },
   "unavailableSources": []
 }

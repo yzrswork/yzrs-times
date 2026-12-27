@@ -379,6 +379,13 @@
       "edition": "midday",
       "theme": "廃部品の転用と運用の手触り",
       "path": "issues/2026-12-27-midday.json"
+    },
+    {
+      "issueNo": 341,
+      "date": "2026-12-28",
+      "edition": "morning",
+      "theme": "使い分けの検証と内部構造の探求",
+      "path": "issues/2026-12-28-morning.json"
     }
   ]
 }
