@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-dfada582",
-      "url": "https://github.com/TNT-Likely/BeeCount",
-      "date": "2026-11-27"
-    },
-    {
-      "id": "github-gems-305c5a30",
-      "url": "https://github.com/mainsail-crew/mainsail",
-      "date": "2026-11-27"
-    },
-    {
       "id": "github-gems-25c582bc",
       "url": "https://github.com/MarlinFirmware/Configurations",
       "date": "2026-11-28"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-2b1f76fa",
       "url": "https://github.com/lklynet/aurral",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "github-gems-305c5a30",
+      "url": "https://github.com/mainsail-crew/mainsail",
       "date": "2026-12-27"
     }
   ]

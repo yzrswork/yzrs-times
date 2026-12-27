@@ -372,6 +372,13 @@
       "edition": "morning",
       "theme": "自作端末の接続とコードの手触り",
       "path": "issues/2026-12-27-morning.json"
+    },
+    {
+      "issueNo": 340,
+      "date": "2026-12-27",
+      "edition": "midday",
+      "theme": "廃部品の転用と運用の手触り",
+      "path": "issues/2026-12-27-midday.json"
     }
   ]
 }
