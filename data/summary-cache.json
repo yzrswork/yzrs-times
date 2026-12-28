@@ -1,69 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "22b6c458c92b2c94": {
-      "url": "https://forest.watch.impress.co.jp/docs/news/2143595.html",
-      "summaryJa": [
-        "「Excel」40年の常識“1セル＝1つの値”を打ち破る新機能、対応する関数も4種導入へ／セルに複数",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-28T20:19:41.178Z"
-    },
-    "0821da4e97748e0a": {
-      "url": "https://news.jp/i/1477171752691761383",
-      "summaryJa": [
-        "オムロンが、祖業の電子部品事業を10月1日付で米投資ファンドに売却する。",
-        "中国勢の台頭で競争が激化し「大変重い決断だったが、グループとしての企業価値向上のために必要」（辻永順太社長）としている。",
-        "主力の制御機器事業を中心に、データビジネスと親和性の高い分野に経営資源を集中し収益力を高める。"
-      ],
-      "cachedAt": "2026-09-28T20:19:41.178Z"
-    },
-    "32404e2b12d649c9": {
-      "url": "https://stateofutopia.com/experiments/microllmlab/",
-      "summaryJa": [
-        "MicroLLM Lab – Try 7 tiny LLM's in the browser",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-28T20:19:41.178Z"
-    },
-    "180639fb7280efb7": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260928de52929",
-      "summaryJa": [
-        "スペインのサンセバスチャン国際映画祭で26日、作家の原田マハさんが初めて監督を務めた「無用の人」が国際批評家連盟賞を受賞しました。",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-28T20:19:41.178Z"
-    },
-    "9782db0dee79c596": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260928de52785",
-      "summaryJa": [
-        "北海道の雄大な自然の中で暮らす家族を描いて人気を集めたテレビドラマ「北の国から」など、多くのドラマや舞台の脚本を手がけた脚本家の倉本聰さんが今月18日、多臓器不",
-        "91歳でした…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-28T20:19:41.178Z"
-    },
-    "145cc951fef755cb": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260926de52551",
-      "summaryJa": [
-        "29日午前4時45分ごろ地震がありました。",
-        "この地震による津波の心配はありません。",
-        "震源地は茨城県南部で震源の深さは50キロ、地震の規模を示すマグニチュードは4."
-      ],
-      "cachedAt": "2026-09-28T20:19:41.178Z"
-    },
-    "ffc979f9032ac426": {
-      "url": "https://kids.yahoo.co.jp/info/archives/20260928_1.html",
-      "summaryJa": [
-        "みんなへ Yahoo!",
-        "きっずは、2026年12月4日にサービスを終了します。",
-        "びっくりした人や、さみしいなと思った人もいるかもしれません。"
-      ],
-      "cachedAt": "2026-09-28T20:19:41.178Z"
-    },
     "ea54fe462fc3f61b": {
       "url": "https://zenn.dev/oukayuka/articles/15years-git-then-jujutsu",
       "summaryJa": [
@@ -16416,6 +16353,114 @@
         "Includes mechanical models, PCB designs, a BOM, and an assembly guide."
       ],
       "cachedAt": "2026-12-27T20:18:50.260Z"
+    },
+    "9c2e91b50e456211": {
+      "url": "https://zenn.dev/manina_ai/articles/bf325daf39c377",
+      "summaryJa": [
+        "iPhone を AI エージェントに操作させたいとき、よく出てくるのが脱獄、Xcode、WebDriverAgent といった話です。",
+        "この記事では、それらを使わずに、約 7 ドルの Seeed Studio XIAO ESP32S3 とオープンソースの ESP32 iPhone Agent で",
+        "仕組みはシンプルです。"
+      ],
+      "cachedAt": "2026-12-28T02:52:20.952Z"
+    },
+    "e6ef4200268012c7": {
+      "url": "https://zenn.dev/t5kit/articles/spec-to-merge-claude-code",
+      "summaryJa": [
+        "AI にコードを書かせるとき、仕様書にあいまいな点があると、AI はそれらしい内容で埋めて先へ進んでしまうことがあります。",
+        "たとえば「メンバー情報は連絡のために保管する」とだけ書かれていて、いつまで保管するかが決まっていない場合です。",
+        "推測のまま作られると、できあがったコードを見ても、どこが仕様でどこが推測なのか分かりません。"
+      ],
+      "cachedAt": "2026-12-28T02:52:20.952Z"
+    },
+    "74a22a5995fe287e": {
+      "url": "https://zenn.dev/trailfusionai/articles/mochi-diary-001",
+      "summaryJa": [
+        "12月12日の夜、最初の計画書を保存しました。",
+        "そこから16日で、変更の記録は409件になりました。",
+        "動いた実物は、0台です。"
+      ],
+      "cachedAt": "2026-12-28T02:52:20.952Z"
+    },
+    "1ad34f23b8c7b0dc": {
+      "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/",
+      "summaryJa": [
+        "Radio waves reflect off of a lot of things.",
+        "Sometimes that’s to our detriment, like trying to get good WiFi coverage in a bi",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-28T02:52:20.952Z"
+    },
+    "e4445e534bbc0e54": {
+      "url": "https://zenn.dev/yadevloper/articles/09d6f350703a3f",
+      "summaryJa": [
+        "GBA カセットの読み取り機の基板を tscircuit で TypeScript のコードとして書き、JLCPCB に 3 種類まとめて発注した。",
+        "設計の話は前の記事に書いた。",
+        "発注は通ったと思っていたが、翌々日に JLCPCB の審査から 2 通のメールが届いた。"
+      ],
+      "cachedAt": "2026-12-28T02:52:20.952Z"
+    },
+    "c56c492033393ce3": {
+      "url": "https://zenn.dev/lincwell_inc/articles/019bb18317f9d6",
+      "summaryJa": [
+        "この記事は、Linc'well Advent Calendar 2026の22日目の記事です。",
+        "前日はNuumA さんの 「作っただけでは終わらせない、実際に使われる仕組み作り」 でした シルエットライトを作って2歳の息子に見せたら、その場で「アンキロサウ",
+        "」と言われました。"
+      ],
+      "cachedAt": "2026-12-28T02:52:20.952Z"
+    },
+    "68da6f156c611968": {
+      "url": "https://qiita.com/hakoniwa_tech/items/62868e723804c83e7743",
+      "summaryJa": [
+        "ミリ単位で作った STL を Blender に読み込むと、68mm の部品が 68m になることがあります。",
+        "読み込むときにスケールを 0.",
+        "001 にして、そのあとスケールを適用すれば直ります。"
+      ],
+      "cachedAt": "2026-12-28T02:52:20.952Z"
+    },
+    "a837c792635e98e4": {
+      "url": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/",
+      "summaryJa": [
+        "After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme]",
+        "出典: Hackaday Repair Hacks",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-28T02:52:20.952Z"
+    },
+    "b45788f0c9581be1": {
+      "url": "https://zenn.dev/forexnewsradar/articles/50e2099d7d597e",
+      "summaryJa": [
+        "12月25日のQiitaで、興味深い2本の検証記録が同日に公開されました。",
+        "1本目は、Claude Codeで株・FXの価格ベースルールを 539個 検証して 通過が0件 だったという記録。",
+        "もう1本は、100万円の資金でAIトレードエージェントを1か月運用して +6."
+      ],
+      "cachedAt": "2026-12-28T02:52:20.952Z"
+    },
+    "db4b98d65b9bd3ae": {
+      "url": "https://www.watch.impress.co.jp/docs/series/nishida/2168417.html",
+      "summaryJa": [
+        "Museの人気爆発はなぜ起きた? 無料・かわいいだけではない強さ【西田宗千佳のイマトミライ】",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-28T02:52:20.952Z"
+    },
+    "05df993cd63c51d2": {
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "summaryJa": [
+        "M4 Max on Linux: up to 2.8× the battery life",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-28T02:52:20.952Z"
+    },
+    "2c6d377eca33fc86": {
+      "url": "https://github.com/Frix-x/klippain-shaketune",
+      "summaryJa": [
+        "Klipper streamlined input shaper workflow and calibration tools",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-28T02:52:20.952Z"
     }
   }
 }

@@ -386,6 +386,13 @@
       "edition": "morning",
       "theme": "使い分けの検証と内部構造の探求",
       "path": "issues/2026-12-28-morning.json"
+    },
+    {
+      "issueNo": 342,
+      "date": "2026-12-28",
+      "edition": "midday",
+      "theme": "手元の物理とAIによる試行の自動化",
+      "path": "issues/2026-12-28-midday.json"
     }
   ]
 }

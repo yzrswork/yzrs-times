@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-25c582bc",
-      "url": "https://github.com/MarlinFirmware/Configurations",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "github-gems-ffd799fb",
-      "url": "https://github.com/fluidd-core/fluidd",
-      "date": "2026-11-28"
-    },
-    {
       "id": "github-gems-ed895c9a",
       "url": "https://github.com/TheSpaghettiDetective/obico-server",
       "date": "2026-11-29"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-6c12ff0d",
       "url": "https://github.com/LuwuDynamics/xgoduck_hardware",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "github-gems-8efa3417",
+      "url": "https://github.com/Frix-x/klippain-shaketune",
       "date": "2026-12-28"
     }
   ]

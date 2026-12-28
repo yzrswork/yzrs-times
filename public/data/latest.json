@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "issueNo": 341,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 342,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2026-12-28",
   "dateDisplay": "Monday, December 28, 2026",
-  "pressTimeJst": "2026-12-28 05:00",
-  "generatedAt": "2026-12-27T20:17:43.421Z",
+  "pressTimeJst": "2026-12-28 12:00",
+  "generatedAt": "2026-12-28T02:47:39.981Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
-    "model": "gemini-3.5-flash",
+    "model": "gemini-3.1-flash-lite",
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "使い分けの検証と内部構造の探求",
-    "note": "AIエージェントの使い勝手の比較から身近なコマンドの裏側まで、当たり前を見直して手元を動かすきっかけを集めました。"
+    "title": "手元の物理とAIによる試行の自動化",
+    "note": "AIエージェントとの協調作業が定着し、設計から実装、検証に至るプロセスの自動化とリスク管理の知見が深まっています。"
   },
   "editorial": {
-    "comment": "今週は、いつも使っている基本コマンドの仕組みを調べ直す「pingの内部実装の確認」をおすすめします。特権の扱いが現代のLinuxでどう変化したかを自分の環境で手元検証してみると、長年の知識が更新されて面白い発見があります。 —— YZRS Times 編集長",
-    "passedOver": "AIエージェントの誤操作や勝手な予約といったセキュリティ・トラブル報道は、読者の手元運用で直ちに試せる検証記事に絞り今回は見送りました。",
+    "comment": "今週は、AIエージェントに自律的なタスクを任せる際の「質問条件」の切り出しをおすすめします。Zennのリアルもち開発の記録にあるように、あらかじめAIへ「困ったらこう聞け」というルールを渡しておくだけで、試作の回転速度が劇的に変わります。",
+    "passedOver": "セキュリティ関連の速報が多数ありましたが、今回は特定の事件への深入りを避け、設計者のリスク境界設定に焦点を当てた記事を選定しました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
@@ -27,250 +27,144 @@
     "summary": "快晴",
     "icon": "sunny",
     "tempMax": 10,
-    "tempMin": 0,
+    "tempMin": 1,
     "precipChancePct": 0
   },
   "market": {
     "fearGreed": {
-      "value": 16,
+      "value": 13,
       "label": "Extreme Fear"
     },
     "coins": [
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 50066,
-        "priceJpy": 8105232,
-        "change24hPct": 1.49,
+        "priceUsd": 48586,
+        "priceJpy": 7875258,
+        "change24hPct": -1.35,
         "sparkline7d": [
-          46854.18,
-          44995.41,
-          46994.99,
-          47780.47,
-          50412.06,
-          49300.77,
-          50170.98
+          46060.93,
+          44760.91,
+          47129.1,
+          48546.81,
+          49519.59,
+          49406.1,
+          49197.95
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1604.48,
-        "priceJpy": 259749,
-        "change24hPct": 1.82,
+        "priceUsd": 1559.43,
+        "priceJpy": 252766,
+        "change24hPct": -1.12,
         "sparkline7d": [
-          1554.46,
-          1485.78,
-          1516.22,
-          1552.58,
-          1612.17,
-          1575.41,
-          1606.94
+          1518.1,
+          1459.29,
+          1518.66,
+          1566.67,
+          1577.73,
+          1578.79,
+          1575.77
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.114964,
-        "priceJpy": 18.61,
-        "change24hPct": -0.66,
+        "priceUsd": 0.111895,
+        "priceJpy": 18.14,
+        "change24hPct": -2.61,
         "sparkline7d": [
-          0.117864,
-          0.111367,
-          0.113058,
-          0.11621,
-          0.120881,
-          0.116176,
-          0.115155
+          0.114601,
+          0.110563,
+          0.113975,
+          0.117328,
+          0.118269,
+          0.115685,
+          0.113117
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 187.78,
-        "priceJpy": 30399,
-        "change24hPct": 1.28,
+        "priceUsd": 184.19,
+        "priceJpy": 29856,
+        "change24hPct": -0.07,
         "sparkline7d": [
-          184.86,
-          176.63,
-          179,
-          182.77,
-          190.3,
-          185.46,
-          189.07
+          182.04,
+          179.26,
+          180.91,
+          183.76,
+          185.73,
+          185.73,
+          185.9
         ]
       }
     ]
   },
   "top": [
-    "hatebu-it-5060d3d4",
-    "hatebu-it-6ab94aaa",
-    "hn-front-4d57625b"
+    "zenn-claudecode-9c2e91b5",
+    "zenn-claudecode-e6ef4200",
+    "zenn-denshi-74a22a59"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-top-883f35c1",
-        "yahoo-topics-a7462c9e",
-        "nhk-top-5644b139"
+        "hackaday-1ad34f23",
+        "zenn-denshi-e4445e53"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
       "articleIds": [
-        "hatebu-it-43dd6faf"
+        "zenn-3dprinter-c56c4920",
+        "qiita-3dprinter-68da6f15"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "repair",
+      "title": "直す",
       "articleIds": [
-        "gtrends-jp-517c58ad",
-        "gtrends-jp-ac0e98c0"
+        "hackaday-repair-a837c792"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-b45788f0"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-db4b98d6",
+        "hn-front-866b5d8e"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hatebu-it-5060d3d4",
-      "title": "「みんなMuseやってる…ジェミニとかチャッピーとなんか違うの？」に対して他のAIと使い比べたヒトから使用感がいろいろ集まる…「とにかく可愛い」の声も",
-      "url": "https://togetter.com/li/2790548",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-27T08:02:05.000Z",
+      "id": "zenn-claudecode-9c2e91b5",
+      "title": "7ドルのXIAO ESP32S3で、脱獄せずにAIにiPhoneを操作させる",
+      "url": "https://zenn.dev/manina_ai/articles/bf325daf39c377",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-27T19:18:53.000Z",
       "summaryJa": [
-        "ケン @LBomOmzwA7p8hba みんなMuseやってる… ジェミニとかチャッピーとなんか違うの？",
-        "と言うか自分が徐々にIT乗り遅れ中年みたいになってる 2026-12-23 11:08:21 ケン @LBomOmzwA7p8hba 21年末に株を始めるも才能",
-        "ケアマネ兼漫画家。"
+        "iPhone を AI エージェントに操作させたいとき、よく出てくるのが脱獄、Xcode、WebDriverAgent といった話です。",
+        "この記事では、それらを使わずに、約 7 ドルの Seeed Studio XIAO ESP32S3 とオープンソースの ESP32 iPhone Agent で",
+        "仕組みはシンプルです。"
       ],
-      "category": "programming",
+      "category": "workflow",
       "keywords": [
-        "programming"
-      ],
-      "heat": {
-        "temperature": 85,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 240,
-          "ageHours": 12,
-          "crossSources": 1,
-          "velocity": 19.6
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-6ab94aaa",
-      "title": "ping はもう setuid されていないし、raw socket も使ってない",
-      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-27T09:26:20.000Z",
-      "summaryJa": [
-        "はじめに ping と言えば setuid されたプログラムの代表格である。",
-        "ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。",
-        "そう思っていた。"
-      ],
-      "category": "programming",
-      "keywords": [
-        "ping",
-        "setuid",
-        "raw",
-        "socket"
-      ],
-      "heat": {
-        "temperature": 82,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 113,
-          "ageHours": 11,
-          "crossSources": 1,
-          "velocity": 10.4
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-4d57625b",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-27T16:51:00.000Z",
-      "summaryJa": [
-        "JSON Huang: an algorithm for parsing JSON on GPUs",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "tech",
-      "keywords": [
-        "JSON",
-        "Huang",
-        "algorithm",
-        "parsing",
-        "GPUs"
-      ],
-      "heat": {
-        "temperature": 90,
-        "signals": {
-          "hnPoints": 260,
-          "hatebuCount": 0,
-          "ageHours": 3,
-          "crossSources": 1,
-          "velocity": 75.5
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-883f35c1",
-      "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-27T16:15:23.000Z",
-      "summaryJa": [
-        "フィギュアスケートで数々の実績を残した浅田真央さんや荒川静香さんを指導するなど名コーチとして知られるロシア人のタチアナ・タラソワさんが死去しました。",
-        "79歳でした。",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "タチアナ",
-        "タラソワさん死去",
-        "フィギュアで浅田真央さんら指導"
-      ],
-      "heat": {
-        "temperature": 59,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 4,
-          "crossSources": 2,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "yahoo-topics-a7462c9e",
-      "title": "三井住友FG 印大手銀の買収検討",
-      "url": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
-      "source": "Yahoo!ニュース トピックス",
-      "sourceId": "yahoo-topics",
-      "publishedAt": "2026-12-27T13:41:55.000Z",
-      "summaryJa": [
-        "三井住友FG 印大手銀の買収検討",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "三井住友FG",
-        "印大手銀の買収検討"
+        "7ドルのXIAO",
+        "ESP32S3で",
+        "脱獄せずにAIにiPhoneを操作させる"
       ],
       "heat": {
         "temperature": 53,
@@ -285,29 +179,28 @@
       "image": null
     },
     {
-      "id": "nhk-top-5644b139",
-      "title": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98479",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-27T16:01:45.000Z",
+      "id": "zenn-claudecode-e6ef4200",
+      "title": "仕様書を置くと、AI エージェントが質問しながらマージまで進める仕組みを作った",
+      "url": "https://zenn.dev/t5kit/articles/spec-to-merge-claude-code",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-27T15:01:13.000Z",
       "summaryJa": [
-        "27日に投票が行われた宮崎県知事選挙は、元知事の東国原英夫氏が、5期目を目指した現職らを抑え、2回目の当選を果たしました。",
-        "東国原氏は、16年ぶりに知事に復帰することになります。",
-        "詳細は元記事を参照してください。"
+        "AI にコードを書かせるとき、仕様書にあいまいな点があると、AI はそれらしい内容で埋めて先へ進んでしまうことがあります。",
+        "たとえば「メンバー情報は連絡のために保管する」とだけ書かれていて、いつまで保管するかが決まっていない場合です。",
+        "推測のまま作られると、できあがったコードを見ても、どこが仕様でどこが推測なのか分かりません。"
       ],
-      "category": "news",
+      "category": "workflow",
       "keywords": [
-        "宮崎県知事選",
-        "東国原英夫氏が当選",
-        "16年ぶり復帰へ"
+        "仕様書を置くと",
+        "AI"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 51,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 4,
+          "ageHours": 12,
           "crossSources": 1,
           "velocity": 0
         }
@@ -315,48 +208,54 @@
       "image": null
     },
     {
-      "id": "hatebu-it-43dd6faf",
-      "title": "DFDガイドライン",
-      "url": "https://future-architect.github.io/arch-guidelines/documents/forDiagrams/dfd_guidelines.html",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-27T05:13:26.000Z",
+      "id": "zenn-denshi-74a22a59",
+      "title": "変更409件、動いた実物は0台。AIに任せる前に決めた「聞く条件」4つ",
+      "url": "https://zenn.dev/trailfusionai/articles/mochi-diary-001",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-27T00:32:51.000Z",
       "summaryJa": [
-        "本ガイドラインは、データフローダイアグラム（DFD）を作成する際の記法をまとめる。",
-        "位置づけ・免責事項は Introduction を参照。",
-        "DFDの目的 ​システムは、データを受け取って加工し、データを出力するプロセスの集まりに分割できる。"
+        "12月12日の夜、最初の計画書を保存しました。",
+        "そこから16日で、変更の記録は409件になりました。",
+        "動いた実物は、0台です。"
       ],
-      "category": "programming",
+      "category": "make",
       "keywords": [
-        "DFDガイドライン"
+        "変更409件",
+        "動いた実物は0台",
+        "AIに任せる前に決めた",
+        "聞く条件",
+        "4つ"
       ],
       "heat": {
-        "temperature": 81,
+        "temperature": 47,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 155,
-          "ageHours": 15,
+          "hatebuCount": 0,
+          "ageHours": 26,
           "crossSources": 1,
-          "velocity": 10.3
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "gtrends-jp-517c58ad",
-      "title": "iphone18pro",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=iphone18pro",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-27T17:30:00.000Z",
+      "id": "hackaday-1ad34f23",
+      "title": "Watching the Geminids By Radio",
+      "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-28T00:00:11.000Z",
       "summaryJa": [
-        "iphone18pro",
-        "出典: Google トレンド",
+        "Radio waves reflect off of a lot of things.",
+        "Sometimes that’s to our detriment, like trying to get good WiFi coverage in a bi",
         "詳細は元記事を参照してください。"
       ],
-      "category": "trends",
+      "category": "make",
       "keywords": [
-        "iphone18pro"
+        "Watching",
+        "Geminids",
+        "Radio"
       ],
       "heat": {
         "temperature": 54,
@@ -371,20 +270,235 @@
       "image": null
     },
     {
-      "id": "gtrends-jp-ac0e98c0",
-      "title": "ローカル路線バス乗り継ぎの旅",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E8%B7%AF%E7%B7%9A%E3%83%90%E3%82%B9%E4%B9%97%E3%82%8A%E7%B6%99%E3%81%8E%E3%81%AE%E6%97%85",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-27T19:00:00.000Z",
+      "id": "zenn-denshi-e4445e53",
+      "title": "コードで書いた基板が JLCPCB の審査で差し戻された：tscircuit のビアの初期値と、自作の検査を CI で回すまで",
+      "url": "https://zenn.dev/yadevloper/articles/09d6f350703a3f",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-27T11:00:07.000Z",
       "summaryJa": [
-        "ローカル路線バス乗り継ぎの旅",
-        "出典: Google トレンド",
+        "GBA カセットの読み取り機の基板を tscircuit で TypeScript のコードとして書き、JLCPCB に 3 種類まとめて発注した。",
+        "設計の話は前の記事に書いた。",
+        "発注は通ったと思っていたが、翌々日に JLCPCB の審査から 2 通のメールが届いた。"
+      ],
+      "category": "make",
+      "keywords": [
+        "コードで書いた基板が",
+        "JLCPCB",
+        "CI"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 16,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-3dprinter-c56c4920",
+      "title": "3Dプリンタで、来年は現実にデプロイしよう",
+      "url": "https://zenn.dev/lincwell_inc/articles/019bb18317f9d6",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-22T00:00:09.000Z",
+      "summaryJa": [
+        "この記事は、Linc'well Advent Calendar 2026の22日目の記事です。",
+        "前日はNuumA さんの 「作っただけでは終わらせない、実際に使われる仕組み作り」 でした シルエットライトを作って2歳の息子に見せたら、その場で「アンキロサウ",
+        "」と言われました。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "3Dプリンタで",
+        "来年は現実にデプロイしよう"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 147,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "qiita-3dprinter-68da6f15",
+      "title": "BlenderでSTLを読み込むと1000倍の大きさになるときの直し方（手動とPythonスクリプト）",
+      "url": "https://qiita.com/hakoniwa_tech/items/62868e723804c83e7743",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-12-23T06:50:44.000Z",
+      "summaryJa": [
+        "ミリ単位で作った STL を Blender に読み込むと、68mm の部品が 68m になることがあります。",
+        "読み込むときにスケールを 0.",
+        "001 にして、そのあとスケールを適用すれば直ります。"
+      ],
+      "category": "general",
+      "keywords": [
+        "手動とPythonスクリプト"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 116,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-repair-a837c792",
+      "title": "Emulating the Fairchild F8 processor with an AVR",
+      "url": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/",
+      "source": "Hackaday Repair Hacks",
+      "sourceId": "hackaday-repair",
+      "publishedAt": "2026-12-27T09:10:16.000Z",
+      "summaryJa": [
+        "After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme]",
+        "出典: Hackaday Repair Hacks",
         "詳細は元記事を参照してください。"
       ],
-      "category": "trends",
+      "category": "repair",
       "keywords": [
-        "ローカル路線バス乗り継ぎの旅"
+        "Emulating",
+        "Fairchild",
+        "F8",
+        "processor",
+        "AVR"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 18,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-b45788f0",
+      "title": "価格ルール539個全滅から考える、年末FOMC前にLLMの外へ置く決定的ゲート",
+      "url": "https://zenn.dev/forexnewsradar/articles/50e2099d7d597e",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-27T16:02:10.000Z",
+      "summaryJa": [
+        "12月25日のQiitaで、興味深い2本の検証記録が同日に公開されました。",
+        "1本目は、Claude Codeで株・FXの価格ベースルールを 539個 検証して 通過が0件 だったという記録。",
+        "もう1本は、100万円の資金でAIトレードエージェントを1か月運用して +6."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "価格ルール539個全滅から考える"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-db4b98d6",
+      "title": "Museの人気爆発はなぜ起きた? 無料・かわいいだけではない強さ【西田宗千佳のイマトミライ】",
+      "url": "https://www.watch.impress.co.jp/docs/series/nishida/2168417.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-27T23:54:58.000Z",
+      "summaryJa": [
+        "Museの人気爆発はなぜ起きた? 無料・かわいいだけではない強さ【西田宗千佳のイマトミライ】",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "Museの人気爆発はなぜ起きた",
+        "無料",
+        "西田宗千佳のイマトミライ"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 32,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 11.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-866b5d8e",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-28T00:56:44.000Z",
+      "summaryJa": [
+        "M4 Max on Linux: up to 2.8× the battery life",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "M4",
+        "Max",
+        "Linux",
+        "battery",
+        "life"
+      ],
+      "heat": {
+        "temperature": 86,
+        "signals": {
+          "hnPoints": 135,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 73
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-8efa3417",
+      "title": "Frix-x/klippain-shaketune — Klipper streamlined input shaper workflow and calibration tools",
+      "url": "https://github.com/Frix-x/klippain-shaketune",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-28T01:28:32Z",
+      "summaryJa": [
+        "Klipper streamlined input shaper workflow and calibration tools",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "Frix",
+        "x/klippain",
+        "shaketune",
+        "Klipper",
+        "streamlined"
       ],
       "heat": {
         "temperature": 55,
@@ -397,42 +511,8 @@
         }
       },
       "image": null
-    }
-  ],
-  "hiddenGem": {
-    "article": {
-      "id": "github-gems-6c12ff0d",
-      "title": "LuwuDynamics/xgoduck_hardware — Build your own robot duck. XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, adapted from Pollen Robotics' Microduck. Includes mechanical models, PCB designs, a BOM, and an assembly guide. Build it, explore its motion, and make it your own.",
-      "url": "https://github.com/LuwuDynamics/xgoduck_hardware",
-      "source": "GitHub 小さなOSS",
-      "sourceId": "github-gems",
-      "publishedAt": "2026-12-22T05:51:13Z",
-      "summaryJa": [
-        "Build your own robot duck.",
-        "XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, adapted",
-        "Includes mechanical models, PCB designs, a BOM, and an assembly guide."
-      ],
-      "category": "oss",
-      "keywords": [
-        "robot",
-        "duck",
-        "XGO",
-        "3D",
-        "printable"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 134,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
     },
-    "reason": "3Dプリンタと15個のサーボモーターで組み立てる二足歩行ロボットのオープンソース設計図です。A1 miniなどの卓上機で外装やフレームを刷り出し、マイコン制御の動的な工作に挑戦する絶好の教材になります。"
+    "reason": "3Dプリンタの振動設定を自動化するワークフローです。A1 miniでの造形精度を底上げしたい方の週末のチューニングに最適です。"
   },
   "unavailableSources": []
 }
