@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "issueNo": 342,
-  "edition": "midday",
-  "editionTitle": "Midday Edition",
-  "date": "2026-12-28",
-  "dateDisplay": "Monday, December 28, 2026",
-  "pressTimeJst": "2026-12-28 12:00",
-  "generatedAt": "2026-12-28T02:47:39.981Z",
+  "issueNo": 343,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-29",
+  "dateDisplay": "Tuesday, December 29, 2026",
+  "pressTimeJst": "2026-12-29 05:00",
+  "generatedAt": "2026-12-28T20:18:05.787Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
@@ -14,20 +14,20 @@
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "手元の物理とAIによる試行の自動化",
-    "note": "AIエージェントとの協調作業が定着し、設計から実装、検証に至るプロセスの自動化とリスク管理の知見が深まっています。"
+    "title": "来るべき技術と足元の実装",
+    "note": "人類の知性とAIの衝突、そして現場での道具運用を巡る朝の視点"
   },
   "editorial": {
-    "comment": "今週は、AIエージェントに自律的なタスクを任せる際の「質問条件」の切り出しをおすすめします。Zennのリアルもち開発の記録にあるように、あらかじめAIへ「困ったらこう聞け」というルールを渡しておくだけで、試作の回転速度が劇的に変わります。",
-    "passedOver": "セキュリティ関連の速報が多数ありましたが、今回は特定の事件への深入りを避け、設計者のリスク境界設定に焦点を当てた記事を選定しました。",
+    "comment": "今週は、安野貴博氏の提言にある「AI時代の戦い」を読み解き、個人の作業でAIコード生成の品質をどう検証するか、週末に自身のコードベースで比較実験してみることをおすすめします。",
+    "passedOver": "キューバ情勢に関連する複数の速報・解説記事は、同テーマの重複を避けるため主要なものに絞り掲載しました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
     "summary": "快晴",
     "icon": "sunny",
-    "tempMax": 10,
-    "tempMin": 1,
+    "tempMax": 11,
+    "tempMin": 3,
     "precipChancePct": 0
   },
   "market": {
@@ -39,349 +39,213 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 48586,
-        "priceJpy": 7875258,
-        "change24hPct": -1.35,
+        "priceUsd": 48664,
+        "priceJpy": 7916301,
+        "change24hPct": -2.9,
         "sparkline7d": [
-          46060.93,
-          44760.91,
-          47129.1,
-          48546.81,
-          49519.59,
-          49406.1,
-          49197.95
+          44795.26,
+          48022.26,
+          47116.78,
+          49881.72,
+          49350.64,
+          49814.42,
+          48418.67
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1559.43,
-        "priceJpy": 252766,
-        "change24hPct": -1.12,
+        "priceUsd": 1552.26,
+        "priceJpy": 252510,
+        "change24hPct": -3.32,
         "sparkline7d": [
-          1518.1,
-          1459.29,
-          1518.66,
-          1566.67,
-          1577.73,
-          1578.79,
-          1575.77
+          1477.48,
+          1546.27,
+          1528.1,
+          1578.36,
+          1573.91,
+          1593.34,
+          1539.99
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.111895,
-        "priceJpy": 18.14,
-        "change24hPct": -2.61,
+        "priceUsd": 0.110269,
+        "priceJpy": 17.94,
+        "change24hPct": -4.09,
         "sparkline7d": [
-          0.114601,
-          0.110563,
-          0.113975,
-          0.117328,
-          0.118269,
-          0.115685,
-          0.113117
+          0.111184,
+          0.115464,
+          0.114242,
+          0.121188,
+          0.115452,
+          0.115159,
+          0.109993
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 184.19,
-        "priceJpy": 29856,
-        "change24hPct": -0.07,
+        "priceUsd": 180.89,
+        "priceJpy": 29425,
+        "change24hPct": -3.79,
         "sparkline7d": [
-          182.04,
-          179.26,
-          180.91,
-          183.76,
-          185.73,
-          185.73,
-          185.9
+          174.28,
+          184.82,
+          183.3,
+          187.11,
+          184.72,
+          186.63,
+          181.77
         ]
       }
     ]
   },
   "top": [
-    "zenn-claudecode-9c2e91b5",
-    "zenn-claudecode-e6ef4200",
-    "zenn-denshi-74a22a59"
+    "hatebu-it-8f314469",
+    "hn-front-3a4c4292",
+    "hn-front-cf539af2"
   ],
   "sections": [
     {
-      "id": "make",
-      "title": "作る",
+      "id": "news",
+      "title": "時事",
       "articleIds": [
-        "hackaday-1ad34f23",
-        "zenn-denshi-e4445e53"
+        "nhk-top-76b3a29a",
+        "nhk-top-ea20870f",
+        "nhk-world-aa0514ff",
+        "nhk-top-58710e6a"
       ]
     },
     {
-      "id": "3d-printing",
-      "title": "3Dプリンタ",
+      "id": "tech",
+      "title": "世界のテック",
       "articleIds": [
-        "zenn-3dprinter-c56c4920",
-        "qiita-3dprinter-68da6f15"
+        "hn-front-94acfe46"
       ]
     },
     {
-      "id": "repair",
-      "title": "直す",
+      "id": "trends",
+      "title": "トレンド",
       "articleIds": [
-        "hackaday-repair-a837c792"
-      ]
-    },
-    {
-      "id": "systems",
-      "title": "仕組みにする・残す",
-      "articleIds": [
-        "zenn-claudecode-b45788f0"
-      ]
-    },
-    {
-      "id": "tech-buzz",
-      "title": "技術の話題",
-      "articleIds": [
-        "hatebu-it-db4b98d6",
-        "hn-front-866b5d8e"
+        "gtrends-jp-0f47b818",
+        "gtrends-jp-7302ea0a",
+        "gtrends-jp-609c362e"
       ]
     }
   ],
   "articles": [
     {
-      "id": "zenn-claudecode-9c2e91b5",
-      "title": "7ドルのXIAO ESP32S3で、脱獄せずにAIにiPhoneを操作させる",
-      "url": "https://zenn.dev/manina_ai/articles/bf325daf39c377",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-27T19:18:53.000Z",
+      "id": "hatebu-it-8f314469",
+      "title": "これから10年で人類が全勝しなければならないAI時代の7つの戦い｜安野貴博",
+      "url": "https://note.com/takahiroanno/n/n3e38ba985fbb",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-28T13:54:15.000Z",
       "summaryJa": [
-        "iPhone を AI エージェントに操作させたいとき、よく出てくるのが脱獄、Xcode、WebDriverAgent といった話です。",
-        "この記事では、それらを使わずに、約 7 ドルの Seeed Studio XIAO ESP32S3 とオープンソースの ESP32 iPhone Agent で",
-        "仕組みはシンプルです。"
+        "人類は、地球上で自分たちが最も賢い存在ではなくなるという事態を、かつて一度も経験したことがない。",
+        "だから、そうした時代の到来にどう備えるかを考えるにあたって、歴史に先例を求めることは難しい。",
+        "AI革命はしばしば産業革命に匹敵すると言われる。"
       ],
-      "category": "workflow",
+      "category": "programming",
       "keywords": [
-        "7ドルのXIAO",
-        "ESP32S3で",
-        "脱獄せずにAIにiPhoneを操作させる"
+        "programming"
       ],
       "heat": {
-        "temperature": 53,
+        "temperature": 86,
         "signals": {
           "hnPoints": 0,
+          "hatebuCount": 114,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 17.8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-3a4c4292",
+      "title": "I am still not convinced",
+      "url": "https://news.ycombinator.com/item?id=51092820",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-28T19:28:44.000Z",
+      "summaryJa": [
+        "I still don&#x27;t think AI code output is that great.",
+        "I don&#x27;t think that humans can reason about all the code LLMs output.",
+        "And I don&#x27;t think that not knowing your codebase in any strong capacity is "
+      ],
+      "category": "tech",
+      "keywords": [
+        "am",
+        "convinced"
+      ],
+      "heat": {
+        "temperature": 87,
+        "signals": {
+          "hnPoints": 111,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 134.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-cf539af2",
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-28T13:41:43.000Z",
+      "summaryJa": [
+        "OpenSSH 10.7",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "OpenSSH"
+      ],
+      "heat": {
+        "temperature": 79,
+        "signals": {
+          "hnPoints": 424,
           "hatebuCount": 0,
           "ageHours": 7,
           "crossSources": 1,
-          "velocity": 0
+          "velocity": 64.2
         }
       },
       "image": null
     },
     {
-      "id": "zenn-claudecode-e6ef4200",
-      "title": "仕様書を置くと、AI エージェントが質問しながらマージまで進める仕組みを作った",
-      "url": "https://zenn.dev/t5kit/articles/spec-to-merge-claude-code",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-27T15:01:13.000Z",
+      "id": "nhk-top-76b3a29a",
+      "title": "米がキューバ攻撃“直接の脅威”主張 キューバは国交断絶表明",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99152",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-28T20:09:51.000Z",
       "summaryJa": [
-        "AI にコードを書かせるとき、仕様書にあいまいな点があると、AI はそれらしい内容で埋めて先へ進んでしまうことがあります。",
-        "たとえば「メンバー情報は連絡のために保管する」とだけ書かれていて、いつまで保管するかが決まっていない場合です。",
-        "推測のまま作られると、できあがったコードを見ても、どこが仕様でどこが推測なのか分かりません。"
+        "アメリカのトランプ政権はカリブ海の社会主義国、キューバの軍事施設などを攻撃しました。",
+        "キューバが攻撃用無人機などを保有していたとして「領土に対する直接的な脅威だった」と主張しています。",
+        "キューバ側は明白な…"
       ],
-      "category": "workflow",
+      "category": "news",
       "keywords": [
-        "仕様書を置くと",
-        "AI"
+        "米がキューバ攻撃",
+        "直接の脅威",
+        "主張",
+        "キューバは国交断絶表明"
       ],
       "heat": {
-        "temperature": 51,
+        "temperature": 60,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 12,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-denshi-74a22a59",
-      "title": "変更409件、動いた実物は0台。AIに任せる前に決めた「聞く条件」4つ",
-      "url": "https://zenn.dev/trailfusionai/articles/mochi-diary-001",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-27T00:32:51.000Z",
-      "summaryJa": [
-        "12月12日の夜、最初の計画書を保存しました。",
-        "そこから16日で、変更の記録は409件になりました。",
-        "動いた実物は、0台です。"
-      ],
-      "category": "make",
-      "keywords": [
-        "変更409件",
-        "動いた実物は0台",
-        "AIに任せる前に決めた",
-        "聞く条件",
-        "4つ"
-      ],
-      "heat": {
-        "temperature": 47,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 26,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-1ad34f23",
-      "title": "Watching the Geminids By Radio",
-      "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-28T00:00:11.000Z",
-      "summaryJa": [
-        "Radio waves reflect off of a lot of things.",
-        "Sometimes that’s to our detriment, like trying to get good WiFi coverage in a bi",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "make",
-      "keywords": [
-        "Watching",
-        "Geminids",
-        "Radio"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 3,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-denshi-e4445e53",
-      "title": "コードで書いた基板が JLCPCB の審査で差し戻された：tscircuit のビアの初期値と、自作の検査を CI で回すまで",
-      "url": "https://zenn.dev/yadevloper/articles/09d6f350703a3f",
-      "source": "Zenn 電子工作",
-      "sourceId": "zenn-denshi",
-      "publishedAt": "2026-12-27T11:00:07.000Z",
-      "summaryJa": [
-        "GBA カセットの読み取り機の基板を tscircuit で TypeScript のコードとして書き、JLCPCB に 3 種類まとめて発注した。",
-        "設計の話は前の記事に書いた。",
-        "発注は通ったと思っていたが、翌々日に JLCPCB の審査から 2 通のメールが届いた。"
-      ],
-      "category": "make",
-      "keywords": [
-        "コードで書いた基板が",
-        "JLCPCB",
-        "CI"
-      ],
-      "heat": {
-        "temperature": 50,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 16,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-3dprinter-c56c4920",
-      "title": "3Dプリンタで、来年は現実にデプロイしよう",
-      "url": "https://zenn.dev/lincwell_inc/articles/019bb18317f9d6",
-      "source": "Zenn 3Dプリンター",
-      "sourceId": "zenn-3dprinter",
-      "publishedAt": "2026-12-22T00:00:09.000Z",
-      "summaryJa": [
-        "この記事は、Linc'well Advent Calendar 2026の22日目の記事です。",
-        "前日はNuumA さんの 「作っただけでは終わらせない、実際に使われる仕組み作り」 でした シルエットライトを作って2歳の息子に見せたら、その場で「アンキロサウ",
-        "」と言われました。"
-      ],
-      "category": "3dprint",
-      "keywords": [
-        "3Dプリンタで",
-        "来年は現実にデプロイしよう"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 147,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "qiita-3dprinter-68da6f15",
-      "title": "BlenderでSTLを読み込むと1000倍の大きさになるときの直し方（手動とPythonスクリプト）",
-      "url": "https://qiita.com/hakoniwa_tech/items/62868e723804c83e7743",
-      "source": "Qiita 3Dプリンター",
-      "sourceId": "qiita-3dprinter",
-      "publishedAt": "2026-12-23T06:50:44.000Z",
-      "summaryJa": [
-        "ミリ単位で作った STL を Blender に読み込むと、68mm の部品が 68m になることがあります。",
-        "読み込むときにスケールを 0.",
-        "001 にして、そのあとスケールを適用すれば直ります。"
-      ],
-      "category": "general",
-      "keywords": [
-        "手動とPythonスクリプト"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 116,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-repair-a837c792",
-      "title": "Emulating the Fairchild F8 processor with an AVR",
-      "url": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/",
-      "source": "Hackaday Repair Hacks",
-      "sourceId": "hackaday-repair",
-      "publishedAt": "2026-12-27T09:10:16.000Z",
-      "summaryJa": [
-        "After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme]",
-        "出典: Hackaday Repair Hacks",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "repair",
-      "keywords": [
-        "Emulating",
-        "Fairchild",
-        "F8",
-        "processor",
-        "AVR"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 18,
+          "ageHours": 1,
           "crossSources": 2,
           "velocity": 0
         }
@@ -389,27 +253,57 @@
       "image": null
     },
     {
-      "id": "zenn-claudecode-b45788f0",
-      "title": "価格ルール539個全滅から考える、年末FOMC前にLLMの外へ置く決定的ゲート",
-      "url": "https://zenn.dev/forexnewsradar/articles/50e2099d7d597e",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-27T16:02:10.000Z",
+      "id": "nhk-top-ea20870f",
+      "title": "米がキューバ攻撃 なぜ今？今後は？【専門家解説】",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98995",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-28T10:59:54.000Z",
       "summaryJa": [
-        "12月25日のQiitaで、興味深い2本の検証記録が同日に公開されました。",
-        "1本目は、Claude Codeで株・FXの価格ベースルールを 539個 検証して 通過が0件 だったという記録。",
-        "もう1本は、100万円の資金でAIトレードエージェントを1か月運用して +6."
+        "カリブ海の社会主義国、キューバをめぐる情勢で、アメリカのトランプ大統領は28日、SNSに投稿し、キューバの軍事施設などに攻撃を行ったと明らかにしました。",
+        "「攻撃は完全に成功し、多数、存在した攻撃用兵器は…",
+        "詳細は元記事を参照してください。"
       ],
-      "category": "workflow",
+      "category": "news",
       "keywords": [
-        "価格ルール539個全滅から考える"
+        "米がキューバ攻撃",
+        "専門家解説"
       ],
       "heat": {
-        "temperature": 52,
+        "temperature": 57,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 11,
+          "ageHours": 9,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-aa0514ff",
+      "title": "キューバ外相 アメリカとの外交関係の断絶を表明",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de99129",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-28T14:27:00.000Z",
+      "summaryJa": [
+        "アメリカ軍の攻撃を受けて、キューバのロドリゲス外相は28日、現地で記者会見を開き、アメリカとの外交関係を断絶すると表明しました。",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "キューバ外相",
+        "アメリカとの外交関係の断絶を表明"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
           "crossSources": 1,
           "velocity": 0
         }
@@ -417,88 +311,80 @@
       "image": null
     },
     {
-      "id": "hatebu-it-db4b98d6",
-      "title": "Museの人気爆発はなぜ起きた? 無料・かわいいだけではない強さ【西田宗千佳のイマトミライ】",
-      "url": "https://www.watch.impress.co.jp/docs/series/nishida/2168417.html",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-27T23:54:58.000Z",
+      "id": "nhk-top-58710e6a",
+      "title": "キューバ攻撃でフェイク拡散 過去動画使った偽情報に注意を",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de99066",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-28T11:32:01.000Z",
       "summaryJa": [
-        "Museの人気爆発はなぜ起きた? 無料・かわいいだけではない強さ【西田宗千佳のイマトミライ】",
-        "出典: はてなブックマーク テクノロジー",
+        "アメリカのトランプ大統領がSNSでキューバへの軍事攻撃を行ったことを明らかにしたことに関連して、XなどのSNSでは攻撃や現地の様子だとして過去の映像を使った偽情",
+        "安易に拡散しな…",
         "詳細は元記事を参照してください。"
       ],
-      "category": "programming",
+      "category": "news",
       "keywords": [
-        "Museの人気爆発はなぜ起きた",
-        "無料",
-        "西田宗千佳のイマトミライ"
+        "キューバ攻撃でフェイク拡散"
       ],
       "heat": {
-        "temperature": 84,
+        "temperature": 57,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 32,
-          "ageHours": 3,
-          "crossSources": 1,
-          "velocity": 11.1
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 2,
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "hn-front-866b5d8e",
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "id": "hn-front-94acfe46",
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
       "source": "Hacker News",
       "sourceId": "hn-front",
-      "publishedAt": "2026-12-28T00:56:44.000Z",
+      "publishedAt": "2026-12-28T17:00:54.000Z",
       "summaryJa": [
-        "M4 Max on Linux: up to 2.8× the battery life",
+        "Major breach of Ansible's official registry",
         "出典: Hacker News",
         "詳細は元記事を参照してください。"
       ],
       "category": "tech",
       "keywords": [
-        "M4",
-        "Max",
-        "Linux",
-        "battery",
-        "life"
+        "Major",
+        "breach",
+        "Ansible",
+        "official",
+        "registry"
       ],
       "heat": {
-        "temperature": 86,
+        "temperature": 84,
         "signals": {
-          "hnPoints": 135,
+          "hnPoints": 254,
           "hatebuCount": 0,
-          "ageHours": 2,
+          "ageHours": 3,
           "crossSources": 1,
-          "velocity": 73
+          "velocity": 77.3
         }
       },
       "image": null
-    }
-  ],
-  "hiddenGem": {
-    "article": {
-      "id": "github-gems-8efa3417",
-      "title": "Frix-x/klippain-shaketune — Klipper streamlined input shaper workflow and calibration tools",
-      "url": "https://github.com/Frix-x/klippain-shaketune",
-      "source": "GitHub 小さなOSS",
-      "sourceId": "github-gems",
-      "publishedAt": "2026-12-28T01:28:32Z",
+    },
+    {
+      "id": "gtrends-jp-0f47b818",
+      "title": "天気予報 雪",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%A4%A9%E6%B0%97%E4%BA%88%E5%A0%B1%20%E9%9B%AA",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-28T19:30:00.000Z",
       "summaryJa": [
-        "Klipper streamlined input shaper workflow and calibration tools",
-        "出典: GitHub 小さなOSS",
+        "天気予報 雪",
+        "出典: Google トレンド",
         "詳細は元記事を参照してください。"
       ],
-      "category": "oss",
+      "category": "trends",
       "keywords": [
-        "Frix",
-        "x/klippain",
-        "shaketune",
-        "Klipper",
-        "streamlined"
+        "天気予報"
       ],
       "heat": {
         "temperature": 55,
@@ -512,7 +398,97 @@
       },
       "image": null
     },
-    "reason": "3Dプリンタの振動設定を自動化するワークフローです。A1 miniでの造形精度を底上げしたい方の週末のチューニングに最適です。"
+    {
+      "id": "gtrends-jp-7302ea0a",
+      "title": "北海道 大雪",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%8C%97%E6%B5%B7%E9%81%93%20%E5%A4%A7%E9%9B%AA",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-28T18:00:00.000Z",
+      "summaryJa": [
+        "北海道 大雪",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "北海道",
+        "大雪"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-609c362e",
+      "title": "佳子さま",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E4%BD%B3%E5%AD%90%E3%81%95%E3%81%BE",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-28T18:30:00.000Z",
+      "summaryJa": [
+        "佳子さま",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "佳子さま"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-ffd799fb",
+      "title": "fluidd-core/fluidd — Fluidd, the klipper UI.",
+      "url": "https://github.com/fluidd-core/fluidd",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-28T18:51:51Z",
+      "summaryJa": [
+        "Fluidd, the klipper UI.",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "fluidd",
+        "core/fluidd",
+        "klipper",
+        "UI"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "3Dプリンタの制御インターフェースとして定評のあるGUIツールです。手元のA1 miniの環境に導入して、ブラウザベースでの遠隔管理の快適さを試すのに最適です。"
   },
   "unavailableSources": []
 }

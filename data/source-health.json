@@ -3,47 +3,47 @@
   "sources": {
     "nhk-top": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-27T20:17:48.275Z",
+      "lastSuccessAt": "2026-12-28T20:18:07.539Z",
       "lastFailureAt": "2026-11-28T20:17:47.624Z"
     },
     "nhk-world": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-27T20:17:48.275Z",
+      "lastSuccessAt": "2026-12-28T20:18:07.539Z",
       "lastFailureAt": "2026-11-28T20:17:47.624Z"
     },
     "yahoo-topics": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-27T20:17:48.275Z",
+      "lastSuccessAt": "2026-12-28T20:18:07.539Z",
       "lastFailureAt": null
     },
     "hatebu-it": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-28T02:47:41.192Z",
+      "lastSuccessAt": "2026-12-28T20:18:07.539Z",
       "lastFailureAt": null
     },
     "hn-front": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-28T02:47:41.192Z",
+      "lastSuccessAt": "2026-12-28T20:18:07.539Z",
       "lastFailureAt": null
     },
     "gtrends-jp": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-27T20:17:48.275Z",
+      "lastSuccessAt": "2026-12-28T20:18:07.539Z",
       "lastFailureAt": null
     },
     "show-hn": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-28T02:47:41.193Z",
+      "lastSuccessAt": "2026-12-28T20:18:07.539Z",
       "lastFailureAt": "2026-10-06T01:17:36.402Z"
     },
     "github-gems": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-28T02:47:41.193Z",
+      "lastSuccessAt": "2026-12-28T20:18:07.539Z",
       "lastFailureAt": null
     },
     "indieblog": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-28T02:47:41.193Z",
+      "lastSuccessAt": "2026-12-28T20:18:07.539Z",
       "lastFailureAt": null
     },
     "zenn-trend": {

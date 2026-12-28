@@ -393,6 +393,13 @@
       "edition": "midday",
       "theme": "手元の物理とAIによる試行の自動化",
       "path": "issues/2026-12-28-midday.json"
+    },
+    {
+      "issueNo": 343,
+      "date": "2026-12-29",
+      "edition": "morning",
+      "theme": "来るべき技術と足元の実装",
+      "path": "issues/2026-12-29-morning.json"
     }
   ]
 }

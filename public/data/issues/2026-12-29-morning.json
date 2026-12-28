@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 343,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-29",
+  "dateDisplay": "Tuesday, December 29, 2026",
+  "pressTimeJst": "2026-12-29 05:00",
+  "generatedAt": "2026-12-28T20:18:05.787Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "来るべき技術と足元の実装",
+    "note": "人類の知性とAIの衝突、そして現場での道具運用を巡る朝の視点"
+  },
+  "editorial": {
+    "comment": "今週は、安野貴博氏の提言にある「AI時代の戦い」を読み解き、個人の作業でAIコード生成の品質をどう検証するか、週末に自身のコードベースで比較実験してみることをおすすめします。",
+    "passedOver": "キューバ情勢に関連する複数の速報・解説記事は、同テーマの重複を避けるため主要なものに絞り掲載しました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "快晴",
+    "icon": "sunny",
+    "tempMax": 11,
+    "tempMin": 3,
+    "precipChancePct": 0
+  },
+  "market": {
+    "fearGreed": {
+      "value": 13,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 48664,
+        "priceJpy": 7916301,
+        "change24hPct": -2.9,
+        "sparkline7d": [
+          44795.26,
+          48022.26,
+          47116.78,
+          49881.72,
+          49350.64,
+          49814.42,
+          48418.67
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1552.26,
+        "priceJpy": 252510,
+        "change24hPct": -3.32,
+        "sparkline7d": [
+          1477.48,
+          1546.27,
+          1528.1,
+          1578.36,
+          1573.91,
+          1593.34,
+          1539.99
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.110269,
+        "priceJpy": 17.94,
+        "change24hPct": -4.09,
+        "sparkline7d": [
+          0.111184,
+          0.115464,
+          0.114242,
+          0.121188,
+          0.115452,
+          0.115159,
+          0.109993
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 180.89,
+        "priceJpy": 29425,
+        "change24hPct": -3.79,
+        "sparkline7d": [
+          174.28,
+          184.82,
+          183.3,
+          187.11,
+          184.72,
+          186.63,
+          181.77
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-8f314469",
+    "hn-front-3a4c4292",
+    "hn-front-cf539af2"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-76b3a29a",
+        "nhk-top-ea20870f",
+        "nhk-world-aa0514ff",
+        "nhk-top-58710e6a"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hn-front-94acfe46"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-0f47b818",
+        "gtrends-jp-7302ea0a",
+        "gtrends-jp-609c362e"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-8f314469",
+      "title": "これから10年で人類が全勝しなければならないAI時代の7つの戦い｜安野貴博",
+      "url": "https://note.com/takahiroanno/n/n3e38ba985fbb",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-28T13:54:15.000Z",
+      "summaryJa": [
+        "人類は、地球上で自分たちが最も賢い存在ではなくなるという事態を、かつて一度も経験したことがない。",
+        "だから、そうした時代の到来にどう備えるかを考えるにあたって、歴史に先例を求めることは難しい。",
+        "AI革命はしばしば産業革命に匹敵すると言われる。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "programming"
+      ],
+      "heat": {
+        "temperature": 86,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 114,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 17.8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-3a4c4292",
+      "title": "I am still not convinced",
+      "url": "https://news.ycombinator.com/item?id=51092820",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-28T19:28:44.000Z",
+      "summaryJa": [
+        "I still don&#x27;t think AI code output is that great.",
+        "I don&#x27;t think that humans can reason about all the code LLMs output.",
+        "And I don&#x27;t think that not knowing your codebase in any strong capacity is "
+      ],
+      "category": "tech",
+      "keywords": [
+        "am",
+        "convinced"
+      ],
+      "heat": {
+        "temperature": 87,
+        "signals": {
+          "hnPoints": 111,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 134.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-cf539af2",
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-28T13:41:43.000Z",
+      "summaryJa": [
+        "OpenSSH 10.7",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "OpenSSH"
+      ],
+      "heat": {
+        "temperature": 79,
+        "signals": {
+          "hnPoints": 424,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 64.2
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-76b3a29a",
+      "title": "米がキューバ攻撃“直接の脅威”主張 キューバは国交断絶表明",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99152",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-28T20:09:51.000Z",
+      "summaryJa": [
+        "アメリカのトランプ政権はカリブ海の社会主義国、キューバの軍事施設などを攻撃しました。",
+        "キューバが攻撃用無人機などを保有していたとして「領土に対する直接的な脅威だった」と主張しています。",
+        "キューバ側は明白な…"
+      ],
+      "category": "news",
+      "keywords": [
+        "米がキューバ攻撃",
+        "直接の脅威",
+        "主張",
+        "キューバは国交断絶表明"
+      ],
+      "heat": {
+        "temperature": 60,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-ea20870f",
+      "title": "米がキューバ攻撃 なぜ今？今後は？【専門家解説】",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98995",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-28T10:59:54.000Z",
+      "summaryJa": [
+        "カリブ海の社会主義国、キューバをめぐる情勢で、アメリカのトランプ大統領は28日、SNSに投稿し、キューバの軍事施設などに攻撃を行ったと明らかにしました。",
+        "「攻撃は完全に成功し、多数、存在した攻撃用兵器は…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "米がキューバ攻撃",
+        "専門家解説"
+      ],
+      "heat": {
+        "temperature": 57,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-aa0514ff",
+      "title": "キューバ外相 アメリカとの外交関係の断絶を表明",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de99129",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-28T14:27:00.000Z",
+      "summaryJa": [
+        "アメリカ軍の攻撃を受けて、キューバのロドリゲス外相は28日、現地で記者会見を開き、アメリカとの外交関係を断絶すると表明しました。",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "キューバ外相",
+        "アメリカとの外交関係の断絶を表明"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-58710e6a",
+      "title": "キューバ攻撃でフェイク拡散 過去動画使った偽情報に注意を",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de99066",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-28T11:32:01.000Z",
+      "summaryJa": [
+        "アメリカのトランプ大統領がSNSでキューバへの軍事攻撃を行ったことを明らかにしたことに関連して、XなどのSNSでは攻撃や現地の様子だとして過去の映像を使った偽情",
+        "安易に拡散しな…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "キューバ攻撃でフェイク拡散"
+      ],
+      "heat": {
+        "temperature": 57,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 9,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-94acfe46",
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-28T17:00:54.000Z",
+      "summaryJa": [
+        "Major breach of Ansible's official registry",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Major",
+        "breach",
+        "Ansible",
+        "official",
+        "registry"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 254,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 77.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-0f47b818",
+      "title": "天気予報 雪",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%A4%A9%E6%B0%97%E4%BA%88%E5%A0%B1%20%E9%9B%AA",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-28T19:30:00.000Z",
+      "summaryJa": [
+        "天気予報 雪",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "天気予報"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-7302ea0a",
+      "title": "北海道 大雪",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%8C%97%E6%B5%B7%E9%81%93%20%E5%A4%A7%E9%9B%AA",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-28T18:00:00.000Z",
+      "summaryJa": [
+        "北海道 大雪",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "北海道",
+        "大雪"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-609c362e",
+      "title": "佳子さま",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E4%BD%B3%E5%AD%90%E3%81%95%E3%81%BE",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-28T18:30:00.000Z",
+      "summaryJa": [
+        "佳子さま",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "佳子さま"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-ffd799fb",
+      "title": "fluidd-core/fluidd — Fluidd, the klipper UI.",
+      "url": "https://github.com/fluidd-core/fluidd",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-28T18:51:51Z",
+      "summaryJa": [
+        "Fluidd, the klipper UI.",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "fluidd",
+        "core/fluidd",
+        "klipper",
+        "UI"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "3Dプリンタの制御インターフェースとして定評のあるGUIツールです。手元のA1 miniの環境に導入して、ブラウザベースでの遠隔管理の快適さを試すのに最適です。"
+  },
+  "unavailableSources": []
+}
