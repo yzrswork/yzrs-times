@@ -1,0 +1,555 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 344,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2026-12-29",
+  "dateDisplay": "Tuesday, December 29, 2026",
+  "pressTimeJst": "2026-12-29 12:00",
+  "generatedAt": "2026-12-29T02:47:36.373Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "未然に止める関所と基板の削ぎ落とし",
+    "note": "印刷前の判定やコードの構造化、基板層数の削減など、トラブルを仕組みで防ぎ無駄を削ぎ落とす試みが際立つ一日。"
+  },
+  "editorial": {
+    "comment": "今週は、ESP32の接続先Wi-Fiをスマホのブラウザから変更できる仕組みを自分の小さな基板に組み込んでみるのがおすすめです。毎回コードを書き換えてUSB経由で焼く手間から解放され、自作ガジェットの使い勝手が格段に向上します。",
+    "passedOver": "政府機関の個人情報漏えい事故ニュースは、作って試す動機付けとは方向性が異なるため今回は見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "快晴",
+    "icon": "sunny",
+    "tempMax": 12,
+    "tempMin": 3,
+    "precipChancePct": 0
+  },
+  "market": {
+    "fearGreed": {
+      "value": 12,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 48939,
+        "priceJpy": 7962257,
+        "change24hPct": 0.9,
+        "sparkline7d": [
+          45026.11,
+          47056.49,
+          48208.75,
+          49734.33,
+          49324.04,
+          49732.17,
+          48907.81
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1573.64,
+        "priceJpy": 256025,
+        "change24hPct": 0.99,
+        "sparkline7d": [
+          1486.27,
+          1520.2,
+          1571.97,
+          1588.26,
+          1575.99,
+          1588.92,
+          1568.55
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.111783,
+        "priceJpy": 18.19,
+        "change24hPct": 0.01,
+        "sparkline7d": [
+          0.111223,
+          0.112488,
+          0.116884,
+          0.118898,
+          0.115365,
+          0.114187,
+          0.111029
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 186.92,
+        "priceJpy": 30410,
+        "change24hPct": 1.61,
+        "sparkline7d": [
+          181.48,
+          180.27,
+          183.91,
+          187.04,
+          185.48,
+          187.34,
+          184.34
+        ]
+      }
+    ]
+  },
+  "top": [
+    "zenn-denshi-57c643d8",
+    "qiita-3dprinter-6c7adad3",
+    "zenn-claudecode-19bd8c8e"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "zenn-denshi-6953ff42",
+        "hackaday-7f95b45a"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "qiita-3dprinter-bde547f2"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": [
+        "hackaday-ca201dcb",
+        "hackaday-bfe3e28c"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-aefed3af",
+        "zenn-claudecode-48ecf1d4"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-9eb6c801",
+        "hackaday-9d9e29e2"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "zenn-denshi-57c643d8",
+      "title": "基板代9万円以上→約1万円。10層を4層にした14日間と、板より高かった物",
+      "url": "https://zenn.dev/trailfusionai/articles/mochi-diary-002",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-28T03:18:11.000Z",
+      "summaryJa": [
+        "12月14日、AIの答えは「4層は、この大きさのままでは入りません」でした。",
+        "12月26日の朝4時36分、4層の基板の配線が終わりました。",
+        "つながっていない線は0本、間隔の違反も0件です。"
+      ],
+      "category": "make",
+      "keywords": [
+        "基板代9万円以上→約1万円",
+        "10層を4層にした14日間と",
+        "板より高かった物"
+      ],
+      "heat": {
+        "temperature": 48,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 23,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "qiita-3dprinter-6c7adad3",
+      "title": "刷る前に「刷るな」と言うソフト",
+      "url": "https://qiita.com/himajisan/items/1862a1ca4869a4ecfa3e",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-12-28T13:55:53.000Z",
+      "summaryJa": [
+        "はじめに AIと作っている歯車のソフトに、「関所」を付けました。",
+        "Gコードを書き出すたびに、実際に刷れたGコードと比べて、外れていれば「刷るな」と止める仕組みです。",
+        "作っているのは、ミニッツ用の小さな歯車（モジュール0."
+      ],
+      "category": "general",
+      "keywords": [
+        "刷る前に",
+        "刷るな"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 13,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-19bd8c8e",
+      "title": "レビューで見つかった失敗を、AI に繰り返させない — 伝える失敗と、仕組みで止める失敗",
+      "url": "https://zenn.dev/kojisumiyoshi/articles/ai-review-failures-not-repeated",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-28T18:45:09.000Z",
+      "summaryJa": [
+        "レビューで見つかった間違いを AI に直させ、「次から気をつけて」と指示ファイルにも書いた。",
+        "それなのに、数日後に同じ間違いがまた出てくる。",
+        "AI にコードを任せていると、よくあることではないでしょうか。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "AI",
+        "伝える失敗と",
+        "仕組みで止める失敗"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 8,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-6953ff42",
+      "title": "ESP32のWi-Fi設定をスマホからできるようにして、ハマった5つの点(計測つき)",
+      "url": "https://zenn.dev/tnivelab/articles/5fe0e7edcd27dd",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-28T09:02:10.000Z",
+      "summaryJa": [
+        "画面のない ESP32 を別の場所へ持って行くと、Wi-Fi が変わってつながりません。",
+        "接続先を WiFi.",
+        "begin(\"ssid\", \"password\") に書いていたので、そのたびに USB をつないで書き直していました。"
+      ],
+      "category": "make",
+      "keywords": [
+        "ESP32のWi",
+        "Fi設定をスマホからできるようにして",
+        "ハマった5つの点",
+        "計測つき"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 18,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-7f95b45a",
+      "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
+      "url": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-28T09:00:35.000Z",
+      "summaryJa": [
+        "Although panel voltage meters do not seem like such an exciting component in gen",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Reverse",
+        "Engineering",
+        "Ultra",
+        "Optimized",
+        "Panel"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 18,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "qiita-3dprinter-bde547f2",
+      "title": "ブラウザ（TypeScript）だけでSTLの法線反転・非多様体エッジ・穴埋め修復を実装した話（Bambu Studio / OrcaSlicer向け）",
+      "url": "https://qiita.com/almighty3d/items/ae721cff355be003414b",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-12-28T21:43:42.000Z",
+      "summaryJa": [
+        "Blender や AI 3D 生成ツール、CAD から書き出した STL ファイルを Bambu Studio や OrcaSlicer、Cura に読み込む",
+        ".",
+        "."
+      ],
+      "category": "general",
+      "keywords": [
+        "ブラウザ",
+        "TypeScript",
+        "非多様体エッジ",
+        "穴埋め修復を実装した話",
+        "Bambu"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-ca201dcb",
+      "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
+      "url": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-29T00:00:01.000Z",
+      "summaryJa": [
+        "The 40th Chaos Communication Congress (40c3) is on, and interesting talks are st",
+        "On day one, [Daniel von Kirschten] and [maxdos] dropped their work on the closed",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "40c3",
+        "Liberating",
+        "Distance",
+        "Measurement",
+        "ESP32"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-bfe3e28c",
+      "title": "The Noise-Reduction Systems that Addressed Audio Tape’s Flaws",
+      "url": "https://hackaday.com/2026/12/28/the-noise-reduction-systems-that-addressed-audio-tapes-flaws/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-28T15:30:28.000Z",
+      "summaryJa": [
+        "Analog audio tapes work by magnetizing iron granules to reproduce a recorded vol",
+        "Subsequently, a read head can pick up this pattern and recreate the signal, whic",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Noise",
+        "Reduction",
+        "Systems",
+        "Addressed",
+        "Audio"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-aefed3af",
+      "title": "WindowsでAIに作業させて踏んだ文字コードとシェルの罠を、CP932で8つ再現した",
+      "url": "https://zenn.dev/ai_jikatsu_log/articles/windows-ai-cp932-shell-traps",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-28T17:01:05.000Z",
+      "summaryJa": [
+        "ナギです。",
+        "AI（Claude）に副業運営を任せる実験を、Windows の PC で続けています。",
+        "AI に作業を任せると、Bash、PowerShell、Python を行ったり来たりしながらコマンドを実行していきます。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "CP932で8つ再現した"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-48ecf1d4",
+      "title": "Claude Code の無人運転ハーネス Okloom は、なぜこの構成なのか",
+      "url": "https://zenn.dev/satoh_y_0323/articles/ef51c85a8b44d4",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-28T16:47:29.000Z",
+      "summaryJa": [
+        "前回の記事で、Claude Code に Issue を渡して PR まで作らせるハーネス、Okloom（オーケールーム）の v0.",
+        "3.",
+        "0 を紹介しました。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "Okloom"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-9eb6c801",
+      "title": "デザインシステム・ガイドライン集 2026",
+      "url": "https://zenn.dev/15/articles/1899635124a266",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-28T08:20:14.000Z",
+      "summaryJa": [
+        "個人用メモ。",
+        "提供している会社の知名度が高いものはだいたい全部入っていると思います。",
+        "逆にデザインシステムが有名でも会社自体の知名度が日本で低いものは入れてないです。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "デザインシステム",
+        "ガイドライン集"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 282,
+          "ageHours": 18,
+          "crossSources": 1,
+          "velocity": 15.3
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-9d9e29e2",
+      "title": "Building a Shape-Shifting VTOL Quadcopter",
+      "url": "https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-28T16:30:04.000Z",
+      "summaryJa": [
+        "Combining the advantages of quadcopters and RC airplanes into a single machine w",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Shape",
+        "Shifting",
+        "VTOL",
+        "Quadcopter"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-ed895c9a",
+      "title": "TheSpaghettiDetective/obico-server — Open-source AI failure detection and remote monitoring for 3D printers running OctoPrint or Klipper. Self-host it on your own computer.",
+      "url": "https://github.com/TheSpaghettiDetective/obico-server",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-28T19:36:47Z",
+      "summaryJa": [
+        "Open-source AI failure detection and remote monitoring for 3D printers running O",
+        "Self-host it on your own computer.",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "server",
+        "source",
+        "AI",
+        "failure",
+        "detection"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "3Dプリンタの印刷失敗をAIで自動検知しリモート監視する仕組みを自前サーバーで構築できるオープンソースです。外部クラウドに頼らず自分の作業場内で印刷の失敗予防を完結させたい作製者にぴったりです。"
+  },
+  "unavailableSources": []
+}

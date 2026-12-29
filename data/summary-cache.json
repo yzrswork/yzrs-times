@@ -1,114 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "5d42c5bbc90b6e99": {
-      "url": "https://dailyportalz.jp/kiji/ai-chizu-app-tsukutta",
-      "summaryJa": [
-        "こんにちは。",
-        "ライターの西村です。",
-        "最近、僕がAIで作ったwebアプリについて、プログラマーでライターの三土さん、デイリーポータルZ編集長の林さん、編集の石川さんに話を聞いてもらいました。"
-      ],
-      "cachedAt": "2026-09-29T20:19:51.313Z"
-    },
-    "3e10c975442e428f": {
-      "url": "https://zenn.dev/mconfjp/articles/transaction-action-order",
-      "summaryJa": [
-        "これはなに こんにちは、もりたです。",
-        "最近Software Designで連載をしています[1]。",
-        "連載をしているとアホほど資料を読んでめちゃくちゃ学びがあるんですが原稿の進捗がやばすぎてZennに投稿できません[2]。"
-      ],
-      "cachedAt": "2026-09-29T20:19:51.313Z"
-    },
-    "7111adc7355e9814": {
-      "url": "https://www.tcl-lang.org/software/tcltk/9.1.html",
-      "summaryJa": [
-        "Tcl/Tk 9.1 Released",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-29T20:19:51.313Z"
-    },
-    "da91363f40444429": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260930de53233",
-      "summaryJa": [
-        "アメリカのトランプ大統領は、中国の習近平国家主席との会談で議題となったAIについて「それほど多くは話さなかった。",
-        "なにもしたくなかったからだ」と述べ、規制に消極的な考えを示し中国と競争する姿勢を強調しま…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-29T20:19:51.313Z"
-    },
-    "2e922f97c36c32cd": {
-      "url": "https://news.yahoo.co.jp/pickup/6596995?source=rss",
-      "summaryJa": [
-        "ドンキ トイザらス日本事業買収へ",
-        "出典: Yahoo!ニュース トピックス",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-29T20:19:51.313Z"
-    },
-    "fb89ecbb0264f8f0": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260929de53200",
-      "summaryJa": [
-        "日中関係の悪化した状態が続くなか、70年代から80年代に流行した日本のシティポップの音楽イベントが中国の北京で開かれ、中国人の来場者はメロディーに聴き入っていま",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-29T20:19:51.313Z"
-    },
-    "4466444c5e680e06": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260930de53235",
-      "summaryJa": [
-        "イギリスの与党・労働党の党大会でバーナム首相が演説し、2020年のEU＝ヨーロッパ連合からの離脱について「恩恵より弊害の方が大きかった」と評価し、EUとの関係を",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-29T20:19:51.313Z"
-    },
-    "aa55e1a3297c8880": {
-      "url": "https://anond.hatelabo.jp/20260925135223",
-      "summaryJa": [
-        "先日こんな記事を書いていたんだけど、最近話題になってるChromeOSとAndroidの基盤統合（いわゆるGooglebook OS構想）と、ChromeOS ",
-        "世間やガジェットメディアは「新GooglebookでAndroidアプリがもっとサクサク動くようになるね.",
-        "."
-      ],
-      "cachedAt": "2026-09-29T20:19:51.313Z"
-    },
-    "1f183b8a624813ad": {
-      "url": "https://www.itmedia.co.jp/news/article/2609/29/2000001854/",
-      "summaryJa": [
-        "インターネットイニシアティブ（IIJ）は9月28日、新人エンジニア向けハンズオン研修「IIJ Bootcamp」の2026年度版資料を公式エンジニアブログで紹介",
-        "資料は社内限定の一部を除いて専用サイトで無料公開している。",
-        "IIJ Bootcampは、同社の有志が講師となって19年度から毎年開いている研修。"
-      ],
-      "cachedAt": "2026-09-29T20:19:51.313Z"
-    },
-    "218fb105a6150f98": {
-      "url": "https://spectrum.ieee.org/delhi-electricity-loss",
-      "summaryJa": [
-        "How Delhi cut electricity loss from 50 to 5 percen",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-29T20:19:51.313Z"
-    },
-    "39c7a6b043327be1": {
-      "url": "https://openai.com/index/introducing-dots/",
-      "summaryJa": [
-        "Dots: Always-on agents",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-29T20:19:51.313Z"
-    },
-    "303eacdd5870b44a": {
-      "url": "https://github.com/daisyaudio/DaisySP",
-      "summaryJa": [
-        "A Powerful DSP Library in C++",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-29T20:19:51.313Z"
-    },
     "aeb962664b95929c": {
       "url": "https://tech-lab.sios.jp/archives/54936",
       "summaryJa": [
@@ -16470,6 +16362,114 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-28T20:23:14.199Z"
+    },
+    "57c643d899b62ea2": {
+      "url": "https://zenn.dev/trailfusionai/articles/mochi-diary-002",
+      "summaryJa": [
+        "12月14日、AIの答えは「4層は、この大きさのままでは入りません」でした。",
+        "12月26日の朝4時36分、4層の基板の配線が終わりました。",
+        "つながっていない線は0本、間隔の違反も0件です。"
+      ],
+      "cachedAt": "2026-12-29T02:49:43.982Z"
+    },
+    "6c7adad3fd2686fe": {
+      "url": "https://qiita.com/himajisan/items/1862a1ca4869a4ecfa3e",
+      "summaryJa": [
+        "はじめに AIと作っている歯車のソフトに、「関所」を付けました。",
+        "Gコードを書き出すたびに、実際に刷れたGコードと比べて、外れていれば「刷るな」と止める仕組みです。",
+        "作っているのは、ミニッツ用の小さな歯車（モジュール0."
+      ],
+      "cachedAt": "2026-12-29T02:49:43.982Z"
+    },
+    "19bd8c8e89ddf607": {
+      "url": "https://zenn.dev/kojisumiyoshi/articles/ai-review-failures-not-repeated",
+      "summaryJa": [
+        "レビューで見つかった間違いを AI に直させ、「次から気をつけて」と指示ファイルにも書いた。",
+        "それなのに、数日後に同じ間違いがまた出てくる。",
+        "AI にコードを任せていると、よくあることではないでしょうか。"
+      ],
+      "cachedAt": "2026-12-29T02:49:43.982Z"
+    },
+    "6953ff424c07c80c": {
+      "url": "https://zenn.dev/tnivelab/articles/5fe0e7edcd27dd",
+      "summaryJa": [
+        "画面のない ESP32 を別の場所へ持って行くと、Wi-Fi が変わってつながりません。",
+        "接続先を WiFi.",
+        "begin(\"ssid\", \"password\") に書いていたので、そのたびに USB をつないで書き直していました。"
+      ],
+      "cachedAt": "2026-12-29T02:49:43.982Z"
+    },
+    "7f95b45af7b31843": {
+      "url": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
+      "summaryJa": [
+        "Although panel voltage meters do not seem like such an exciting component in gen",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-29T02:49:43.982Z"
+    },
+    "bde547f213a03248": {
+      "url": "https://qiita.com/almighty3d/items/ae721cff355be003414b",
+      "summaryJa": [
+        "Blender や AI 3D 生成ツール、CAD から書き出した STL ファイルを Bambu Studio や OrcaSlicer、Cura に読み込む",
+        ".",
+        "."
+      ],
+      "cachedAt": "2026-12-29T02:49:43.982Z"
+    },
+    "ca201dcb3d922024": {
+      "url": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+      "summaryJa": [
+        "The 40th Chaos Communication Congress (40c3) is on, and interesting talks are st",
+        "On day one, [Daniel von Kirschten] and [maxdos] dropped their work on the closed",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-29T02:49:43.982Z"
+    },
+    "bfe3e28c58537926": {
+      "url": "https://hackaday.com/2026/12/28/the-noise-reduction-systems-that-addressed-audio-tapes-flaws/",
+      "summaryJa": [
+        "Analog audio tapes work by magnetizing iron granules to reproduce a recorded vol",
+        "Subsequently, a read head can pick up this pattern and recreate the signal, whic",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-29T02:49:43.982Z"
+    },
+    "aefed3aff1e4be00": {
+      "url": "https://zenn.dev/ai_jikatsu_log/articles/windows-ai-cp932-shell-traps",
+      "summaryJa": [
+        "ナギです。",
+        "AI（Claude）に副業運営を任せる実験を、Windows の PC で続けています。",
+        "AI に作業を任せると、Bash、PowerShell、Python を行ったり来たりしながらコマンドを実行していきます。"
+      ],
+      "cachedAt": "2026-12-29T02:49:43.982Z"
+    },
+    "48ecf1d4d84c94e6": {
+      "url": "https://zenn.dev/satoh_y_0323/articles/ef51c85a8b44d4",
+      "summaryJa": [
+        "前回の記事で、Claude Code に Issue を渡して PR まで作らせるハーネス、Okloom（オーケールーム）の v0.",
+        "3.",
+        "0 を紹介しました。"
+      ],
+      "cachedAt": "2026-12-29T02:49:43.982Z"
+    },
+    "9eb6c801cdcefa5b": {
+      "url": "https://zenn.dev/15/articles/1899635124a266",
+      "summaryJa": [
+        "個人用メモ。",
+        "提供している会社の知名度が高いものはだいたい全部入っていると思います。",
+        "逆にデザインシステムが有名でも会社自体の知名度が日本で低いものは入れてないです。"
+      ],
+      "cachedAt": "2026-12-29T02:49:43.982Z"
+    },
+    "9d9e29e201b50d31": {
+      "url": "https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/",
+      "summaryJa": [
+        "Combining the advantages of quadcopters and RC airplanes into a single machine w",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-29T02:49:43.982Z"
     }
   }
 }
