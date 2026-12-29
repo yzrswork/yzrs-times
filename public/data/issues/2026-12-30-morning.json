@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 345,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-30",
+  "dateDisplay": "Wednesday, December 30, 2026",
+  "pressTimeJst": "2026-12-30 05:00",
+  "generatedAt": "2026-12-29T20:17:45.163Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "独自入力の仕込みと環境の再整備",
+    "note": "自作IMEの試行やCLIツールの統廃合など、身の回りの作業環境を自分の手で作り替える工夫が揃いました。"
+  },
+  "editorial": {
+    "comment": "今週は、自分専用のIME作成に挑戦してみるのがおすすめです。LLMを使ってMozcの変換辞書や挙動を自分好みにチューニングすることで、日々のキーボード入力のストレスを解消し、手に馴染む独自の道具を育てるきっかけになります。 —— YZRS Times 編集長",
+    "passedOver": "GoogleのGeminiテスト環境への侵入件や各種スポーツ・芸能の急上昇ワードは見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "晴れ時々曇り",
+    "icon": "partly-cloudy",
+    "tempMax": 9,
+    "tempMin": 3,
+    "precipChancePct": 0
+  },
+  "market": {
+    "fearGreed": {
+      "value": 12,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 47896,
+        "priceJpy": 7795400,
+        "change24hPct": -1.54,
+        "sparkline7d": [
+          45406.52,
+          47005.33,
+          49346.61,
+          49192.07,
+          49748.3,
+          48492.07,
+          47926.77
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1532.88,
+        "priceJpy": 249485,
+        "change24hPct": -1.23,
+        "sparkline7d": [
+          1481.41,
+          1524.4,
+          1564.23,
+          1566.11,
+          1591.61,
+          1538.33,
+          1532.76
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.109537,
+        "priceJpy": 17.83,
+        "change24hPct": -0.67,
+        "sparkline7d": [
+          0.111613,
+          0.115192,
+          0.119891,
+          0.11503,
+          0.115957,
+          0.109825,
+          0.109306
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 178.7,
+        "priceJpy": 29084,
+        "change24hPct": -1.23,
+        "sparkline7d": [
+          177.83,
+          182.73,
+          184.24,
+          184.26,
+          186.33,
+          181.16,
+          179.11
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-25ea9f7b",
+    "hatebu-it-1594fae6",
+    "yahoo-topics-1fde62cd"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-world-ab31a7ee",
+        "nhk-top-2694e34d"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hn-front-1bc2cfae",
+        "hatebu-it-a3c20c41"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-0109c86e",
+        "gtrends-jp-c74f54b1"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-25ea9f7b",
+      "title": "自分専用 IME は良いぞという話 - NyaRuRuが地球にいたころ",
+      "url": "https://nyaruru.hatenablog.com/entry/2026/12/28/181923",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-29T06:40:17.000Z",
+      "summaryJa": [
+        "自分専用なので mozc を参考にオレオレの IME を LLM で作らせたら、なんかこれでいいかも .",
+        ".",
+        "."
+      ],
+      "category": "programming",
+      "keywords": [
+        "自分専用",
+        "IME",
+        "NyaRuRuが地球にいたころ"
+      ],
+      "heat": {
+        "temperature": 84,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 143,
+          "ageHours": 14,
+          "crossSources": 1,
+          "velocity": 10.5
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-1594fae6",
+      "title": "mise がすごい進化していた",
+      "url": "https://tellme.tokyo/post/2026/12/28/mise-evolution/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-29T05:27:10.000Z",
+      "summaryJa": [
+        "top 5 software releases this year: 1.",
+        "mise bootstrap (replace ansible, homebrew, setup scripts) 2.",
+        "mise dot (replace chezmoi/stow) 3."
+      ],
+      "category": "programming",
+      "keywords": [
+        "mise"
+      ],
+      "heat": {
+        "temperature": 80,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 113,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 7.6
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-1fde62cd",
+      "title": "元日は冬の嵐 道路への影響に注意",
+      "url": "https://news.yahoo.co.jp/pickup/6608100?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-29T13:55:16.000Z",
+      "summaryJa": [
+        "元日は冬の嵐 道路への影響に注意",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "元日は冬の嵐",
+        "道路への影響に注意"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-ab31a7ee",
+      "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-29T20:10:14.000Z",
+      "summaryJa": [
+        "アメリカによるキューバへの軍事攻撃をめぐり、国連の安全保障理事会で緊急会合が開かれ、アメリカの代表が攻撃は正当だと主張した一方、各国からは国際法違反だとする非難",
+        "出典: NHKニュース 国際",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "アメリカのキューバ攻撃で安保理会合",
+        "国際法違反の指摘相次ぐ"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-2694e34d",
+      "title": "ストーカーの再犯防止プログラム義務化で予算計上 警察庁",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99344",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-29T19:56:59.000Z",
+      "summaryJa": [
+        "つきまとい行為などから発展するストーカー被害を防ごうと、警察庁は命令に従わず行為を繰り返すなどした一定の加害者に「再犯防止プログラム」の受講を義務づける方向で検",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "警察庁"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-1bc2cfae",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-29T15:45:09.000Z",
+      "summaryJa": [
+        "Marlin-4B, 2.6 GB model beating Mistral 24B and Ge",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Marlin",
+        "4B",
+        "GB",
+        "model",
+        "beating"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 316,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 69.6
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-a3c20c41",
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-29T03:07:07.000Z",
+      "summaryJa": [
+        "米Anthropicは、AIサービス「Claude」のデスクトップアプリで実施していた不正利用防止のためのテストを終了し、関連コードを削除するアップデートを配信",
+        "ユーザーへの事前説明なしに広範な端末情報を収集できるモジュールを組み込んでいたことが外部の開発者の調査で明らかになり、批判が広がっていた。",
+        "同社は公式."
+      ],
+      "category": "programming",
+      "keywords": [
+        "Claude",
+        "アプリに未公表の端末情報収集モジュール",
+        "Anthropicが削除",
+        "経緯説明"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 214,
+          "ageHours": 17,
+          "crossSources": 1,
+          "velocity": 12.5
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-0109c86e",
+      "title": "新型ムーヴ",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%96%B0%E5%9E%8B%E3%83%A0%E3%83%BC%E3%83%B4",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-29T15:20:00.000Z",
+      "summaryJa": [
+        "新型ムーヴ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "新型ムーヴ"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-c74f54b1",
+      "title": "巡航ミサイル",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%B7%A1%E8%88%AA%E3%83%9F%E3%82%B5%E3%82%A4%E3%83%AB",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-29T17:40:00.000Z",
+      "summaryJa": [
+        "巡航ミサイル",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "巡航ミサイル"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-8820f1db",
+      "title": "okalachev/flix — Making an ESP32-based quadcopter from scratch",
+      "url": "https://github.com/okalachev/flix",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-29T17:11:07Z",
+      "summaryJa": [
+        "Making an ESP32-based quadcopter from scratch",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "okalachev/flix",
+        "ESP32",
+        "based",
+        "quadcopter",
+        "scratch"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "ESP32を用いてゼロからクアッドコプターを作り上げる工程が丁寧にまとめられたリポジトリです。市販製品にはない物理的な基板設計と制御コードの組み合わせは、手元のハードウェア工作の意欲を強く刺激します。"
+  },
+  "unavailableSources": []
+}

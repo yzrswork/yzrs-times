@@ -407,6 +407,13 @@
       "edition": "midday",
       "theme": "未然に止める関所と基板の削ぎ落とし",
       "path": "issues/2026-12-29-midday.json"
+    },
+    {
+      "issueNo": 345,
+      "date": "2026-12-30",
+      "edition": "morning",
+      "theme": "独自入力の仕込みと環境の再整備",
+      "path": "issues/2026-12-30-morning.json"
     }
   ]
 }
