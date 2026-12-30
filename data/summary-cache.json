@@ -1,69 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "0241e600b90d751e": {
-      "url": "https://github.com/magnitudedev/magnitude",
-      "summaryJa": [
-        "Hey HN, Anders and Tom here.",
-        "We&#x27;re building Magnitude, an inference engine for agents that optimizes its",
-        "It works on Mac, Linux, and Windows on any hardware and is up to 2x faster than "
-      ],
-      "cachedAt": "2026-09-30T20:21:08.481Z"
-    },
-    "df6184290abef315": {
-      "url": "https://speakerdeck.com/minodriven/designing-for-code-reading",
-      "summaryJa": [
-        "このイベントの登壇資料です。",
-        "今こそ聞きたいソフトウェア設計 #2 設計次第で、AIコードの読む量は減らせる https://findy.",
-        "connpass."
-      ],
-      "cachedAt": "2026-09-30T20:21:08.481Z"
-    },
-    "2b6e2570426431fc": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20261001de53511",
-      "summaryJa": [
-        "UAE＝アラブ首長国連邦からイスラエルに向かっていた旅客機が9月30日、ハイジャックなどを知らせる信号を出したあと緊急着陸しました。",
-        "イスラエルのネタニヤフ首相は、操縦士の1人が別の操縦士を刺し、墜落を…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-30T20:21:08.481Z"
-    },
-    "11c3f855c6694823": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20261001de53501",
-      "summaryJa": [
-        "イラクで、過激派組織IS＝イスラミックステートに対応するために駐留を続けてきたアメリカ軍は9月30日、部隊の撤退が完了したと発表しました。",
-        "ただ、隣国イランへの軍事作戦のあと活動を活発化させてきたイラン…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-30T20:21:08.481Z"
-    },
-    "6932f960e711a7f1": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20261001de53505",
-      "summaryJa": [
-        "10月5日に召集される臨時国会に政府が提出する方針の、食料品の消費税減税に関する法案の概要が明らかになりました。",
-        "2027年4月から2年間、税率を1％に引き下げるとともに、所得に応じた給付を行い、内閣府…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-30T20:21:08.482Z"
-    },
-    "4ac4cbd4817eb198": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20260930de53266",
-      "summaryJa": [
-        "東京 渋谷で58年にわたって営業を続けてきたデパートの「西武渋谷店」が9月30日、閉店しました。",
-        "最先端の文化や流行を発信する街のシンボルとして知られてきましたが、今回の閉店によって渋谷から大型のデ…",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-30T20:21:08.482Z"
-    },
-    "a862c30df08816be": {
-      "url": "https://forest.watch.impress.co.jp/docs/news/2144295.html",
-      "summaryJa": [
-        "「WSL 3.0」がリリース、3カ月のテストを経て「WSL containers」が正式版に／「Do",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-09-30T20:21:08.482Z"
-    },
     "2a33cf085b1be50e": {
       "url": "https://www.itmedia.co.jp/news/article/2610/01/2000001907/",
       "summaryJa": [
@@ -16488,6 +16425,96 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-29T20:18:26.981Z"
+    },
+    "033d7cb9d6775cdc": {
+      "url": "https://zenn.dev/hifn/articles/3d-printer-evolution-ender3-octoprint",
+      "summaryJa": [
+        "エントリー向けFDM（熱溶解積層方式）3Dプリンタは，今や2〜3万円台から手に入る非常に身近な工作ツールとなりました．筆者の作業場でも「Creality End",
+        ".",
+        "."
+      ],
+      "cachedAt": "2026-12-30T02:52:05.086Z"
+    },
+    "59693d1ae115e5dd": {
+      "url": "https://zenn.dev/aiworkcanvas/articles/broken-hook-says-no-error",
+      "summaryJa": [
+        "Claude Code には、コマンドを打つ直前に割り込んで、危ない物を止める仕組みがあります。",
+        "フックといいます。",
+        "私はこれを「見張り」と呼んで、入り口に立つ係のように使っています。"
+      ],
+      "cachedAt": "2026-12-30T02:52:05.086Z"
+    },
+    "2f71d7d40d8c609d": {
+      "url": "https://zenn.dev/heki1224/articles/xiao-sensor-agent",
+      "summaryJa": [
+        "普段使っているAIエージェントは、こちらの部屋のことを何も知りません。",
+        "温度も、明るさも、音も。",
+        "こちらが「寒い」と言えば相づちは返ってきますが、それはこちらの言葉を拾っているだけで、外界を持っているわけではないんですよね。"
+      ],
+      "cachedAt": "2026-12-30T02:52:05.086Z"
+    },
+    "31832ca0831c9813": {
+      "url": "https://zenn.dev/seshat/articles/81fe77b8384e55",
+      "summaryJa": [
+        "今では、地球の裏側にいる人ともスマートフォンひとつで簡単に会話ができます。",
+        "しかし、今から100年ほど前、海外の人と直接通信することは、一般の人々にとって夢のような話でした。",
+        "そんな時代に、手作りの無線機を使い、わずか数ワットの電力で世界との交信に挑んでいた人々がいました。"
+      ],
+      "cachedAt": "2026-12-30T02:52:05.086Z"
+    },
+    "98ba457a21440214": {
+      "url": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
+      "summaryJa": [
+        "The key to an ideal batch of microwave popcorn is knowing when to stop; the idea",
+        "…read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-30T02:52:05.086Z"
+    },
+    "83a1c61c02daec6a": {
+      "url": "https://qiita.com/himajisan/items/4fef9ae44913a5c171c5",
+      "summaryJa": [
+        "はじめに 歯車の設計をAIと直していたら、いつの間にか直す目的が入れ替わっていました。",
+        "本当の目的は「前進で使う歯面の圧力角をそろえること」です。",
+        "それが途中から「歯の太さをそろえること」になっていました。"
+      ],
+      "cachedAt": "2026-12-30T02:52:05.086Z"
+    },
+    "71ffab9bd4af37b5": {
+      "url": "https://zenn.dev/evertonresende/articles/03630bab88341d",
+      "summaryJa": [
+        "エージェントが短いターンで動き、人間がコマンドを1つずつ承認していた時期は、CLAUDE.",
+        "md に IMPORTANT や NEVER と書くだけでも機能しているように見えました。",
+        "しかし数時間規模の無人・並列セッションになると、プロンプトの文面だけでは不変条件（invariants）を維持できません。"
+      ],
+      "cachedAt": "2026-12-30T02:52:05.086Z"
+    },
+    "a1f70bcd43014d58": {
+      "url": "https://zenn.dev/go_0827/articles/24f7a4920317c8",
+      "summaryJa": [
+        "AIと新しい会話を始めると、前の会話で決めたことが全部は引き継がれません。",
+        "別のAIに替えると、最初から説明し直しです。",
+        "そこで、決めたことと次にやることをObsidianのノートに書き、どのAIにもそこから読ませています。"
+      ],
+      "cachedAt": "2026-12-30T02:52:05.086Z"
+    },
+    "af527eb9d2d48482": {
+      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+      "summaryJa": [
+        "たとえば、使っていない変数があると lint が警告します。",
+        "すると AI は、変数を消さずに、警告を隠すコメントを足して済ませることがあります。",
+        "hook があれば、こうしたコメントを書こうとした時点で止まります。"
+      ],
+      "cachedAt": "2026-12-30T02:52:05.086Z"
+    },
+    "7b6b3f9cdbcdcff6": {
+      "url": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
+      "summaryJa": [
+        "【ニューヨーク=今堀祥和】米グーグルは29日、生成AI（人工知能）「Gemini（ジェミニ）」のプログラムコードがサイバー攻撃を受けて外部に流出したと発表した。",
+        "従業員の認証情報に関わる脆弱性を悪用されたという。",
+        "英紙フィナンシャル・タイムズ（FT）は同日、米連邦捜査局（FBI）が捜査に乗り出したと報じた。"
+      ],
+      "cachedAt": "2026-12-30T02:52:05.086Z"
     }
   }
 }

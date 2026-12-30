@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-4a992d3e",
-      "url": "https://github.com/pschatzmann/ESP32-A2DP",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "github-gems-af27f1c6",
-      "url": "https://github.com/earlephilhower/ESP8266Audio",
-      "date": "2026-11-30"
-    },
-    {
       "id": "github-gems-a2ac0310",
       "url": "https://github.com/ailyProject/aily-builder",
       "date": "2026-12-01"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-8820f1db",
       "url": "https://github.com/okalachev/flix",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "github-gems-ebd51f8b",
+      "url": "https://github.com/pschatzmann/arduino-audio-tools",
       "date": "2026-12-30"
     }
   ]

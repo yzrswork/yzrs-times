@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "issueNo": 345,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 346,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2026-12-30",
   "dateDisplay": "Wednesday, December 30, 2026",
-  "pressTimeJst": "2026-12-30 05:00",
-  "generatedAt": "2026-12-29T20:17:45.163Z",
+  "pressTimeJst": "2026-12-30 12:00",
+  "generatedAt": "2026-12-30T02:47:34.745Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
-    "model": "gemini-3.5-flash",
+    "model": "gemini-3.1-flash-lite",
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "独自入力の仕込みと環境の再整備",
-    "note": "自作IMEの試行やCLIツールの統廃合など、身の回りの作業環境を自分の手で作り替える工夫が揃いました。"
+    "title": "卓上環境の自動化と物理の再調整",
+    "note": "デジタルなAIエージェントの制御を、物理的なセンサーや治具と接続し、作業空間を自分仕様に更新する一日。"
   },
   "editorial": {
-    "comment": "今週は、自分専用のIME作成に挑戦してみるのがおすすめです。LLMを使ってMozcの変換辞書や挙動を自分好みにチューニングすることで、日々のキーボード入力のストレスを解消し、手に馴染む独自の道具を育てるきっかけになります。 —— YZRS Times 編集長",
-    "passedOver": "GoogleのGeminiテスト環境への侵入件や各種スポーツ・芸能の急上昇ワードは見送りました。",
+    "comment": "今週は、自身の作業場に温湿度センサーを設置し、そのデータをAIエージェントにフィードバックする仕組みを作ってみるのがおすすめです。AIに現在の環境を知ってもらうことで、作業効率の低下や熱暴走の予兆をエージェントに判断させるという、一歩踏み込んだ環境構築に挑戦できます。 —— YZRS Times 編集長",
+    "passedOver": "Googleのコード流出関連のニュースは、セキュリティ対策の動向として重要ですが、今回は類似のニュースが複数あったため、個別の詳細よりも対策のあり方に焦点を当てた記事のみを優先しました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
@@ -32,182 +32,260 @@
   },
   "market": {
     "fearGreed": {
-      "value": 12,
+      "value": 10,
       "label": "Extreme Fear"
     },
     "coins": [
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 47896,
-        "priceJpy": 7795400,
-        "change24hPct": -1.54,
+        "priceUsd": 48075,
+        "priceJpy": 7824086,
+        "change24hPct": -1.63,
         "sparkline7d": [
-          45406.52,
-          47005.33,
-          49346.61,
-          49192.07,
-          49748.3,
-          48492.07,
-          47926.77
+          47181.95,
+          47710.71,
+          50346.77,
+          49405.9,
+          49877.34,
+          48633.16,
+          48145.39
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1532.88,
-        "priceJpy": 249485,
-        "change24hPct": -1.23,
+        "priceUsd": 1540.39,
+        "priceJpy": 250693,
+        "change24hPct": -2,
         "sparkline7d": [
-          1481.41,
-          1524.4,
-          1564.23,
-          1566.11,
-          1591.61,
-          1538.33,
-          1532.76
+          1522.94,
+          1543.49,
+          1595.92,
+          1577.05,
+          1594.84,
+          1554.1,
+          1540.16
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.109537,
-        "priceJpy": 17.83,
-        "change24hPct": -0.67,
+        "priceUsd": 0.109263,
+        "priceJpy": 17.78,
+        "change24hPct": -2.26,
         "sparkline7d": [
-          0.111613,
-          0.115192,
-          0.119891,
-          0.11503,
-          0.115957,
-          0.109825,
-          0.109306
+          0.113779,
+          0.115406,
+          0.120711,
+          0.116233,
+          0.114689,
+          0.110341,
+          0.10964
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 178.7,
-        "priceJpy": 29084,
-        "change24hPct": -1.23,
+        "priceUsd": 178.87,
+        "priceJpy": 29111,
+        "change24hPct": -4.19,
         "sparkline7d": [
-          177.83,
-          182.73,
-          184.24,
-          184.26,
-          186.33,
-          181.16,
-          179.11
+          181.08,
+          183.29,
+          189.22,
+          185.68,
+          188.02,
+          181.19,
+          178.73
         ]
       }
     ]
   },
   "top": [
-    "hatebu-it-25ea9f7b",
-    "hatebu-it-1594fae6",
-    "yahoo-topics-1fde62cd"
+    "zenn-3dprinter-033d7cb9",
+    "zenn-claudecode-59693d1a",
+    "zenn-denshi-2f71d7d4"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-world-ab31a7ee",
-        "nhk-top-2694e34d"
+        "zenn-denshi-31832ca0",
+        "hackaday-98ba457a"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
       "articleIds": [
-        "hn-front-1bc2cfae",
-        "hatebu-it-a3c20c41"
+        "qiita-3dprinter-83a1c61c"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "repair",
+      "title": "直す",
       "articleIds": [
-        "gtrends-jp-0109c86e",
-        "gtrends-jp-c74f54b1"
+        "hackaday-repair-300ecb27"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-71ffab9b",
+        "zenn-claudecode-a1f70bcd"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-af527eb9",
+        "hatebu-it-7b6b3f9c"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hatebu-it-25ea9f7b",
-      "title": "自分専用 IME は良いぞという話 - NyaRuRuが地球にいたころ",
-      "url": "https://nyaruru.hatenablog.com/entry/2026/12/28/181923",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-29T06:40:17.000Z",
+      "id": "zenn-3dprinter-033d7cb9",
+      "title": "格安3Dプリンタを「AIが自律稼働する工房」へ進化させる：遠隔化・電源断リカバリ・糸引き対策の全記録",
+      "url": "https://zenn.dev/hifn/articles/3d-printer-evolution-ender3-octoprint",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-28T11:00:05.000Z",
       "summaryJa": [
-        "自分専用なので mozc を参考にオレオレの IME を LLM で作らせたら、なんかこれでいいかも .",
+        "エントリー向けFDM（熱溶解積層方式）3Dプリンタは，今や2〜3万円台から手に入る非常に身近な工作ツールとなりました．筆者の作業場でも「Creality End",
         ".",
         "."
       ],
-      "category": "programming",
+      "category": "3dprint",
       "keywords": [
-        "自分専用",
-        "IME",
-        "NyaRuRuが地球にいたころ"
+        "AIが自律稼働する工房",
+        "電源断リカバリ",
+        "糸引き対策の全記録"
       ],
       "heat": {
-        "temperature": 84,
+        "temperature": 43,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 143,
-          "ageHours": 14,
+          "hatebuCount": 0,
+          "ageHours": 40,
           "crossSources": 1,
-          "velocity": 10.5
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "hatebu-it-1594fae6",
-      "title": "mise がすごい進化していた",
-      "url": "https://tellme.tokyo/post/2026/12/28/mise-evolution/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-29T05:27:10.000Z",
+      "id": "zenn-claudecode-59693d1a",
+      "title": "AI の見張りをわざと壊したら「エラーは出ていません」と返ってきた。足りなかったのは設定の1行",
+      "url": "https://zenn.dev/aiworkcanvas/articles/broken-hook-says-no-error",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-29T16:54:07.000Z",
       "summaryJa": [
-        "top 5 software releases this year: 1.",
-        "mise bootstrap (replace ansible, homebrew, setup scripts) 2.",
-        "mise dot (replace chezmoi/stow) 3."
+        "Claude Code には、コマンドを打つ直前に割り込んで、危ない物を止める仕組みがあります。",
+        "フックといいます。",
+        "私はこれを「見張り」と呼んで、入り口に立つ係のように使っています。"
       ],
-      "category": "programming",
+      "category": "workflow",
       "keywords": [
-        "mise"
+        "AI",
+        "エラーは出ていません",
+        "足りなかったのは設定の1行"
       ],
       "heat": {
-        "temperature": 80,
+        "temperature": 52,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 113,
-          "ageHours": 15,
+          "hatebuCount": 0,
+          "ageHours": 10,
           "crossSources": 1,
-          "velocity": 7.6
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "yahoo-topics-1fde62cd",
-      "title": "元日は冬の嵐 道路への影響に注意",
-      "url": "https://news.yahoo.co.jp/pickup/6608100?source=rss",
-      "source": "Yahoo!ニュース トピックス",
-      "sourceId": "yahoo-topics",
-      "publishedAt": "2026-12-29T13:55:16.000Z",
+      "id": "zenn-denshi-2f71d7d4",
+      "title": "AIエージェントに部屋の温度を届ける。XIAO ESP32S3でセンサーをつないだ",
+      "url": "https://zenn.dev/heki1224/articles/xiao-sensor-agent",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-29T06:50:44.000Z",
       "summaryJa": [
-        "元日は冬の嵐 道路への影響に注意",
-        "出典: Yahoo!ニュース トピックス",
+        "普段使っているAIエージェントは、こちらの部屋のことを何も知りません。",
+        "温度も、明るさも、音も。",
+        "こちらが「寒い」と言えば相づちは返ってきますが、それはこちらの言葉を拾っているだけで、外界を持っているわけではないんですよね。"
+      ],
+      "category": "make",
+      "keywords": [
+        "AIエージェントに部屋の温度を届ける",
+        "XIAO",
+        "ESP32S3でセンサーをつないだ"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 20,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-31832ca0",
+      "title": "「鬼ヶ島」「赤大根」から世界へ！ 日本アマチュア無線黎明期の熱すぎる挑戦者たち",
+      "url": "https://zenn.dev/seshat/articles/81fe77b8384e55",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-29T09:52:41.000Z",
+      "summaryJa": [
+        "今では、地球の裏側にいる人ともスマートフォンひとつで簡単に会話ができます。",
+        "しかし、今から100年ほど前、海外の人と直接通信することは、一般の人々にとって夢のような話でした。",
+        "そんな時代に、手作りの無線機を使い、わずか数ワットの電力で世界との交信に挑んでいた人々がいました。"
+      ],
+      "category": "make",
+      "keywords": [
+        "鬼ヶ島",
+        "赤大根"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 17,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-98ba457a",
+      "title": "How To Detect Microwave Popcorn Pops Reliably",
+      "url": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-29T21:00:08.000Z",
+      "summaryJa": [
+        "The key to an ideal batch of microwave popcorn is knowing when to stop; the idea",
+        "…read more",
         "詳細は元記事を参照してください。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "元日は冬の嵐",
-        "道路への影響に注意"
+        "Detect",
+        "Microwave",
+        "Popcorn",
+        "Pops",
+        "Reliably"
       ],
       "heat": {
         "temperature": 53,
@@ -222,28 +300,28 @@
       "image": null
     },
     {
-      "id": "nhk-world-ab31a7ee",
-      "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
-      "source": "NHKニュース 国際",
-      "sourceId": "nhk-world",
-      "publishedAt": "2026-12-29T20:10:14.000Z",
+      "id": "qiita-3dprinter-83a1c61c",
+      "title": "AIと歯車を直していたら、目的が入れ替わっていた",
+      "url": "https://qiita.com/himajisan/items/4fef9ae44913a5c171c5",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-12-29T02:43:19.000Z",
       "summaryJa": [
-        "アメリカによるキューバへの軍事攻撃をめぐり、国連の安全保障理事会で緊急会合が開かれ、アメリカの代表が攻撃は正当だと主張した一方、各国からは国際法違反だとする非難",
-        "出典: NHKニュース 国際",
-        "詳細は元記事を参照してください。"
+        "はじめに 歯車の設計をAIと直していたら、いつの間にか直す目的が入れ替わっていました。",
+        "本当の目的は「前進で使う歯面の圧力角をそろえること」です。",
+        "それが途中から「歯の太さをそろえること」になっていました。"
       ],
-      "category": "news",
+      "category": "general",
       "keywords": [
-        "アメリカのキューバ攻撃で安保理会合",
-        "国際法違反の指摘相次ぐ"
+        "AIと歯車を直していたら",
+        "目的が入れ替わっていた"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 47,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 24,
           "crossSources": 1,
           "velocity": 0
         }
@@ -251,27 +329,28 @@
       "image": null
     },
     {
-      "id": "nhk-top-2694e34d",
-      "title": "ストーカーの再犯防止プログラム義務化で予算計上 警察庁",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99344",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-29T19:56:59.000Z",
+      "id": "hackaday-repair-300ecb27",
+      "title": "A Hazeltine 1420 Lives Again",
+      "url": "https://hackaday.com/2026/11/14/a-hazeltine-1420-lives-again/",
+      "source": "Hackaday Repair Hacks",
+      "sourceId": "hackaday-repair",
+      "publishedAt": "2026-11-14T18:00:19.000Z",
       "summaryJa": [
-        "つきまとい行為などから発展するストーカー被害を防ごうと、警察庁は命令に従わず行為を繰り返すなどした一定の加害者に「再犯防止プログラム」の受講を義務づける方向で検",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
+        "There was a time when buying a computer also meant picking out a compatible term",
+        "There were many to choose from, some good and some bad.",
+        "While we were partial …read more"
       ],
-      "category": "news",
+      "category": "repair",
       "keywords": [
-        "警察庁"
+        "Hazeltine",
+        "Lives"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 40,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 1089,
           "crossSources": 1,
           "velocity": 0
         }
@@ -279,120 +358,120 @@
       "image": null
     },
     {
-      "id": "hn-front-1bc2cfae",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-29T15:45:09.000Z",
+      "id": "zenn-claudecode-71ffab9b",
+      "title": "防御的プロンプトから決定論的ハーネスへ：Claude Code・Stripe・OpenAIに共通する設計原則",
+      "url": "https://zenn.dev/evertonresende/articles/03630bab88341d",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-29T17:24:18.000Z",
       "summaryJa": [
-        "Marlin-4B, 2.6 GB model beating Mistral 24B and Ge",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
+        "エージェントが短いターンで動き、人間がコマンドを1つずつ承認していた時期は、CLAUDE.",
+        "md に IMPORTANT や NEVER と書くだけでも機能しているように見えました。",
+        "しかし数時間規模の無人・並列セッションになると、プロンプトの文面だけでは不変条件（invariants）を維持できません。"
       ],
-      "category": "tech",
+      "category": "workflow",
       "keywords": [
-        "Marlin",
-        "4B",
-        "GB",
-        "model",
-        "beating"
+        "Code",
+        "Stripe",
+        "OpenAIに共通する設計原則"
       ],
       "heat": {
-        "temperature": 82,
+        "temperature": 52,
         "signals": {
-          "hnPoints": 316,
+          "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 5,
+          "ageHours": 9,
           "crossSources": 1,
-          "velocity": 69.6
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "hatebu-it-a3c20c41",
-      "title": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
-      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "id": "zenn-claudecode-a1f70bcd",
+      "title": "Obsidianを複数のAIの記憶にする：知識の保管の記録（2026年12月）",
+      "url": "https://zenn.dev/go_0827/articles/24f7a4920317c8",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-29T16:34:09.000Z",
+      "summaryJa": [
+        "AIと新しい会話を始めると、前の会話で決めたことが全部は引き継がれません。",
+        "別のAIに替えると、最初から説明し直しです。",
+        "そこで、決めたことと次にやることをObsidianのノートに書き、どのAIにもそこから読ませています。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "2026年12月"
+      ],
+      "heat": {
+        "temperature": 57,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-af527eb9",
+      "title": "2026年 AIハーネスの学びをまとめてみた",
+      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
       "source": "はてなブックマーク テクノロジー",
       "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-29T03:07:07.000Z",
+      "publishedAt": "2026-12-29T21:06:24.000Z",
       "summaryJa": [
-        "米Anthropicは、AIサービス「Claude」のデスクトップアプリで実施していた不正利用防止のためのテストを終了し、関連コードを削除するアップデートを配信",
-        "ユーザーへの事前説明なしに広範な端末情報を収集できるモジュールを組み込んでいたことが外部の開発者の調査で明らかになり、批判が広がっていた。",
-        "同社は公式."
+        "たとえば、使っていない変数があると lint が警告します。",
+        "すると AI は、変数を消さずに、警告を隠すコメントを足して済ませることがあります。",
+        "hook があれば、こうしたコメントを書こうとした時点で止まります。"
       ],
       "category": "programming",
       "keywords": [
-        "Claude",
-        "アプリに未公表の端末情報収集モジュール",
-        "Anthropicが削除",
-        "経緯説明"
+        "2026年",
+        "AIハーネスの学びをまとめてみた"
       ],
       "heat": {
-        "temperature": 85,
+        "temperature": 94,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 214,
-          "ageHours": 17,
-          "crossSources": 1,
-          "velocity": 12.5
+          "hatebuCount": 67,
+          "ageHours": 6,
+          "crossSources": 3,
+          "velocity": 11.8
         }
       },
       "image": null
     },
     {
-      "id": "gtrends-jp-0109c86e",
-      "title": "新型ムーヴ",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%96%B0%E5%9E%8B%E3%83%A0%E3%83%BC%E3%83%B4",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-29T15:20:00.000Z",
+      "id": "hatebu-it-7b6b3f9c",
+      "title": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出　FBIは捜査 - 日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-29T16:55:56.000Z",
       "summaryJa": [
-        "新型ムーヴ",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
+        "【ニューヨーク=今堀祥和】米グーグルは29日、生成AI（人工知能）「Gemini（ジェミニ）」のプログラムコードがサイバー攻撃を受けて外部に流出したと発表した。",
+        "従業員の認証情報に関わる脆弱性を悪用されたという。",
+        "英紙フィナンシャル・タイムズ（FT）は同日、米連邦捜査局（FBI）が捜査に乗り出したと報じた。"
       ],
-      "category": "trends",
+      "category": "programming",
       "keywords": [
-        "新型ムーヴ"
+        "Google",
+        "AI",
+        "ジェミニ",
+        "FBIは捜査",
+        "日本経済新聞"
       ],
       "heat": {
-        "temperature": 53,
+        "temperature": 86,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 5,
+          "hatebuCount": 137,
+          "ageHours": 10,
           "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-c74f54b1",
-      "title": "巡航ミサイル",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%B7%A1%E8%88%AA%E3%83%9F%E3%82%B5%E3%82%A4%E3%83%AB",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-29T17:40:00.000Z",
-      "summaryJa": [
-        "巡航ミサイル",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "巡航ミサイル"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 3,
-          "crossSources": 1,
-          "velocity": 0
+          "velocity": 13.9
         }
       },
       "image": null
@@ -400,38 +479,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-8820f1db",
-      "title": "okalachev/flix — Making an ESP32-based quadcopter from scratch",
-      "url": "https://github.com/okalachev/flix",
+      "id": "github-gems-ebd51f8b",
+      "title": "pschatzmann/arduino-audio-tools — Audio Tools (a powerful Audio library for Microcontrollers and the Desktop)",
+      "url": "https://github.com/pschatzmann/arduino-audio-tools",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-29T17:11:07Z",
+      "publishedAt": "2026-12-29T22:07:00Z",
       "summaryJa": [
-        "Making an ESP32-based quadcopter from scratch",
+        "Audio Tools (a powerful Audio library for Microcontrollers and the Desktop)",
         "出典: GitHub 小さなOSS",
         "詳細は元記事を参照してください。"
       ],
       "category": "oss",
       "keywords": [
-        "okalachev/flix",
-        "ESP32",
-        "based",
-        "quadcopter",
-        "scratch"
+        "pschatzmann/arduino",
+        "audio",
+        "tools",
+        "powerful",
+        "library"
       ],
       "heat": {
         "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 3,
+          "ageHours": 5,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "ESP32を用いてゼロからクアッドコプターを作り上げる工程が丁寧にまとめられたリポジトリです。市販製品にはない物理的な基板設計と制御コードの組み合わせは、手元のハードウェア工作の意欲を強く刺激します。"
+    "reason": "マイクロコントローラでのオーディオ処理を強力に支援するライブラリで、自作機器の音声出力にすぐ応用できます。物理的な工作とソフトウェアの連携を楽しみたい作り手にとって、手元のESP32で鳴らす音の質を一段引き上げる宝物となるでしょう。"
   },
   "unavailableSources": []
 }
