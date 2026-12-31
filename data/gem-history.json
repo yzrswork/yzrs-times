@@ -300,6 +300,11 @@
       "id": "github-gems-f89c7825",
       "url": "https://github.com/homebridge/docker-homebridge",
       "date": "2026-12-31"
+    },
+    {
+      "id": "github-gems-94f327c8",
+      "url": "https://github.com/Zer0-bit/gaggiuino",
+      "date": "2027-01-01"
     }
   ]
 }

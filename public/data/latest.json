@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "issueNo": 348,
-  "edition": "midday",
-  "editionTitle": "Midday Edition",
-  "date": "2026-12-31",
-  "dateDisplay": "Thursday, December 31, 2026",
-  "pressTimeJst": "2026-12-31 12:00",
-  "generatedAt": "2026-12-31T04:42:29.796Z",
+  "issueNo": 349,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2027-01-01",
+  "dateDisplay": "Friday, January 1, 2027",
+  "pressTimeJst": "2027-01-01 05:00",
+  "generatedAt": "2026-12-31T20:17:41.922Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-flash-latest",
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "手元の物理とエージェントの調律",
-    "note": "AIエージェントの指示を見直し、物理的な装置と連携させる試行の記録を集めました。"
+    "title": "自衛の境界と手元の代替策",
+    "note": "自律エージェントの権限設定を見直しつつ、手元で動かす道具の代替や備えを整える朝の紙面。"
   },
   "editorial": {
-    "comment": "今週は、Claude Code を使った開発で、あえて自動プレイヤーを導入してテストの盲点を探す試みをやってみるのがおすすめです。完璧に見えるテストコードの背後に潜む「適当でもクリアできてしまう」設計上の穴を見つける体験は、自作システムの精度を大きく引き上げるはずです。 —— YZRS Times 編集長",
-    "passedOver": "技術記事以外の個人的なエピソードや、大規模なセキュリティ事件に関する速報は、紙面の実用性とは距離があるため見送りました。",
+    "comment": "今週は、Meta の Muse を動かしている環境の安全設定を見直し、不要な外部権限や自動購入フラグを切り離す作業をやってみるのがおすすめです。日常の雑務を任せるエージェントだからこそ、パスワードを直接渡さない認証経路やスペースごとのコンテキスト境界を一度手作業で点検しておくと、不意の暴走を防いで安心して任せられるようになります。 —— YZRS Times 編集長",
+    "passedOver": "大手AI各社によるデスクトップアプリの通信やトラッキング疑惑に関する複数の告発記事は見送りました（セキュリティ事故・漏えい枠は1本に厳選）。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
-    "summary": "雨",
+    "summary": "霧雨",
     "icon": "rain",
-    "tempMax": 9,
-    "tempMin": 3,
-    "precipChancePct": 98
+    "tempMax": 15,
+    "tempMin": 2,
+    "precipChancePct": 84
   },
   "market": {
     "fearGreed": {
@@ -39,139 +39,191 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 51149,
-        "priceJpy": 8305986,
-        "change24hPct": 6.71,
+        "priceUsd": 49200,
+        "priceJpy": 8013024,
+        "change24hPct": 1.65,
         "sparkline7d": [
-          47116.78,
-          49881.72,
-          49246.56,
-          49902.15,
-          48418.67,
-          48113.21,
-          50980.47
+          48342.63,
+          49860.88,
+          49260.48,
+          47974.81,
+          48284.12,
+          49092.58,
+          49087.62
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1643.34,
-        "priceJpy": 266861,
-        "change24hPct": 6.56,
+        "priceUsd": 1585.93,
+        "priceJpy": 258296,
+        "change24hPct": 1.48,
         "sparkline7d": [
-          1528.1,
-          1578.36,
-          1572.72,
-          1597.83,
-          1539.99,
-          1537.56,
-          1648.03
+          1533.19,
+          1587.9,
+          1578.38,
+          1530.1,
+          1547.9,
+          1585.62,
+          1579.5
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.110504,
-        "priceJpy": 17.94,
-        "change24hPct": 1.41,
+        "priceUsd": 0.106614,
+        "priceJpy": 17.36,
+        "change24hPct": 0.19,
         "sparkline7d": [
-          0.114242,
-          0.121188,
-          0.11557,
-          0.115189,
-          0.109993,
-          0.109827,
-          0.110949
+          0.117397,
+          0.118727,
+          0.114961,
+          0.110782,
+          0.109369,
+          0.109909,
+          0.106415
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 190.14,
-        "priceJpy": 30877,
-        "change24hPct": 6.04,
+        "priceUsd": 183.73,
+        "priceJpy": 29923,
+        "change24hPct": 1.71,
         "sparkline7d": [
-          183.3,
-          187.11,
-          184.61,
-          187.8,
-          181.77,
-          178.98,
-          191.23
+          181.76,
+          187.57,
+          185.57,
+          179.69,
+          181.28,
+          185.67,
+          183.56
         ]
       }
     ]
   },
   "top": [
-    "zenn-3dprinter-c903401d",
-    "zenn-claudecode-649aa6df",
-    "zenn-claudecode-96176bb2"
+    "hatebu-it-7bf785ea",
+    "hatebu-it-116edd78",
+    "nhk-top-fd52efcc"
   ],
   "sections": [
     {
-      "id": "make",
-      "title": "作る",
+      "id": "news",
+      "title": "時事",
       "articleIds": [
-        "hackaday-adb75bbd",
-        "hackaday-061101fa",
-        "hackaday-79aec0b2"
+        "nhk-top-afa85dab",
+        "nhk-top-19d1741f",
+        "yahoo-topics-225d1791"
       ]
     },
     {
-      "id": "3d-printing",
-      "title": "3Dプリンタ",
+      "id": "tech",
+      "title": "世界のテック",
       "articleIds": [
-        "qiita-3dprinter-9b1a4369"
+        "hatebu-it-1f10b72a",
+        "hn-front-8d85d541"
       ]
     },
     {
-      "id": "repair",
-      "title": "直す",
+      "id": "trends",
+      "title": "トレンド",
       "articleIds": [
-        "hackaday-repair-4ac8db05",
-        "hackaday-repair-5c341e17"
-      ]
-    },
-    {
-      "id": "systems",
-      "title": "仕組みにする・残す",
-      "articleIds": [
-        "zenn-claudecode-25bcd2e4"
-      ]
-    },
-    {
-      "id": "tech-buzz",
-      "title": "技術の話題",
-      "articleIds": [
-        "hatebu-it-2621cd4e",
-        "zenn-claudecode-17951ff6"
+        "gtrends-jp-cc080844",
+        "gtrends-jp-5e044272",
+        "gtrends-jp-84e70e2f"
       ]
     }
   ],
   "articles": [
     {
-      "id": "zenn-3dprinter-c903401d",
-      "title": "打倒M◯se！？ 自作経理アシスタントをアシスタント界の王にする（物理）",
-      "url": "https://zenn.dev/tokium_dev/articles/m5dial-assistant-king",
-      "source": "Zenn 3Dプリンター",
-      "sourceId": "zenn-3dprinter",
-      "publishedAt": "2026-12-29T00:00:09.000Z",
+      "id": "hatebu-it-7bf785ea",
+      "title": "Meta「Muse」の危険性と安全設定｜垢BAN・無断購入・住所バレの自衛策",
+      "url": "https://studiomasakaki.com/articles/13180167/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-30T19:52:52.000Z",
       "summaryJa": [
-        "こんにちは、TOKIUMでエンジニア兼PdMをしているFatherScorpionです！",
-        "年末が近づくにつれて、ガジェットを弄りまわしたい欲が煩悩として出てきますよね（？",
-        "）。"
+        "・垢BAN、無断購入、住所バレなど、MetaのAIエージェント「Muse」のやらかし報告と自衛策をまとめて紹介 ・悪意のある第三者がMuseを操る仕組みや「毒ス",
+        ".",
+        "."
       ],
-      "category": "3dprint",
+      "category": "programming",
       "keywords": [
-        "打倒M◯se",
-        "物理"
+        "Meta",
+        "Muse",
+        "無断購入",
+        "住所バレの自衛策"
       ],
       "heat": {
-        "temperature": 40,
+        "temperature": 77,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 286,
+          "ageHours": 24,
+          "crossSources": 1,
+          "velocity": 11.7
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-116edd78",
+      "title": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
+      "url": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-31T11:37:01.000Z",
+      "summaryJa": [
+        "このタスク管理アプリの流れは以下です。",
+        "フロー選択：Chrome拡張のサイドバーから「チェックイン」または「チェックアウト」を選ぶ ステップ実行（チェックイン：13ステップ／チェックアウト：11ステッ",
+        "対象スクリプトとエージェントを切り替えながら反復） 収集：スクリプトでローカルデータを取得 起動：対象Copil."
+      ],
+      "category": "programming",
+      "keywords": [
+        "Claude",
+        "Codeを取り上げられたので",
+        "M365",
+        "Qiita"
+      ],
+      "heat": {
+        "temperature": 80,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 76,
+          "ageHours": 9,
+          "crossSources": 1,
+          "velocity": 8.8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-fd52efcc",
+      "title": "石川 七尾 能登半島地震時“8割超が井戸水利用”専門家調査",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99726",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-31T19:41:17.000Z",
+      "summaryJa": [
+        "3年前の能登半島地震で断水が長期化する中、石川県七尾市の中心部では当時、代替の水源として井戸が活用されましたが、専門家が住民に調査した結果、8割以上が井戸水を利",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "石川",
+        "七尾",
+        "能登半島地震時",
+        "8割超が井戸水利用",
+        "専門家調査"
+      ],
+      "heat": {
+        "temperature": 55,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 53,
+          "ageHours": 1,
           "crossSources": 1,
           "velocity": 0
         }
@@ -179,59 +231,209 @@
       "image": null
     },
     {
-      "id": "zenn-claudecode-649aa6df",
-      "title": "廃止した決まりが1行残った確認役は、試験で12回中12回まちがえた｜サブエージェントの指示の点検",
-      "url": "https://zenn.dev/aijitsuyolab/articles/02c3168b8204e7",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-31T00:33:53.000Z",
+      "id": "nhk-top-afa85dab",
+      "title": "藤井六冠 2027年の抱負「難しさ 奥深さ引き出せる将棋目指す」",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99739",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-31T20:07:38.000Z",
       "summaryJa": [
-        "ネットでの物販と記事の販売をしている小さな会社で、報告を出す前の確かめを、Claude Code のサブエージェントに任せています。",
-        "読むだけの確認役です。",
-        "その確認役の指示に、もう廃止した決まりが1行残っていました。"
+        "将棋の八大タイトルのうち、6つを保持する藤井聡太六冠（24）が新年に合わせて報道各社の取材に応じ、「将棋の持つ難しさや奥深さを引き出せるような将棋を目指していき",
+        "出典: NHKニュース 主要",
+        "詳細は元記事を参照してください。"
       ],
-      "category": "workflow",
+      "category": "news",
       "keywords": [
-        "廃止した決まりが1行残った確認役は"
+        "藤井六冠",
+        "2027年の抱負",
+        "難しさ",
+        "奥深さ引き出せる将棋目指す"
       ],
       "heat": {
-        "temperature": 59,
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-19d1741f",
+      "title": "高市首相 年頭所感“責任ある積極財政元年”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99731",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-31T15:03:06.000Z",
+      "summaryJa": [
+        "高市総理大臣は令和9年の年頭にあたり、所感を発表しました。",
+        "「責任ある積極財政元年」のことし、GDP拡大のもとでの好循環の実現や4月からの食料品の消費税減税の実施など、経済最優先で政権運営にあたる姿勢を…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "高市首相",
+        "年頭所感",
+        "責任ある積極財政元年"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-225d1791",
+      "title": "元日大雪予報 鉄道フライト情報",
+      "url": "https://news.yahoo.co.jp/pickup/6608376?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-31T14:16:45.000Z",
+      "summaryJa": [
+        "最新の鉄道運行情報、フライト情報。",
+        "災害による交通機関への影響を確認。",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "元日大雪予報",
+        "鉄道フライト情報"
+      ],
+      "heat": {
+        "temperature": 53,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-1f10b72a",
+      "title": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト",
+      "url": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-31T13:25:49.000Z",
+      "summaryJa": [
+        "2026年の将棋AI界は、激動の1年となった。",
+        "今年1年の振り返りは、たややんさんの動画に譲りたい。",
+        "【2026年末】将棋AI 5大ニュース＆たややん新モデルお披露目【将棋AI水匠／たややん】 https://www."
+      ],
+      "category": "programming",
+      "keywords": [
+        "GPT",
+        "Astraが賢すぎて将棋AI界が壊れそう",
+        "公式サイトやねうら王",
+        "公式サイト"
+      ],
+      "heat": {
+        "temperature": 86,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 86,
+          "ageHours": 7,
+          "crossSources": 1,
+          "velocity": 12.5
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-8d85d541",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-31T15:01:25.000Z",
+      "summaryJa": [
+        "<a href=\"https:&#x2F;&#x2F;github.",
+        "com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902\" rel=\"nofollow\">https:&#x2F;&#",
+        "com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902</a><p><a href=\"https:&#x2F;&#x"
+      ],
+      "category": "tech",
+      "keywords": [
+        "ChatGPT",
+        "Desktop",
+        "uploads",
+        "local",
+        "code"
+      ],
+      "heat": {
+        "temperature": 89,
+        "signals": {
+          "hnPoints": 1080,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 204.9
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-cc080844",
+      "title": "絵馬",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E7%B5%B5%E9%A6%AC",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-31T16:20:00.000Z",
+      "summaryJa": [
+        "絵馬",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "絵馬"
+      ],
+      "heat": {
+        "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
           "ageHours": 4,
-          "crossSources": 2,
+          "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "zenn-claudecode-96176bb2",
-      "title": "Claude Codeで作ったゲーム、自動テストで最後まで動くのに「適当に全員採用してもクリアできる」穴があった",
-      "url": "https://zenn.dev/shacikku3/articles/ai-game-tests-passed-but-not-a-game",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-31T00:07:09.000Z",
+      "id": "gtrends-jp-5e044272",
+      "title": "new year's day",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=new%20year's%20day",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-31T16:00:00.000Z",
       "summaryJa": [
-        "自動テストが全部通っても、ゲームとして成り立っているかは分かりません。",
-        "私は Claude Code にブラウザの文章ゲームを作らせ、最後まで自動で遊ぶテストを通しました。",
-        "ところが、最後まで自分で遊んだ私の感想は「適当に全員採用してもクリアできる」でした。"
+        "new year's day",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
       ],
-      "category": "workflow",
+      "category": "trends",
       "keywords": [
-        "Claude",
-        "Codeで作ったゲーム",
-        "自動テストで最後まで動くのに",
-        "適当に全員採用してもクリアできる",
-        "穴があった"
+        "year",
+        "day"
       ],
       "heat": {
         "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 5,
+          "ageHours": 4,
           "crossSources": 1,
           "velocity": 0
         }
@@ -239,276 +441,28 @@
       "image": null
     },
     {
-      "id": "hackaday-adb75bbd",
-      "title": "FPGA Tetris Does It All Without a CPU",
-      "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-31T00:00:21.000Z",
+      "id": "gtrends-jp-84e70e2f",
+      "title": "vivant 一挙放送",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=vivant%20%E4%B8%80%E6%8C%99%E6%94%BE%E9%80%81",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-31T16:20:00.000Z",
       "summaryJa": [
-        "Most video games exist as code running on some sort of processor, but the origin",
-        "[Dilshan]’s Tetris on a field-programmable gate array …read more",
+        "vivant 一挙放送",
+        "出典: Google トレンド",
         "詳細は元記事を参照してください。"
       ],
-      "category": "make",
+      "category": "trends",
       "keywords": [
-        "FPGA",
-        "Tetris",
-        "CPU"
+        "vivant",
+        "一挙放送"
       ],
       "heat": {
         "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 5,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-061101fa",
-      "title": "Make a Mini-Mechanic Manikin",
-      "url": "https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-30T12:00:47.000Z",
-      "summaryJa": [
-        "It’s the morning after the day before, a new 3D printer appeared under the tree,",
-        "If you have younglings who like robots …read more",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "make",
-      "keywords": [
-        "Mini",
-        "Mechanic",
-        "Manikin"
-      ],
-      "heat": {
-        "temperature": 50,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 17,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-79aec0b2",
-      "title": "NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed",
-      "url": "https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/",
-      "source": "Hackaday",
-      "sourceId": "hackaday",
-      "publishedAt": "2026-12-30T09:00:48.000Z",
-      "summaryJa": [
-        "The Apple II design was very flexible, and people with a deeper knowledge of wha",
-        "For example, making unmodified Nintendo …read more",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "make",
-      "keywords": [
-        "NES/SNES",
-        "Controllers",
-        "Work",
-        "Apple",
-        "II"
-      ],
-      "heat": {
-        "temperature": 49,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 20,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "qiita-3dprinter-9b1a4369",
-      "title": "ブラウザ完結で3Dプリンターの電気代(kWh)とG-codeから造形コストを算出する実装メモ",
-      "url": "https://qiita.com/qinjx/items/4f84ccbe4ffbddc82288",
-      "source": "Qiita 3Dプリンター",
-      "sourceId": "qiita-3dprinter",
-      "publishedAt": "2026-12-30T14:18:31.000Z",
-      "summaryJa": [
-        "はじめに FDM方式や光造形方式の3Dプリンターを長時間稼働させる際、フィラメント代やレジン代だけでなく「電気代（消費電力）」を含めた正確な造形コストを把握した",
-        "特に見積もり計算や原価計算では、電源ユニット（PSU）の最大定格出力（例：350W）をそのま.",
-        "."
-      ],
-      "category": "general",
-      "keywords": [
-        "ブラウザ完結で3Dプリンターの電気代",
-        "kWh",
-        "codeから造形コストを算出する実装メモ"
-      ],
-      "heat": {
-        "temperature": 51,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 14,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-repair-4ac8db05",
-      "title": "3DCarParts.org May Have STLs For Your Next Auto Repair",
-      "url": "https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/",
-      "source": "Hackaday Repair Hacks",
-      "sourceId": "hackaday-repair",
-      "publishedAt": "2026-11-29T15:00:49.000Z",
-      "summaryJa": [
-        "Statistically speaking, you’re likely to own an automobile.",
-        "If you don’t, feel free to skip reading and be smug in the comments, but those o",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "repair",
-      "keywords": [
-        "3DCarParts.org",
-        "May",
-        "STLs",
-        "Next",
-        "Auto"
-      ],
-      "heat": {
-        "temperature": 45,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 758,
-          "crossSources": 2,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hackaday-repair-5c341e17",
-      "title": "Repairing a Cheap Rotary Evaporator for the Home Lab",
-      "url": "https://hackaday.com/2026/11/23/repairing-a-cheap-rotary-evaporator-for-the-home-lab/",
-      "source": "Hackaday Repair Hacks",
-      "sourceId": "hackaday-repair",
-      "publishedAt": "2026-11-23T09:00:28.000Z",
-      "summaryJa": [
-        "After running through the chemical reactions required to get whatever substance ",
-        "Getting rid of this solvent …read more",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "repair",
-      "keywords": [
-        "Repairing",
-        "Cheap",
-        "Rotary",
-        "Evaporator",
-        "Home"
-      ],
-      "heat": {
-        "temperature": 40,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 908,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-claudecode-25bcd2e4",
-      "title": "Claude Code・Gemini・Codexを1人で使い分ける：AI運用の記録（2026年12月）",
-      "url": "https://zenn.dev/go_0827/articles/bde4d16a30fd5a",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-31T00:00:54.000Z",
-      "summaryJa": [
-        "「AIはたくさんあるけれど、結局どれを使えばいいんだろう」と思ったことはありませんか？",
-        "私は大学の研究と個人開発、それから勉強で、Claude Code・Gemini・Codexを使い分けています。",
-        "この記事では、どれに何を頼んでいるのか、AIが出してきたものをどうやって確かめているのかを、やめたことも含めて書きます。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "Claude",
-        "Code",
-        "Gemini",
-        "2026年12月"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 5,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-2621cd4e",
-      "title": "開発環境現状確認 2026/12",
-      "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-31T01:29:21.000Z",
-      "summaryJa": [
-        "はじめに 2026年も終わろうとしているので開発環境を振り返ってみたいと思います。",
-        "2026年3月時点の記事はこちら GUI周り エディタ Zed を使っていましたが Neovim に乗り換えました。",
-        "シンプルで軽量なのが魅力で Zed を使っていたのですが色々な機能が追加されて動作も重くなってきたので Neovim に移行しました。"
-      ],
-      "category": "programming",
-      "keywords": [
-        "開発環境現状確認"
-      ],
-      "heat": {
-        "temperature": 83,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 22,
-          "ageHours": 3,
-          "crossSources": 2,
-          "velocity": 6.8
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "zenn-claudecode-17951ff6",
-      "title": "pstack作者poteto氏が語る「3つのスキル」：手順集から原則・目標・実測へ",
-      "url": "https://zenn.dev/kentaro36/articles/pstack-three-skills-poteto",
-      "source": "Zenn Claude Code",
-      "sourceId": "zenn-claudecode",
-      "publishedAt": "2026-12-31T00:08:21.000Z",
-      "summaryJa": [
-        "スキルを増やすことより、原則と目標を固定し、実測で検証できる形にすることが、エージェント開発の中心になりつつあります。",
-        "AIコーディングエージェント向けのスキル集は、ここ1年で一気に増えました。",
-        "バグ修正、レビュー、リリースなど、場面ごとの手順をMarkdownに書いてモデルに読ませる形です。"
-      ],
-      "category": "workflow",
-      "keywords": [
-        "pstack作者poteto氏が語る",
-        "3つのスキル",
-        "：手順集から原則",
-        "目標",
-        "実測へ"
-      ],
-      "heat": {
-        "temperature": 54,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 5,
+          "ageHours": 4,
           "crossSources": 1,
           "velocity": 0
         }
@@ -518,38 +472,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-f89c7825",
-      "title": "homebridge/docker-homebridge — Homebridge Docker. HomeKit support for the impatient using Docker on x86_64, Raspberry Pi (ARM64). Includes ffmpeg + libfdk-aac. ",
-      "url": "https://github.com/homebridge/docker-homebridge",
+      "id": "github-gems-94f327c8",
+      "title": "Zer0-bit/gaggiuino — A Gaggia Classic control project using microcontrollers.",
+      "url": "https://github.com/Zer0-bit/gaggiuino",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-30T10:36:11Z",
+      "publishedAt": "2026-12-16T08:28:41Z",
       "summaryJa": [
-        "Homebridge Docker.",
-        "HomeKit support for the impatient using Docker on x86_64, Raspberry Pi (ARM64).",
-        "Includes ffmpeg + libfdk-aac."
+        "A Gaggia Classic control project using microcontrollers.",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
       ],
       "category": "oss",
       "keywords": [
-        "homebridge/docker",
-        "homebridge",
-        "Docker",
-        "HomeKit",
-        "support"
+        "Zer0",
+        "bit/gaggiuino",
+        "Gaggia",
+        "Classic",
+        "control"
       ],
       "heat": {
-        "temperature": 49,
+        "temperature": 40,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 18,
+          "ageHours": 372,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "Dockerで手軽にHomeKit連携を実現できるため、既存の家電やマイコンボードをApple製品と繋ぐ起点として優秀です。A1 miniでの工作物や各種センサ類をHomeKit経由で管理し始めるきっかけに最適と考え選定しました。"
+    "reason": "市販のエスプレッソマシンにマイコンを組み込み、温度と抽出圧力を精密制御するオープンソースの魔改造プロジェクトです。既存家電の筐体を活かしながら手元で本格的な制御機器へ仕立て直す楽しさが詰まっています。"
   },
   "unavailableSources": []
 }

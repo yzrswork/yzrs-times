@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "month": "2027-01",
+  "issues": [
+    {
+      "issueNo": 349,
+      "date": "2027-01-01",
+      "edition": "morning",
+      "theme": "自衛の境界と手元の代替策",
+      "path": "issues/2027-01-01-morning.json"
+    }
+  ]
+}
