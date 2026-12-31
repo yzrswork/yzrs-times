@@ -428,6 +428,13 @@
       "edition": "morning",
       "theme": "身近な常駐とシステムの観察",
       "path": "issues/2026-12-31-morning.json"
+    },
+    {
+      "issueNo": 348,
+      "date": "2026-12-31",
+      "edition": "midday",
+      "theme": "手元の物理とエージェントの調律",
+      "path": "issues/2026-12-31-midday.json"
     }
   ]
 }

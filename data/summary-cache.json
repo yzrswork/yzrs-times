@@ -16344,6 +16344,96 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2026-12-31T04:42:02.025Z"
+    },
+    "c903401d5eae2d6b": {
+      "url": "https://zenn.dev/tokium_dev/articles/m5dial-assistant-king",
+      "summaryJa": [
+        "こんにちは、TOKIUMでエンジニア兼PdMをしているFatherScorpionです！",
+        "年末が近づくにつれて、ガジェットを弄りまわしたい欲が煩悩として出てきますよね（？",
+        "）。"
+      ],
+      "cachedAt": "2026-12-31T04:45:15.480Z"
+    },
+    "649aa6dfd795e2fd": {
+      "url": "https://zenn.dev/aijitsuyolab/articles/02c3168b8204e7",
+      "summaryJa": [
+        "ネットでの物販と記事の販売をしている小さな会社で、報告を出す前の確かめを、Claude Code のサブエージェントに任せています。",
+        "読むだけの確認役です。",
+        "その確認役の指示に、もう廃止した決まりが1行残っていました。"
+      ],
+      "cachedAt": "2026-12-31T04:45:15.480Z"
+    },
+    "96176bb28db8482d": {
+      "url": "https://zenn.dev/shacikku3/articles/ai-game-tests-passed-but-not-a-game",
+      "summaryJa": [
+        "自動テストが全部通っても、ゲームとして成り立っているかは分かりません。",
+        "私は Claude Code にブラウザの文章ゲームを作らせ、最後まで自動で遊ぶテストを通しました。",
+        "ところが、最後まで自分で遊んだ私の感想は「適当に全員採用してもクリアできる」でした。"
+      ],
+      "cachedAt": "2026-12-31T04:45:15.480Z"
+    },
+    "adb75bbdfec2d0ea": {
+      "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
+      "summaryJa": [
+        "Most video games exist as code running on some sort of processor, but the origin",
+        "[Dilshan]’s Tetris on a field-programmable gate array …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-31T04:45:15.480Z"
+    },
+    "061101fab7928e8c": {
+      "url": "https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/",
+      "summaryJa": [
+        "It’s the morning after the day before, a new 3D printer appeared under the tree,",
+        "If you have younglings who like robots …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-31T04:45:15.480Z"
+    },
+    "79aec0b2744fb221": {
+      "url": "https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/",
+      "summaryJa": [
+        "The Apple II design was very flexible, and people with a deeper knowledge of wha",
+        "For example, making unmodified Nintendo …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-31T04:45:15.480Z"
+    },
+    "9b1a43693080a14f": {
+      "url": "https://qiita.com/qinjx/items/4f84ccbe4ffbddc82288",
+      "summaryJa": [
+        "はじめに FDM方式や光造形方式の3Dプリンターを長時間稼働させる際、フィラメント代やレジン代だけでなく「電気代（消費電力）」を含めた正確な造形コストを把握した",
+        "特に見積もり計算や原価計算では、電源ユニット（PSU）の最大定格出力（例：350W）をそのま.",
+        "."
+      ],
+      "cachedAt": "2026-12-31T04:45:15.480Z"
+    },
+    "25bcd2e4224cf2b0": {
+      "url": "https://zenn.dev/go_0827/articles/bde4d16a30fd5a",
+      "summaryJa": [
+        "「AIはたくさんあるけれど、結局どれを使えばいいんだろう」と思ったことはありませんか？",
+        "私は大学の研究と個人開発、それから勉強で、Claude Code・Gemini・Codexを使い分けています。",
+        "この記事では、どれに何を頼んでいるのか、AIが出してきたものをどうやって確かめているのかを、やめたことも含めて書きます。"
+      ],
+      "cachedAt": "2026-12-31T04:45:15.480Z"
+    },
+    "2621cd4e98796700": {
+      "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
+      "summaryJa": [
+        "はじめに 2026年も終わろうとしているので開発環境を振り返ってみたいと思います。",
+        "2026年3月時点の記事はこちら GUI周り エディタ Zed を使っていましたが Neovim に乗り換えました。",
+        "シンプルで軽量なのが魅力で Zed を使っていたのですが色々な機能が追加されて動作も重くなってきたので Neovim に移行しました。"
+      ],
+      "cachedAt": "2026-12-31T04:45:15.480Z"
+    },
+    "17951ff6042bf847": {
+      "url": "https://zenn.dev/kentaro36/articles/pstack-three-skills-poteto",
+      "summaryJa": [
+        "スキルを増やすことより、原則と目標を固定し、実測で検証できる形にすることが、エージェント開発の中心になりつつあります。",
+        "AIコーディングエージェント向けのスキル集は、ここ1年で一気に増えました。",
+        "バグ修正、レビュー、リリースなど、場面ごとの手順をMarkdownに書いてモデルに読ませる形です。"
+      ],
+      "cachedAt": "2026-12-31T04:45:15.480Z"
     }
   }
 }

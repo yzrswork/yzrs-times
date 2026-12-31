@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "issueNo": 347,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 348,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2026-12-31",
   "dateDisplay": "Thursday, December 31, 2026",
-  "pressTimeJst": "2026-12-31 05:00",
-  "generatedAt": "2026-12-31T04:41:14.420Z",
+  "pressTimeJst": "2026-12-31 12:00",
+  "generatedAt": "2026-12-31T04:42:29.796Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
-    "model": "gemini-3.5-flash",
+    "model": "gemini-3.1-flash-lite",
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "身近な常駐とシステムの観察",
-    "note": "身近な環境で常駐するAIエージェントの試みからOSの隠れた挙動まで、足元を観察する記事を揃えました。"
+    "title": "手元の物理とエージェントの調律",
+    "note": "AIエージェントの指示を見直し、物理的な装置と連携させる試行の記録を集めました。"
   },
   "editorial": {
-    "comment": "今週は、位置情報や移動に合わせてAIエージェントを反応させる常駐仕組みの構築に挑戦してみるのがおすすめです。Museなどのエージェントと連携し、特定の場所へ到達した際にタスクを実行させる仕組みを作ることで、日常の行動とデジタル自動化を直感的に繋ぐ体験が得られます。 —— YZRS Times 編集長",
-    "passedOver": "他社のセキュリティ侵害やコード流出に関するニュースは、手元の環境に直接関係しないため見送りました。",
+    "comment": "今週は、Claude Code を使った開発で、あえて自動プレイヤーを導入してテストの盲点を探す試みをやってみるのがおすすめです。完璧に見えるテストコードの背後に潜む「適当でもクリアできてしまう」設計上の穴を見つける体験は、自作システムの精度を大きく引き上げるはずです。 —— YZRS Times 編集長",
+    "passedOver": "技術記事以外の個人的なエピソードや、大規模なセキュリティ事件に関する速報は、紙面の実用性とは距離があるため見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
@@ -39,9 +39,9 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 51133,
-        "priceJpy": 8303443,
-        "change24hPct": 6.67,
+        "priceUsd": 51149,
+        "priceJpy": 8305986,
+        "change24hPct": 6.71,
         "sparkline7d": [
           47116.78,
           49881.72,
@@ -55,9 +55,9 @@
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1643.21,
-        "priceJpy": 266840,
-        "change24hPct": 6.54,
+        "priceUsd": 1643.34,
+        "priceJpy": 266861,
+        "change24hPct": 6.56,
         "sparkline7d": [
           1528.1,
           1578.36,
@@ -71,9 +71,9 @@
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.110391,
-        "priceJpy": 17.93,
-        "change24hPct": 1.29,
+        "priceUsd": 0.110504,
+        "priceJpy": 17.94,
+        "change24hPct": 1.41,
         "sparkline7d": [
           0.114242,
           0.121188,
@@ -89,7 +89,7 @@
         "symbol": "BCH",
         "priceUsd": 190.14,
         "priceJpy": 30877,
-        "change24hPct": 6.02,
+        "change24hPct": 6.04,
         "sparkline7d": [
           183.3,
           187.11,
@@ -103,124 +103,165 @@
     ]
   },
   "top": [
-    "hatebu-it-ad5dfc93",
-    "hatebu-it-303cc400",
-    "nhk-top-dcd51c99"
+    "zenn-3dprinter-c903401d",
+    "zenn-claudecode-649aa6df",
+    "zenn-claudecode-96176bb2"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-top-13d1e29e",
-        "yahoo-topics-ac8cea44",
-        "nhk-world-cae84680"
+        "hackaday-adb75bbd",
+        "hackaday-061101fa",
+        "hackaday-79aec0b2"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
       "articleIds": [
-        "hatebu-it-106d61f1",
-        "hn-front-d690e281"
+        "qiita-3dprinter-9b1a4369"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "repair",
+      "title": "直す",
       "articleIds": [
-        "gtrends-jp-3d6f385e",
-        "gtrends-jp-8ca0ff90",
-        "gtrends-jp-45677619"
+        "hackaday-repair-4ac8db05",
+        "hackaday-repair-5c341e17"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-25bcd2e4"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-2621cd4e",
+        "zenn-claudecode-17951ff6"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hatebu-it-ad5dfc93",
-      "title": "【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日",
-      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-30T22:26:22.000Z",
+      "id": "zenn-3dprinter-c903401d",
+      "title": "打倒M◯se！？ 自作経理アシスタントをアシスタント界の王にする（物理）",
+      "url": "https://zenn.dev/tokium_dev/articles/m5dial-assistant-king",
+      "source": "Zenn 3Dプリンター",
+      "sourceId": "zenn-3dprinter",
+      "publishedAt": "2026-12-29T00:00:09.000Z",
       "summaryJa": [
-        "【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
+        "こんにちは、TOKIUMでエンジニア兼PdMをしているFatherScorpionです！",
+        "年末が近づくにつれて、ガジェットを弄りまわしたい欲が煩悩として出てきますよね（？",
+        "）。"
       ],
-      "category": "programming",
+      "category": "3dprint",
       "keywords": [
-        "AIこんな感じで使ってます",
-        "駅に着くたびAIが反応する",
-        "MuseとHermes",
-        "Agentを常駐させた毎日"
+        "打倒M◯se",
+        "物理"
       ],
       "heat": {
-        "temperature": 81,
+        "temperature": 40,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 65,
-          "ageHours": 6,
+          "hatebuCount": 0,
+          "ageHours": 53,
           "crossSources": 1,
-          "velocity": 10.4
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "hatebu-it-303cc400",
-      "title": "Macが使い続けるほど重くなる不具合、外観モード「自動」が原因の1つ 見えないウィンドウが20日で4104個",
-      "url": "https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-30T23:50:31.000Z",
+      "id": "zenn-claudecode-649aa6df",
+      "title": "廃止した決まりが1行残った確認役は、試験で12回中12回まちがえた｜サブエージェントの指示の点検",
+      "url": "https://zenn.dev/aijitsuyolab/articles/02c3168b8204e7",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-31T00:33:53.000Z",
       "summaryJa": [
-        "システムの音声を取り込む別のデスクトップアプリも、12月下旬に同じ対策を入れた。",
-        "このアプリでの計測はなく、macrdpなどの数字を根拠にしている。",
-        "画面共有や画面収録のように全ウィンドウの一覧を求めるアプリでは、同じ遅れが出る可能性がある。"
+        "ネットでの物販と記事の販売をしている小さな会社で、報告を出す前の確かめを、Claude Code のサブエージェントに任せています。",
+        "読むだけの確認役です。",
+        "その確認役の指示に、もう廃止した決まりが1行残っていました。"
       ],
-      "category": "programming",
+      "category": "workflow",
       "keywords": [
-        "Macが使い続けるほど重くなる不具合",
-        "外観モード",
-        "自動",
-        "見えないウィンドウが20日で4104個"
+        "廃止した決まりが1行残った確認役は"
       ],
       "heat": {
-        "temperature": 88,
+        "temperature": 59,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 159,
+          "hatebuCount": 0,
+          "ageHours": 4,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-96176bb2",
+      "title": "Claude Codeで作ったゲーム、自動テストで最後まで動くのに「適当に全員採用してもクリアできる」穴があった",
+      "url": "https://zenn.dev/shacikku3/articles/ai-game-tests-passed-but-not-a-game",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-31T00:07:09.000Z",
+      "summaryJa": [
+        "自動テストが全部通っても、ゲームとして成り立っているかは分かりません。",
+        "私は Claude Code にブラウザの文章ゲームを作らせ、最後まで自動で遊ぶテストを通しました。",
+        "ところが、最後まで自分で遊んだ私の感想は「適当に全員採用してもクリアできる」でした。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Codeで作ったゲーム",
+        "自動テストで最後まで動くのに",
+        "適当に全員採用してもクリアできる",
+        "穴があった"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
           "ageHours": 5,
           "crossSources": 1,
-          "velocity": 32.8
+          "velocity": 0
         }
       },
       "image": null
     },
     {
-      "id": "nhk-top-dcd51c99",
-      "title": "元日以降 大雪や猛吹雪に警戒を 強い冬型の気圧配置",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99563",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-31T03:47:12.000Z",
+      "id": "hackaday-adb75bbd",
+      "title": "FPGA Tetris Does It All Without a CPU",
+      "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-31T00:00:21.000Z",
       "summaryJa": [
-        "強い冬型の気圧配置などの影響で、元日以降、北日本から西日本の日本海側を中心に大雪となり、非常に強い風も吹いて猛吹雪となるところもある見込みです。",
-        "積雪がかなり多くなるおそれがあり、気象庁は、大雪や猛吹雪…",
+        "Most video games exist as code running on some sort of processor, but the origin",
+        "[Dilshan]’s Tetris on a field-programmable gate array …read more",
         "詳細は元記事を参照してください。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "元日以降",
-        "強い冬型の気圧配置"
+        "FPGA",
+        "Tetris",
+        "CPU"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 5,
           "crossSources": 1,
           "velocity": 0
         }
@@ -228,29 +269,29 @@
       "image": null
     },
     {
-      "id": "nhk-top-13d1e29e",
-      "title": "大みそか恒例 NHK紅白歌合戦 リハーサル進む",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99618",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-31T03:14:00.000Z",
+      "id": "hackaday-061101fa",
+      "title": "Make a Mini-Mechanic Manikin",
+      "url": "https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-30T12:00:47.000Z",
       "summaryJa": [
-        "大みそか恒例のNHK紅白歌合戦の本番を前に、東京 渋谷のNHKホールでは出場歌手などのリハーサルが行われています。",
-        "記事の後半ではタイムテーブルを掲載しています。",
+        "It’s the morning after the day before, a new 3D printer appeared under the tree,",
+        "If you have younglings who like robots …read more",
         "詳細は元記事を参照してください。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "大みそか恒例",
-        "NHK紅白歌合戦",
-        "リハーサル進む"
+        "Mini",
+        "Mechanic",
+        "Manikin"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 50,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 17,
           "crossSources": 1,
           "velocity": 0
         }
@@ -258,28 +299,31 @@
       "image": null
     },
     {
-      "id": "yahoo-topics-ac8cea44",
-      "title": "年末ジャンボ 当せん番号が決定",
-      "url": "https://news.yahoo.co.jp/pickup/6608287?source=rss",
-      "source": "Yahoo!ニュース トピックス",
-      "sourceId": "yahoo-topics",
-      "publishedAt": "2026-12-31T04:04:22.000Z",
+      "id": "hackaday-79aec0b2",
+      "title": "NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed",
+      "url": "https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-30T09:00:48.000Z",
       "summaryJa": [
-        "年末ジャンボ 当せん番号が決定",
-        "出典: Yahoo!ニュース トピックス",
+        "The Apple II design was very flexible, and people with a deeper knowledge of wha",
+        "For example, making unmodified Nintendo …read more",
         "詳細は元記事を参照してください。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "年末ジャンボ",
-        "当せん番号が決定"
+        "NES/SNES",
+        "Controllers",
+        "Work",
+        "Apple",
+        "II"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 49,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 20,
           "crossSources": 1,
           "velocity": 0
         }
@@ -287,29 +331,29 @@
       "image": null
     },
     {
-      "id": "nhk-world-cae84680",
-      "title": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
-      "source": "NHKニュース 国際",
-      "sourceId": "nhk-world",
-      "publishedAt": "2026-12-31T04:03:18.000Z",
+      "id": "qiita-3dprinter-9b1a4369",
+      "title": "ブラウザ完結で3Dプリンターの電気代(kWh)とG-codeから造形コストを算出する実装メモ",
+      "url": "https://qiita.com/qinjx/items/4f84ccbe4ffbddc82288",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-12-30T14:18:31.000Z",
       "summaryJa": [
-        "年末年始にあわせたロシアとウクライナによる一時的な停戦の合意が、日本時間の12月31日午前6時すぎに発効しました。",
-        "停戦合意の発効を前にウクライナにはロシアによる大規模な攻撃があり、合意が守られるかどう…",
-        "詳細は元記事を参照してください。"
+        "はじめに FDM方式や光造形方式の3Dプリンターを長時間稼働させる際、フィラメント代やレジン代だけでなく「電気代（消費電力）」を含めた正確な造形コストを把握した",
+        "特に見積もり計算や原価計算では、電源ユニット（PSU）の最大定格出力（例：350W）をそのま.",
+        "."
       ],
-      "category": "news",
+      "category": "general",
       "keywords": [
-        "ロシア",
-        "ウクライナ",
-        "年末年始停戦合意発効も予断許さず"
+        "ブラウザ完結で3Dプリンターの電気代",
+        "kWh",
+        "codeから造形コストを算出する実装メモ"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 51,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 14,
           "crossSources": 1,
           "velocity": 0
         }
@@ -317,142 +361,154 @@
       "image": null
     },
     {
-      "id": "hatebu-it-106d61f1",
-      "title": "2026年、AIとソフトウェア開発の現在地｜すてぃお",
-      "url": "https://note.com/suthio/n/n19184f0b19e5",
+      "id": "hackaday-repair-4ac8db05",
+      "title": "3DCarParts.org May Have STLs For Your Next Auto Repair",
+      "url": "https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/",
+      "source": "Hackaday Repair Hacks",
+      "sourceId": "hackaday-repair",
+      "publishedAt": "2026-11-29T15:00:49.000Z",
+      "summaryJa": [
+        "Statistically speaking, you’re likely to own an automobile.",
+        "If you don’t, feel free to skip reading and be smug in the comments, but those o",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "repair",
+      "keywords": [
+        "3DCarParts.org",
+        "May",
+        "STLs",
+        "Next",
+        "Auto"
+      ],
+      "heat": {
+        "temperature": 45,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 758,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-repair-5c341e17",
+      "title": "Repairing a Cheap Rotary Evaporator for the Home Lab",
+      "url": "https://hackaday.com/2026/11/23/repairing-a-cheap-rotary-evaporator-for-the-home-lab/",
+      "source": "Hackaday Repair Hacks",
+      "sourceId": "hackaday-repair",
+      "publishedAt": "2026-11-23T09:00:28.000Z",
+      "summaryJa": [
+        "After running through the chemical reactions required to get whatever substance ",
+        "Getting rid of this solvent …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "repair",
+      "keywords": [
+        "Repairing",
+        "Cheap",
+        "Rotary",
+        "Evaporator",
+        "Home"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 908,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-25bcd2e4",
+      "title": "Claude Code・Gemini・Codexを1人で使い分ける：AI運用の記録（2026年12月）",
+      "url": "https://zenn.dev/go_0827/articles/bde4d16a30fd5a",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-31T00:00:54.000Z",
+      "summaryJa": [
+        "「AIはたくさんあるけれど、結局どれを使えばいいんだろう」と思ったことはありませんか？",
+        "私は大学の研究と個人開発、それから勉強で、Claude Code・Gemini・Codexを使い分けています。",
+        "この記事では、どれに何を頼んでいるのか、AIが出してきたものをどうやって確かめているのかを、やめたことも含めて書きます。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "Claude",
+        "Code",
+        "Gemini",
+        "2026年12月"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-2621cd4e",
+      "title": "開発環境現状確認 2026/12",
+      "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
       "source": "はてなブックマーク テクノロジー",
       "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-31T03:32:35.000Z",
+      "publishedAt": "2026-12-31T01:29:21.000Z",
       "summaryJa": [
-        "Claude Opus 4.",
-        "6を使っていたのが、はるか昔のことのように思えます。",
-        "いつ出たんだっけと思って調べてみたら、今年の2月5日でした。"
+        "はじめに 2026年も終わろうとしているので開発環境を振り返ってみたいと思います。",
+        "2026年3月時点の記事はこちら GUI周り エディタ Zed を使っていましたが Neovim に乗り換えました。",
+        "シンプルで軽量なのが魅力で Zed を使っていたのですが色々な機能が追加されて動作も重くなってきたので Neovim に移行しました。"
       ],
       "category": "programming",
       "keywords": [
-        "2026年",
-        "AIとソフトウェア開発の現在地｜すてぃお"
+        "開発環境現状確認"
       ],
       "heat": {
-        "temperature": 82,
+        "temperature": 83,
         "signals": {
           "hnPoints": 0,
-          "hatebuCount": 11,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 9.6
+          "hatebuCount": 22,
+          "ageHours": 3,
+          "crossSources": 2,
+          "velocity": 6.8
         }
       },
       "image": null
     },
     {
-      "id": "hn-front-d690e281",
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-30T16:50:14.000Z",
+      "id": "zenn-claudecode-17951ff6",
+      "title": "pstack作者poteto氏が語る「3つのスキル」：手順集から原則・目標・実測へ",
+      "url": "https://zenn.dev/kentaro36/articles/pstack-three-skills-poteto",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-31T00:08:21.000Z",
       "summaryJa": [
-        "Ladybird is now available for Windows",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
+        "スキルを増やすことより、原則と目標を固定し、実測で検証できる形にすることが、エージェント開発の中心になりつつあります。",
+        "AIコーディングエージェント向けのスキル集は、ここ1年で一気に増えました。",
+        "バグ修正、レビュー、リリースなど、場面ごとの手順をMarkdownに書いてモデルに読ませる形です。"
       ],
-      "category": "tech",
+      "category": "workflow",
       "keywords": [
-        "Ladybird",
-        "available",
-        "Windows"
+        "pstack作者poteto氏が語る",
+        "3つのスキル",
+        "：手順集から原則",
+        "目標",
+        "実測へ"
       ],
       "heat": {
-        "temperature": 85,
-        "signals": {
-          "hnPoints": 1009,
-          "hatebuCount": 0,
-          "ageHours": 12,
-          "crossSources": 1,
-          "velocity": 85.1
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-3d6f385e",
-      "title": "格付けチェック",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%A0%BC%E4%BB%98%E3%81%91%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-31T04:20:00.000Z",
-      "summaryJa": [
-        "格付けチェック",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "格付けチェック"
-      ],
-      "heat": {
-        "temperature": 55,
+        "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-8ca0ff90",
-      "title": "逆賊の幕臣",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%80%86%E8%B3%8A%E3%81%AE%E5%B9%95%E8%87%A3",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-31T04:20:00.000Z",
-      "summaryJa": [
-        "逆賊の幕臣",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "逆賊の幕臣"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
-          "crossSources": 1,
-          "velocity": 0
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-45677619",
-      "title": "オールスター体育祭",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E4%BD%93%E8%82%B2%E7%A5%AD",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-31T04:30:00.000Z",
-      "summaryJa": [
-        "オールスター体育祭",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "trends",
-      "keywords": [
-        "オールスター体育祭"
-      ],
-      "heat": {
-        "temperature": 55,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 5,
           "crossSources": 1,
           "velocity": 0
         }
@@ -462,38 +518,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-d37909db",
-      "title": "Cosmo/pectin — Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
-      "url": "https://github.com/Cosmo/pectin",
+      "id": "github-gems-f89c7825",
+      "title": "homebridge/docker-homebridge — Homebridge Docker. HomeKit support for the impatient using Docker on x86_64, Raspberry Pi (ARM64). Includes ffmpeg + libfdk-aac. ",
+      "url": "https://github.com/homebridge/docker-homebridge",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-31T02:58:54Z",
+      "publishedAt": "2026-12-30T10:36:11Z",
       "summaryJa": [
-        "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ wit",
-        "出典: GitHub 小さなOSS",
-        "詳細は元記事を参照してください。"
+        "Homebridge Docker.",
+        "HomeKit support for the impatient using Docker on x86_64, Raspberry Pi (ARM64).",
+        "Includes ffmpeg + libfdk-aac."
       ],
       "category": "oss",
       "keywords": [
-        "Cosmo/pectin",
-        "Run",
-        "macOS",
-        "directly",
-        "Raspberry"
+        "homebridge/docker",
+        "homebridge",
+        "Docker",
+        "HomeKit",
+        "support"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 49,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 2,
+          "ageHours": 18,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "Raspberry Pi 5の上でmacOSを直接動かす野心的なプロジェクトです。小型ボードでの物理ハードの限界に挑む試みとして非常にワクワクさせられます。"
+    "reason": "Dockerで手軽にHomeKit連携を実現できるため、既存の家電やマイコンボードをApple製品と繋ぐ起点として優秀です。A1 miniでの工作物や各種センサ類をHomeKit経由で管理し始めるきっかけに最適と考え選定しました。"
   },
   "unavailableSources": []
 }
