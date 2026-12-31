@@ -1,285 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "2a33cf085b1be50e": {
-      "url": "https://www.itmedia.co.jp/news/article/2610/01/2000001907/",
-      "summaryJa": [
-        "Google Japanは10月1日、ベルトコンベヤー型キーボード「Gboard くるくるバージョン」を発表した。",
-        "毎年恒例の“謎キーボード”の新作で、ベルトコンベヤーの上にキーを並べ、回転して手元に流れてくるキーをタイプする仕組みだ。",
-        "発売予定はなく、自作できる設計図をオープンソースとして公開する。"
-      ],
-      "cachedAt": "2026-10-01T02:49:55.146Z"
-    },
-    "72eb9032c64f5dea": {
-      "url": "https://zenn.dev/knowledgework/articles/2691721311c2e4",
-      "summaryJa": [
-        "はじめに 翻訳LLMを軽くしようとして、まず気づいたのは「モデルファイルを小さくしても、VRAMは思ったほど減らない」ということでした。",
-        "この記事は、オンラインゲームのチャットを翻訳するために、翻訳特化LLMをゲーミングPC向けに最適化してデプロイした記録です。",
-        "モデルファイル、プロセスのメモリ、そしてランタイムの3段階で削っていった結果、最終的には2〜3GBのVRAMで商用LLMに近いレベルの翻訳ができるようになりまし"
-      ],
-      "cachedAt": "2026-10-01T02:49:55.146Z"
-    },
-    "aab81a4148936eef": {
-      "url": "https://asmbots.io",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-10-01T02:49:55.146Z"
-    },
-    "0a6e25d0cfff073a": {
-      "url": "https://zenn.dev/algoartis/articles/0b1c731881b25c",
-      "summaryJa": [
-        "興味深いことに、かつてAIの典型とされていた「〜しましょう」「することが可能です」「また、」といった表現は、2026年時点ではむしろ減少していました。",
-        "初期の定型句が書き手やモデル側で警戒されるようになった結果、より巧妙で無自覚な表現、すなわち「作業を比喩で言う動詞」や「直訳調の言い回し」へと病理が潜行.",
-        "."
-      ],
-      "cachedAt": "2026-10-01T02:49:55.146Z"
-    },
-    "37da411597b64192": {
-      "url": "https://edgcpp.org/#transition",
-      "summaryJa": [
-        "<a href=\"https:&#x2F;&#x2F;github.",
-        "com&#x2F;edgcpp&#x2F;compiler\" rel=\"nofollow\">https:&#x2F;&#x2F;github.",
-        "com&#x2F;edgcpp&#x2F;compiler</a>"
-      ],
-      "cachedAt": "2026-10-01T02:49:55.146Z"
-    },
-    "4dff9647304231ac": {
-      "url": "https://pc.watch.impress.co.jp/docs/column/hothot/2144666.html",
-      "summaryJa": [
-        "【Hothotレビュー】 ルーターが固まっても勝手に復活！神デバイス「ezJack」を試してみた",
-        "出典: はてなブックマーク テクノロジー",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-10-01T02:49:55.146Z"
-    },
-    "10e76e3f9972dc56": {
-      "url": "https://qiita.com/shinkai_/items/92822c13f81d1a000285?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "はじめに Markdownの表を見やすくするVS Code拡張機能を作成しました。",
-        "実行イメージ 最近、設計書をMarkdownで作成することが多くなりました。",
-        "MarkdownはテキストベースなのでGitで管理しやすく、差分も見やすいです。"
-      ],
-      "cachedAt": "2026-10-01T02:49:55.146Z"
-    },
-    "d63df50aedac5273": {
-      "url": "https://zenn.dev/aws_japan/articles/hexagonal-architecture-lambda-1",
-      "summaryJa": [
-        "ヘキサゴナルアーキテクチャ（Ports and Adapters）は、解説を読むと六角形の図と「アプリケーションを中心に置き、ポートとアダプターで外の世界とつな",
-        "概念の説明を読むだけでは埋まらない部分なので、実際に動くコードを読み、手を入れて、手触りとして確かめてみます。",
-        "題材には、Lambda + DynamoDB でヘキサゴナルアーキテクチャを実."
-      ],
-      "cachedAt": "2026-10-01T02:49:55.146Z"
-    },
-    "d9247e9175b334e4": {
-      "url": "https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202609",
-      "summaryJa": [
-        "こんにちは！",
-        "サイボウズ株式会社 デザインテクノロジストの saku (@sakupi01) です。",
-        "はじめに サイボウズは 2025 年 4 月より、W3C のメンバーに加入しました。"
-      ],
-      "cachedAt": "2026-10-01T02:49:55.146Z"
-    },
-    "4373ca6d0727cc20": {
-      "url": "https://renderling.xyz/articles/wgsl-rs-beta-release.html",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-10-01T02:49:55.146Z"
-    },
-    "160da3a18b2d114b": {
-      "url": "https://lobste.rs/s/sqyhgt/major_rsync_upgrade_debian_because_33",
-      "summaryJa": [
-        "apt-listchanges --which=both -f text --since=3.",
-        "4.",
-        "1+ds1-5+deb13u4 rsync (3."
-      ],
-      "cachedAt": "2026-10-01T02:49:55.146Z"
-    },
-    "f2bed62c3c02cf0d": {
-      "url": "https://www.itmedia.co.jp/news/article/2610/01/2000001901/",
-      "summaryJa": [
-        "2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。",
-        "執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。",
-        "イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。"
-      ],
-      "cachedAt": "2026-10-01T20:20:20.447Z"
-    },
-    "63f228b0ed082935": {
-      "url": "https://news.jp/i/1478299651827581816",
-      "summaryJa": [
-        "個人の債務情報を管理する日本信用情報機構（JICC）は1日、運転免許証などを紛失した際に不正利用を防ぐための届け出で、スマートフォンアプリからの申し込みを一時休",
-        "カーシェアリングサービス「タイムズカー」のシステムへの不正アクセスで免許証画像が約160万件流出し、申し込みが殺到した。",
-        "当面は."
-      ],
-      "cachedAt": "2026-10-01T20:20:20.447Z"
-    },
-    "b06c4636b2bd2225": {
-      "url": "https://www.itmedia.co.jp/news/article/2610/01/2000001933/",
-      "summaryJa": [
-        "佐川急便は10月1日、前日に公表した「お荷物問い合わせサービス」への不正アクセスについて、調査の結果、顧客の個人情報が外部に流出した可能性があると発表した。",
-        "同サービスは、同社Webサイトで荷物の輸送状況を確認できるもの。",
-        "被害の拡大を防ぐため、荷物の問い合わせや集荷受付など、Webサービスの一部を停止してい."
-      ],
-      "cachedAt": "2026-10-01T20:20:20.447Z"
-    },
-    "fa11014ba7741ff9": {
-      "url": "https://news.jp/i/1478318653420880862",
-      "summaryJa": [
-        "日本原子力研究開発機構は1日、茨城県東海村にある研究用原子炉「JRR3」の利用手続きサイトに不正アクセスがあり、外部の研究者の運転免許証画像など計2419件の登",
-        "施設の安全や警備に影響する情報は含まれないという。",
-        "機構によると、漏えいした情報のうち免許証やパスポートの画像、健康."
-      ],
-      "cachedAt": "2026-10-01T20:20:20.447Z"
-    },
-    "9c9fef6f1a5afc45": {
-      "url": "https://news.web.nhk/newsweb/na/nd-20261002de53762",
-      "summaryJa": [
-        "宅配大手の佐川急便は、荷物の配達状況を確認するシステムが不正なアクセスを受け、荷物の送り主と配達先の氏名や住所、電話番号などが外部に漏えいしたおそれがあると発表",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-10-01T20:20:20.447Z"
-    },
-    "3d6a9e1b97cd4009": {
-      "url": "https://news.denfaminicogamer.jp/news/261001u",
-      "summaryJa": [
-        "『現地確認記録』は、AI生成のタグが付いた、一人称視点で描かれるアナログホラー映像作品。",
-        "本作では、通常の調査員では対応困難と判断された事案にのみ投入される現地対処員・佐藤周一の記録を映している。",
-        "佐藤は、「恐怖反応」「危険認識」「身体能力」の項目すべてが一般的な基準から大きく逸脱しており、「異常には."
-      ],
-      "cachedAt": "2026-10-01T20:20:20.447Z"
-    },
-    "61e26ef29e8d751c": {
-      "url": "https://eiji.page/blog/ai-skill-eli5-is-great",
-      "summaryJa": [
-        "AIを使った開発によってスピードが上がっているのは実感するものの、それと引き換えに 自分がちゃんと理解できなくてふわっとした部分 が増えてきました。",
-        "そんなとき、自分の理解が合っているか音声入力でバーっと喋ってAIとやりとりします。",
-        "他の人が書いたコードの機能の概要・ロジックなんかも同じです。"
-      ],
-      "cachedAt": "2026-10-01T20:20:20.447Z"
-    },
-    "ed68526f7a15f49a": {
-      "url": "https://turbopuffer.com/blog/rip-vector-database",
-      "summaryJa": [
-        "RIP, vector database",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-10-01T20:20:20.447Z"
-    },
-    "3b7ad736164fb13c": {
-      "url": "https://github.com/evancohen/smart-mirror",
-      "summaryJa": [
-        "The fairest of them all.",
-        "A DIY voice controlled smart mirror with IoT integration.",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-10-01T20:20:20.447Z"
-    },
-    "7cb84b4ef52ea360": {
-      "url": "https://note.com/npaka/n/n4a1185074686",
-      "summaryJa": [
-        "12GB VRAMで125Bモデルを動かす「Strata」の概要をまとめました。",
-        "1.",
-        "はじめにローカルLLMでは、GPUのVRAM容量が大きな制約になります。"
-      ],
-      "cachedAt": "2026-10-02T02:49:03.437Z"
-    },
-    "2151115872077246": {
-      "url": "https://zenn.dev/tksfjt1024/articles/25c0ab111c277c",
-      "summaryJa": [
-        "Claude Code を Pro や Max のプランで使うと、使った分だけ「使用量制限」の枠を消費します。",
-        "この制限には、5 時間ごとにリセットされる「5時間のセッション制限」と、週ごとにリセットされる「週間使用制限」の 2 つがあります[1]。",
-        "この 5 時間枠と週間枠が何でどれだけ減るのかを、条件を揃えた実験で測り、使用量の計算式を求めました。"
-      ],
-      "cachedAt": "2026-10-02T02:49:03.437Z"
-    },
-    "51d594dd1cc712ac": {
-      "url": "https://www.youtube.com/watch?v=7Tr0ty9-yeQ",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-10-02T02:49:03.437Z"
-    },
-    "ba7d73ca40f2b4c2": {
-      "url": "https://blog.gitbutler.com/git-3-sha-256",
-      "summaryJa": [
-        "Git 3.0's upcoming SHA-256 default will be a costl",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-10-02T02:49:03.437Z"
-    },
-    "2a1f9114517a184e": {
-      "url": "https://iwashi.co/2026/10/01/how-to-study-in-ai-era",
-      "summaryJa": [
-        "はじめに つい最近、今の勉強法を簡単に記したXのポストをした。",
-        "本記事では、もう少し掘り下げてまとめて書いてみようと思う。",
-        "2026年のスナップショットであり、来年以降に読み返したら面白いかもしれないので。"
-      ],
-      "cachedAt": "2026-10-02T02:49:03.437Z"
-    },
-    "d315aa5bb99e76d8": {
-      "url": "https://lwn.net/Articles/1097401/",
-      "summaryJa": [
-        "Several vulnerabilities have been discovered in th",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-10-02T02:49:03.437Z"
-    },
-    "534882c86ffbf540": {
-      "url": "https://zenn.dev/gonta_ganbareyo/articles/6256bf2008b2ef",
-      "summaryJa": [
-        "こんにちは。",
-        "gontaです。",
-        "GCP上でサービスを作っていて、インフラはTerraformで管理しています。"
-      ],
-      "cachedAt": "2026-10-02T02:49:03.437Z"
-    },
-    "dde5f080fea63c2d": {
-      "url": "https://qiita.com/y_abe_bc/items/9f139ce8194e49879ce5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "この記事では Odin言語の主にメモリレイアウト機能を使って、Array of StructsとStruct of Arraysのベンチマークを撮ってみたいと思",
-        "1.",
-        "Odin とは Odin は C に近い低レイヤ寄りの言語です。"
-      ],
-      "cachedAt": "2026-10-02T02:49:03.437Z"
-    },
-    "dbfb7c5de9d38507": {
-      "url": "https://qiita.com/suwa_nobu/items/cc0fb4a9e10100991bba?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "Claude Code 2.",
-        "1.",
-        "286（2026-09-30）の changelog に、こう書かれています。"
-      ],
-      "cachedAt": "2026-10-02T02:49:03.437Z"
-    },
-    "3ec81ad96b550a87": {
-      "url": "https://github.com/dtonon/outis",
-      "summaryJa": [
-        "Outis fights spam generating and sends a fake \"user unknown\" bounce for an email",
-        "This isn't a new idea: I created a similar program back in 1998–1999, but I deci",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-10-02T02:49:03.437Z"
-    },
-    "1a9292dfd2a6a003": {
-      "url": "https://grim.cargocut.org/a/rev-list.html",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-10-02T02:49:03.437Z"
-    },
     "2374a313ba12b299": {
       "url": "https://www.watch.impress.co.jp/docs/news/2145266.html",
       "summaryJa": [
@@ -16515,6 +16236,114 @@
         "英紙フィナンシャル・タイムズ（FT）は同日、米連邦捜査局（FBI）が捜査に乗り出したと報じた。"
       ],
       "cachedAt": "2026-12-30T02:52:05.086Z"
+    },
+    "ad5dfc93bf8a1db5": {
+      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html",
+      "summaryJa": [
+        "【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-31T04:42:02.025Z"
+    },
+    "303cc400f7b3b3eb": {
+      "url": "https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/",
+      "summaryJa": [
+        "システムの音声を取り込む別のデスクトップアプリも、12月下旬に同じ対策を入れた。",
+        "このアプリでの計測はなく、macrdpなどの数字を根拠にしている。",
+        "画面共有や画面収録のように全ウィンドウの一覧を求めるアプリでは、同じ遅れが出る可能性がある。"
+      ],
+      "cachedAt": "2026-12-31T04:42:02.025Z"
+    },
+    "dcd51c99e4571809": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99563",
+      "summaryJa": [
+        "強い冬型の気圧配置などの影響で、元日以降、北日本から西日本の日本海側を中心に大雪となり、非常に強い風も吹いて猛吹雪となるところもある見込みです。",
+        "積雪がかなり多くなるおそれがあり、気象庁は、大雪や猛吹雪…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-31T04:42:02.025Z"
+    },
+    "13d1e29eef1d4d06": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99618",
+      "summaryJa": [
+        "大みそか恒例のNHK紅白歌合戦の本番を前に、東京 渋谷のNHKホールでは出場歌手などのリハーサルが行われています。",
+        "記事の後半ではタイムテーブルを掲載しています。",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-31T04:42:02.025Z"
+    },
+    "ac8cea4457dce2a0": {
+      "url": "https://news.yahoo.co.jp/pickup/6608287?source=rss",
+      "summaryJa": [
+        "年末ジャンボ 当せん番号が決定",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-31T04:42:02.025Z"
+    },
+    "cae84680d47139ba": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
+      "summaryJa": [
+        "年末年始にあわせたロシアとウクライナによる一時的な停戦の合意が、日本時間の12月31日午前6時すぎに発効しました。",
+        "停戦合意の発効を前にウクライナにはロシアによる大規模な攻撃があり、合意が守られるかどう…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-31T04:42:02.025Z"
+    },
+    "106d61f1bbb69459": {
+      "url": "https://note.com/suthio/n/n19184f0b19e5",
+      "summaryJa": [
+        "Claude Opus 4.",
+        "6を使っていたのが、はるか昔のことのように思えます。",
+        "いつ出たんだっけと思って調べてみたら、今年の2月5日でした。"
+      ],
+      "cachedAt": "2026-12-31T04:42:02.025Z"
+    },
+    "14b6e0c5af3e65e4": {
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "summaryJa": [
+        "Ladybird is now available for Windows",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-31T04:42:02.025Z"
+    },
+    "3d6f385ef5dd15d4": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%A0%BC%E4%BB%98%E3%81%91%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF",
+      "summaryJa": [
+        "格付けチェック",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-31T04:42:02.025Z"
+    },
+    "8ca0ff90228cced2": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%80%86%E8%B3%8A%E3%81%AE%E5%B9%95%E8%87%A3",
+      "summaryJa": [
+        "逆賊の幕臣",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-31T04:42:02.025Z"
+    },
+    "45677619dd6072cf": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E4%BD%93%E8%82%B2%E7%A5%AD",
+      "summaryJa": [
+        "オールスター体育祭",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-31T04:42:02.025Z"
+    },
+    "31dd6270f89bef5b": {
+      "url": "https://github.com/Cosmo/pectin",
+      "summaryJa": [
+        "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ wit",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2026-12-31T04:42:02.025Z"
     }
   }
 }

@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-a2ac0310",
-      "url": "https://github.com/ailyProject/aily-builder",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "github-gems-1388008e",
-      "url": "https://github.com/cncjs/cncjs",
-      "date": "2026-12-01"
-    },
-    {
       "id": "github-gems-6edb6109",
       "url": "https://github.com/shorepine/tulipcc",
       "date": "2026-12-02"
@@ -300,6 +290,11 @@
       "id": "github-gems-ebd51f8b",
       "url": "https://github.com/pschatzmann/arduino-audio-tools",
       "date": "2026-12-30"
+    },
+    {
+      "id": "github-gems-d37909db",
+      "url": "https://github.com/Cosmo/pectin",
+      "date": "2026-12-31"
     }
   ]
 }

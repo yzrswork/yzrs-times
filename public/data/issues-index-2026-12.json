@@ -421,6 +421,13 @@
       "edition": "midday",
       "theme": "卓上環境の自動化と物理の再調整",
       "path": "issues/2026-12-30-midday.json"
+    },
+    {
+      "issueNo": 347,
+      "date": "2026-12-31",
+      "edition": "morning",
+      "theme": "身近な常駐とシステムの観察",
+      "path": "issues/2026-12-31-morning.json"
     }
   ]
 }

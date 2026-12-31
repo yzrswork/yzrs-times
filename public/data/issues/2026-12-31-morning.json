@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 347,
+  "edition": "morning",
+  "editionTitle": "Morning Edition",
+  "date": "2026-12-31",
+  "dateDisplay": "Thursday, December 31, 2026",
+  "pressTimeJst": "2026-12-31 05:00",
+  "generatedAt": "2026-12-31T04:41:14.420Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "身近な常駐とシステムの観察",
+    "note": "身近な環境で常駐するAIエージェントの試みからOSの隠れた挙動まで、足元を観察する記事を揃えました。"
+  },
+  "editorial": {
+    "comment": "今週は、位置情報や移動に合わせてAIエージェントを反応させる常駐仕組みの構築に挑戦してみるのがおすすめです。Museなどのエージェントと連携し、特定の場所へ到達した際にタスクを実行させる仕組みを作ることで、日常の行動とデジタル自動化を直感的に繋ぐ体験が得られます。 —— YZRS Times 編集長",
+    "passedOver": "他社のセキュリティ侵害やコード流出に関するニュースは、手元の環境に直接関係しないため見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "雨",
+    "icon": "rain",
+    "tempMax": 9,
+    "tempMin": 3,
+    "precipChancePct": 98
+  },
+  "market": {
+    "fearGreed": {
+      "value": 19,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 51133,
+        "priceJpy": 8303443,
+        "change24hPct": 6.67,
+        "sparkline7d": [
+          47116.78,
+          49881.72,
+          49246.56,
+          49902.15,
+          48418.67,
+          48113.21,
+          50980.47
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1643.21,
+        "priceJpy": 266840,
+        "change24hPct": 6.54,
+        "sparkline7d": [
+          1528.1,
+          1578.36,
+          1572.72,
+          1597.83,
+          1539.99,
+          1537.56,
+          1648.03
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.110391,
+        "priceJpy": 17.93,
+        "change24hPct": 1.29,
+        "sparkline7d": [
+          0.114242,
+          0.121188,
+          0.11557,
+          0.115189,
+          0.109993,
+          0.109827,
+          0.110949
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 190.14,
+        "priceJpy": 30877,
+        "change24hPct": 6.02,
+        "sparkline7d": [
+          183.3,
+          187.11,
+          184.61,
+          187.8,
+          181.77,
+          178.98,
+          191.23
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hatebu-it-ad5dfc93",
+    "hatebu-it-303cc400",
+    "nhk-top-dcd51c99"
+  ],
+  "sections": [
+    {
+      "id": "news",
+      "title": "時事",
+      "articleIds": [
+        "nhk-top-13d1e29e",
+        "yahoo-topics-ac8cea44",
+        "nhk-world-cae84680"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "世界のテック",
+      "articleIds": [
+        "hatebu-it-106d61f1",
+        "hn-front-d690e281"
+      ]
+    },
+    {
+      "id": "trends",
+      "title": "トレンド",
+      "articleIds": [
+        "gtrends-jp-3d6f385e",
+        "gtrends-jp-8ca0ff90",
+        "gtrends-jp-45677619"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hatebu-it-ad5dfc93",
+      "title": "【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日",
+      "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-30T22:26:22.000Z",
+      "summaryJa": [
+        "【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐",
+        "出典: はてなブックマーク テクノロジー",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "AIこんな感じで使ってます",
+        "駅に着くたびAIが反応する",
+        "MuseとHermes",
+        "Agentを常駐させた毎日"
+      ],
+      "heat": {
+        "temperature": 81,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 65,
+          "ageHours": 6,
+          "crossSources": 1,
+          "velocity": 10.4
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-303cc400",
+      "title": "Macが使い続けるほど重くなる不具合、外観モード「自動」が原因の1つ 見えないウィンドウが20日で4104個",
+      "url": "https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-30T23:50:31.000Z",
+      "summaryJa": [
+        "システムの音声を取り込む別のデスクトップアプリも、12月下旬に同じ対策を入れた。",
+        "このアプリでの計測はなく、macrdpなどの数字を根拠にしている。",
+        "画面共有や画面収録のように全ウィンドウの一覧を求めるアプリでは、同じ遅れが出る可能性がある。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "Macが使い続けるほど重くなる不具合",
+        "外観モード",
+        "自動",
+        "見えないウィンドウが20日で4104個"
+      ],
+      "heat": {
+        "temperature": 88,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 159,
+          "ageHours": 5,
+          "crossSources": 1,
+          "velocity": 32.8
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-dcd51c99",
+      "title": "元日以降 大雪や猛吹雪に警戒を 強い冬型の気圧配置",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99563",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-31T03:47:12.000Z",
+      "summaryJa": [
+        "強い冬型の気圧配置などの影響で、元日以降、北日本から西日本の日本海側を中心に大雪となり、非常に強い風も吹いて猛吹雪となるところもある見込みです。",
+        "積雪がかなり多くなるおそれがあり、気象庁は、大雪や猛吹雪…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "元日以降",
+        "強い冬型の気圧配置"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-top-13d1e29e",
+      "title": "大みそか恒例 NHK紅白歌合戦 リハーサル進む",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99618",
+      "source": "NHKニュース 主要",
+      "sourceId": "nhk-top",
+      "publishedAt": "2026-12-31T03:14:00.000Z",
+      "summaryJa": [
+        "大みそか恒例のNHK紅白歌合戦の本番を前に、東京 渋谷のNHKホールでは出場歌手などのリハーサルが行われています。",
+        "記事の後半ではタイムテーブルを掲載しています。",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "大みそか恒例",
+        "NHK紅白歌合戦",
+        "リハーサル進む"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "yahoo-topics-ac8cea44",
+      "title": "年末ジャンボ 当せん番号が決定",
+      "url": "https://news.yahoo.co.jp/pickup/6608287?source=rss",
+      "source": "Yahoo!ニュース トピックス",
+      "sourceId": "yahoo-topics",
+      "publishedAt": "2026-12-31T04:04:22.000Z",
+      "summaryJa": [
+        "年末ジャンボ 当せん番号が決定",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "年末ジャンボ",
+        "当せん番号が決定"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "nhk-world-cae84680",
+      "title": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99566",
+      "source": "NHKニュース 国際",
+      "sourceId": "nhk-world",
+      "publishedAt": "2026-12-31T04:03:18.000Z",
+      "summaryJa": [
+        "年末年始にあわせたロシアとウクライナによる一時的な停戦の合意が、日本時間の12月31日午前6時すぎに発効しました。",
+        "停戦合意の発効を前にウクライナにはロシアによる大規模な攻撃があり、合意が守られるかどう…",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "news",
+      "keywords": [
+        "ロシア",
+        "ウクライナ",
+        "年末年始停戦合意発効も予断許さず"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-106d61f1",
+      "title": "2026年、AIとソフトウェア開発の現在地｜すてぃお",
+      "url": "https://note.com/suthio/n/n19184f0b19e5",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2026-12-31T03:32:35.000Z",
+      "summaryJa": [
+        "Claude Opus 4.",
+        "6を使っていたのが、はるか昔のことのように思えます。",
+        "いつ出たんだっけと思って調べてみたら、今年の2月5日でした。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "2026年",
+        "AIとソフトウェア開発の現在地｜すてぃお"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 11,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 9.6
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-d690e281",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2026-12-30T16:50:14.000Z",
+      "summaryJa": [
+        "Ladybird is now available for Windows",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "Ladybird",
+        "available",
+        "Windows"
+      ],
+      "heat": {
+        "temperature": 85,
+        "signals": {
+          "hnPoints": 1009,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 85.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-3d6f385e",
+      "title": "格付けチェック",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%A0%BC%E4%BB%98%E3%81%91%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-31T04:20:00.000Z",
+      "summaryJa": [
+        "格付けチェック",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "格付けチェック"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-8ca0ff90",
+      "title": "逆賊の幕臣",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E9%80%86%E8%B3%8A%E3%81%AE%E5%B9%95%E8%87%A3",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-31T04:20:00.000Z",
+      "summaryJa": [
+        "逆賊の幕臣",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "逆賊の幕臣"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "gtrends-jp-45677619",
+      "title": "オールスター体育祭",
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E4%BD%93%E8%82%B2%E7%A5%AD",
+      "source": "Google トレンド",
+      "sourceId": "gtrends-jp",
+      "publishedAt": "2026-12-31T04:30:00.000Z",
+      "summaryJa": [
+        "オールスター体育祭",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "trends",
+      "keywords": [
+        "オールスター体育祭"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-d37909db",
+      "title": "Cosmo/pectin — Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ with hardware-accelerated Metal graphics and native hardware integration.",
+      "url": "https://github.com/Cosmo/pectin",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2026-12-31T02:58:54Z",
+      "summaryJa": [
+        "Run macOS directly on Raspberry Pi 5, Compute Module 5 and Raspberry Pi 500+ wit",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "Cosmo/pectin",
+        "Run",
+        "macOS",
+        "directly",
+        "Raspberry"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 2,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "Raspberry Pi 5の上でmacOSを直接動かす野心的なプロジェクトです。小型ボードでの物理ハードの限界に挑む試みとして非常にワクワクさせられます。"
+  },
+  "unavailableSources": []
+}
