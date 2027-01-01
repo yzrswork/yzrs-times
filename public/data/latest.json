@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "issueNo": 349,
-  "edition": "morning",
-  "editionTitle": "Morning Edition",
+  "issueNo": 350,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
   "date": "2027-01-01",
   "dateDisplay": "Friday, January 1, 2027",
-  "pressTimeJst": "2027-01-01 05:00",
-  "generatedAt": "2026-12-31T20:17:41.922Z",
+  "pressTimeJst": "2027-01-01 12:00",
+  "generatedAt": "2027-01-01T02:47:29.666Z",
   "generator": {
     "appVersion": "0.1.0",
     "provider": "gemini",
-    "model": "gemini-flash-latest",
+    "model": "gemini-3.5-flash",
     "promptHash": "78524be5"
   },
   "theme": {
-    "title": "自衛の境界と手元の代替策",
-    "note": "自律エージェントの権限設定を見直しつつ、手元で動かす道具の代替や備えを整える朝の紙面。"
+    "title": "物理端末の試作と処理の自動化",
+    "note": "手元に小さなフィードバック機器を置き、単純作業やチェックをスクリプトで自動化する試みが揃いました。"
   },
   "editorial": {
-    "comment": "今週は、Meta の Muse を動かしている環境の安全設定を見直し、不要な外部権限や自動購入フラグを切り離す作業をやってみるのがおすすめです。日常の雑務を任せるエージェントだからこそ、パスワードを直接渡さない認証経路やスペースごとのコンテキスト境界を一度手作業で点検しておくと、不意の暴走を防いで安心して任せられるようになります。 —— YZRS Times 編集長",
-    "passedOver": "大手AI各社によるデスクトップアプリの通信やトラッキング疑惑に関する複数の告発記事は見送りました（セキュリティ事故・漏えい枠は1本に厳選）。",
+    "comment": "今週は、M5Stackや手元のマイコンを使って『AIエージェントの確認待ち時間を表示する卓上カウントダウン器』を作ってみるのがおすすめです。Claude Codeなどの作業中断を光や数値で物理的に可視化すると、待ち時間のソワソワ感が減り、別の作業に切り替えるリズムが綺麗に作れます。 —— YZRS Times 編集長",
+    "passedOver": "他社の情報漏えいや障害に関する速報、およびエンジニア不要論を巡る論争記事は手を動かすきっかけになりにくいため見送りました。",
     "signature": "—— YZRS Times 編集長"
   },
   "weather": {
     "location": "Tokyo",
     "summary": "霧雨",
     "icon": "rain",
-    "tempMax": 15,
+    "tempMax": 14,
     "tempMin": 2,
-    "precipChancePct": 84
+    "precipChancePct": 96
   },
   "market": {
     "fearGreed": {
@@ -39,191 +39,139 @@
       {
         "id": "bitcoin",
         "symbol": "BTC",
-        "priceUsd": 49200,
-        "priceJpy": 8013024,
-        "change24hPct": 1.65,
+        "priceUsd": 49233,
+        "priceJpy": 8018605,
+        "change24hPct": -3.32,
         "sparkline7d": [
-          48342.63,
-          49860.88,
-          49260.48,
-          47974.81,
-          48284.12,
-          49092.58,
-          49087.62
+          49528.23,
+          48979.9,
+          49655.45,
+          48571.02,
+          48164.49,
+          48243.32,
+          49199.27
         ]
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
-        "priceUsd": 1585.93,
-        "priceJpy": 258296,
-        "change24hPct": 1.48,
+        "priceUsd": 1592.42,
+        "priceJpy": 259356,
+        "change24hPct": -3.32,
         "sparkline7d": [
-          1533.19,
-          1587.9,
-          1578.38,
-          1530.1,
-          1547.9,
-          1585.62,
-          1579.5
+          1568.84,
+          1560.15,
+          1592.91,
+          1541.89,
+          1542.17,
+          1557.28,
+          1592.44
         ]
       },
       {
         "id": "stellar",
         "symbol": "XLM",
-        "priceUsd": 0.106614,
-        "priceJpy": 17.36,
-        "change24hPct": 0.19,
+        "priceUsd": 0.106453,
+        "priceJpy": 17.34,
+        "change24hPct": -3.89,
         "sparkline7d": [
-          0.117397,
-          0.118727,
-          0.114961,
-          0.110782,
-          0.109369,
-          0.109909,
-          0.106415
+          0.12068,
+          0.115338,
+          0.116251,
+          0.109887,
+          0.109536,
+          0.10616,
+          0.106148
         ]
       },
       {
         "id": "bitcoin-cash",
         "symbol": "BCH",
-        "priceUsd": 183.73,
-        "priceJpy": 29923,
-        "change24hPct": 1.71,
+        "priceUsd": 183.54,
+        "priceJpy": 29892,
+        "change24hPct": -3.89,
         "sparkline7d": [
-          181.76,
-          187.57,
-          185.57,
-          179.69,
-          181.28,
-          185.67,
-          183.56
+          184.79,
+          184.28,
+          186.83,
+          181.63,
+          180.45,
+          179.95,
+          182.77
         ]
       }
     ]
   },
   "top": [
-    "hatebu-it-7bf785ea",
-    "hatebu-it-116edd78",
-    "nhk-top-fd52efcc"
+    "zenn-claudecode-5810c951",
+    "zenn-denshi-91e771d0",
+    "qiita-3dprinter-f483c250"
   ],
   "sections": [
     {
-      "id": "news",
-      "title": "時事",
+      "id": "make",
+      "title": "作る",
       "articleIds": [
-        "nhk-top-afa85dab",
-        "nhk-top-19d1741f",
-        "yahoo-topics-225d1791"
+        "hackaday-a71720f6",
+        "hackaday-a015481f"
       ]
     },
     {
-      "id": "tech",
-      "title": "世界のテック",
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
       "articleIds": [
-        "hatebu-it-1f10b72a",
-        "hn-front-8d85d541"
+        "qiita-3dprinter-1a51321c"
       ]
     },
     {
-      "id": "trends",
-      "title": "トレンド",
+      "id": "repair",
+      "title": "直す",
       "articleIds": [
-        "gtrends-jp-cc080844",
-        "gtrends-jp-5e044272",
-        "gtrends-jp-84e70e2f"
+        "hackaday-repair-1a4d0a4a"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-04ba928b",
+        "zenn-claudecode-a213ed33"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hackaday-71b23082",
+        "hackaday-c9f86d96"
       ]
     }
   ],
   "articles": [
     {
-      "id": "hatebu-it-7bf785ea",
-      "title": "Meta「Muse」の危険性と安全設定｜垢BAN・無断購入・住所バレの自衛策",
-      "url": "https://studiomasakaki.com/articles/13180167/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-30T19:52:52.000Z",
+      "id": "zenn-claudecode-5810c951",
+      "title": "仕様を知らないM5Stack Core2のアプリを、Claude Codeに任せて実装してみた",
+      "url": "https://zenn.dev/kanekonkon/articles/392779a25a6629",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-31T23:36:25.000Z",
       "summaryJa": [
-        "・垢BAN、無断購入、住所バレなど、MetaのAIエージェント「Muse」のやらかし報告と自衛策をまとめて紹介 ・悪意のある第三者がMuseを操る仕組みや「毒ス",
-        ".",
-        "."
+        "Claude Codeで、PCの外につないだ機器のプログラミングや動作確認を、どこまでできるのでしょうか。",
+        "それを確認するために、仕様をまったく知らないM5Stack Core2(Core2)をUSBでつなぎ、仕様の確認から実装まで任せてみました。",
+        "完成した端末 Claude Codeでの作業が終わると、次の指示を待たせている時間を数え始める。"
       ],
-      "category": "programming",
+      "category": "workflow",
       "keywords": [
-        "Meta",
-        "Muse",
-        "無断購入",
-        "住所バレの自衛策"
-      ],
-      "heat": {
-        "temperature": 77,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 286,
-          "ageHours": 24,
-          "crossSources": 1,
-          "velocity": 11.7
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hatebu-it-116edd78",
-      "title": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
-      "url": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-31T11:37:01.000Z",
-      "summaryJa": [
-        "このタスク管理アプリの流れは以下です。",
-        "フロー選択：Chrome拡張のサイドバーから「チェックイン」または「チェックアウト」を選ぶ ステップ実行（チェックイン：13ステップ／チェックアウト：11ステッ",
-        "対象スクリプトとエージェントを切り替えながら反復） 収集：スクリプトでローカルデータを取得 起動：対象Copil."
-      ],
-      "category": "programming",
-      "keywords": [
+        "仕様を知らないM5Stack",
         "Claude",
-        "Codeを取り上げられたので",
-        "M365",
-        "Qiita"
+        "Codeに任せて実装してみた"
       ],
       "heat": {
-        "temperature": 80,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 76,
-          "ageHours": 9,
-          "crossSources": 1,
-          "velocity": 8.8
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "nhk-top-fd52efcc",
-      "title": "石川 七尾 能登半島地震時“8割超が井戸水利用”専門家調査",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99726",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-31T19:41:17.000Z",
-      "summaryJa": [
-        "3年前の能登半島地震で断水が長期化する中、石川県七尾市の中心部では当時、代替の水源として井戸が活用されましたが、専門家が住民に調査した結果、8割以上が井戸水を利",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
-      ],
-      "category": "news",
-      "keywords": [
-        "石川",
-        "七尾",
-        "能登半島地震時",
-        "8割超が井戸水利用",
-        "専門家調査"
-      ],
-      "heat": {
-        "temperature": 55,
+        "temperature": 54,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 3,
           "crossSources": 1,
           "velocity": 0
         }
@@ -231,30 +179,27 @@
       "image": null
     },
     {
-      "id": "nhk-top-afa85dab",
-      "title": "藤井六冠 2027年の抱負「難しさ 奥深さ引き出せる将棋目指す」",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99739",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-31T20:07:38.000Z",
+      "id": "zenn-denshi-91e771d0",
+      "title": "初心者でAIで回路設計とハード設計してみた：ミニチュアムービングライト制作記",
+      "url": "https://zenn.dev/sakutama_11/articles/b24b45b2b01a3d",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2026-12-31T14:59:45.000Z",
       "summaryJa": [
-        "将棋の八大タイトルのうち、6つを保持する藤井聡太六冠（24）が新年に合わせて報道各社の取材に応じ、「将棋の持つ難しさや奥深さを引き出せるような将棋を目指していき",
-        "出典: NHKニュース 主要",
-        "詳細は元記事を参照してください。"
+        "手のひらサイズのムービングライト（舞台照明の、首振りして光るやつ）を作りました。",
+        "サーボで水平回転して、NeoPixelで光ります。",
+        "ガチャガチャくらいのサイズ感を目指しました。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "藤井六冠",
-        "2027年の抱負",
-        "難しさ",
-        "奥深さ引き出せる将棋目指す"
+        "make"
       ],
       "heat": {
-        "temperature": 55,
+        "temperature": 51,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 1,
+          "ageHours": 12,
           "crossSources": 1,
           "velocity": 0
         }
@@ -262,29 +207,27 @@
       "image": null
     },
     {
-      "id": "nhk-top-19d1741f",
-      "title": "高市首相 年頭所感“責任ある積極財政元年”",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99731",
-      "source": "NHKニュース 主要",
-      "sourceId": "nhk-top",
-      "publishedAt": "2026-12-31T15:03:06.000Z",
+      "id": "qiita-3dprinter-f483c250",
+      "title": "昔の人が済ませた試行錯誤を、AIにやり直させない",
+      "url": "https://qiita.com/himajisan/items/63a26f1074ad24dc59f6",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-12-31T11:14:44.000Z",
       "summaryJa": [
-        "高市総理大臣は令和9年の年頭にあたり、所感を発表しました。",
-        "「責任ある積極財政元年」のことし、GDP拡大のもとでの好循環の実現や4月からの食料品の消費税減税の実施など、経済最優先で政権運営にあたる姿勢を…",
-        "詳細は元記事を参照してください。"
+        "はじめに AIに経験を渡すときは、教訓だけでも、具体例だけでも足りません。",
+        "具体例・理由・問いの三行にして、読む合図まで決めておく必要がありそうです。",
+        "ミニッツ（京商の小型RCカー）用の8Tピニオンギヤを、FDMの3Dプリンタで自作しています。"
       ],
-      "category": "news",
+      "category": "general",
       "keywords": [
-        "高市首相",
-        "年頭所感",
-        "責任ある積極財政元年"
+        "AIにやり直させない"
       ],
       "heat": {
-        "temperature": 53,
+        "temperature": 50,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 5,
+          "ageHours": 16,
           "crossSources": 1,
           "velocity": 0
         }
@@ -292,21 +235,24 @@
       "image": null
     },
     {
-      "id": "yahoo-topics-225d1791",
-      "title": "元日大雪予報 鉄道フライト情報",
-      "url": "https://news.yahoo.co.jp/pickup/6608376?source=rss",
-      "source": "Yahoo!ニュース トピックス",
-      "sourceId": "yahoo-topics",
-      "publishedAt": "2026-12-31T14:16:45.000Z",
+      "id": "hackaday-a71720f6",
+      "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
+      "url": "https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-31T21:00:40.000Z",
       "summaryJa": [
-        "最新の鉄道運行情報、フライト情報。",
-        "災害による交通機関への影響を確認。",
+        "It’s nice to see tools actually being put to a productive use, like AIs helping ",
+        "[Joe Rice-Jones] rounds up a bunch of examples …read more",
         "詳細は元記事を参照してください。"
       ],
-      "category": "news",
+      "category": "make",
       "keywords": [
-        "元日大雪予報",
-        "鉄道フライト情報"
+        "Hey",
+        "Claude",
+        "Abandoned",
+        "Hardware",
+        "Useful"
       ],
       "heat": {
         "temperature": 53,
@@ -321,83 +267,119 @@
       "image": null
     },
     {
-      "id": "hatebu-it-1f10b72a",
-      "title": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト",
-      "url": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
-      "source": "はてなブックマーク テクノロジー",
-      "sourceId": "hatebu-it",
-      "publishedAt": "2026-12-31T13:25:49.000Z",
+      "id": "hackaday-a015481f",
+      "title": "A Look Inside the ESP32-S3’s Multi-Die Package",
+      "url": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2027-01-01T00:00:51.000Z",
       "summaryJa": [
-        "2026年の将棋AI界は、激動の1年となった。",
-        "今年1年の振り返りは、たややんさんの動画に譲りたい。",
-        "【2026年末】将棋AI 5大ニュース＆たややん新モデルお披露目【将棋AI水匠／たややん】 https://www."
-      ],
-      "category": "programming",
-      "keywords": [
-        "GPT",
-        "Astraが賢すぎて将棋AI界が壊れそう",
-        "公式サイトやねうら王",
-        "公式サイト"
-      ],
-      "heat": {
-        "temperature": 86,
-        "signals": {
-          "hnPoints": 0,
-          "hatebuCount": 86,
-          "ageHours": 7,
-          "crossSources": 1,
-          "velocity": 12.5
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "hn-front-8d85d541",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "Hacker News",
-      "sourceId": "hn-front",
-      "publishedAt": "2026-12-31T15:01:25.000Z",
-      "summaryJa": [
-        "<a href=\"https:&#x2F;&#x2F;github.",
-        "com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902\" rel=\"nofollow\">https:&#x2F;&#",
-        "com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902</a><p><a href=\"https:&#x2F;&#x"
-      ],
-      "category": "tech",
-      "keywords": [
-        "ChatGPT",
-        "Desktop",
-        "uploads",
-        "local",
-        "code"
-      ],
-      "heat": {
-        "temperature": 89,
-        "signals": {
-          "hnPoints": 1080,
-          "hatebuCount": 0,
-          "ageHours": 5,
-          "crossSources": 1,
-          "velocity": 204.9
-        }
-      },
-      "image": null
-    },
-    {
-      "id": "gtrends-jp-cc080844",
-      "title": "絵馬",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E7%B5%B5%E9%A6%AC",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-31T16:20:00.000Z",
-      "summaryJa": [
-        "絵馬",
-        "出典: Google トレンド",
+        "With Espressif’s ESP32-S3 MCU being one of the most cost-effective ways to add s",
+        "出典: Hackaday",
         "詳細は元記事を参照してください。"
       ],
-      "category": "trends",
+      "category": "make",
       "keywords": [
-        "絵馬"
+        "Look",
+        "Inside",
+        "ESP32",
+        "S3’s",
+        "Multi"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "qiita-3dprinter-1a51321c",
+      "title": "PNG・JPEGを3Dプリンター用STLに変換すると失敗する4つの原因と対策早見表（非多様体・鏡文字・白背景）",
+      "url": "https://qiita.com/leonchenchen2025/items/0f539a672041930d8bd0",
+      "source": "Qiita 3Dプリンター",
+      "sourceId": "qiita-3dprinter",
+      "publishedAt": "2026-12-31T07:03:47.000Z",
+      "summaryJa": [
+        "ロゴの透過 PNG や JPEG 写真を 3D プリンター用 STL に変換した際、Bambu Studio・Cura・PrusaSlicer でエラーが出たり",
+        "よくある 4 つの失敗と即効対策 症状.",
+        "."
+      ],
+      "category": "general",
+      "keywords": [
+        "PNG",
+        "非多様体",
+        "鏡文字",
+        "白背景"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 20,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-repair-1a4d0a4a",
+      "title": "How Apple’s HomeView Actively Resists Repairs",
+      "url": "https://hackaday.com/2026/11/19/how-apples-homeview-actively-resists-repairs/",
+      "source": "Hackaday Repair Hacks",
+      "sourceId": "hackaday-repair",
+      "publishedAt": "2026-11-19T12:00:06.000Z",
+      "summaryJa": [
+        "Over the past years there have been hopeful noises about Apple devices becoming ",
+        "出典: Hackaday Repair Hacks",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "repair",
+      "keywords": [
+        "Apple’s",
+        "HomeView",
+        "Actively",
+        "Resists",
+        "Repairs"
+      ],
+      "heat": {
+        "temperature": 45,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1023,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-04ba928b",
+      "title": "PreToolUse フックの書き方ハンズオン — Skill と MCP ツールの呼び出しを exit code で止める・通す",
+      "url": "https://zenn.dev/joinclass/articles/pretooluse-skill-mcp-exit-cod-20261216220042-4900",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-31T23:00:23.000Z",
+      "summaryJa": [
+        "PreToolUse フックは、Claude がツールを呼ぶ直前に、Claude Code（ハーネス）が自分で書いたコマンドを実行する仕組みです。",
+        "コマンドの終了コードで、その呼び出しを止めるか、普段どおりの許可の流れに任せるかを決められます。",
+        "CLAUDE."
+      ],
+      "category": "workflow",
+      "keywords": [
+        "PreToolUse",
+        "フックの書き方ハンズオン",
+        "Skill",
+        "MCP",
+        "exit"
       ],
       "heat": {
         "temperature": 54,
@@ -412,21 +394,24 @@
       "image": null
     },
     {
-      "id": "gtrends-jp-5e044272",
-      "title": "new year's day",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=new%20year's%20day",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-31T16:00:00.000Z",
+      "id": "zenn-claudecode-a213ed33",
+      "title": "動画の「壁だけになったコマ」を sharp で自動で見つける。標準偏差を見るだけの20行（Node.js）",
+      "url": "https://zenn.dev/dosquats/articles/find-blank-frames-sharp",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2026-12-31T22:46:00.000Z",
       "summaryJa": [
-        "new year's day",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
+        "3D の動画を作っていて、最後の場面のはじめ約0.",
+        "6秒だけ、画面が茶色い壁だけになっていました。",
+        "カメラが部屋の壁の外に出ていたのです。"
       ],
-      "category": "trends",
+      "category": "workflow",
       "keywords": [
-        "year",
-        "day"
+        "動画の",
+        "壁だけになったコマ",
+        "sharp",
+        "標準偏差を見るだけの20行",
+        "Node.js"
       ],
       "heat": {
         "temperature": 54,
@@ -441,28 +426,63 @@
       "image": null
     },
     {
-      "id": "gtrends-jp-84e70e2f",
-      "title": "vivant 一挙放送",
-      "url": "https://trends.google.com/trends/explore?geo=JP&q=vivant%20%E4%B8%80%E6%8C%99%E6%94%BE%E9%80%81",
-      "source": "Google トレンド",
-      "sourceId": "gtrends-jp",
-      "publishedAt": "2026-12-31T16:20:00.000Z",
+      "id": "hackaday-71b23082",
+      "title": "Found on a CD: The Source For Microsoft Windows 3.1",
+      "url": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-31T12:00:01.000Z",
       "summaryJa": [
-        "vivant 一挙放送",
-        "出典: Google トレンド",
-        "詳細は元記事を参照してください。"
+        "Over Christmas, the source code for Microsoft Windows 3.",
+        "1 was put up as a torrent on archive.",
+        "org by a user called [cysjunk]."
       ],
-      "category": "trends",
+      "category": "make",
       "keywords": [
-        "vivant",
-        "一挙放送"
+        "Found",
+        "CD",
+        "Source",
+        "Microsoft",
+        "Windows"
       ],
       "heat": {
-        "temperature": 54,
+        "temperature": 50,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 4,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-c9f86d96",
+      "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
+      "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2026-12-31T06:00:55.000Z",
+      "summaryJa": [
+        "[Tech Tangents] has a real treat: a close look at the DOT personal computer by C",
+        "出典: Hackaday",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Unboxing",
+        "Booting",
+        "Untouched",
+        "Nearly",
+        "Unknown"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 21,
           "crossSources": 1,
           "velocity": 0
         }
@@ -472,38 +492,38 @@
   ],
   "hiddenGem": {
     "article": {
-      "id": "github-gems-94f327c8",
-      "title": "Zer0-bit/gaggiuino — A Gaggia Classic control project using microcontrollers.",
-      "url": "https://github.com/Zer0-bit/gaggiuino",
+      "id": "github-gems-af27f1c6",
+      "title": "earlephilhower/ESP8266Audio — Arduino library to play MOD, WAV, FLAC, MIDI, RTTTL, OGG/Opus, MP3, and AAC files on I2S DACs or with a software emulated delta-sigma DAC on the ESP8266 and ESP32 and Pico",
+      "url": "https://github.com/earlephilhower/ESP8266Audio",
       "source": "GitHub 小さなOSS",
       "sourceId": "github-gems",
-      "publishedAt": "2026-12-16T08:28:41Z",
+      "publishedAt": "2026-11-16T21:03:30Z",
       "summaryJa": [
-        "A Gaggia Classic control project using microcontrollers.",
+        "Arduino library to play MOD, WAV, FLAC, MIDI, RTTTL, OGG/Opus, MP3, and AAC file",
         "出典: GitHub 小さなOSS",
         "詳細は元記事を参照してください。"
       ],
       "category": "oss",
       "keywords": [
-        "Zer0",
-        "bit/gaggiuino",
-        "Gaggia",
-        "Classic",
-        "control"
+        "Arduino",
+        "library",
+        "play",
+        "MOD",
+        "WAV"
       ],
       "heat": {
         "temperature": 40,
         "signals": {
           "hnPoints": 0,
           "hatebuCount": 0,
-          "ageHours": 372,
+          "ageHours": 1086,
           "crossSources": 1,
           "velocity": 0
         }
       },
       "image": null
     },
-    "reason": "市販のエスプレッソマシンにマイコンを組み込み、温度と抽出圧力を精密制御するオープンソースの魔改造プロジェクトです。既存家電の筐体を活かしながら手元で本格的な制御機器へ仕立て直す楽しさが詰まっています。"
+    "reason": "ESP32やPicoで多様な音声フォーマットを再生できる軽量なArduinoライブラリです。自作時計や卓上ガジェットに効果音や音声出力を組み込みたい時に活躍します。"
   },
   "unavailableSources": []
 }

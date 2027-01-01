@@ -8,6 +8,13 @@
       "edition": "morning",
       "theme": "自衛の境界と手元の代替策",
       "path": "issues/2027-01-01-morning.json"
+    },
+    {
+      "issueNo": 350,
+      "date": "2027-01-01",
+      "edition": "midday",
+      "theme": "物理端末の試作と処理の自動化",
+      "path": "issues/2027-01-01-midday.json"
     }
   ]
 }

@@ -2,16 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "id": "github-gems-6edb6109",
-      "url": "https://github.com/shorepine/tulipcc",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "github-gems-7c19f251",
-      "url": "https://github.com/FluidSynth/fluidsynth",
-      "date": "2026-12-02"
-    },
-    {
       "id": "github-gems-72020fc8",
       "url": "https://github.com/abey79/vpype",
       "date": "2026-12-03"
@@ -304,6 +294,11 @@
     {
       "id": "github-gems-94f327c8",
       "url": "https://github.com/Zer0-bit/gaggiuino",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "github-gems-af27f1c6",
+      "url": "https://github.com/earlephilhower/ESP8266Audio",
       "date": "2027-01-01"
     }
   ]
