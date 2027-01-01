@@ -15,6 +15,13 @@
       "edition": "midday",
       "theme": "物理端末の試作と処理の自動化",
       "path": "issues/2027-01-01-midday.json"
+    },
+    {
+      "issueNo": 351,
+      "date": "2027-01-02",
+      "edition": "morning",
+      "theme": "開発基盤の拡張と検証の自動化",
+      "path": "issues/2027-01-02-morning.json"
     }
   ]
 }

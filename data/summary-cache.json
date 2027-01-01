@@ -1,96 +1,6 @@
 {
   "schemaVersion": 1,
   "entries": {
-    "1c0f381a59b41ebc": {
-      "url": "https://sgt.hootr.club/blog/driving-gdeh0154d67-with-rust/",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-10-03T02:49:20.443Z"
-    },
-    "939d6b3e2ae2435d": {
-      "url": "https://zenn.dev/peloeil/articles/glibc-strlen-2023",
-      "summaryJa": [
-        "はじめに strlen は、文字列の先頭から終端文字 \\0 の直前までの byte 数を返す関数です。",
-        "自分で実装するなら、1byte ずつ読んで \\0 が見つかるまで数えるのが自然だと思います。",
-        "glibc では、この探索を高速化するために、複数 byte をまとめて読み、ビット演算を使って終端文字を探しています。"
-      ],
-      "cachedAt": "2026-10-03T02:49:20.443Z"
-    },
-    "e4dd0c3185544edb": {
-      "url": "https://linuc.org/textbooks/network/",
-      "summaryJa": [
-        "ネットワークの仕組みを実習を通して基礎から学べる教材 「Linuxネットワーク標準教科書」は、Linux技術者教育に利用していただくことを目的として、LPI-J",
-        "ネットワークの仕組みを実習を通して基礎から学べる教材です。",
-        "実際にLinuxを操作して理解できます。"
-      ],
-      "cachedAt": "2026-10-03T02:49:20.443Z"
-    },
-    "7a695383e6487182": {
-      "url": "https://qiita.com/inoyu-qiita/items/0ffe6e74ecaf3aaa8b14",
-      "summaryJa": [
-        "はじめに Xで@oga_aiichiroさんが公開された、新しい日本語推敲スキル「yomiyasu」が話題になっていました。",
-        "AIが書いた文章の「なんかAIっぽい」を、単語の置き換えではなく文の構造から直すスキルらしいです。",
-        "ちょうど自分もQiitaを書くとき、AIに文章の校正を頼んだあとで「整っているけど自分が書いた感じがしないな."
-      ],
-      "cachedAt": "2026-10-03T02:49:20.443Z"
-    },
-    "38fdff505e36cbfc": {
-      "url": "https://gadgets.muse.ai",
-      "summaryJa": [
-        "Muse Gadgets",
-        "出典: Hacker News",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-10-03T02:49:20.443Z"
-    },
-    "1f94fa4262310812": {
-      "url": "https://qiita.com/square1001/items/4714dd9e2ddb97c32057?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "summaryJa": [
-        "こんにちは、米田寛峻 (square1001) です！",
-        "Qiita では、前回記事 直感でわかる、ヒューリスティック問題の羅針盤 ～貪欲法から山登り法まで～ 以来 4 年ぶりの投稿になります。",
-        "私も大学院の修士 2 年生になって、最先端の研究に取り組むようになりました。"
-      ],
-      "cachedAt": "2026-10-03T02:49:20.443Z"
-    },
-    "c6446494ad4eaab1": {
-      "url": "https://zenn.dev/fusic/articles/db6e62832a4a1f",
-      "summaryJa": [
-        "はじめに Fusicのレオナです。",
-        "Strands Agentsは、AWSが開発し、オープンソースとして公開しているAIエージェント開発用SDKです。",
-        "LLMに与える指示と利用可能なツールを定義することで、状況に応じてツールを選び、その実行結果を踏まえながら処理を進めるエージェントを構築できます。"
-      ],
-      "cachedAt": "2026-10-03T02:49:20.443Z"
-    },
-    "b41078a0b3e0ec97": {
-      "url": "https://zenn.dev/chot/articles/362b7a2420ef1a",
-      "summaryJa": [
-        "はじめに Next.",
-        "js v16 には use cache: private というディレクティブがあり、cookies() などリクエスト固有の値を読んだ関数の結果をキャッシュで",
-        "その結果がサーバーに残らないということはドキュメントに書かれています。"
-      ],
-      "cachedAt": "2026-10-03T02:49:20.443Z"
-    },
-    "78bf3aff5dedfe2e": {
-      "url": "https://ziglang.org/download/0.17.0/release-notes.html",
-      "summaryJa": [
-        "Comments",
-        "出典: Lobsters",
-        "詳細は元記事を参照してください。"
-      ],
-      "cachedAt": "2026-10-03T02:49:20.443Z"
-    },
-    "e3adc0c162e390e5": {
-      "url": "https://alexalejandre.com/interviews/peter-bex/",
-      "summaryJa": [
-        "Our dear @sjamaan (website) is a CHICKEN scheme maintainer and professional Cloj",
-        "We got to know each other on IRC over a few months and discussed: CHICKEN Scheme",
-        "0."
-      ],
-      "cachedAt": "2026-10-03T02:49:20.443Z"
-    },
     "4474df4c0f97432a": {
       "url": "https://www.neowin.net/news/system76-bans-ai-generated-code-across-many-of-its-cosmic-codebases/",
       "summaryJa": [
@@ -16533,6 +16443,105 @@
         "詳細は元記事を参照してください。"
       ],
       "cachedAt": "2027-01-01T02:48:34.018Z"
+    },
+    "db5267d7ada5664f": {
+      "url": "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
+      "summaryJa": [
+        "Claude Codeと組み合わせるのに最適なツールは、分離環境としてのDocker Sandboxes、最新のライブラリドキュメントを取得するContext7",
+        "どれも、Claude .",
+        "."
+      ],
+      "cachedAt": "2027-01-01T20:18:41.854Z"
+    },
+    "228c3fd03993758a": {
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "summaryJa": [
+        "localhost has automatic subdomains",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2027-01-01T20:18:41.854Z"
+    },
+    "33c1eaab864d5c34": {
+      "url": "https://zenn.dev/karamage/articles/49662933e2b0ae",
+      "summaryJa": [
+        "AIが人間より速くコードを書く時代になって開発のボトルネックは完全に移りました。",
+        "2027年はもう 生成されたコードの正しさを人間の目視に頼らずどれだけ速く機械的に検証できるか が勝負の分かれ目 そこに綺羅星のごとく現れたのが、新言語Bloo",
+        "BloodがAI駆動開発のやり方をガラッと変えてしまいそうな感じがし."
+      ],
+      "cachedAt": "2027-01-01T20:18:41.854Z"
+    },
+    "5d9a2ac0b8755a64": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99806",
+      "summaryJa": [
+        "強い冬型の気圧配置が続く影響で、北日本と東日本では3日ごろにかけて大雪となるおそれがあるほか、北海道では見通しの全くきかない猛吹雪となるところもある見込みです。",
+        "車の立往生など交通への影響に警戒し、電…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2027-01-01T20:18:41.854Z"
+    },
+    "c84a9957bb836016": {
+      "url": "https://news.web.nhk/newsweb/na/nd-20270101de00135",
+      "summaryJa": [
+        "アメリカのトランプ政権は、カナダから輸入される自動車などに対する追加関税を従来の25％から35％に引き上げる意向を示しました。",
+        "発動されれば、日系を含め各国の自動車メーカーのサプライチェーンに打撃とな…",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2027-01-01T20:18:41.854Z"
+    },
+    "c10087770de05dcd": {
+      "url": "https://news.yahoo.co.jp/pickup/6608502?source=rss",
+      "summaryJa": [
+        "元日スクープ減 背景に「値崩れ」",
+        "出典: Yahoo!ニュース トピックス",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2027-01-01T20:18:41.854Z"
+    },
+    "b8b0a914bfc1eb0f": {
+      "url": "https://note.com/viz2k/n/naa78d24ee1a5",
+      "summaryJa": [
+        "はじめにお久しぶりです。",
+        "米国西海岸時間でも今年はそろそろ終わりですが、2026年は技術史（あるいは人類史？",
+        "）に残る年だと思ったので、主に自分のための記録として少し書いてみます。"
+      ],
+      "cachedAt": "2027-01-01T20:18:41.854Z"
+    },
+    "3952144a4bcb20dd": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E6%99%82%E8%A8%88%E9%A4%A8%E3%81%AE%E6%AE%BA%E4%BA%BA",
+      "summaryJa": [
+        "時計館の殺人",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2027-01-01T20:18:41.854Z"
+    },
+    "c89f9ba78c69f2c6": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=grok",
+      "summaryJa": [
+        "grok",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2027-01-01T20:18:41.854Z"
+    },
+    "8592bf291ef10ab1": {
+      "url": "https://trends.google.com/trends/explore?geo=JP&q=%E5%90%89%E9%87%8E%E5%AE%B6%20%E3%81%8B%E3%82%89%E6%8F%9A%E3%81%92",
+      "summaryJa": [
+        "吉野家 から揚げ",
+        "出典: Google トレンド",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2027-01-01T20:18:41.854Z"
+    },
+    "d67a2dc3c218f0c2": {
+      "url": "https://github.com/zynaddsubfx/zynaddsubfx",
+      "summaryJa": [
+        "ZynAddSubFX open source synthesizer",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "cachedAt": "2027-01-01T20:18:41.854Z"
     }
   }
 }
