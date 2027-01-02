@@ -22,6 +22,13 @@
       "edition": "morning",
       "theme": "開発基盤の拡張と検証の自動化",
       "path": "issues/2027-01-02-morning.json"
+    },
+    {
+      "issueNo": 352,
+      "date": "2027-01-02",
+      "edition": "midday",
+      "theme": "手元で組む表示機と作業の委任",
+      "path": "issues/2027-01-02-midday.json"
     }
   ]
 }

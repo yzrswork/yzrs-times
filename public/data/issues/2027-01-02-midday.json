@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "issueNo": 352,
+  "edition": "midday",
+  "editionTitle": "Midday Edition",
+  "date": "2027-01-02",
+  "dateDisplay": "Saturday, January 2, 2027",
+  "pressTimeJst": "2027-01-02 12:00",
+  "generatedAt": "2027-01-02T02:47:29.840Z",
+  "generator": {
+    "appVersion": "0.1.0",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash",
+    "promptHash": "78524be5"
+  },
+  "theme": {
+    "title": "手元で組む表示機と作業の委任",
+    "note": "E-inkを用いた自作執筆端末やAIエージェントによるブラウザ・タスクの自動制御など、手元で動くツール作りの熱量を集めました。"
+  },
+  "editorial": {
+    "comment": "今週は、3Dプリント筐体とE-ink液晶を組み合わせた自作クラムシェル端末の制作に挑戦してみるのがおすすめです。ESP32と小さな電子ペーパーがあれば、通知や執筆に特化した専用デバイスが手元で作れます。 —— YZRS Times 編集長",
+    "passedOver": "ポリマーケットの予測市場に関する話題や他社のセキュリティ障害ニュースは見送りました。",
+    "signature": "—— YZRS Times 編集長"
+  },
+  "weather": {
+    "location": "Tokyo",
+    "summary": "快晴",
+    "icon": "sunny",
+    "tempMax": 10,
+    "tempMin": 0,
+    "precipChancePct": 0
+  },
+  "market": {
+    "fearGreed": {
+      "value": 12,
+      "label": "Extreme Fear"
+    },
+    "coins": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "priceUsd": 47257,
+        "priceJpy": 7696960,
+        "change24hPct": -3.97,
+        "sparkline7d": [
+          49987.48,
+          49217.41,
+          48299.55,
+          48232.35,
+          48648.11,
+          49224.34,
+          46797.12
+        ]
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "priceUsd": 1545.31,
+        "priceJpy": 251693,
+        "change24hPct": -2.92,
+        "sparkline7d": [
+          1589.79,
+          1577.44,
+          1535.64,
+          1546.53,
+          1569.92,
+          1585.54,
+          1533.94
+        ]
+      },
+      {
+        "id": "stellar",
+        "symbol": "XLM",
+        "priceUsd": 0.103434,
+        "priceJpy": 16.85,
+        "change24hPct": -2.81,
+        "sparkline7d": [
+          0.118918,
+          0.114984,
+          0.110565,
+          0.109234,
+          0.108079,
+          0.106442,
+          0.103097
+        ]
+      },
+      {
+        "id": "bitcoin-cash",
+        "symbol": "BCH",
+        "priceUsd": 177.77,
+        "priceJpy": 28954,
+        "change24hPct": -3.13,
+        "sparkline7d": [
+          187.48,
+          185.58,
+          180.76,
+          180.44,
+          182.89,
+          183.79,
+          177.27
+        ]
+      }
+    ]
+  },
+  "top": [
+    "hackaday-58129f2d",
+    "zenn-claudecode-60b8ed02",
+    "zenn-muse-a0ade4cc"
+  ],
+  "sections": [
+    {
+      "id": "make",
+      "title": "作る",
+      "articleIds": [
+        "zenn-denshi-e279613f",
+        "hackaday-169cb2fa"
+      ]
+    },
+    {
+      "id": "3d-printing",
+      "title": "3Dプリンタ",
+      "articleIds": [
+        "hackaday-3dp-9cecc022",
+        "hackaday-3dp-34786fbf"
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "直す",
+      "articleIds": [
+        "hackaday-repair-933b6edd"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "仕組みにする・残す",
+      "articleIds": [
+        "zenn-claudecode-e98738c1"
+      ]
+    },
+    {
+      "id": "tech-buzz",
+      "title": "技術の話題",
+      "articleIds": [
+        "hatebu-it-5acf1db0",
+        "hn-front-dda160af"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "hackaday-58129f2d",
+      "title": "DIY E-Paper Clamshell Typer",
+      "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2027-01-01T06:00:44.000Z",
+      "summaryJa": [
+        "What has a 4.",
+        "26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D pri",
+        "This Tiny E-Ink Typer that [HVT Lab] designed and built."
+      ],
+      "category": "make",
+      "keywords": [
+        "DIY",
+        "Paper",
+        "Clamshell",
+        "Typer"
+      ],
+      "heat": {
+        "temperature": 49,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 21,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-60b8ed02",
+      "title": "AIに「冬物を全部20%引きにして」と話すと、管理画面がそのまま変わる。WebMCPを試した",
+      "url": "https://zenn.dev/job/articles/webmcp-shop-admin",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2027-01-01T16:36:58.000Z",
+      "summaryJa": [
+        "実際に動かすと、こうなります。",
+        "本物の Claude Code との会話と、練習用の商品管理画面。",
+        "記録を同じ順で再生したもので、AI の待ち時間は早送りにしています(ボタンを押すところは、後から加えた操作です) ネットショップの管理画面で、冬物30個を20%"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "AIに",
+        "冬物を全部20%引きにして",
+        "管理画面がそのまま変わる",
+        "WebMCPを試した"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-muse-a0ade4cc",
+      "title": "AIエージェント「Muse」を1か月使ってみた",
+      "url": "https://zenn.dev/rocomoco1/articles/a562a2556d7e63",
+      "source": "Zenn Muse",
+      "sourceId": "zenn-muse",
+      "publishedAt": "2027-01-02T02:39:43.000Z",
+      "summaryJa": [
+        "副業を始めてから、管理しなきゃいけないことが一気に増えました。",
+        "締切、数字の記録、投稿のスケジュール、買い物のメモ……。",
+        "正直、頭の中だけでは回らなくなってきて、「これ、誰かに任せられないか」と思ったのが始まりです。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "AIエージェント",
+        "Muse"
+      ],
+      "heat": {
+        "temperature": 55,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 1,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-denshi-e279613f",
+      "title": "サイバーデッキ試作 #1",
+      "url": "https://zenn.dev/kkc/articles/tk-cyberdeck-prototype-1",
+      "source": "Zenn 電子工作",
+      "sourceId": "zenn-denshi",
+      "publishedAt": "2027-01-01T16:43:12.000Z",
+      "summaryJa": [
+        "ほとんど家での作業なので、必要かと聞かれれば不要.",
+        ".",
+        "."
+      ],
+      "category": "make",
+      "keywords": [
+        "サイバーデッキ試作"
+      ],
+      "heat": {
+        "temperature": 52,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 10,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-169cb2fa",
+      "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
+      "url": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/",
+      "source": "Hackaday",
+      "sourceId": "hackaday",
+      "publishedAt": "2027-01-01T12:00:55.000Z",
+      "summaryJa": [
+        "[Edwin En-Te Hwu] and collaborators noticed the growing applications that requir",
+        "Measuring …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "make",
+      "keywords": [
+        "Nanopositioner",
+        "Precisely",
+        "Slides",
+        "Right",
+        "Left"
+      ],
+      "heat": {
+        "temperature": 50,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 15,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3dp-9cecc022",
+      "title": "Blendy, CAD for Android",
+      "url": "https://hackaday.com/2027/01/01/blendy-cad-for-android/",
+      "source": "Hackaday 3D Printer Hacks",
+      "sourceId": "hackaday-3dp",
+      "publishedAt": "2027-01-01T09:00:28.000Z",
+      "summaryJa": [
+        "Running CAD on Android is one of those things that you don’t often do, and doesn",
+        "However sometimes it’s very handy, which is where [Filip Polasik]’s free …read m",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Blendy",
+        "CAD",
+        "Android"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 18,
+          "crossSources": 2,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-3dp-34786fbf",
+      "title": "Questioning the Food Safety Aspects of 3D Printed Objects",
+      "url": "https://hackaday.com/2026/12/21/questioning-the-food-safety-aspects-of-3d-printed-objects/",
+      "source": "Hackaday 3D Printer Hacks",
+      "sourceId": "hackaday-3dp",
+      "publishedAt": "2026-12-21T16:30:01.000Z",
+      "summaryJa": [
+        "When it comes to 3D printing and the overlap with implements you’d use on or wit",
+        "But between the dizzying number of filament types …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "3dprint",
+      "keywords": [
+        "Questioning",
+        "Food",
+        "Safety",
+        "Aspects",
+        "3D"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 274,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hackaday-repair-933b6edd",
+      "title": "Repairing a Much-Abused Sony Zoom Lens",
+      "url": "https://hackaday.com/2026/12/01/repairing-a-much-abused-sony-zoom-lens/",
+      "source": "Hackaday Repair Hacks",
+      "sourceId": "hackaday-repair",
+      "publishedAt": "2026-12-01T09:00:06.000Z",
+      "summaryJa": [
+        "Although lenses for DSLRs and similar cameras are pretty hefty and solid, they’r",
+        "Case in point the …read more",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "repair",
+      "keywords": [
+        "Repairing",
+        "Abused",
+        "Sony",
+        "Zoom",
+        "Lens"
+      ],
+      "heat": {
+        "temperature": 40,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 762,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "zenn-claudecode-e98738c1",
+      "title": "ClaudeCodeとBlenderを活用した3D動画生成",
+      "url": "https://zenn.dev/cvl/articles/claude-code-blender-3d-video",
+      "source": "Zenn Claude Code",
+      "sourceId": "zenn-claudecode",
+      "publishedAt": "2027-01-01T15:16:26.000Z",
+      "summaryJa": [
+        "Claude Code に Python のコードを書いてもらい、Blender で 3D のショート動画を作りました。",
+        "高さ 5mm のドミノを 1.",
+        "5 倍ずつ大きくしていき、30 枚目で 639m になるドミノ倒しです。"
+      ],
+      "category": "workflow",
+      "keywords": [
+        "workflow"
+      ],
+      "heat": {
+        "temperature": 51,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 12,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hatebu-it-5acf1db0",
+      "title": "プログラミングも野球も未経験、それでもAIで戦略を立案　「東大野球部」学生アナリスト組織運営の工夫",
+      "url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289/",
+      "source": "はてなブックマーク テクノロジー",
+      "sourceId": "hatebu-it",
+      "publishedAt": "2027-01-01T23:29:27.000Z",
+      "summaryJa": [
+        "2026年5月、東京大学野球部が東京六大学野球で2017年秋以来9年ぶりの「勝ち点」を挙げた。",
+        "春季リーグ戦では1997年以来、29年ぶりのことだった。",
+        "東大野球部は、全国の強豪校出身者が集まる他の5大学と異なりスポーツ推薦制度がない。"
+      ],
+      "category": "programming",
+      "keywords": [
+        "プログラミングも野球も未経験",
+        "東大野球部",
+        "学生アナリスト組織運営の工夫"
+      ],
+      "heat": {
+        "temperature": 82,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 20,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 6.1
+        }
+      },
+      "image": null
+    },
+    {
+      "id": "hn-front-dda160af",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "source": "Hacker News",
+      "sourceId": "hn-front",
+      "publishedAt": "2027-01-01T15:43:02.000Z",
+      "summaryJa": [
+        "What if the bottleneck is software demand, not sup",
+        "出典: Hacker News",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "tech",
+      "keywords": [
+        "bottleneck",
+        "software",
+        "demand",
+        "supply"
+      ],
+      "heat": {
+        "temperature": 81,
+        "signals": {
+          "hnPoints": 491,
+          "hatebuCount": 0,
+          "ageHours": 11,
+          "crossSources": 1,
+          "velocity": 44.3
+        }
+      },
+      "image": null
+    }
+  ],
+  "hiddenGem": {
+    "article": {
+      "id": "github-gems-6edb6109",
+      "title": "shorepine/tulipcc — The Tulip Creative Computer and AMYboard - portable Python synthesizers",
+      "url": "https://github.com/shorepine/tulipcc",
+      "source": "GitHub 小さなOSS",
+      "sourceId": "github-gems",
+      "publishedAt": "2027-01-02T00:06:43Z",
+      "summaryJa": [
+        "The Tulip Creative Computer and AMYboard - portable Python synthesizers",
+        "出典: GitHub 小さなOSS",
+        "詳細は元記事を参照してください。"
+      ],
+      "category": "oss",
+      "keywords": [
+        "shorepine/tulipcc",
+        "Tulip",
+        "Creative",
+        "Computer",
+        "AMYboard"
+      ],
+      "heat": {
+        "temperature": 54,
+        "signals": {
+          "hnPoints": 0,
+          "hatebuCount": 0,
+          "ageHours": 3,
+          "crossSources": 1,
+          "velocity": 0
+        }
+      },
+      "image": null
+    },
+    "reason": "Pythonで制御できるポータブルな電子楽器のオープンソース実装です。ハードウェア設計と音源処理の両方に手を加えたい作り手に最適な一台です。"
+  },
+  "unavailableSources": []
+}
